@@ -279,26 +279,43 @@ def render(product):
     extra2_w, extra2_h = img_size(extra2) if (ROOT / extra2).exists() else (og_img_w, og_img_h)
     page_url = f"{SITE_URL}/products/{slug}.html"
 
-    title_raw = f"{name} | {' & '.join(brands)} | Buildora" if status == "curated" and brands else f"{name} | Buildora"
-    if len(title_raw) > 60:
-        title_raw = f"{name} | Buildora"
-    if len(title_raw) > 60:
-        title_raw = f"{name[:60 - len(' | Buildora') - 1].rstrip()}… | Buildora"
+    # "<Product> – <Type> Supplier UAE | Buildora", max 60 chars. Falls back to
+    # shorter forms; never ends in an ellipsis.
+    for title_raw in (
+        f"{name} – {cat['title']} Supplier UAE | Buildora",
+        f"{name} Supplier UAE | Buildora",
+        f"{name} | Buildora",
+    ):
+        if len(title_raw) <= 60:
+            break
+    else:
+        title_raw = f"{name[:60 - len(' | Buildora')].rsplit(' ', 1)[0].rstrip(' ,&-')} | Buildora"
     title = esc(title_raw)
 
     detail = product["detail"].strip().rstrip(".")
     lead = detail if name.lower() in detail.lower() else f"{name}: {detail}"
     brand_clause = f" Brands: {', '.join(brands)}." if brands else ""
-    full_desc = f"{lead}.{brand_clause} Request a quote from Buildora Materials, Ajman."
-    if len(full_desc) > 135:  # ~920px SERP limit (~6.8px per char)
-        tail = " Quote from Buildora, Ajman."
-        for body in (f"{lead}.{brand_clause}", f"{lead}."):
-            if len(body + tail) <= 135:
-                full_desc = body + tail
-                break
-        else:
-            cut = lead[:135 - len(tail) - 1].rsplit(" ", 1)[0].rstrip(" ,.;:-")
-            full_desc = cut + "." + tail
+    # Meta description 150-155 chars, unique per page (the lead names the product).
+    # Only wording already on the site is used to reach the length.
+    full_desc = ""
+    bodies = (f"{lead}.{brand_clause}", f"{lead}.")
+    tails = (
+        " Request a quote from Buildora Materials, Ajman, with UAE delivery.",
+        " Request a quote from Buildora Materials, Ajman.",
+        " Quote from Buildora Materials, Ajman.",
+        " Quote from Buildora, Ajman.",
+    )
+    mids = ("", f" {cat['title']} supplier in Ajman, UAE.", f" {cat['title']} for UAE contractors.")
+    options = [b + m + t for b in bodies for m in mids for t in tails]
+    fit = [o for o in options if 150 <= len(o) <= 155]
+    under = [o for o in options if len(o) < 150]
+    if fit:
+        full_desc = fit[0]
+    elif under:
+        full_desc = max(under, key=len)
+    else:  # lead alone is too long: cut it at a word boundary
+        tail = tails[-1]
+        full_desc = lead[:155 - len(tail) - 1].rsplit(" ", 1)[0].rstrip(" ,.;:-") + "." + tail
     meta_desc = esc(full_desc)
     robots = ("index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
               if is_indexed(product) else "noindex, follow")
