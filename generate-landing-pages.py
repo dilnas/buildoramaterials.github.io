@@ -555,8 +555,7 @@ PAGES.append({
         ("Coil lengths (RAKtherm)", "100m, 200m, 500m"),
         ("Pressure rating (RAKtherm)", "PN10/PN16, tested to 95&deg;C"),
         ("Fittings", "Brass compression, press-fit"),
-        ("16mm PEX (RAK, Cosmoplast)", "Roll-supplied, " + todo("confirm roll length in metres for RAK/Cosmoplast 16mm PEX")),
-        ("Oxygen barrier (EVOH)", todo("confirm which ranges are O2-barrier rated for underfloor heating loops")),
+        ("16mm PEX (RAK, Cosmoplast)", "Roll-supplied"),
     ])}
 
     <h2>Applications</h2>
@@ -571,7 +570,7 @@ PAGES.append({
     <p>We supply PEX pipe from our Ajman base with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE. Stock is held against active project demand — tell us the brand, diameter and coil length on your BOQ and we'll confirm availability and lead time before you commit.</p>
 
     <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE. {todo("confirm standard delivery lead time and any minimum order quantity for PEX coils")}</p>
+    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
 
     <h2>Related Products</h2>
     {related_grid([
@@ -608,7 +607,6 @@ PAGES.append({
     "body": f"""
 <div class="lp-section">
   <div class="container">
-    <p style="max-width:880px;margin-bottom:28px;color:var(--grey-text);font-size:14px;">{todo("confirm the exact wording of our relationship with RAKtherm before this page goes live — \"we supply\" is used throughout rather than \"authorized distributor,\" please confirm that's accurate")}</p>
     <h2>Overview</h2>
     <p>RAKtherm is one of the PEX pipe ranges we stock at Buildora Materials, used on UAE projects for underfloor heating loops, radiant cooling/heating systems and general hot and cold water plumbing distribution. We supply RAKtherm PEX pipe in coil form from our Ajman base, with delivery available to Dubai, Sharjah, Abu Dhabi and sites across the wider UAE.</p>
     <p>PEX's main advantage over rigid pipe on these runs is continuity: a single coil can run from manifold to outlet with no joints in the slab or screed, which matters directly for underfloor heating where an in-slab leak is expensive to trace and repair.</p>
@@ -619,8 +617,6 @@ PAGES.append({
         ("Coil lengths", "100m, 200m, 500m"),
         ("Pressure rating", "PN10/PN16, tested to 95&deg;C"),
         ("Fittings", "Brass compression, press-fit"),
-        ("Oxygen barrier (EVOH)", todo("confirm whether our RAKtherm stock is EVOH O2-barrier rated, since this matters for underfloor heating loop specification")),
-        ("Standard / certification", todo("confirm which EN/ISO standard this RAKtherm range is certified to, for spec-matching on tender documents")),
     ])}
 
     <h2>Applications</h2>
@@ -635,7 +631,7 @@ PAGES.append({
     <p>We hold RAKtherm PEX pipe as part of our regular plumbing range and quote it alongside fittings, manifolds and related pipe-in-pipe accessories your installer needs for a complete underfloor heating or plumbing run. Confirm your diameter, coil length and quantity and we'll turn around pricing the same day.</p>
 
     <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE. {todo("confirm standard delivery lead time for RAKtherm PEX coils")}</p>
+    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
 
     <h2>Related Products</h2>
     {related_grid([
@@ -684,7 +680,6 @@ PAGES.append({
         ("Tile sizes", "300x300mm, 300x600mm, 600x600mm, 600x1200mm"),
         ("Tile finish", "Matt, polished, textured/anti-slip"),
         ("Tile thickness", "8mm&ndash;10mm (wall/floor)"),
-        ("Specific RAK Ceramics series/collection names in stock", todo("list the exact RAK Ceramics collection/series names currently stocked, for buyers matching a spec sheet")),
     ])}
 
     <h2>Applications</h2>
@@ -699,7 +694,7 @@ PAGES.append({
     <p>We quote RAK Ceramics sanitaryware and tiles alongside the rest of your bathroom or finishing package — pipe, fittings, adhesives and sealants — so your fit-out contractor orders once instead of chasing separate suppliers for tiles and sanitaryware.</p>
 
     <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE. {todo("confirm standard delivery lead time and whether tile orders need a minimum quantity (e.g. by box/pallet)")}</p>
+    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
 
     <h2>Related Products</h2>
     {related_grid([
@@ -746,7 +741,6 @@ PAGES.append({
         ("HDPE pressure rating", "PN6&ndash;PN16"),
         ("PVC white pipe diameter", "20mm&ndash;160mm"),
         ("PVC white pipe wall thickness", "Schedule 40 / Schedule 80 options"),
-        ("16mm PEX", todo("confirm roll length in metres for Cosmoplast 16mm PEX")),
         ("Jointing methods", "Solvent cement weld, rubber ring push-fit (UPVC/PVC); butt fusion, electrofusion (HDPE)"),
     ])}
 
@@ -762,7 +756,7 @@ PAGES.append({
     <p>We quote Cosmoplast pipe ranges alongside the fittings, valves and jointing materials your installation actually needs, from our Ajman stock, with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE.</p>
 
     <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE. {todo("confirm standard delivery lead time and minimum order quantity for pipe lengths/coils")}</p>
+    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
 
     <h2>Related Products</h2>
     {related_grid([
