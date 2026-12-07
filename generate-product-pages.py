@@ -264,6 +264,12 @@ def render(product):
         if credit else ""
     )
     og_img_w, og_img_h = img_size(main_img)
+    # A branded 1200x630 share card, when one exists, replaces the product photo in og/twitter tags.
+    og_card = f"assets/images/og/{slug}.jpg"
+    if (ROOT / og_card).exists():
+        og_img, og_w, og_h = og_card, 1200, 630
+    else:
+        og_img, og_w, og_h = main_img, og_img_w, og_img_h
     extra1 = f"assets/images/products/extra/{slug}-2.webp"
     extra2 = f"assets/images/products/extra/{slug}-3.webp"
     # Extra gallery files may not exist yet on a first run (seeded as a copy
@@ -393,15 +399,15 @@ def render(product):
   <meta property="og:type" content="product"/>
   <meta property="og:site_name" content="Buildora Materials"/>
   <meta property="og:locale" content="en_AE"/>
-  <meta property="og:image" content="{SITE_URL}/{main_img}"/>
-  <meta property="og:image:width" content="{og_img_w}"/>
-  <meta property="og:image:height" content="{og_img_h}"/>
+  <meta property="og:image" content="{SITE_URL}/{og_img}"/>
+  <meta property="og:image:width" content="{og_w}"/>
+  <meta property="og:image:height" content="{og_h}"/>
   <meta property="og:image:alt" content="{esc(name)} — Buildora Materials"/>
 
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="{esc(name)} | Buildora Materials"/>
   <meta name="twitter:description" content="{meta_desc}"/>
-  <meta name="twitter:image" content="{SITE_URL}/{main_img}"/>
+  <meta name="twitter:image" content="{SITE_URL}/{og_img}"/>
 
   {product_ld_script}<script type="application/ld+json">
   {json.dumps(breadcrumb_ld, indent=2)}
