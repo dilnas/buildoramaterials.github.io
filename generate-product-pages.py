@@ -359,7 +359,7 @@ def render(product):
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
             {"@type": "ListItem", "position": 2, "name": "Products", "item": f"{SITE_URL}/products.html"},
-            {"@type": "ListItem", "position": 3, "name": cat["title"], "item": f"{SITE_URL}/products.html#{product['category']}"},
+            {"@type": "ListItem", "position": 3, "name": cat["title"], "item": f"{SITE_URL}/categories/{product['category']}.html"},
             {"@type": "ListItem", "position": 4, "name": name, "item": page_url},
         ],
     }
@@ -527,7 +527,7 @@ def render(product):
       <span class="sep" aria-hidden="true">/</span>
       <a href="../products.html">Products</a>
       <span class="sep" aria-hidden="true">/</span>
-      <a href="../products.html#{esc(product['category'])}">{esc(cat['title'])}</a>
+      <a href="../categories/{esc(product['category'])}.html">{esc(cat['title'])}</a>
       <span class="sep" aria-hidden="true">/</span>
       <span>{esc(name)}</span>
     </nav>
@@ -557,6 +557,7 @@ def render(product):
 
         <h2 class="pd-h2">Description</h2>
         <p class="pd-desc">{esc(description)}</p>
+        <p class="pd-desc">See all products in <a href="../categories/{esc(product['category'])}.html">{esc(cat['title'])}</a>.</p>
         {f'<p class="pd-desc"><a href="{BLOG_GUIDE_BY_SLUG[slug][0]}">Read our guide: {esc(BLOG_GUIDE_BY_SLUG[slug][1])} &rarr;</a></p>' if slug in BLOG_GUIDE_BY_SLUG else ''}
 
         <h2 class="pd-h2">Available Brands</h2>
@@ -581,7 +582,7 @@ def render(product):
     <div class="related-grid">{related_html}
     </div>
     <div class="pd-back">
-      <a href="../products.html#{esc(product['category'])}" class="btn btn-green-outline">← Back to Catalogue</a>
+      <a href="../categories/{esc(product['category'])}.html" class="btn btn-green-outline">← Back to {esc(cat['title'])}</a>
     </div>
   </div>
 </div>

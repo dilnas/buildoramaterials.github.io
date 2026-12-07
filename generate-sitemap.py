@@ -1,7 +1,7 @@
 """
 Buildora Materials — sitemap.xml generator
 
-Lists the site pages, every blog post in blog/, and every product page that is
+Lists the site pages, every blog post in blog/, every category hub in categories/, and every product page that is
 indexed (see site_seo.in_sitemap). Product pages marked noindex stay live on
 the site; they are just not submitted to search engines.
 
@@ -63,6 +63,8 @@ def main():
     entries = [url(*p) for p in PAGES]
     for post in sorted((ROOT / "blog").glob("*.html")):
         entries.append(url(f"/blog/{post.name}", "monthly", "0.7"))
+    for hub in sorted((ROOT / "categories").glob("*.html")):
+        entries.append(url(f"/categories/{hub.name}", "weekly", "0.8"))
     products = [p for p in PRODUCTS if in_sitemap(p)]
     for p in products:
         entries.append(url(f"/products/{p['slug']}.html", "monthly", "0.6"))
