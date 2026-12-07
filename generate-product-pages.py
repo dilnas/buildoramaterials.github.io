@@ -23,7 +23,7 @@ from PIL import Image
 from products_data import PRODUCTS, CATEGORIES
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
-    brand_status, display_brands, clean_description, clean_sizes, is_indexed,
+    brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
     canonical_slug,
 )
 
@@ -305,39 +305,33 @@ def render(product):
 
     # A price of 0 in the data means "not known", not "free": treat it as no price
     # so the page shows no AED 0 and the schema gets no offers with price 0.
-    price = product.get("price") or None
+    price = None if is_range_page(product) else (product.get("price") or None)
     unit = product.get("unit")
 
-    # Product rich results require offers, review, or aggregateRating. We only
-    # have real offers data for curated (priced) products, so indexed pages
-    # without a price skip Product markup entirely rather than ship incomplete
-    # markup that Search Console flags as invalid.
-    if price is None and is_indexed(product):
-        json_ld = None
-    else:
-        json_ld = {
-            "@context": "https://schema.org",
-            "@type": "Product",
-            "name": name,
-            "description": description,
-            "image": [f"{SITE_URL}/{main_img}", f"{SITE_URL}/{extra1}", f"{SITE_URL}/{extra2}"],
-            "category": cat["title"],
+    # Every page gets Product markup. Offers are added only when a real single
+    # price exists; range pages and unpriced pages carry none.
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": name,
+        "description": description,
+        "image": [f"{SITE_URL}/{main_img}", f"{SITE_URL}/{extra1}", f"{SITE_URL}/{extra2}"],
+        "category": cat["title"],
+        "url": page_url,
+    }
+    if brands and status != "generic":
+        # Google's Product structured data wants exactly one brand, not a list
+        # (an array reads as "Duplicate field 'brand'"). The page still shows
+        # every brand chip; schema gets the first.
+        json_ld["brand"] = {"@type": "Brand", "name": brands[0]}
+    if price is not None:
+        json_ld["offers"] = {
+            "@type": "Offer",
+            "priceCurrency": "AED",
+            "price": price,
             "url": page_url,
+            "availability": "https://schema.org/InStock",
         }
-        if brands and status != "generic":
-            # Google's Product structured data wants exactly one brand, not a
-            # list -- an array reads as a "Duplicate field 'brand'" error in
-            # Search Console even when every entry is a real supplier. The
-            # page itself still shows every brand chip; schema gets the first.
-            json_ld["brand"] = {"@type": "Brand", "name": brands[0]}
-        if price is not None:
-            json_ld["offers"] = {
-                "@type": "Offer",
-                "priceCurrency": "AED",
-                "price": price,
-                "url": page_url,
-                "availability": "https://schema.org/InStock",
-            }
     product_ld_script = (
         f"<script type=\"application/ld+json\">\n  {json.dumps(json_ld, indent=2)}\n  </script>\n  "
         if json_ld is not None else ""
@@ -542,7 +536,7 @@ def render(product):
       </div>
 
       <div class="pd-info">
-        {f'<div class="pd-price">AED {price}{f" / {esc(unit)}" if unit else ""}</div>' if price is not None else ''}
+        {f'<div class="pd-price">AED {price}{f" / {esc(unit)}" if unit else ""}</div>' if price is not None else ('<div class="pd-price">Price on request</div>' if is_range_page(product) else '')}
 
         <h2 class="pd-h2">Description</h2>
         <p class="pd-desc">{esc(description)}</p>

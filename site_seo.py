@@ -139,3 +139,21 @@ def is_indexed(product):
 
 def in_sitemap(product):
     return is_indexed(product) and canonical_slug(product) == product["slug"]
+
+
+# Prices the owner has confirmed for a family page (AED 23 UPVC, Nov 2026 update).
+CONFIRMED_PRICE = {"upvc-pipes-fittings"}
+
+
+def is_range_page(product):
+    """Curated family pages (one price over several sizes, poles or ratings).
+
+    The data holds a single price per page and no per-variant prices, so these
+    pages show "Price on request" and carry no price in their markup."""
+    if brand_status(product) != "curated" or product["slug"] in CONFIRMED_PRICE:
+        return False
+    multi = sum(
+        1 for line in product["sizes"]
+        if not line.startswith("Brand") and re.search(r"\d\w*\s*[–-]\s*\d|/|,\s*\d|\band\b", line)
+    )
+    return multi >= 2

@@ -5,10 +5,15 @@ Lists the site pages, every blog post in blog/, and every product page that is
 indexed (see site_seo.in_sitemap). Product pages marked noindex stay live on
 the site; they are just not submitted to search engines.
 
+lastmod is the date of the last git commit that touched each page's file
+(the product generator's output included). Files with no history, or run
+outside git, fall back to today's date or the date given on the command line.
+
 Usage:
-  python3 generate-sitemap.py            # lastmod = today
-  python3 generate-sitemap.py 2026-10-27 # lastmod = given date
+  python3 generate-sitemap.py            # lastmod from git history
+  python3 generate-sitemap.py 2026-10-27 # same lastmod for every URL
 """
+import subprocess
 import sys
 from datetime import date
 from pathlib import Path
@@ -17,7 +22,21 @@ from products_data import PRODUCTS
 from site_seo import SITE_URL, in_sitemap
 
 ROOT = Path(__file__).parent
-LASTMOD = sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat()
+FIXED_LASTMOD = sys.argv[1] if len(sys.argv) > 1 else None
+TODAY = date.today().isoformat()
+
+
+def lastmod_for(loc):
+    """Date of the last commit that changed the file behind this URL path."""
+    if FIXED_LASTMOD:
+        return FIXED_LASTMOD
+    path = "index.html" if loc == "/" else loc.lstrip("/")
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", path], cwd=ROOT,
+                             capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        out = ""
+    return out or TODAY
 
 PAGES = [
     ("/", "weekly", "1.0"),
@@ -36,7 +55,7 @@ PAGES = [
 
 
 def url(loc, changefreq, priority):
-    return (f"  <url>\n    <loc>{SITE_URL}{loc}</loc>\n    <lastmod>{LASTMOD}</lastmod>\n"
+    return (f"  <url>\n    <loc>{SITE_URL}{loc}</loc>\n    <lastmod>{lastmod_for(loc)}</lastmod>\n"
             f"    <changefreq>{changefreq}</changefreq>\n    <priority>{priority}</priority>\n  </url>\n")
 
 
