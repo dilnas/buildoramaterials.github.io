@@ -21,6 +21,7 @@ from pathlib import Path
 from PIL import Image
 
 from products_data import PRODUCTS, CATEGORIES
+from product_enrichment import ENRICHMENT
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
@@ -39,6 +40,9 @@ BRAND_ON_REQUEST = "Multiple brands — confirmed on your quotation"
 BLOG_GUIDE_BY_SLUG = {
     "cable-trays-ladders": ("/blog/cable-trays-ladders.html", "Cable Trays & Ladders: Sizing, Finish and Selection Guide"),
     "steel-support-systems": ("/blog/steel-support-systems.html", "Steel Cable Tray Support Systems for UAE Construction and MEP Projects"),
+    "pvc-conduit-trunking-systems": ("/blog/pvc-conduit-trunking-systems.html", "PVC Conduit & Trunking Systems in the UAE: Sizing, Specs and Where to Use Them"),
+    "cable-ties-pulling-springs": ("/blog/cable-ties-pulling-springs.html", "Cable Ties & Pulling Springs for UAE Cable Installation Crews"),
+    "floor-distribution-systems": ("/blog/floor-distribution-systems.html", "Underfloor Cable Distribution Boxes for Raised Access Floors in the UAE"),
     "pex-pipes": ("/raktherm-pex-pipes-dubai.html", "RAKtherm PEX Pipes in Dubai"),
     "rak-pex-pipe-16mm-white": ("/pex-pipes-dubai.html", "PEX Pipes in Dubai & UAE"),
     "cosmoplast-pex-pipe-16mm-white": ("/pex-pipes-dubai.html", "PEX Pipes in Dubai & UAE"),
@@ -371,6 +375,16 @@ def render(product):
     else:
         brands_html = f'<span class="pd-brand">{esc(BRAND_ON_REQUEST)}</span>'
     sizes_html = "".join(f"<li>{esc(s)}</li>" for s in sizes)
+    extra = ENRICHMENT.get(slug, {})
+    enrich_html = ""
+    if extra.get("applications"):
+        enrich_html += ('<h2 class="pd-h2">Applications</h2><ul class="pd-sizes">'
+                        + "".join(f"<li>{esc(a)}</li>" for a in extra["applications"]) + "</ul>")
+    if extra.get("standards"):
+        enrich_html += ('<h2 class="pd-h2">Standards</h2><ul class="pd-sizes">'
+                        + "".join(f"<li>{esc(a)}</li>" for a in extra["standards"]) + "</ul>")
+    if extra.get("datasheet"):
+        enrich_html += f'<p class="pd-desc"><a href="{esc(extra["datasheet"])}">Download the datasheet (PDF)</a></p>'
 
     related_html = ""
     for r in related_products(product):
@@ -565,6 +579,7 @@ def render(product):
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <ul class="pd-sizes">{sizes_html}</ul>
+        {enrich_html}
 
         <div class="pd-cta">
           <button class="btn btn-orange" onclick="openWA('{wa_name}')">Request a Quote via WhatsApp</button>

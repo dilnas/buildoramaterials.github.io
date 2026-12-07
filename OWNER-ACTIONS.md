@@ -103,3 +103,18 @@ The catalogue page `products.html` still shows these prices on its cards until P
 ## 2. Blog dates
 
 3 posts have no visible or schema publish date: `cable-ties-pulling-springs`, `floor-distribution-systems`, `pvc-conduit-trunking-systems`. They are listed on `blog.html` without a date. Send the real dates if you want them shown.
+
+## 3. Generic product lines (221 pages, 32 lines)
+
+221 product pages share one of 32 template lines, such as "General construction hardware item" (21 pages) and "Hand or power tool" (18). The only facts in the repo for these items are their names, so I left the lines as they are. List: `_drafts/generic-product-lines.tsv` (slug, name, line, indexed or noindex). To replace a line, send the item's real size, material, standard or use.
+
+The same pages say "stocked by Buildora Materials" and "Stocked for UAE contractors". I did not check that against actual stock.
+
+## 4. Top-50 product enrichment
+
+The template and one filled example (`cable-trays-ladders`, applications taken from the existing blog guide) are in `product_enrichment.py`. For the other 49, send applications, real standards and datasheet PDFs. A datasheet link renders only when the PDF exists in the repo.
+
+## 5. Claims on existing pages to review
+
+- The 5 blog guides say Buildora "stocks the full range" or "holds the full Yuvix range in stock". Confirm this is true.
+- The homepage hero says "Since Day One in the UAE" and "50+ Globally Certified Brands", and the brands section shows far fewer logos (your audit counted 22; I did not count them). The brand guide asks to avoid unproven "since day one" claims.
