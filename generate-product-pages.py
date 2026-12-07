@@ -96,6 +96,8 @@ STYLE = """
     img { max-width: 100%; display: block; }
     button { cursor: pointer; border: none; background: none; font-family: inherit; }
 
+    .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; color: #1A5C50; padding: 10px 16px; z-index: 1000; font-weight: 700; }
+    .skip-link:focus { left: 8px; top: 8px; }
     :root {
       --green: #1A5C50; --green-dark: #134840; --green-light: #1e6b5d;
       --orange: #F5A020; --orange-dark: #D4880F;
@@ -109,7 +111,7 @@ STYLE = """
     .logo-top { display: flex; align-items: center; gap: 4px; font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800; letter-spacing: 0.02em; line-height: 1; }
     .logo-top .logo-text { color: var(--white); }
     .logo-top .logo-text.green { color: var(--green); }
-    .logo-bottom { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 400; letter-spacing: 0.35em; color: var(--white); text-transform: uppercase; margin-top: 1px; padding-left: 2px; }
+    .logo-bottom { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.35em; color: var(--white); text-transform: uppercase; margin-top: 1px; padding-left: 2px; }
     .logo-bottom.green { color: var(--green); }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; border-radius: 4px; padding: 12px 28px; min-height: 48px; transition: all 0.22s ease; white-space: nowrap; }
@@ -191,7 +193,7 @@ STYLE = """
     .item-body { padding: 1.2rem; }
     .item-name { font-family: 'Barlow Condensed', sans-serif; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); margin-bottom: 6px; line-height: 1.3; }
     .item-detail { font-family: 'Inter', sans-serif; font-size: 0.82rem; color: var(--grey-text); line-height: 1.5; margin-bottom: 8px; }
-    .item-brand { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-text); border: 1px solid var(--border); padding: 3px 7px; border-radius: 3px; display: inline-block; background: var(--white); }
+    .item-brand { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-text); border: 1px solid var(--border); padding: 3px 7px; border-radius: 3px; display: inline-block; background: var(--white); }
 
     .pd-back { margin-top: 8px; }
 
@@ -272,16 +274,26 @@ def render(product):
     page_url = f"{SITE_URL}/products/{slug}.html"
 
     title_raw = f"{name} | {' & '.join(brands)} | Buildora" if status == "curated" and brands else f"{name} | Buildora"
-    if len(title_raw) > 65:
+    if len(title_raw) > 60:
         title_raw = f"{name} | Buildora"
-    if len(title_raw) > 65:
-        title_raw = f"{name[:65 - len(' | Buildora') - 1].rstrip()}… | Buildora"
+    if len(title_raw) > 60:
+        title_raw = f"{name[:60 - len(' | Buildora') - 1].rstrip()}… | Buildora"
     title = esc(title_raw)
 
     detail = product["detail"].strip().rstrip(".")
     lead = detail if name.lower() in detail.lower() else f"{name}: {detail}"
     brand_clause = f" Brands: {', '.join(brands)}." if brands else ""
-    meta_desc = esc(f"{lead}.{brand_clause} Request a quote from Buildora Materials, Ajman.")
+    full_desc = f"{lead}.{brand_clause} Request a quote from Buildora Materials, Ajman."
+    if len(full_desc) > 135:  # ~920px SERP limit (~6.8px per char)
+        tail = " Quote from Buildora, Ajman."
+        for body in (f"{lead}.{brand_clause}", f"{lead}."):
+            if len(body + tail) <= 135:
+                full_desc = body + tail
+                break
+        else:
+            cut = lead[:135 - len(tail) - 1].rsplit(" ", 1)[0].rstrip(" ,.;:-")
+            full_desc = cut + "." + tail
+    meta_desc = esc(full_desc)
     robots = ("index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
               if is_indexed(product) else "noindex, follow")
 
@@ -370,6 +382,9 @@ def render(product):
   <meta name="author" content="Buildora Materials Trading LLC"/>
   <meta name="geo.region" content="{GEO_REGION}"/>
   <meta name="geo.placename" content="{ADDRESS_SHORT}"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
   <link rel="canonical" href="{SITE_URL}/products/{canonical_slug(product)}.html"/>
 
   <meta property="og:title" content="{esc(name)} | Buildora Materials"/>
@@ -409,7 +424,8 @@ def render(product):
   </script>
 </head>
 <body>
-
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header>
 <!-- TOP BAR -->
 <div id="top-bar">
   <div class="container">
@@ -469,6 +485,7 @@ def render(product):
     </button>
   </div>
 </nav>
+</header>
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
@@ -484,6 +501,7 @@ def render(product):
   </div>
 </div>
 
+<main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
   <div class="container">
@@ -511,9 +529,9 @@ def render(product):
           <img class="pd-main-img" id="mainImg" src="../{main_img}" alt="{esc(name)}" width="{og_img_w}" height="{og_img_h}">
         </div>
         <div class="pd-thumbs">
-          <img class="pd-thumb active" src="../{main_img}" alt="{esc(name)} thumbnail 1" width="{og_img_w}" height="{og_img_h}" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
-          <img class="pd-thumb" src="../{extra1}" alt="{esc(name)} thumbnail 2" width="{extra1_w}" height="{extra1_h}" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
-          <img class="pd-thumb" src="../{extra2}" alt="{esc(name)} thumbnail 3" width="{extra2_w}" height="{extra2_h}" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
+          <img class="pd-thumb active" src="../{main_img}" alt="{esc(name)} thumbnail 1" width="{og_img_w}" height="{og_img_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
+          <img class="pd-thumb" src="../{extra1}" alt="{esc(name)} thumbnail 2" width="{extra1_w}" height="{extra1_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
+          <img class="pd-thumb" src="../{extra2}" alt="{esc(name)} thumbnail 3" width="{extra2_w}" height="{extra2_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
         </div>{credit_html}
       </div>
 
@@ -551,12 +569,14 @@ def render(product):
   </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer id="footer" aria-label="Site footer">
   <div class="footer-grid">
     <div class="footer-brand">
       <a href="/" aria-label="Buildora Materials home">
-        <img src="../assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" style="display:block;">
+        <img src="../assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" loading="lazy" style="display:block;">
       </a>
       <p>Your B2B building materials supplier in Ajman, delivering across the UAE. 21 product categories. 50+ global brands. One partner for every phase of your project.</p>
       <div class="footer-social">
