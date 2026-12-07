@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /node_modules/
 Disallow: /__tests__/
+Disallow: /cdn-cgi/
 
 Sitemap: https://buildoramaterials.com/sitemap.xml
