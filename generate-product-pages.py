@@ -56,7 +56,7 @@ BLOG_GUIDE_BY_SLUG = {
 # ---------------------------------------------------------------------------
 # Sanity checks — fail loudly before writing anything
 # ---------------------------------------------------------------------------
-assert len(PRODUCTS) == 1577, f"Expected 1577 products, found {len(PRODUCTS)}"
+assert len(PRODUCTS) == 1595, f"Expected 1595 products, found {len(PRODUCTS)}"
 slugs = [p["slug"] for p in PRODUCTS]
 assert len(slugs) == len(set(slugs)), "Duplicate slugs found"
 for p in PRODUCTS:
@@ -292,6 +292,7 @@ def render(product):
     # "<Product> – <Type> Supplier UAE | Buildora", max 60 chars. Falls back to
     # shorter forms; never ends in an ellipsis.
     for title_raw in (
+        *([product["seo_title"]] if product.get("seo_title") else []),
         f"{name} – {cat['title']} Supplier UAE | Buildora",
         f"{name} Supplier UAE | Buildora",
         f"{name} | Buildora",
@@ -351,6 +352,8 @@ def render(product):
         # (an array reads as "Duplicate field 'brand'"). The page still shows
         # every brand chip; schema gets the first.
         json_ld["brand"] = {"@type": "Brand", "name": brands[0]}
+    if product.get("ref"):
+        json_ld["sku"] = json_ld["mpn"] = product["ref"]
     if price is not None:
         json_ld["offers"] = {
             "@type": "Offer",
@@ -389,8 +392,23 @@ def render(product):
     if extra.get("standards"):
         enrich_html += ('<h2 class="pd-h2">Standards</h2><ul class="pd-sizes">'
                         + "".join(f"<li>{esc(a)}</li>" for a in extra["standards"]) + "</ul>")
+    if extra.get("notes"):
+        enrich_html += ('<h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes">'
+                        + "".join(f"<li>{esc(a)}</li>" for a in extra["notes"]) + "</ul>")
     if extra.get("datasheet"):
         enrich_html += f'<p class="pd-desc"><a href="{esc(extra["datasheet"])}">Download the datasheet (PDF)</a></p>'
+    submittal_html = ""
+    if extra.get("submittal"):
+        sub_file = ROOT / extra["submittal"].lstrip("/")
+        assert sub_file.exists(), f"Missing submittal {sub_file} for {slug}"
+        sub_mb = sub_file.stat().st_size / 1e6
+        enrich_html += ('<h2 class="pd-h2">Technical Submittal</h2>'
+                        '<p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, '
+                        'technical notes, approval stamp boxes and the original Legrand datasheets'
+                        f'{" and certificates" if extra.get("standards") and any("certificate" in x.lower() for x in extra["standards"]) else ""}. '
+                        'See all <a href="../technical-submittals/">technical submittals</a>.</p>')
+        submittal_html = (f'\n          <a class="btn btn-green-outline" href="..{esc(extra["submittal"])}" download '
+                          f'style="margin-top:12px">Download Technical Submittal (PDF, {sub_mb:.1f} MB)</a>')
 
     related_html = ""
     for r in related_products(product):
@@ -588,7 +606,7 @@ def render(product):
         {enrich_html}
 
         <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('{wa_name}')">Request a Quote via WhatsApp</button>
+          <button class="btn btn-orange" onclick="openWA('{wa_name}')">Request a Quote via WhatsApp</button>{submittal_html}
         </div>
       </div>
 

@@ -16633,3 +16633,7 @@ PRODUCTS = [
         "sizes": ['Variants / Ratings: Safe working on de-energized bus', 'Brand: Havells', 'Used to test or commission a distribution board, switchboard or panel before energisation.', 'Standard panel-building hardware for UAE distribution boards and switchboard assemblies.'],
     },
 ]
+
+# Legrand items with a technical submittal (see submittals_data.py).
+from submittals_data import legrand_products  # noqa: E402
+PRODUCTS += legrand_products()

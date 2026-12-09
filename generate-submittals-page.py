@@ -1,0 +1,132 @@
+"""
+Builds technical-submittals/index.html: a library of the downloadable
+technical submittals made by build-submittals.py.
+
+Usage (after build-submittals.py and generate-product-pages.py):
+  python3 generate-submittals-page.py
+"""
+import importlib.util
+import json
+from pathlib import Path
+
+import pypdf
+
+from site_seo import SITE_URL
+from submittals_data import ITEMS, submittal_path
+
+ROOT = Path(__file__).parent
+OUT = ROOT / "technical-submittals" / "index.html"
+
+_spec = importlib.util.spec_from_file_location("gcp", ROOT / "generate-category-pages.py")
+gcp = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(gcp)
+esc, STYLE, HUB_CSS = gcp.esc, gcp.STYLE, gcp.HUB_CSS
+
+URL = f"{SITE_URL}/technical-submittals/"
+TITLE = "Legrand Technical Submittals UAE: PDF Downloads | Buildora"
+META = ("Download Legrand Mallia Senses, Plexo and floor box technical submittals: product data, standards, "
+        "approval boxes and Legrand datasheets. Buildora, Ajman.")
+FAQ = [
+    ("What is in each technical submittal?",
+     "A cover with blank project fields and contractor and consultant review boxes, the product data table, standards and approvals, "
+     "technical notes, typical applications, scope of supply, warranty and care, followed by the original Legrand datasheets "
+     "and, where available, the CB test certificate and Product Environmental Profile."),
+    ("Can Buildora prepare a submittal for my project?",
+     "Yes. Send the item list and the consultant's specification. Buildora prepares a project submittal with your project details, "
+     "quantities, a specification compliance statement and any deviations declared for the consultant's decision."),
+    ("Are the manufacturer documents changed?",
+     "No. The Legrand documents are reproduced unchanged. Buildora adds only a page stamp in the top and bottom margins."),
+]
+
+
+def main():
+    rows = []
+    for it in ITEMS:
+        f = ROOT / submittal_path(it)
+        assert f.exists(), f"run build-submittals.py first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        std = ", ".join(s for s in it["standards"] if not s.startswith("Legrand declares")) or "See datasheet"
+        rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>{esc(it["ref"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
+            f'<td style="white-space:nowrap"><a href="../{submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+
+    parts = [
+        '<section class="hub-sec"><div class="container"><p class="hub-lead">'
+        "Buildora Materials supplies Legrand wiring accessories from Ajman to contractors across the UAE. "
+        "Each product below has a ready-to-submit technical submittal: fill in the project details, add it to your "
+        "material submittal and send it for consultant approval. Every file includes the original Legrand datasheets."
+        "</p></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Download a submittal</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Legrand ref.</th><th>Range</th>'
+        '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
+        + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
+        + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '
+          'or <a href="../contact.html" style="color:#1A5C50;text-decoration:underline">contact Buildora</a> for a project submittal.</p>'
+        + "</div></div></section>",
+    ]
+
+    breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
+    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Legrand technical submittals", "url": URL,
+                "numberOfItems": len(ITEMS), "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
+        for i, it in enumerate(ITEMS, 1)]}
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
+    ld = "\n  ".join(f'<script type="application/ld+json">\n  {json.dumps(x, indent=2, ensure_ascii=False)}\n  </script>'
+                     for x in (breadcrumb, itemlist, faq_ld))
+
+    fonts, clarity, top, bottom = gcp.chrome()
+    og_img = f"{SITE_URL}/assets/images/hero-1.webp"
+    page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{esc(TITLE)}</title>
+  <meta name="description" content="{esc(META)}"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png"/>
+  <link rel="canonical" href="{URL}"/>
+  <meta property="og:title" content="{esc(TITLE)}"/>
+  <meta property="og:description" content="{esc(META)}"/>
+  <meta property="og:url" content="{URL}"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Buildora Materials"/>
+  <meta property="og:locale" content="en_AE"/>
+  <meta property="og:image" content="{og_img}"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="{esc(TITLE)}"/>
+  <meta name="twitter:description" content="{esc(META)}"/>
+  <meta name="twitter:image" content="{og_img}"/>
+
+  {ld}
+
+  {fonts}<style>{STYLE}{HUB_CSS}</style>
+
+  {clarity}</head>
+{top}<main id="main-content">
+<div class="page-header">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span>Technical Submittals</span>
+    </nav>
+    <h1 class="page-h1">Legrand technical submittals</h1>
+  </div>
+</div>
+{"".join(parts)}
+{bottom}"""
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(page, encoding="utf-8")
+    print(OUT.relative_to(ROOT), len(META), "char meta,", len(TITLE), "char title")
+
+
+if __name__ == "__main__":
+    main()
