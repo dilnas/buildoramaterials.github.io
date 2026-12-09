@@ -170,6 +170,11 @@
 
     .pd-section { padding: 48px 0; }
     .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .pd-gallery { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .pd-spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
+    .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
+    .pd-spec td { color: #444; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -224,6 +229,7 @@
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
       .pd-grid { grid-template-columns: 1fr; }
+      .pd-gallery { position: static; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
@@ -376,7 +382,7 @@
         <div class="pd-brands"><span class="pd-brand">Legrand</span></div>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes"><li>Legrand reference: 281135CH</li><li>Output: 230V / 120V, 20VA maximum, 50/60 Hz, isolating transformer</li><li>Plugs accepted: BS, Euro, US, Australian and Chinese</li><li>Protection: IP24 / IK04</li><li>Plate size: 86 x 150 mm; box depth more than 45 mm</li><li>Material: PC plate, frame and base</li><li>Terminals: Screw, 2 x 1.5 / 2 x 2.5 mm², strip 12 mm</li><li>Temperature: Operating -5 to +50 °C; storage -10 to +70 °C</li><li>Fixing: Supplied with M3.5 screws for flush or surface-mounted BS boxes</li><li>Other finishes in the range: Matt White (MW), Matt Grey (MG), Matt Black (MB), Dark Silver (DS), Champagne (CH), Dark Bronze (DB), Brushed Aluminium (BA), Brushed Black (BB), Brushed Champagne (BC)</li></ul>
+        <table class="pd-spec"><tr><th>Legrand reference</th><td>281135CH</td></tr><tr><th>Output</th><td>230V / 120V, 20VA maximum, 50/60 Hz, isolating transformer</td></tr><tr><th>Plugs accepted</th><td>BS, Euro, US, Australian and Chinese</td></tr><tr><th>Protection</th><td>IP24 / IK04</td></tr><tr><th>Plate size</th><td>86 x 150 mm; box depth more than 45 mm</td></tr><tr><th>Material</th><td>PC plate, frame and base</td></tr><tr><th>Terminals</th><td>Screw, 2 x 1.5 / 2 x 2.5 mm², strip 12 mm</td></tr><tr><th>Temperature</th><td>Operating -5 to +50 °C; storage -10 to +70 °C</td></tr><tr><th>Fixing</th><td>Supplied with M3.5 screws for flush or surface-mounted BS boxes</td></tr><tr><th>Other finishes in the range</th><td>Matt White (MW), Matt Grey (MG), Matt Black (MB), Dark Silver (DS), Champagne (CH), Dark Bronze (DB), Brushed Aluminium (BA), Brushed Black (BB), Brushed Champagne (BC)</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Bathrooms and hotel en-suites.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 61558-2-5</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>For shavers only, not a general-purpose socket.</li><li>Needs a back box deeper than 45 mm. Bathroom zoning is by the electrical contractor.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the original Legrand datasheets. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-cta">

@@ -170,6 +170,11 @@
 
     .pd-section { padding: 48px 0; }
     .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .pd-gallery { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .pd-spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
+    .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
+    .pd-spec td { color: #444; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -224,6 +229,7 @@
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
       .pd-grid { grid-template-columns: 1fr; }
+      .pd-gallery { position: static; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
@@ -376,7 +382,7 @@
         <div class="pd-brands"><span class="pd-brand">Legrand</span></div>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes"><li>Legrand reference: 689651</li><li>Part: Lid and trim, stainless steel</li><li>Floor finish: Tile or marble, 8 to 15 mm</li><li>Size: 264 x 264 mm</li><li>Box: 3 rows; twin socket + dual data per assembly</li><li>Associated parts: Backbox 089604 and mechanism support plates; power and data inserts</li></ul>
+        <table class="pd-spec"><tr><th>Legrand reference</th><td>689651</td></tr><tr><th>Part</th><td>Lid and trim, stainless steel</td></tr><tr><th>Floor finish</th><td>Tile or marble, 8 to 15 mm</td></tr><tr><th>Size</th><td>264 x 264 mm</td></tr><tr><th>Box</th><td>3 rows; twin socket + dual data per assembly</td></tr><tr><th>Associated parts</th><td>Backbox 089604 and mechanism support plates; power and data inserts</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Open-plan living rooms, majlis, offices and showrooms with power or data in the middle of a tiled floor.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>Product Environmental Profile LGRP-01205 (floor box system)</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>689651 is the lid and trim only. A complete floor box also needs backbox 089604, mechanism support plates and the power and data inserts.</li><li>Buildora prepares the full part list for approval before order.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the original Legrand datasheets. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-cta">
