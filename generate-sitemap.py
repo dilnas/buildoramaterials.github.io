@@ -51,6 +51,7 @@ PAGES = [
     ("/raktherm-pex-pipes-dubai.html", "monthly", "0.7"),
     ("/rak-ceramics-products-dubai.html", "monthly", "0.7"),
     ("/cosmoplast-pipes-uae.html", "monthly", "0.7"),
+    ("/technical-submittals/", "monthly", "0.7"),
 ]
 
 

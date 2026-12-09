@@ -25,3 +25,7 @@ ENRICHMENT = {
         ],
     },
 }
+
+# Legrand items with a technical submittal (see submittals_data.py).
+from submittals_data import legrand_enrichment  # noqa: E402
+ENRICHMENT.update(legrand_enrichment())
