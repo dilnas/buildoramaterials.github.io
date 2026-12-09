@@ -170,6 +170,11 @@
 
     .pd-section { padding: 48px 0; }
     .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .pd-gallery { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .pd-spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
+    .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
+    .pd-spec td { color: #444; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -224,6 +229,7 @@
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
       .pd-grid { grid-template-columns: 1fr; }
+      .pd-gallery { position: static; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
@@ -376,7 +382,7 @@
         <div class="pd-brands"><span class="pd-brand">Legrand</span></div>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes"><li>Legrand reference: 069750L</li><li>Rating: Socket 13A 250V~; switch 10AX, up to 100 W LED</li><li>Configuration: One BS socket outlet + one 2-way switch, horizontal 2-gang</li><li>Protection: IP55 / IK08</li><li>Size: 84.5 x 155.5 x 63.55 mm</li><li>Material: ABS front plate, flap and rocker; PP + SEBS gland and cover</li><li>Box and support: Reinforced PP</li><li>Mechanism: PC</li><li>Terminals: Automatic (tool-free), 1.5 to 2.5 mm², 1 or 2 conductors, strip 12 mm</li><li>Durability: UV-resistant, halogen-free, salt spray resistance 7 days (168 h)</li><li>Temperature: Use -10 to +40 °C; storage -25 to +60 °C</li><li>Frequency: 50 Hz</li></ul>
+        <table class="pd-spec"><tr><th>Legrand reference</th><td>069750L</td></tr><tr><th>Rating</th><td>Socket 13A 250V~; switch 10AX, up to 100 W LED</td></tr><tr><th>Configuration</th><td>One BS socket outlet + one 2-way switch, horizontal 2-gang</td></tr><tr><th>Protection</th><td>IP55 / IK08</td></tr><tr><th>Size</th><td>84.5 x 155.5 x 63.55 mm</td></tr><tr><th>Material</th><td>ABS front plate, flap and rocker; PP + SEBS gland and cover</td></tr><tr><th>Box and support</th><td>Reinforced PP</td></tr><tr><th>Mechanism</th><td>PC</td></tr><tr><th>Terminals</th><td>Automatic (tool-free), 1.5 to 2.5 mm², 1 or 2 conductors, strip 12 mm</td></tr><tr><th>Durability</th><td>UV-resistant, halogen-free, salt spray resistance 7 days (168 h)</td></tr><tr><th>Temperature</th><td>Use -10 to +40 °C; storage -25 to +60 °C</td></tr><tr><th>Frequency</th><td>50 Hz</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Outdoor sockets on terraces and gardens, garages, workshops and roof plant areas.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>Legrand declares conformity with installation and manufacturing standards (datasheet F03978EN-00)</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>The socket itself is unswitched; the 2-way switch is a separate lighting control, not socket isolation.</li><li>Product marking and standard declaration can be confirmed with Legrand on request.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the original Legrand datasheets. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-cta">

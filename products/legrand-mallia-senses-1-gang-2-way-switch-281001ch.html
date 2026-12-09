@@ -170,6 +170,11 @@
 
     .pd-section { padding: 48px 0; }
     .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .pd-gallery { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .pd-spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
+    .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
+    .pd-spec td { color: #444; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -224,6 +229,7 @@
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
       .pd-grid { grid-template-columns: 1fr; }
+      .pd-gallery { position: static; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
@@ -376,7 +382,7 @@
         <div class="pd-brands"><span class="pd-brand">Legrand</span></div>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes"><li>Legrand reference: 281001CH</li><li>Rating: 16AX 250V~</li><li>Type: 1-gang, 2-way</li><li>Protection: IP20 / IK04</li><li>Plate size: 86 x 86 mm</li><li>Material: PC rocker and base, PP base cover, steel frame</li><li>Terminals: Screw</li><li>Temperature: Operating -5 to +50 °C; storage -10 to +70 °C</li><li>Frame: Steel</li><li>Fixing: Supplied with M3.5 screws for flush or surface-mounted BS boxes</li><li>Self-extinguishing: 850 °C / 30 s for parts holding live parts; 650 °C / 30 s for other insulating parts</li><li>Other finishes in the range: Matt White (MW), Matt Grey (MG), Matt Black (MB), Dark Silver (DS), Champagne (CH), Dark Bronze (DB), Brushed Aluminium (BA), Brushed Black (BB), Brushed Champagne (BC)</li></ul>
+        <table class="pd-spec"><tr><th>Legrand reference</th><td>281001CH</td></tr><tr><th>Rating</th><td>16AX 250V~</td></tr><tr><th>Type</th><td>1-gang, 2-way</td></tr><tr><th>Protection</th><td>IP20 / IK04</td></tr><tr><th>Plate size</th><td>86 x 86 mm</td></tr><tr><th>Material</th><td>PC rocker and base, PP base cover, steel frame</td></tr><tr><th>Terminals</th><td>Screw</td></tr><tr><th>Temperature</th><td>Operating -5 to +50 °C; storage -10 to +70 °C</td></tr><tr><th>Frame</th><td>Steel</td></tr><tr><th>Fixing</th><td>Supplied with M3.5 screws for flush or surface-mounted BS boxes</td></tr><tr><th>Self-extinguishing</th><td>850 °C / 30 s for parts holding live parts; 650 °C / 30 s for other insulating parts</td></tr><tr><th>Other finishes in the range</th><td>Matt White (MW), Matt Grey (MG), Matt Black (MB), Dark Silver (DS), Champagne (CH), Dark Bronze (DB), Brushed Aluminium (BA), Brushed Black (BB), Brushed Champagne (BC)</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Room and corridor lighting, including 2-way switching at stairs and doors.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 60669-1</li><li>MS/IEC 60669-1</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>BS 3676 has been withdrawn and replaced by BS EN 60669-1, which this switch is declared to.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the original Legrand datasheets. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-cta">

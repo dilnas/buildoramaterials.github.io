@@ -179,6 +179,11 @@ STYLE = """
 
     .pd-section { padding: 48px 0; }
     .pd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .pd-gallery { position: sticky; top: calc(var(--nav-h) + 24px); }
+    .pd-spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
+    .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
+    .pd-spec td { color: #444; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -233,6 +238,7 @@ STYLE = """
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
       .pd-grid { grid-template-columns: 1fr; }
+      .pd-gallery { position: static; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
@@ -384,6 +390,10 @@ def render(product):
     else:
         brands_html = f'<span class="pd-brand">{esc(BRAND_ON_REQUEST)}</span>'
     sizes_html = "".join(f"<li>{esc(s)}</li>" for s in sizes)
+    # Datasheet-sourced products: every line is "Label: value", so show a spec table.
+    spec_html = ('<table class="pd-spec">' + "".join(
+        f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in (x.split(": ", 1) for x in sizes)) + "</table>"
+        if product.get("ref") else f'<ul class="pd-sizes">{sizes_html}</ul>')
     extra = ENRICHMENT.get(slug, {})
     enrich_html = ""
     if extra.get("applications"):
@@ -602,7 +612,7 @@ def render(product):
         <div class="pd-brands">{brands_html}</div>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes">{sizes_html}</ul>
+        {spec_html}
         {enrich_html}
 
         <div class="pd-cta">
