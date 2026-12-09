@@ -25,7 +25,7 @@ from product_enrichment import ENRICHMENT
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
-    canonical_slug,
+    canonical_slug, in_sitemap,
 )
 
 ROOT = Path(__file__).parent
@@ -82,8 +82,14 @@ def esc(text):
 
 
 def related_products(product, n=4):
-    same_cat = [p for p in PRODUCTS if p["category"] == product["category"] and p["slug"] != product["slug"]]
-    return same_cat[:n]
+    # Rotate through the category's indexable pages, so every indexed product
+    # gets about n inbound links instead of the first 4 getting them all.
+    cat = [p for p in PRODUCTS if p["category"] == product["category"]]
+    pool = [p for p in cat if in_sitemap(p) and p["slug"] != product["slug"]]
+    if not pool:
+        return [p for p in cat if p["slug"] != product["slug"]][:n]
+    start = cat.index(product) % len(pool)
+    return (pool[start:] + pool[:start])[:n]
 
 
 # ---------------------------------------------------------------------------
