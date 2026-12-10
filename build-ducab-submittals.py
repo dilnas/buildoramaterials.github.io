@@ -76,6 +76,40 @@ def renumber(page, new_no):
     stream.set_data(data[:m.start()] + m.group(1) + f"{x:.4f}".encode() + m.group(3) + b"(" + new + b")Tj" + data[m.end():])
 
 
+BICC = re.compile(rb"(0 0 19 )([\d.]+)( [\d.]+ Tm\s+0 0 0 0 k\s+\S+ Tc\s+)\[\(BI\)-6\.1\(CC\)\]TJ")
+
+
+def remove_bicc(page):
+    """Blank the old 'BICC' mark in the catalogue footer bar; return 'left' or 'right' (its side)."""
+    stream = page["/Contents"].get_object()
+    data = stream.get_data()
+    found = BICC.findall(data)
+    assert len(found) == 1, "BICC mark not found once"
+    stream.set_data(BICC.sub(rb"\1\2\3[()]TJ", data))
+    return "left" if float(found[0][1]) < 300 else "right"
+
+
+def footer_overlay(td, doc_ref):
+    """Two-page PDF (left, right) the size of a catalogue page: Buildora logo and submittal ref in the footer bar."""
+    logo = (ROOT / "assets/images/buildora-logo-white.svg").as_uri()
+    css = ("@page{size:637.276pt 883.89pt;margin:0}body{margin:0}"
+           ".pg{position:relative;width:637.276pt;height:883.89pt;page-break-after:always;overflow:hidden}"
+           ".pg:last-child{page-break-after:auto}"
+           "img{position:absolute;bottom:24pt;height:17pt}"
+           ".ref{position:absolute;bottom:27pt;left:0;right:0;text-align:center;color:#fff;"
+           "font:600 7.5pt Inter,'DejaVu Sans',Arial,sans-serif;letter-spacing:.02em}")
+    ref = f'<div class="ref">Technical submittal {esc(doc_ref.split(" · ")[0])}</div>'
+    html = (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{css}</style></head><body>"
+            f'<div class="pg"><img src="{logo}" style="left:79pt">{ref}</div>'
+            f'<div class="pg"><img src="{logo}" style="right:67pt">{ref}</div></body></html>')
+    hp, op = td / "overlay.html", td / "overlay.pdf"
+    hp.write_text(html, encoding="utf-8")
+    bs.chrome_pdf(hp, op)
+    pages = pypdf.PdfReader(op).pages
+    assert len(pages) == 2, f"overlay has {len(pages)} pages"
+    return {"left": pages[0], "right": pages[1]}
+
+
 def save_webp(im, dest, max_side):
     im = im.copy()
     im.thumbnail((max_side, max_side))
@@ -168,9 +202,12 @@ def main(src):
             for p in cover.pages:
                 w.add_page(p)
             src_pages = pypdf.PdfReader(src).pages  # fresh copy: page numbers differ per submittal
+            overlay = footer_overlay(td, cover_item(it)["doc_ref"])
             for n, p in enumerate(pages, n_cover + 1):
-                renumber(src_pages[p - 1], n)
-                w.add_page(src_pages[p - 1])
+                pg = src_pages[p - 1]
+                renumber(pg, n)
+                pg.merge_page(overlay[remove_bicc(pg)])
+                w.add_page(pg).compress_content_streams()
             w.add_metadata({"/Title": f"Technical submittal: {BRAND} {it['short']}",
                             "/Author": "Buildora Materials Trading LLC",
                             "/Subject": f"{BRAND} {it['construction']} {it['voltage']} product data and catalogue pages"})
