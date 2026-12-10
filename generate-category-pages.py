@@ -69,6 +69,11 @@ HUB_CSS = """
     .hub-guides { list-style: none; margin-top: 12px; }
     .hub-faq { margin-top: 12px; }
     .hub-faq h3 { font-size: 18px; font-weight: 700; color: #1A5C50; margin: 20px 0 6px; }
+    .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; list-style: none; margin-top: 12px; }
+    .hub-grid a { display: block; border: 1px solid #e3e8e6; border-radius: 6px; overflow: hidden; color: #1A5C50; text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.4; background: #fff; height: 100%; }
+    .hub-grid a:hover { border-color: #1A5C50; }
+    .hub-grid img { display: block; width: 100%; height: auto; aspect-ratio: 514 / 350; object-fit: contain; background: #f6f8f7; }
+    .hub-grid span { display: block; padding: 10px 12px; }
     .hub-faq p { font-size: 15.5px; line-height: 1.7; color: #444; max-width: 820px; }
 """
 
@@ -91,6 +96,32 @@ def indexed(cat_slug):
 def spec_cell(p):
     lines = [s for s in p["sizes"] if not s.startswith("Brand")]
     return "<br>".join(esc(s) for s in lines)
+
+
+def card_img(p):
+    return f"assets/images/products/{p.get('card_image', p['image'])}"
+
+
+def card(p):
+    """Product tile with a lazy photo; width/height stop layout shift."""
+    src = card_img(p)
+    w, h = gpp.img_size(src)
+    return (f'<li><a href="../products/{p["slug"]}.html"><img src="../{src}" alt="{esc(p["name"])}" '
+            f'loading="lazy" decoding="async" width="{w}" height="{h}"><span>{esc(p["name"])}</span></a></li>')
+
+
+def write_search_index():
+    """assets/data/search-index.json for the products.html search box: [name, url, category, brands, image]."""
+    rows = []
+    for p in PRODUCTS:
+        if not (is_indexed(p) and canonical_slug(p) == p["slug"]):
+            continue
+        rows.append([p["name"], f"products/{p['slug']}.html", CATEGORIES[p["category"]]["title"],
+                     ", ".join(display_brands(p)), card_img(p)])
+    out = ROOT / "assets" / "data" / "search-index.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{out.relative_to(ROOT)}: {len(rows)} products")
 
 
 def render(cat_slug):
@@ -166,8 +197,8 @@ def render(cat_slug):
                      + "".join(f'<li><a href="..{u}">{esc(t)}</a></li>' for u, t in guides) + "</ul></div></section>")
     parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
                  + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq) + "</div></div></section>")
-    parts.append(f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">All {esc(title_name.lower())} products</h2><ul class="hub-links">'
-                 + "".join(f'<li><a href="../products/{p["slug"]}.html">{esc(p["name"])}</a></li>' for p in items)
+    parts.append(f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">All {esc(title_name.lower())} products</h2><ul class="hub-grid">'
+                 + "".join(card(p) for p in items)
                  + "</ul></div></section>")
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -243,6 +274,7 @@ def main():
             continue
         (OUT / f"{slug}.html").write_text(page, encoding="utf-8")
         print(f"categories/{slug}.html")
+    write_search_index()
 
 
 if __name__ == "__main__":
