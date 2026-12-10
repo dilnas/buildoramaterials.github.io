@@ -248,7 +248,7 @@ def main(src, out_dir=None, *refs):
         for it in items:
             ref = it["ref"].lower()
             main_img = IMG_DIR / f"legrand-{ref}.webp"
-            if not out_dir:
+            if not out_dir and it["photo"]:
                 to_webp(pics[it["photo"]], main_img, 800)
 
             # Cover + data pages, then annex pages.
