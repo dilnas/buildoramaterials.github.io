@@ -22,7 +22,7 @@ from datetime import date
 from pathlib import Path
 
 import pypdf
-from PIL import Image
+from PIL import Image, ImageChops
 
 from submittals_data import ANNEX, ITEMS, submittal_path
 
@@ -57,13 +57,24 @@ def photos(reader):
     return out
 
 
-def to_webp(im, dest, max_side):
+def to_webp(im, dest, side):
+    """Product on white side x side, trimmed and fitted inside the band the product page shows:
+    the main image is cropped to about 4:3, so the product keeps to the middle 66 % of the height
+    (Buildora product page standard, section 3.2)."""
     im = im.convert("RGBA")
     bg = Image.new("RGB", im.size, "white")
     bg.paste(im, mask=im.split()[3])
-    bg.thumbnail((max_side, max_side))
-    bg.save(dest, "WEBP", quality=86)
-    return bg.size
+    diff = ImageChops.difference(bg, Image.new("RGB", bg.size, "white")).convert("L")
+    box = diff.point(lambda v: 255 if v > 18 else 0).getbbox()
+    if box:
+        bg = bg.crop(box)
+    scale = min(side * 0.94 / bg.width, side * 0.64 / bg.height)
+    assert scale <= 1.25, f"{dest.name}: source too small ({bg.size}), would be enlarged {scale:.1f}x"
+    bg = bg.resize((round(bg.width * scale), round(bg.height * scale)), Image.LANCZOS)
+    out = Image.new("RGB", (side, side), "white")
+    out.paste(bg, ((side - bg.width) // 2, (side - bg.height) // 2))
+    out.save(dest, "WEBP", quality=88, method=6)
+    return out.size
 
 
 def render_page(pdf_path, page_no, dest):
