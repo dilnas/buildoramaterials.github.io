@@ -13,6 +13,7 @@ import pypdf
 
 from site_seo import SITE_URL
 from submittals_data import ITEMS, submittal_path
+import submittals_ducab as ducab
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -23,19 +24,21 @@ _spec.loader.exec_module(gcp)
 esc, STYLE, HUB_CSS = gcp.esc, gcp.STYLE, gcp.HUB_CSS
 
 URL = f"{SITE_URL}/technical-submittals/"
-TITLE = "Legrand Technical Submittals UAE: PDF Downloads | Buildora"
-META = ("Download Legrand Mallia Senses, Plexo and floor box technical submittals: product data, standards, "
-        "approval boxes and Legrand datasheets. Buildora, Ajman.")
+TITLE = "Legrand & Ducab Technical Submittals UAE (PDF) | Buildora"
+META = ("Download technical submittals for Legrand wiring accessories and Ducab XLPE cables: product data, "
+        "standards, size tables, approval boxes and manufacturer pages. Buildora, Ajman.")
 FAQ = [
     ("What is in each technical submittal?",
      "A cover with blank project fields and contractor and consultant review boxes, the product data table, standards and approvals, "
-     "technical notes, typical applications, scope of supply, warranty and care, followed by the original Legrand datasheets "
-     "and, where available, the CB test certificate and Product Environmental Profile."),
+     "technical notes, typical applications, scope of supply, warranty and care, followed by the manufacturer's documents: "
+     "the Legrand datasheets, CB test certificate and Product Environmental Profile where available, or the Ducab catalogue "
+     "pages with dimensions, current ratings, rating factors and gland sizes. Cable submittals also carry a copper size table."),
     ("Can Buildora prepare a submittal for my project?",
      "Yes. Send the item list and the consultant's specification. Buildora prepares a project submittal with your project details, "
      "quantities, a specification compliance statement and any deviations declared for the consultant's decision."),
     ("Are the manufacturer documents changed?",
-     "No. The Legrand documents are reproduced unchanged. Buildora adds only a page stamp in the top and bottom margins."),
+     "No. Legrand documents are reproduced unchanged except for a Buildora page stamp in the top and bottom margins. "
+     "Ducab catalogue pages are reproduced unchanged."),
 ]
 
 
@@ -50,19 +53,33 @@ def main():
             f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
             f'<td>{esc(it["ref"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
             f'<td style="white-space:nowrap"><a href="../{submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+    cable_rows = []
+    for it in ducab.ITEMS:
+        f = ROOT / ducab.submittal_path(it)
+        assert f.exists(), f"run build-ducab-submittals.py first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        std = ", ".join(s.split(" (")[0] for s in it["standards"][:2])
+        cable_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>{esc(it["construction"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
+            f'<td style="white-space:nowrap"><a href="../{ducab.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
-        "Buildora Materials supplies Legrand wiring accessories from Ajman to contractors across the UAE. "
-        "Each product below has a ready-to-submit technical submittal: fill in the project details, add it to your "
-        "material submittal and send it for consultant approval. Every file includes the original Legrand datasheets."
+        "Buildora Materials supplies Legrand wiring accessories and Ducab XLPE power cables from Ajman to contractors "
+        "across the UAE. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
+        "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
         "</p></div></section>",
-        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Download a submittal</h2>'
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab XLPE power cables (copper)</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
+        '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(cable_rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Legrand wiring accessories</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Legrand ref.</th><th>Range</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
         + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
         + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '
+          '<a href="../categories/cables.html" style="color:#1A5C50;text-decoration:underline">cables</a>, '
           'or <a href="../contact.html" style="color:#1A5C50;text-decoration:underline">contact Buildora</a> for a project submittal.</p>'
         + "</div></div></section>",
     ]
@@ -70,10 +87,11 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Legrand technical submittals", "url": URL,
-                "numberOfItems": len(ITEMS), "itemListElement": [
+    listed = list(ducab.ITEMS) + list(ITEMS)
+    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
+                "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
-        for i, it in enumerate(ITEMS, 1)]}
+        for i, it in enumerate(listed, 1)]}
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
     ld = "\n  ".join(f'<script type="application/ld+json">\n  {json.dumps(x, indent=2, ensure_ascii=False)}\n  </script>'
@@ -118,7 +136,7 @@ def main():
       <span class="sep" aria-hidden="true">/</span>
       <span>Technical Submittals</span>
     </nav>
-    <h1 class="page-h1">Legrand technical submittals</h1>
+    <h1 class="page-h1">Technical submittals: Legrand and Ducab</h1>
   </div>
 </div>
 {"".join(parts)}

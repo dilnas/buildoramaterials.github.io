@@ -29,3 +29,7 @@ ENRICHMENT = {
 # Legrand items with a technical submittal (see submittals_data.py).
 from submittals_data import legrand_enrichment  # noqa: E402
 ENRICHMENT.update(legrand_enrichment())
+
+# Ducab XLPE cable families with a technical submittal (see submittals_ducab.py).
+from submittals_ducab import ducab_enrichment  # noqa: E402
+ENRICHMENT.update(ducab_enrichment())

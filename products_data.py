@@ -16637,3 +16637,7 @@ PRODUCTS = [
 # Legrand items with a technical submittal (see submittals_data.py).
 from submittals_data import legrand_products  # noqa: E402
 PRODUCTS += legrand_products()
+
+# Ducab XLPE cable families with a technical submittal (see submittals_ducab.py).
+from submittals_ducab import ducab_products  # noqa: E402
+PRODUCTS += ducab_products()

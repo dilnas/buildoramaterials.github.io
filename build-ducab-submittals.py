@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""
+Build one public technical submittal PDF per Ducab cable family, plus the
+product image and two gallery images, from the Ducab XLPE LV catalogue.
+
+    python3 build-ducab-submittals.py "<Ducab_XLPE_Catalogue.pdf>"
+
+Each PDF: a Buildora cover, product data, the copper size table, documents and
+scope, followed by that family's Ducab catalogue pages, unchanged.
+
+Needs: pypdf, Pillow, mutool (mupdf-tools) and google-chrome.
+"""
+import importlib.util
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import pypdf
+from PIL import Image, ImageChops
+
+from submittals_ducab import ANNEX, BRAND, ITEMS, image_name, submittal_path
+
+ROOT = Path(__file__).parent
+_spec = importlib.util.spec_from_file_location("bs", ROOT / "build-submittals.py")
+bs = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(bs)
+esc, ISSUE = bs.esc, bs.ISSUE
+IMG_DIR, EXTRA_DIR = bs.IMG_DIR, bs.EXTRA_DIR
+CATALOGUE = "Ducab catalogue “XLPE Insulated Low Voltage Cables”"
+
+
+def render(src, page_no, dpi):
+    with tempfile.TemporaryDirectory() as td:
+        png = Path(td) / "p.png"
+        subprocess.run(["mutool", "draw", "-r", str(dpi), "-o", str(png), str(src), str(page_no)],
+                       check=True, capture_output=True)
+        return Image.open(png).convert("RGB")
+
+
+def drawing(src, page_no):
+    """The cable drawing near the top of a dimensions page, trimmed to its content."""
+    im = render(src, page_no, 220)
+    w, h = im.size
+    band = im.crop((int(w * 0.08), int(h * 0.20), int(w * 0.95), int(h * 0.38)))
+    mask = ImageChops.difference(band, Image.new("RGB", band.size, "white")).convert("L").point(lambda v: 255 if v > 24 else 0)
+    # Keep the first block of content rows (the drawing); the caption below it starts after a white gap.
+    rows = [mask.crop((0, y, mask.width, y + 1)).getbbox() is not None for y in range(mask.height)]
+    top = rows.index(True)
+    bottom = top
+    while bottom < len(rows) and any(rows[bottom:bottom + 20]):
+        bottom += 1
+    box = mask.crop((0, top, mask.width, bottom)).getbbox()
+    assert box, f"no drawing found on page {page_no}"
+    box = (box[0], top, box[2], bottom)
+    pad = 24
+    band = band.crop((max(box[0] - pad, 0), max(box[1] - pad, 0), min(box[2] + pad, band.width), min(box[3] + pad, band.height)))
+    side = max(band.size)  # square, so the product gallery box does not crop the drawing
+    canvas = Image.new("RGB", (side, side), "white")
+    canvas.paste(band, ((canvas.width - band.width) // 2, (canvas.height - band.height) // 2))
+    return canvas
+
+
+def save_webp(im, dest, max_side):
+    im = im.copy()
+    im.thumbnail((max_side, max_side))
+    im.save(dest, "WEBP", quality=86)
+
+
+def size_table_html(it):
+    head, rows = it["table"]
+    th = "".join(f"<th>{esc(h)}</th>" for h in head)
+    body = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in rows)
+    fs = "8.5px" if len(rows) <= 20 else "7.2px"
+    return (f'<h2 style="margin-top:0">Size table: copper conductors, {esc(it["voltage"])}</h2>'
+            f'<table class="sz" style="font-size:{fs}"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table>'
+            '<p class="small">Values from the Ducab catalogue. Diameters and weights are approximate. Current ratings are for '
+            'one circuit, conductor at 90 °C, air 30 °C, ground 15 °C, depth 0.5 m, soil 1.2 K.m/W. Apply the rating factors '
+            'in the annex for other conditions. "(circular)" marks circular conductors; others are sector shaped where the '
+            'catalogue says so.</p>'
+            '<style>.sz th,.sz td{width:auto;padding:2px 4px;text-align:center;border:1px solid #e3e6e5}'
+            '.sz th{background:#f4f6f5;font-size:inherit}</style>')
+
+
+def cover_item(it):
+    """The item in the shape bs.cover_html expects."""
+    return {
+        "ref": it["code"],
+        "range": "XLPE insulated low voltage cables",
+        "short": it["short"],
+        "specs": it["specs"],
+        "standards": it["standards"],
+        "notes": it["notes"],
+        "applications": it["applications"],
+        "doc_ref": f"BMT-TS-DC-{it['code']} · Rev 00 · {ISSUE}",
+        "kicker": f"Manufacturer: {BRAND} (Dubai Cable Company) · XLPE insulated low voltage cables",
+        "subtitle_html": f"{esc(it['short'])} · <b>{esc(it['construction'])}</b>",
+        "id_rows": [("Manufacturer", f"{BRAND} (Dubai Cable Company), UAE"), ("Product", it["short"]),
+                    ("Construction", it["construction"]), ("Rated voltage", it["voltage"]), ("Cores", it["cores"]),
+                    ("Sizes", it["range"] + " (copper)"), ("Standards", ", ".join(s.split(" (")[0] for s in it["standards"][:2]))],
+        "extra_page_html": size_table_html(it),
+        "docs_note": f"Pages from the {CATALOGUE} follow unchanged. Tables that also list aluminium conductors apply here "
+                     "to the copper columns only.",
+        "scope": "Supply of the listed cable in the stated size, number of cores and length, on drums; manufacturer "
+                 "documents and submittal coordination; delivery to site in the UAE as per the approved order.",
+        "scope_others": "Cable sizing, voltage drop and protection design; glands, lugs, terminations, containment and "
+                        "trenching; laying and pulling; insulation resistance testing, commissioning and as-built records; "
+                        "receiving and secure storage of drums on site.",
+        "care": "Take care not to damage the oversheath during installation, and do not bend the cable below the minimum "
+                "radius in the product data (manufacturer guidance). Compression connectors are recommended; soldered "
+                "connectors limit the short-circuit temperature to 160 °C (Ducab catalogue). Buildora provides the "
+                "manufacturer documents, available test certificates, the delivery schedule and warranty documents at "
+                "handover. Certificate of origin and drum test reports can be issued with delivery on request.",
+    }
+
+
+def main(src):
+    reader = pypdf.PdfReader(src)
+    assert len(reader.pages) == 44, "unexpected catalogue: expected the 44-page Ducab XLPE LV catalogue"
+    (ROOT / "assets/submittals").mkdir(parents=True, exist_ok=True)
+    EXTRA_DIR.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        for it in ITEMS:
+            kind, pg = it["image"]
+            main_img = IMG_DIR / image_name(it)
+            save_webp(drawing(src, pg) if kind == "crop" else render(src, pg, 110), main_img, 800)
+            for n, gp in zip((2, 3), it["gallery"]):
+                save_webp(render(src, gp, 110), EXTRA_DIR / f"{it['slug']}-{n}.webp", 1000)
+
+            n_cover = 4
+            rows, pages, cur = [], [], n_cover + 1
+            for a in it["annex"]:
+                title, first, last = ANNEX[a]
+                new = [p for p in range(first, last + 1) if p not in pages]  # L1 and L2 share page 36
+                if not new:
+                    continue
+                rows.append((a, title, f"{cur}" if len(new) == 1 else f"{cur} to {cur + len(new) - 1}"))
+                pages += new
+                cur += len(new)
+            hp = td / f"{it['code']}.html"
+            hp.write_text(bs.cover_html(cover_item(it), rows, main_img.as_uri()), encoding="utf-8")
+            cp = td / f"{it['code']}-cover.pdf"
+            bs.chrome_pdf(hp, cp)
+            cover = pypdf.PdfReader(cp)
+            assert len(cover.pages) == n_cover, f"{it['code']}: cover has {len(cover.pages)} pages, expected {n_cover}"
+
+            w = pypdf.PdfWriter()
+            for p in cover.pages:
+                w.add_page(p)
+            for p in pages:
+                w.add_page(reader.pages[p - 1])
+            w.add_metadata({"/Title": f"Technical submittal: {BRAND} {it['short']}",
+                            "/Author": "Buildora Materials Trading LLC",
+                            "/Subject": f"{BRAND} {it['construction']} {it['voltage']} product data and catalogue pages"})
+            w.compress_identical_objects(remove_identicals=True, remove_orphans=True)
+            out = ROOT / submittal_path(it)
+            with open(out, "wb") as fh:
+                w.write(fh)
+            print(f"{out.relative_to(ROOT)}  {len(w.pages)} pages  {out.stat().st_size / 1e6:.1f} MB")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
