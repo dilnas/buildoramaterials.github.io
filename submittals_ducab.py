@@ -19,8 +19,8 @@ BRAND = "Ducab"
 ANNEX = {
     "G1": ("Ducab company profile, quality, environmental and safety certification", 3, 5),
     "G2": ("Product range, construction, core identification, armour and oversheath", 6, 8),
-    "G3": ("Salient design features, installation, terminations and current rating basis", 9, 11),
-    "G4": ("Protective conductors, voltage drop and rating factors", 12, 17),
+    "G3": ("Salient design features, installation, terminations, current rating basis and protective conductors", 9, 11),
+    "G4": ("Voltage drop and rating factors", 12, 17),
     "G5": ("Installation spacing, short-circuit ratings of conductors", 18, 19),
     "G6": ("Short-circuit ratings of armour; conductor and armour resistance and reactance", 20, 21),
     "D1": ("Single core cables, 600/1000 V: dimensions and weights", 22, 22),
@@ -46,16 +46,18 @@ COPPER = ("Conductor", "Plain stranded compacted copper to IEC 60228")
 INSUL = ("Insulation", "XLPE type GP8 to BS 7655-1.3, coloured with UV-resistant masterbatch")
 TEMP = ("Conductor temperature", "90 °C continuous; 250 °C maximum under short circuit")
 BEDDING = ("Bedding", "Extruded PVC type 9 to BS 7655")
-SHEATH = ("Oversheath", "PVC type 9 to BS 7655; meets IEC 60332-1 flame test")
-GSW = ("Armour", "Galvanised round steel wire (GSW); also serves as the earth continuity conductor")
-AWA = ("Armour", "Aluminium round wire (AWA), non-magnetic, for single core AC circuits")
+SHEATH = ("Oversheath", "PVC type 9 to BS 7655; meets IEC 60332-1 (now IEC 60332-1-2) flame test")
+GSW = ("Armour", "Galvanised round steel wire (GSW), to be earthed; not the only earth conductor: run a separate ECC per circuit")
+AWA = ("Armour", "Aluminium wire (AWA), non-magnetic, for single core AC; to be earthed, plus a separate ECC")
 OPTIONS = ("Options on request", "LSZH (Smokemaster) bedding and sheath, MDPE sheath, reduced flame propagation "
            "(RP / RPLHCL) PVC, anti-termite sheath, copper or aluminium tape screen")
 BEND = ("Minimum bending radius", "6 x D (circular conductors), 8 x D (shaped conductors)")
+BEND_1C = ("Minimum bending radius", "6 x D (single core conductors are circular)")
 BEND_LEAD = ("Minimum bending radius", "12 x D (lead sheathed cables)")
 RATING_BASIS = ("Rating conditions", "Air 30 °C, ground 15 °C, laying depth 0.5 m, soil thermal resistivity 1.2 K.m/W")
 COLOURS = {
-    "1": "Red or black",
+    "1": ("Red or black (as made); three-phase: mark phases red, yellow, blue, neutral black (DEWA App. 6) "
+          "with sleeves or tape at terminations"),
     "2": "Red, black",
     "3": "Red, yellow, blue",
     "4": "Red, yellow, blue, black",
@@ -133,16 +135,16 @@ ITEMS = [
                  "tails and switchboard interconnections.",
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "1"), ("Sizes", "50 to 1000 mm²"),
                   COPPER, INSUL, TEMP, SHEATH, ("Core colour", COLOURS["1"]), OPTIONS,
-                  ("Installation", "Ratings for trefoil touching in ground, in ducts and spaced in air"), BEND, RATING_BASIS],
+                  ("Installation", "Ratings for trefoil touching in ground, in ducts and spaced in air"), BEND_1C, RATING_BASIS],
         "standards": ["BS 7889 (single core unarmoured, 600/1000 V)", "IEC 60502-1", "IEC 60228 (conductors)",
-                      "BS 7655 (insulation and sheath compounds)", "IEC 60332-1 (flame propagation)"],
+                      "BS 7655 (insulation and sheath compounds)", "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["Unarmoured cables are not generally recommended for laying directly in the ground (Ducab catalogue).",
                   "Current ratings assume single circuits, thermally independent, conductor at 90 °C. Apply the catalogue "
                   "rating factors for other ambient, depth, soil or grouping conditions.",
                   NEW_COLOURS],
         "applications": ["Transformer, generator and main switchboard tails inside plant rooms and trenches.",
                          "Large feeders on cable ladder or tray inside buildings."],
-        "annex": COMMON_ANNEX + ["D1", "R1", "PL"],
+        "annex": COMMON_ANNEX + ["D1", "R1"],
         "image": ("page", 22), "gallery": (22, 23),
         "table": (POWER_HEAD, _power_table(T["dims_1"], T["rat_1_un"], armoured=False)),
     },
@@ -161,9 +163,9 @@ ITEMS = [
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "1"), ("Sizes", "50 to 1000 mm²"),
                   COPPER, INSUL, TEMP, BEDDING, AWA, SHEATH, ("Core colour", COLOURS["1"]), OPTIONS,
                   ("Installation", "Ratings for trefoil touching in ground, in ducts and spaced in air; armour bonded at both ends"),
-                  BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+                  BEND_1C, RATING_BASIS],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["Armour wire diameter for 50 to 120 mm² is 1.6 mm, larger than BS 5467 specifies (Ducab catalogue).",
                   "Single core AC cables must not pass through steel conduit or steel gland plates (heating effect). Use "
                   "aluminium glands with aluminium wire armour and an insulated gland adapter (Ducab catalogue).",
@@ -172,7 +174,8 @@ ITEMS = [
                   NEW_COLOURS],
         "applications": ["Main LV feeders from transformers and generators, laid direct in ground, in ducts or on ladder.",
                          "Large switchboard and MDB incomers where a single core armoured cable is specified."],
-        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D1", "R1", "PL", "GL"],
+        "cover_standards": "BS 5467 (50-120 mm²: armour wire larger than the BS 5467 minimum), IEC 60228",
+        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D1", "R1", "GL"],
         "image": ("crop", 22), "gallery": (22, 23),
         "table": (POWER_HEAD, _power_table(T["dims_1"], T["rat_1_arm"], armoured=True)),
     },
@@ -186,16 +189,16 @@ ITEMS = [
         "voltage": "600/1000 V", "cores": "2", "range": "16 to 300 mm²",
         "detail": "600/1000V, 2 core Cu/XLPE/PVC/SWA/PVC, 16mm² to 300mm², BS 5467",
         "intro": "Two core copper power cable with XLPE insulation, galvanised steel wire armour (SWA) and a PVC oversheath, "
-                 "rated 600/1000 V and made by Ducab to BS 5467 and IEC 60502-1. Sizes from 16 mm² to 300 mm² for "
+                 "rated 600/1000 V and made by Ducab to BS 5467. Sizes from 16 mm² to 300 mm² for "
                  "single-phase sub-mains and DC circuits, laid direct in the ground, in ducts or in air.",
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "2"), ("Sizes", "16 to 300 mm²"),
                   COPPER, INSUL, TEMP, BEDDING, GSW, SHEATH, ("Core colours", COLOURS["2"]), OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["16 to 35 mm² have circular conductors; 50 mm² and above are sector shaped.", NEW_COLOURS],
         "applications": ["Single-phase sub-main feeders to villas, units, pumps and external lighting.",
                          "Cables laid direct in the ground, in ducts or clipped in air."],
-        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D2", "R2", "PL", "GL"],
+        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D2", "R2", "GL"],
         "image": ("crop", 24), "gallery": (24, 25),
         "table": (POWER_HEAD, _power_table(T["dims_2"], T["rat_2_arm"], armoured=True)),
     },
@@ -209,12 +212,12 @@ ITEMS = [
         "voltage": "600/1000 V", "cores": "3", "range": "16 to 400 mm²",
         "detail": "600/1000V, 3 core Cu/XLPE/PVC/SWA/PVC, 16mm² to 400mm², BS 5467",
         "intro": "Three core copper power cable with XLPE insulation, galvanised steel wire armour (SWA) and a PVC "
-                 "oversheath, rated 600/1000 V and made by Ducab to BS 5467 and IEC 60502-1. Sizes from 16 mm² to 400 mm² "
+                 "oversheath, rated 600/1000 V and made by Ducab to BS 5467. Sizes from 16 mm² to 400 mm² "
                  "for three-phase motor and plant feeders, laid direct in the ground, in ducts or in air.",
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "3"), ("Sizes", "16 to 400 mm²"),
                   COPPER, INSUL, TEMP, BEDDING, GSW, SHEATH, ("Core colours", COLOURS["3"]), OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["16 mm² is circular; 25 and 35 mm² are made with circular or sector-shaped conductors; 50 mm² and above "
                   "are sector shaped.", "The catalogue's load-based volt-drop table for 3 and 4 core cables is included in "
                   "the submittal.", NEW_COLOURS],
@@ -234,12 +237,12 @@ ITEMS = [
         "voltage": "600/1000 V", "cores": "4", "range": "16 to 400 mm²",
         "detail": "600/1000V, 4 core Cu/XLPE/PVC/SWA/PVC, 16mm² to 400mm², BS 5467",
         "intro": "Four core copper power cable with XLPE insulation, galvanised steel wire armour (SWA) and a PVC oversheath, "
-                 "rated 600/1000 V and made by Ducab to BS 5467 and IEC 60502-1. Sizes from 16 mm² to 400 mm² for "
+                 "rated 600/1000 V and made by Ducab to BS 5467. Sizes from 16 mm² to 400 mm² for "
                  "three-phase and neutral sub-mains to distribution boards, laid direct in the ground, in ducts or in air.",
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "4"), ("Sizes", "16 to 400 mm²"),
                   COPPER, INSUL, TEMP, BEDDING, GSW, SHEATH, ("Core colours", COLOURS["4"]), OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["16 mm² is circular; 25 mm² and above are sector shaped.",
                   "The catalogue's load-based volt-drop table for 3 and 4 core cables is included in the submittal.",
                   NEW_COLOURS],
@@ -259,19 +262,19 @@ ITEMS = [
         "voltage": "600/1000 V", "cores": "3 + reduced neutral", "range": "25/16 to 400/185 mm²",
         "detail": "600/1000V, 3 core + reduced neutral Cu/XLPE/SWA/PVC, 25/16mm² to 400/185mm²",
         "intro": "Four core copper power cable with three full-size phase cores and a reduced neutral, XLPE insulation, "
-                 "galvanised steel wire armour (SWA) and a PVC oversheath, rated 600/1000 V and made by Ducab to BS 5467 "
-                 "and IEC 60502-1. Sizes from 25/16 mm² to 400/185 mm² for large balanced three-phase feeders.",
+                 "galvanised steel wire armour (SWA) and a PVC oversheath, rated 600/1000 V and made by Ducab to BS 5467. "
+                 "Sizes from 25/16 mm² to 400/185 mm² for large balanced three-phase feeders.",
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "3 phase + 1 reduced neutral"),
                   ("Sizes", "25/16 to 400/185 mm² (phase / neutral)"),
                   COPPER, INSUL, TEMP, BEDDING, GSW, SHEATH, ("Core colours", COLOURS["4"]), OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["Use only where the neutral current is confirmed to be lower than the phase current. Harmonic loads "
                   "can need a full-size neutral.",
                   "Neutral sizes marked circular are circular; the others are sector shaped.", NEW_COLOURS],
         "applications": ["Large three-phase sub-mains and MDB feeders with balanced loads.",
                          "Cables laid direct in the ground, in ducts or on cable ladder."],
-        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D5", "R5", "PL", "GL"],
+        "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["D5", "R5", "GL"],
         "image": ("crop", 30), "gallery": (30, 31),
         "table": (POWER_HEAD, _power_table(T["dims_4RN"], T["rat_4RN_arm"], armoured=True)),
     },
@@ -293,12 +296,12 @@ ITEMS = [
                   ("Core colours", "2 core red, black; 3 core red, yellow, blue; 4 core red, yellow, blue, black"),
                   OPTIONS, BEND, RATING_BASIS],
         "standards": ["IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)",
-                      "IEC 60332-1 (flame propagation)"],
+                      "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
         "notes": ["Unarmoured cables are not generally recommended for laying directly in the ground (Ducab catalogue).",
                   "No armour, so a separate circuit protective conductor is needed.", NEW_COLOURS],
         "applications": ["Sub-mains and final circuits on cable tray, ladder or trunking inside buildings.",
                          "Runs in ducts where an armoured cable is not specified."],
-        "annex": COMMON_ANNEX + ["D2", "R2", "D3", "R3", "D4", "R4", "PL"],
+        "annex": COMMON_ANNEX + ["D2", "R2", "D3", "R3", "D4", "R4"],
         "image": ("page", 24), "gallery": (24, 27),
         "table": (["Cores"] + POWER_HEAD,
                   _power_table(T["dims_2"], T["rat_2_un"], armoured=False, cores="2")
@@ -315,11 +318,11 @@ ITEMS = [
         "voltage": "1900/3300 V", "cores": "1", "range": "50 to 1000 mm²",
         "detail": "1900/3300V, 1 core Cu/XLPE/PVC/AWA/PVC, 50mm² to 1000mm², BS 5467",
         "intro": "Single core copper power cable rated 1900/3300 V with XLPE insulation, aluminium wire armour (AWA) and a "
-                 "PVC oversheath, made by Ducab to BS 5467 and IEC 60502-1. Sizes from 50 mm² to 1000 mm² for 3.3 kV "
+                 "PVC oversheath, made by Ducab to BS 5467. Sizes from 50 mm² to 1000 mm² for 3.3 kV "
                  "motor and plant supplies.",
         "specs": [("Rated voltage", "1900/3300 V"), ("Cores", "1"), ("Sizes", "50 to 1000 mm²"),
-                  COPPER, INSUL, TEMP, BEDDING, AWA, SHEATH, OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
+                  COPPER, INSUL, TEMP, BEDDING, AWA, SHEATH, OPTIONS, BEND_1C, RATING_BASIS],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
         "notes": ["Armour wire diameter for 50 to 95 mm² is larger than BS 5467 specifies (Ducab catalogue).",
                   "Single core AC cables must not pass through steel conduit or steel gland plates (heating effect). Use "
                   "aluminium glands with aluminium wire armour (Ducab catalogue)."],
@@ -339,11 +342,11 @@ ITEMS = [
         "voltage": "1900/3300 V", "cores": "3", "range": "16 to 300 mm²",
         "detail": "1900/3300V, 3 core Cu/XLPE/PVC/SWA/PVC, 16mm² to 300mm², BS 5467",
         "intro": "Three core copper power cable rated 1900/3300 V with XLPE insulation, galvanised steel wire armour (SWA) and "
-                 "a PVC oversheath, made by Ducab to BS 5467 and IEC 60502-1. Sizes from 16 mm² to 300 mm² for 3.3 kV "
+                 "a PVC oversheath, made by Ducab to BS 5467. Sizes from 16 mm² to 300 mm² for 3.3 kV "
                  "motor and plant feeders.",
         "specs": [("Rated voltage", "1900/3300 V"), ("Cores", "3"), ("Sizes", "16 to 300 mm²"),
                   COPPER, INSUL, TEMP, BEDDING, GSW, SHEATH, ("Core colours", COLOURS["3"]), OPTIONS, BEND, RATING_BASIS],
-        "standards": ["BS 5467", "IEC 60502-1", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
+        "standards": ["BS 5467", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
         "notes": ["16 to 35 mm² have circular conductors; 50 mm² and above are sector shaped."],
         "applications": ["3.3 kV motor, pump and compressor feeders in industrial plants.",
                          "Laid direct in the ground, in ducts or on cable ladder."],
@@ -367,7 +370,7 @@ ITEMS = [
         "specs": [("Rated voltage", "600/1000 V"), ("Cores", "1, 2, 3 or 4"),
                   ("Sizes", "1 core 50 to 1000 mm²; 2 core 16 to 300 mm²; 3 and 4 core 16 to 400 mm²"),
                   COPPER, INSUL, TEMP, ("Lead sheath", "Extruded lead sheath; thickness per EEMUA 133 (see size table)"),
-                  ("Armour", "Aluminium wire (single core) or galvanised steel wire (multicore)"),
+                  ("Armour", "Aluminium wire (single core) or galvanised steel wire (multicore); to be earthed, with a separate ECC per circuit"),
                   ("Oversheath", "To order: PVC type 9 standard; MDPE or LSZH on request"), BEND_LEAD],
         "standards": ["BS 5467", "EEMUA 133", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
         "notes": ["Lead sheath thicknesses are nominal values from EEMUA 133. For 2 core cables, 50 mm² and above have "
@@ -396,7 +399,7 @@ ITEMS = [
                  "is a risk. Sizes from 16 mm² to 300 mm².",
         "specs": [("Rated voltage", "1900/3300 V"), ("Cores", "3"), ("Sizes", "16 to 300 mm²"),
                   COPPER, INSUL, TEMP, ("Lead sheath", "Extruded lead sheath; thickness per EEMUA 133 (see size table)"),
-                  ("Armour", "Galvanised steel wire"), ("Oversheath", "To order: PVC type 9 standard; MDPE or LSZH on request"),
+                  ("Armour", "Galvanised steel wire; to be earthed, with a separate ECC per circuit"), ("Oversheath", "To order: PVC type 9 standard; MDPE or LSZH on request"),
                   ("Core colours", COLOURS["3"]), BEND_LEAD],
         "standards": ["BS 5467", "EEMUA 133", "IEC 60228 (conductors)", "BS 7655 (insulation and sheath compounds)"],
         "notes": ["Cable sizes 50 mm² and above have sector-shaped conductors (Ducab catalogue).",
