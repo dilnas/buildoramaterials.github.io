@@ -11,6 +11,7 @@ scope, followed by that family's Ducab catalogue pages, unchanged.
 Needs: pypdf, Pillow, mutool (mupdf-tools) and google-chrome.
 """
 import importlib.util
+import re
 import subprocess
 import sys
 import tempfile
@@ -59,6 +60,20 @@ def drawing(src, page_no):
     canvas = Image.new("RGB", (side, side), "white")
     canvas.paste(band, ((canvas.width - band.width) // 2, (canvas.height - band.height) // 2))
     return canvas
+
+
+PAGE_NO = re.compile(rb"(/TT6 1 Tf\s+12 0 0 12 )([\d.]+)( 36\.6143 Tm.{0,60}?)\((\d+)\)Tj", re.S)
+
+
+def renumber(page, new_no):
+    """Replace the catalogue's printed page number (footer circle) with the submittal page number."""
+    stream = page["/Contents"].get_object()
+    data = stream.get_data()
+    m = PAGE_NO.search(data)
+    assert m and len(PAGE_NO.findall(data)) == 1, "catalogue page number not found once"
+    old, new = m.group(4), str(new_no).encode()
+    x = float(m.group(2)) + (len(old) - len(new)) * 6.672 / 2  # Helvetica digit = 0.556 em at 12 pt; keep it centred
+    stream.set_data(data[:m.start()] + m.group(1) + f"{x:.4f}".encode() + m.group(3) + b"(" + new + b")Tj" + data[m.end():])
 
 
 def save_webp(im, dest, max_side):
@@ -140,7 +155,10 @@ def main(src):
                 pages += new
                 cur += len(new)
             hp = td / f"{it['code']}.html"
-            hp.write_text(bs.cover_html(cover_item(it), rows, main_img.as_uri()), encoding="utf-8")
+            total = n_cover + len(pages)
+            parts = bs.cover_html(cover_item(it), rows, main_img.as_uri()).split('<div class="ft">')
+            html = parts[0] + "".join(f'<div class="ft">Page {i} of {total} · {x}' for i, x in enumerate(parts[1:], 1))
+            hp.write_text(html, encoding="utf-8")
             cp = td / f"{it['code']}-cover.pdf"
             bs.chrome_pdf(hp, cp)
             cover = pypdf.PdfReader(cp)
@@ -149,8 +167,10 @@ def main(src):
             w = pypdf.PdfWriter()
             for p in cover.pages:
                 w.add_page(p)
-            for p in pages:
-                w.add_page(reader.pages[p - 1])
+            src_pages = pypdf.PdfReader(src).pages  # fresh copy: page numbers differ per submittal
+            for n, p in enumerate(pages, n_cover + 1):
+                renumber(src_pages[p - 1], n)
+                w.add_page(src_pages[p - 1])
             w.add_metadata({"/Title": f"Technical submittal: {BRAND} {it['short']}",
                             "/Author": "Buildora Materials Trading LLC",
                             "/Subject": f"{BRAND} {it['construction']} {it['voltage']} product data and catalogue pages"})

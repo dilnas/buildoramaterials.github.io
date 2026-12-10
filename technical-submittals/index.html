@@ -351,6 +351,7 @@
     .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
     .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
     .pd-spec td { color: #444; }
+    .pd-grid > * { min-width: 0; } /* wide size tables scroll inside their column instead of widening it */
     .pd-table-wrap { overflow-x: auto; margin: 8px 0; }
     .pd-size { border-collapse: collapse; font-size: 13px; min-width: 100%; }
     .pd-size th, .pd-size td { padding: 6px 8px; border: 1px solid #e8e8e8; text-align: center; white-space: nowrap; }
