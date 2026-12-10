@@ -300,7 +300,7 @@ ITEMS = [
         "annex": ["A3"],
     },
     {
-        "ref": "689651", "photo": "p08_1",
+        "ref": "689651", "photo": None,  # image is a clean redraw of Legrand's pictogram (source is 544 px and blurred)
         "slug": "legrand-screed-floor-box-stainless-steel-lid-trim-689651",
         "name": "Legrand Screed Floor Box Stainless-Steel Lid and Trim for Tiled Floors (689651)",
         "short": "Screed floor box, stainless-steel lid and trim for tiled floor",
