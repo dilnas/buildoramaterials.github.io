@@ -22,6 +22,15 @@ MALLIA_COMMON = [
     ("Self-extinguishing", "850 °C / 30 s for parts holding live parts; 650 °C / 30 s for other insulating parts"),
     ("Other finishes in the range", MALLIA_FINISHES),
 ]
+BS_SOCKET_SP_COMPLIANCE = [  # checked against the DEWA, DBC, DoE and FEWA texts
+    "Switching: Dubai and Northern Emirates require double-pole switched BS 1363 sockets (DEWA 2017 [p.42]; Dubai Building "
+    "Code G.4.13.2, Fig. G.11 [p.438]; FEWA 2020 [p.55]). This single-pole socket suits Abu Dhabi (DoE EWR 2020 cl. 7.1.1 "
+    "[p.51]: BS 1363 with switch). For Dubai and Northern Emirates submit the double-pole version.",
+    "Shutters and two earth terminals: as required for BS 1363 sockets and dual ECCs (DEWA 2017 [p.42], [p.52]).",
+    "Protection: socket circuits on a 30 mA RCD/RCCB (DEWA 2017 [p.69]; DoE EWR 2020; FEWA 2020).",
+    "Mounting (Dubai): general-purpose sockets 45 cm above finished floor, kitchen 25 cm above the worktop; none within 2 m "
+    "of a sink tap and none in bathrooms (DEWA 2017 cl. 7.4.3 [p.64]).",
+]
 PLEXO_COMMON = [
     ("Box and support", "Reinforced PP"),
     ("Mechanism", "PC"),
@@ -165,8 +174,10 @@ ITEMS = [
         ] + MALLIA_COMMON,
         "standards": ["BS 1363-2", "SS 145-2", "MS 589-2", "CB test certificate FR_719315 (LCIE)"],
         "notes": [
-            "Single-pole switched. The double-pole version in the same range and finish is 281117CH, available on request.",
+            "Single-pole switched. The double-pole version in the same range and finish is 281117CH (Legrand datasheet "
+            "F03251EN-00, same dimensions), available on request.",
         ],
+        "compliance": BS_SOCKET_SP_COMPLIANCE,
         "applications": ["Twin socket positions in living areas, kitchens and offices."],
         "annex": ["A4", "D1"],
     },
@@ -424,6 +435,7 @@ ITEMS = [
             ("Legrand reference", "069750L"),
             ("Rating", "Socket 13A 250V~; switch 10AX, up to 100 W LED"),
             ("Configuration", "One BS socket outlet + one 2-way switch, horizontal 2-gang"),
+            ("Socket switching", "None on the socket: 2P+E outlet; the 2-way switch is a lighting control (datasheet F03978EN-00)"),
             ("Protection", "IP55 / IK08"),
             ("Size", "84.5 x 155.5 x 63.55 mm"),
             ("Material", "ABS front plate, flap and rocker; PP + SEBS gland and cover"),
@@ -586,3 +598,52 @@ def legrand_enrichment():
 
 assert len({i["ref"] for i in ITEMS}) == len(ITEMS) == 18
 assert all(set(i["annex"]) <= set(ANNEX) for i in ITEMS)
+
+
+# Site compliance box per item (compliance audit 11 Dec 2026).
+_RCD = "Protection: socket circuits on a 30 mA RCD/RCCB (DEWA 2017 [p.69]; DoE EWR 2020; FEWA 2020 [p.55])."
+_BS1363_ONLY = ("Socket type: DEWA 2017 [p.42], Dubai Building Code G.4.13.2 [p.438], DoE EWR 2020 cl. 7.1.1 [p.51] and "
+                "FEWA 2020 [p.55] require BS 1363 sockets in domestic and commercial installations. This multistandard socket "
+                "does not meet that: submit it only where the authority and consultant accept it in writing; otherwise use a "
+                "BS 1363 13A socket.")
+_DP_APPLIANCE = ("Appliances 20 A and above: double-pole switch with indicator (DEWA 2017 [p.42]); water heaters: double-pole "
+                 "switch with neon indicator (FEWA 2020 cl. 10.5 [p.56]); double-pole isolation for fixed appliances (DoE EWR 2020).")
+_SWITCH = ("Switches to BS EN 60669, minimum 5 A; for discharge lighting at least twice the steady circuit current "
+           "(DEWA 2017 sec. 4 [p.41]).")
+_NO_RULE = "No specific clause in the DEWA, DoE or FEWA wiring regulations for this item; follow the project specification."
+_DUBAI_IP65 = ("Outdoor (Dubai): DEWA 2017 sec. 9 [p.68] asks IP 65 for wiring installations installed outdoor. This item is "
+               "IP55: confirm with DEWA or the consultant, or use an IP65 enclosure.")
+COMPLIANCE = {
+    "281125CH": [_BS1363_ONLY, "Switching: single-pole; Dubai and Northern Emirates require double-pole (DEWA 2017 [p.42]; "
+                 "FEWA 2020 [p.55]).", _RCD],
+    "281123CH": [_BS1363_ONLY, "Switching: single-pole; Dubai and Northern Emirates require double-pole (DEWA 2017 [p.42]; "
+                 "FEWA 2020 [p.55]).", _RCD],
+    "281111CH": BS_SOCKET_SP_COMPLIANCE,
+    "281061CH": [_DP_APPLIANCE + " This switch is double-pole with indicator.", _SWITCH],
+    "281071CH": [_DP_APPLIANCE + " This switch is double-pole with indicator.", _SWITCH],
+    "281001CH": [_SWITCH + " This switch is declared to BS EN 60669-1."],
+    "281003CH": [_SWITCH + " This switch is declared to BS EN 60669-1."],
+    "281142CH": ["Connection units to BS 1363 (DEWA 2017 App. 1; DBC G.4.13.2 [p.438]); this unit is to BS 1363-4. Switched "
+                 "fused outlets may replace sockets for fixed appliances (DoE EWR 2020 cl. 7.1.15 [p.52]).", _RCD],
+    "281147CH": ["Fixed appliances 20 A and above: control by a double-pole switch with indicator next to this outlet "
+                 "(DEWA 2017 [p.42]; FEWA 2020 cl. 10.5 [p.56])."],
+    "281148CH": ["Fixed appliances 20 A and above: control by a double-pole switch with indicator next to this outlet "
+                 "(DEWA 2017 [p.42]; FEWA 2020 cl. 10.5 [p.56])."],
+    "069711L": ["Outdoor: weatherproof switches (DEWA 2017 sec. 4 [p.41]).", _DUBAI_IP65, _SWITCH],
+    "069750L": ["Switching: the socket has no switch of its own. DEWA 2017 [p.42], DoE EWR 2020 cl. 7.1.1 [p.51] and FEWA "
+                "2020 [p.55] require switched BS 1363 sockets (double-pole in Dubai and Northern Emirates), so this is not "
+                "compliant as a general-purpose socket: submit a switched weatherproof socket.",
+                "Outdoor: FEWA 2020 [p.55] asks weather protected IP55 sockets with a 30 mA RCD; DoE G7(c) [p.217] weather "
+                "protected.", _DUBAI_IP65],
+    "281135CH": ["Shaver supply units to BS EN 61558-2-5 (DEWA 2017 [p.42]; DoE EWR 2020 [p.152]; FEWA 2020 [p.55]); this "
+                 "unit is declared to BS EN 61558-2-5. No other socket outlets in bathrooms (DEWA 2017 cl. 7.4.3 [p.64])."],
+    "689651": [_NO_RULE, "Power outlets fitted in the box follow the 13A socket rules: BS 1363, switched, double-pole in Dubai "
+               "and Northern Emirates (DEWA 2017 [p.42]; FEWA 2020 [p.55]).", _RCD],
+    "054022": [_NO_RULE, "Power outlets fitted in the box follow the 13A socket rules: BS 1363, switched, double-pole in Dubai "
+               "and Northern Emirates (DEWA 2017 [p.42]; FEWA 2020 [p.55]).", _RCD],
+    "281165CH": [_NO_RULE],
+    "281162CH": [_NO_RULE],
+}
+for _it in ITEMS:
+    _it.setdefault("compliance", COMPLIANCE.get(_it["ref"], []))
+assert all(_it["compliance"] for _it in ITEMS), "every Legrand item needs a Site compliance box"

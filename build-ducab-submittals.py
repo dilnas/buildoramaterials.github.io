@@ -146,7 +146,7 @@ def cover_item(it):
         "subtitle_html": f"{esc(it['short'])} · <b>{esc(it['construction'])}</b>",
         "id_rows": [("Manufacturer", f"{BRAND} (Dubai Cable Company), UAE"), ("Product", it["short"]),
                     ("Construction", it["construction"]), ("Rated voltage", it["voltage"]), ("Cores", it["cores"]),
-                    ("Sizes", it["range"] + " (copper)"), ("Standards", ", ".join(s.split(" (")[0] for s in it["standards"][:2]))],
+                    ("Sizes", it["range"] + " (copper)"), ("Standards", it.get("cover_standards") or ", ".join(s.split(" (")[0] for s in it["standards"][:2]))],
         "extra_page_html": size_table_html(it),
         "docs_note": f"Pages from the {CATALOGUE} follow unchanged. Tables that also list aluminium conductors apply here "
                      "to the copper columns only.",
