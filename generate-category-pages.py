@@ -111,10 +111,11 @@ def card(p):
 
 
 def write_search_index():
-    """assets/data/search-index.json for the products.html search box: [name, url, category, brands, image]."""
+    """assets/data/search-index.json for the products.html search box: [name, url, category, brands, image].
+    Includes noindexed generic pages too: they are live for visitors, only kept out of Google."""
     rows = []
     for p in PRODUCTS:
-        if not (is_indexed(p) and canonical_slug(p) == p["slug"]):
+        if canonical_slug(p) != p["slug"]:
             continue
         rows.append([p["name"], f"products/{p['slug']}.html", CATEGORIES[p["category"]]["title"],
                      ", ".join(display_brands(p)), card_img(p)])
@@ -180,6 +181,9 @@ def render(cat_slug):
 
     parts = []
     parts.append(f'<section class="hub-sec"><div class="container"><p class="hub-lead">{esc(intro)}</p></div></section>')
+    parts.append(f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">All {esc(title_name.lower())} products</h2><ul class="hub-grid">'
+                 + "".join(card(p) for p in items)
+                 + "</ul></div></section>")
     if brands:
         chips = "".join(f'<span class="pd-brand">{esc(b)}</span>' for b in brands)
         parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Brands on these products</h2>'
@@ -197,9 +201,6 @@ def render(cat_slug):
                      + "".join(f'<li><a href="..{u}">{esc(t)}</a></li>' for u, t in guides) + "</ul></div></section>")
     parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
                  + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq) + "</div></div></section>")
-    parts.append(f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">All {esc(title_name.lower())} products</h2><ul class="hub-grid">'
-                 + "".join(card(p) for p in items)
-                 + "</ul></div></section>")
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
