@@ -40,7 +40,10 @@ esc = gpp.esc
 # Existing guides, linked from the hubs they belong to (title, url).
 GUIDES = {
     "switch": [
-        ("/technical-submittals/", "Legrand Technical Submittals: free PDF downloads for consultant approval"),
+        ("/technical-submittals/", "Legrand and Ducab Technical Submittals: free PDF downloads for consultant approval"),
+    ],
+    "cables": [
+        ("/technical-submittals/", "Ducab XLPE Cable Technical Submittals: free PDF downloads for consultant approval"),
     ],
     "cable-management": [
         ("/blog/cable-trays-ladders.html", "Cable Trays & Ladders in UAE: Sizing, Finish and Selection Guide"),

@@ -81,7 +81,22 @@ def cover_html(it, annex_rows, photo_rel):
     apps = "".join(f"<li>{esc(s)}</li>" for s in it["applications"])
     docs = "".join(f"<tr><td>{esc(a)}</td><td>{esc(t)}</td><td>{p}</td></tr>" for a, t, p in annex_rows)
     ref = it["ref"]
-    doc_ref = f"BMT-TS-LG-{ref} · Rev 00 · {ISSUE}"
+    doc_ref = it.get("doc_ref") or f"BMT-TS-LG-{ref} · Rev 00 · {ISSUE}"
+    id_rows = it.get("id_rows") or [("Manufacturer", "Legrand"), ("Range", it["range"]), ("Reference", ref), ("Finish", it["finish"])]
+    id_html = "".join(f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in id_rows)
+    kicker = it.get("kicker") or f"Manufacturer: Legrand · Range: {it['range']}"
+    subtitle = it.get("subtitle_html") or f"{esc(it['short'])}, {esc(it['finish'].lower())} · <b>Legrand {esc(ref)}</b>"
+    docs_note = it.get("docs_note") or ("Manufacturer documents follow unchanged, except for a Buildora page stamp in the top and bottom margins.\n"
+                                        "Product-family documents apply only to the references they list. Extracts are marked as such.")
+    scope = it.get("scope") or ("Supply of the listed accessory in the stated quantity and finish; manufacturer documents and submittal "
+                                "coordination; delivery to site in the UAE as per the approved order.")
+    scope_others = it.get("scope_others") or ("Point schedule, circuit design, cable sizing and protection; back boxes, cabling, containment, "
+                                              "installation and terminations; testing, commissioning and as-built records; receiving and dry, "
+                                              "secure storage on site.")
+    care = it.get("care") or ("Clean with a soft, slightly damp cloth. Do not use acetone, tar remover or trichloroethylene (manufacturer instruction).\n"
+                              "Buildora provides product datasheets, available certificates, the delivery schedule and warranty documents at handover.\n"
+                              "Certificate of origin and a signed project warranty can be issued with delivery on request.")
+    extra = it.get("extra_page_html", "")
     box = "".join(f"<div>&#9744; {x}</div>" for x in ("A Approved", "B Approved as noted", "C Revise and resubmit", "D Rejected"))
     head = f"""<div class="hd"><img src="{ROOT / 'assets/images/buildora-logo-white.svg'}" alt="Buildora">
 <div class="hr">TECHNICAL SUBMITTAL · PRODUCT DATA<br>{esc(doc_ref)}</div></div>"""
@@ -115,14 +130,11 @@ ul {{ margin: 0; padding-left: 16px; }} li {{ margin: 2px 0; }}
 .small {{ font-size: 9px; color: #5f6b66; }}
 </style></head><body>
 <div class="pg">{head}
-<p class="small" style="margin:0 0 2mm">Manufacturer: Legrand · Range: {esc(it['range'])}</p>
+<p class="small" style="margin:0 0 2mm">{esc(kicker)}</p>
 <h1>Technical submittal</h1>
-<p class="sub">{esc(it['short'])}, {esc(it['finish'].lower())} · <b>Legrand {esc(ref)}</b></p>
+<p class="sub">{subtitle}</p>
 <table>
-<tr><th>Manufacturer</th><td>Legrand</td></tr>
-<tr><th>Range</th><td>{esc(it['range'])}</td></tr>
-<tr><th>Reference</th><td>{esc(ref)}</td></tr>
-<tr><th>Finish</th><td>{esc(it['finish'])}</td></tr>
+{id_html}
 <tr><th>Submitted by</th><td>Buildora Materials Trading LLC (supplier), Ajman, UAE</td></tr>
 <tr><th>Submittal reference</th><td>{esc(doc_ref)}</td></tr>
 </table>
@@ -144,22 +156,19 @@ ul {{ margin: 0; padding-left: 16px; }} li {{ margin: 2px 0; }}
 <h2>3. Technical notes</h2><div class="note"><ul>{notes}</ul></div>
 <h2>4. Typical applications</h2><ul>{apps}</ul>
 {foot}</div>
-
+{('<div class="pg">' + head + extra + foot + '</div>') if extra else ''}
 <div class="pg">{head}
 <h2 style="margin-top:0">5. Documents included</h2>
 <table><tr><th style="width:10%">Annex</th><th style="width:70%">Document</th><th>Pages</th></tr>{docs}</table>
-<p class="small">Manufacturer documents follow unchanged, except for a Buildora page stamp in the top and bottom margins.
-Product-family documents apply only to the references they list. Extracts are marked as such.</p>
+<p class="small">{docs_note}</p>
 <h2>6. Scope of supply</h2>
-<table><tr><th>Buildora Materials Trading LLC</th><td>Supply of the listed accessory in the stated quantity and finish; manufacturer documents and submittal coordination; delivery to site in the UAE as per the approved order.</td></tr>
-<tr><th>Contractor / MEP / others</th><td>Point schedule, circuit design, cable sizing and protection; back boxes, cabling, containment, installation and terminations; testing, commissioning and as-built records; receiving and dry, secure storage on site.</td></tr></table>
+<table><tr><th>Buildora Materials Trading LLC</th><td>{esc(scope)}</td></tr>
+<tr><th>Contractor / MEP / others</th><td>{esc(scope_others)}</td></tr></table>
 <h2>7. Warranty</h2>
 <p>One year from the date of supply against defects in design, material or workmanship, as per the quotation.
 Improper use, incorrect installation and customer-supplied materials are excluded.</p>
 <h2>8. Care and handover</h2>
-<p>Clean with a soft, slightly damp cloth. Do not use acetone, tar remover or trichloroethylene (manufacturer instruction).
-Buildora provides product datasheets, available certificates, the delivery schedule and warranty documents at handover.
-Certificate of origin and a signed project warranty can be issued with delivery on request.</p>
+<p>{esc(care)}</p>
 <h2>9. Changes</h2>
 <p>Any change to quantity, reference, finish or specification after approval is a variation. Buildora confirms scope, price and
 lead time in writing; procurement proceeds only after written approval.</p>

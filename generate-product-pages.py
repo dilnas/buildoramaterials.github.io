@@ -56,7 +56,7 @@ BLOG_GUIDE_BY_SLUG = {
 # ---------------------------------------------------------------------------
 # Sanity checks — fail loudly before writing anything
 # ---------------------------------------------------------------------------
-assert len(PRODUCTS) == 1595, f"Expected 1595 products, found {len(PRODUCTS)}"
+assert len(PRODUCTS) == 1606, f"Expected 1606 products, found {len(PRODUCTS)}"
 slugs = [p["slug"] for p in PRODUCTS]
 assert len(slugs) == len(set(slugs)), "Duplicate slugs found"
 for p in PRODUCTS:
@@ -184,6 +184,11 @@ STYLE = """
     .pd-spec th, .pd-spec td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e8e8e8; line-height: 1.45; }
     .pd-spec th { width: 38%; color: var(--green); font-weight: 600; background: #f6f8f7; }
     .pd-spec td { color: #444; }
+    .pd-grid > * { min-width: 0; } /* wide size tables scroll inside their column instead of widening it */
+    .pd-table-wrap { overflow-x: auto; margin: 8px 0; }
+    .pd-size { border-collapse: collapse; font-size: 13px; min-width: 100%; }
+    .pd-size th, .pd-size td { padding: 6px 8px; border: 1px solid #e8e8e8; text-align: center; white-space: nowrap; }
+    .pd-size th { color: var(--green); background: #f6f8f7; font-weight: 600; }
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
@@ -393,9 +398,15 @@ def render(product):
     # Datasheet-sourced products: every line is "Label: value", so show a spec table.
     spec_html = ('<table class="pd-spec">' + "".join(
         f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in (x.split(": ", 1) for x in sizes)) + "</table>"
-        if product.get("ref") else f'<ul class="pd-sizes">{sizes_html}</ul>')
+        if product.get("ref") or product.get("spec_table") else f'<ul class="pd-sizes">{sizes_html}</ul>')
     extra = ENRICHMENT.get(slug, {})
     enrich_html = ""
+    if extra.get("size_table"):
+        head, rows = extra["size_table"]
+        enrich_html += ('<h2 class="pd-h2">Sizes and Ratings</h2><div class="pd-table-wrap"><table class="pd-size"><thead><tr>'
+                        + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead><tbody>"
+                        + "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in rows)
+                        + f'</tbody></table></div><p class="pd-desc">{esc(extra.get("size_table_note", ""))}</p>')
     if extra.get("applications"):
         enrich_html += ('<h2 class="pd-h2">Applications</h2><ul class="pd-sizes">'
                         + "".join(f"<li>{esc(a)}</li>" for a in extra["applications"]) + "</ul>")
@@ -414,7 +425,7 @@ def render(product):
         sub_mb = sub_file.stat().st_size / 1e6
         enrich_html += ('<h2 class="pd-h2">Technical Submittal</h2>'
                         '<p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, '
-                        'technical notes, approval stamp boxes and the original Legrand datasheets'
+                        f'technical notes, approval stamp boxes and {extra.get("submittal_docs", "the original Legrand datasheets")}'
                         f'{" and certificates" if extra.get("standards") and any("certificate" in x.lower() for x in extra["standards"]) else ""}. '
                         'See all <a href="../technical-submittals/">technical submittals</a>.</p>')
         submittal_html = (f'\n          <a class="btn btn-green-outline" href="..{esc(extra["submittal"])}" download '
