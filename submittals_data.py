@@ -182,6 +182,41 @@ ITEMS = [
         "annex": ["A4", "D1"],
     },
     {
+        "ref": "281116CH", "photo": None,  # no photo in the source: image is Legrand's datasheet drawing (F03251EN-00)
+        "slug": "legrand-mallia-senses-1-gang-13a-double-pole-switched-socket-281116ch",
+        "name": "Legrand Mallia Senses 1-Gang 13A Double-Pole Switched Socket, Champagne (281116CH)",
+        "short": "1-gang BS 13A double-pole switched socket outlet",
+        "range": "Mallia Senses", "finish": "Champagne",
+        "detail": "BS 1363 13A double-pole switched socket, 86 x 86 mm",
+        "intro": "A 1-gang 13A BS socket outlet from Legrand's Mallia Senses range, double-pole switched, in champagne. "
+                 "It accepts BS 1363 fused plugs and is the double-pole version of 281111CH.",
+        "specs": [
+            ("Legrand reference", "281116CH"),
+            ("Rating", "13A 250V~"),
+            ("Switching", "Double-pole switched"),
+            ("Protection", "IP20 / IK04"),
+            ("Plate size", "86 x 86 mm (datasheet dimensions C 30.9, D 21.1 mm); for 35 mm deep BS boxes"),
+            ("Material", "PC rocker, PP base, steel frame"),
+            ("Terminals", "Screw, 3 x 2.5 / 3 x 4 / 2 x 6 mm², strip 12 mm"),
+            MALLIA_TEMP,
+        ] + MALLIA_COMMON,
+        "standards": ["BS 1363-2", "SS 145-2", "MS 589-2"],
+        "notes": [
+            "Double-pole switched version of 281111CH, same plate size. The version with LED indicator is 281118CH, available on request.",
+            "The datasheet does not state two earth terminals for this reference. Where two ECCs are run, confirm the earth terminals with Legrand.",
+        ],
+        "compliance": [
+            "Switching: double-pole switched BS 1363 socket, as required in Dubai and Northern Emirates (DEWA 2017 [p.42]; Dubai "
+            "Building Code G.4.13.2, Fig. G.11 [p.438]; FEWA 2020 [p.55]) and accepted in Abu Dhabi (DoE EWR 2020 cl. 7.1.1 [p.51]).",
+            "Two earth terminals are needed where dual ECCs are used (DEWA 2017 [p.52]): not stated for this reference.",
+            "Protection: socket circuits on a 30 mA RCD/RCCB (DEWA 2017 [p.69]; DoE EWR 2020; FEWA 2020 [p.55]).",
+            "Mounting (Dubai): general-purpose sockets 45 cm above finished floor, kitchen 25 cm above the worktop; none within 2 m "
+            "of a sink tap and none in bathrooms (DEWA 2017 cl. 7.4.3 [p.64]).",
+        ],
+        "applications": ["Single socket positions in bedrooms, offices and corridors on Dubai and Northern Emirates projects."],
+        "annex": ["A4"],
+    },
+    {
         "ref": "281117CH", "photo": None,  # no photo in the source: image is Legrand's datasheet drawing (F03251EN-00)
         "slug": "legrand-mallia-senses-2-gang-13a-double-pole-switched-socket-281117ch",
         "name": "Legrand Mallia Senses 2-Gang 13A Double-Pole Switched Socket, Champagne (281117CH)",
@@ -577,6 +612,7 @@ SEO_TITLES = {
     "281123CH": "Legrand 281123CH 2-Gang Socket with USB A+C",
     "281111CH": "Legrand 281111CH 1-Gang 13A Switched Socket",
     "281113CH": "Legrand 281113CH 2-Gang 13A Switched Socket",
+    "281116CH": "Legrand 281116CH 1-Gang 13A Double-Pole Socket",
     "281117CH": "Legrand 281117CH 2-Gang 13A Double-Pole Socket",
     "281061CH": "Legrand 281061CH 20AX Double-Pole Switch",
     "281071CH": "Legrand 281071CH 45A Double-Pole Switch",
@@ -632,7 +668,7 @@ def legrand_enrichment():
     return out
 
 
-assert len({i["ref"] for i in ITEMS}) == len(ITEMS) == 19
+assert len({i["ref"] for i in ITEMS}) == len(ITEMS) == 20
 assert all(set(i["annex"]) <= set(ANNEX) for i in ITEMS)
 
 
