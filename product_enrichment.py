@@ -37,3 +37,14 @@ ENRICHMENT.update(ducab_enrichment())
 # MK Essentials items with a technical submittal (see submittals_mk.py).
 from submittals_mk import mk_enrichment  # noqa: E402
 ENRICHMENT.update(mk_enrichment())
+
+# MK Essentials single-pole sockets: say where they do not comply and name the double-pole version
+# (DEWA 2017 [p.42], DBC G.4.13.2, FEWA 2020 [p.55]; compliance gate rule bs1363-socket-switching).
+for _slug, _dp in (("mk-essential-13a-1g-switched-socket-mv2757-white", "MV2757DPWHI"),
+                   ("mk-essential-13a-2g-switched-socket-mv2747-white", "MV2747DPWHI")):
+    ENRICHMENT.setdefault(_slug, {})["notes"] = [
+        "Single-pole switched socket. Dubai and the Northern Emirates require double-pole switched BS 1363 sockets "
+        "(DEWA 2017; Dubai Building Code G.4.13.2; FEWA 2020), so this socket does not comply there. It suits Abu Dhabi "
+        "(DoE EWR 2020 cl. 7.1.1: BS 1363 with switch).",
+        f"For Dubai and the Northern Emirates use the double-pole version, MK {_dp}, which has its own technical submittal.",
+    ]
