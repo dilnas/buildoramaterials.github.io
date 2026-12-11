@@ -3243,7 +3243,7 @@ PRODUCTS = [
     {
         "slug": 'nci-s-core-wire-2-5mm-red-100yrd',
         "wa_name": 'NCI S.CORE Wire 2.5MM Red 100YRD',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'nci-s-core-wire-2-5mm-red-100yrd.webp',
         "name": 'NCI S.CORE Wire 2.5MM Red 100YRD',
         "detail": '2.5MM, 100YRD electrical cable or wire',
         "price": 166,
@@ -3255,7 +3255,7 @@ PRODUCTS = [
     {
         "slug": 'nci-s-core-wire2-5mm-black-100yrd',
         "wa_name": 'NCI S.CORE WIRE2.5MM Black 100YRD',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'nci-s-core-wire2-5mm-black-100yrd.webp',
         "name": 'NCI S.CORE WIRE2.5MM Black 100YRD',
         "detail": '2.5MM, 100YRD electrical cable or wire',
         "price": 166,
@@ -3267,7 +3267,7 @@ PRODUCTS = [
     {
         "slug": 'nci-s-core-wire-2-5mm-yellow-100yrd',
         "wa_name": 'NCI S.CORE Wire 2.5MM Yellow 100YRD',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'nci-s-core-wire-2-5mm-yellow-100yrd.webp',
         "name": 'NCI S.CORE Wire 2.5MM Yellow 100YRD',
         "detail": '2.5MM, 100YRD electrical cable or wire',
         "price": 166,
@@ -3279,7 +3279,7 @@ PRODUCTS = [
     {
         "slug": 'nci-s-core-wire-4mm-red-100yrd',
         "wa_name": 'NCI S.CORE Wire 4MM Red 100YRD',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'nci-s-core-wire-4mm-red-100yrd.webp',
         "name": 'NCI S.CORE Wire 4MM Red 100YRD',
         "detail": '4MM, 100YRD electrical cable or wire',
         "price": 246,
@@ -3387,7 +3387,7 @@ PRODUCTS = [
     {
         "slug": 'nci-s-core-wire-10mm-y-g',
         "wa_name": 'NCI S.CORE Wire 10MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'nci-s-core-wire-10mm-y-g.webp',
         "name": 'NCI S.CORE Wire 10MM Y/G',
         "detail": '10MM electrical cable or wire',
         "price": 12,
@@ -3399,7 +3399,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-2-5mm-red',
         "wa_name": 'RR S.CORE 2.5MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-2-5mm-red.webp',
         "name": 'RR S.CORE 2.5MM Red',
         "detail": '2.5MM electrical cable or wire',
         "price": 156,
@@ -3411,7 +3411,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-2-5mm-yellow',
         "wa_name": 'RR S.CORE 2.5MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-2-5mm-yellow.webp',
         "name": 'RR S.CORE 2.5MM Yellow',
         "detail": '2.5MM electrical cable or wire',
         "price": 156,
@@ -3423,7 +3423,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-2-5mm-blue',
         "wa_name": 'RR S.CORE 2.5MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-2-5mm-blue.webp',
         "name": 'RR S.CORE 2.5MM Blue',
         "detail": '2.5MM electrical cable or wire',
         "price": 156,
@@ -3435,7 +3435,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-2-5mm-black',
         "wa_name": 'RR S.CORE 2.5MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-2-5mm-black.webp',
         "name": 'RR S.CORE 2.5MM Black',
         "detail": '2.5MM electrical cable or wire',
         "price": 156,
@@ -3447,7 +3447,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-2-5mm-y-g',
         "wa_name": 'RR S.CORE 2.5MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-2-5mm-y-g.webp',
         "name": 'RR S.CORE 2.5MM Y/G',
         "detail": '2.5MM electrical cable or wire',
         "price": 156,
@@ -3459,7 +3459,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-4mm-red',
         "wa_name": 'RR S.CORE 4MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-4mm-red.webp',
         "name": 'RR S.CORE 4MM Red',
         "detail": '4MM electrical cable or wire',
         "price": 156,
@@ -3471,7 +3471,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-4mm-yellow',
         "wa_name": 'RR S.CORE 4MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-4mm-yellow.webp',
         "name": 'RR S.CORE 4MM Yellow',
         "detail": '4MM electrical cable or wire',
         "price": 245,
@@ -3483,7 +3483,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-4mm-blue',
         "wa_name": 'RR S.CORE 4MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-4mm-blue.webp',
         "name": 'RR S.CORE 4MM Blue',
         "detail": '4MM electrical cable or wire',
         "price": 245,
@@ -3495,7 +3495,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-4mm-black',
         "wa_name": 'RR S.CORE 4MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-4mm-black.webp',
         "name": 'RR S.CORE 4MM Black',
         "detail": '4MM electrical cable or wire',
         "price": 245,
@@ -3507,7 +3507,7 @@ PRODUCTS = [
     {
         "slug": 'rr-s-core-4mm-y-g',
         "wa_name": 'RR S.CORE 4MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'rr-s-core-4mm-y-g.webp',
         "name": 'RR S.CORE 4MM Y/G',
         "detail": '4MM electrical cable or wire',
         "price": 245,
@@ -3519,7 +3519,7 @@ PRODUCTS = [
     {
         "slug": 'riyadh-lsf-s-core-4mm-red',
         "wa_name": 'Riyadh LSF S.CORE 4MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'riyadh-lsf-s-core-4mm-red.webp',
         "name": 'Riyadh LSF S.CORE 4MM Red',
         "detail": '4MM electrical cable or wire',
         "price": 292,
@@ -3531,7 +3531,7 @@ PRODUCTS = [
     {
         "slug": 'riyadh-lsf-s-core-4mm-yellow',
         "wa_name": 'Riyadh LSF S.CORE 4MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'riyadh-lsf-s-core-4mm-yellow.webp',
         "name": 'Riyadh LSF S.CORE 4MM Yellow',
         "detail": '4MM electrical cable or wire',
         "price": 292,
@@ -3543,7 +3543,7 @@ PRODUCTS = [
     {
         "slug": 'riyadh-lsf-s-core-4mm-blue',
         "wa_name": 'Riyadh LSF S.CORE 4MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'riyadh-lsf-s-core-4mm-blue.webp',
         "name": 'Riyadh LSF S.CORE 4MM Blue',
         "detail": '4MM electrical cable or wire',
         "price": 292,
@@ -3555,7 +3555,7 @@ PRODUCTS = [
     {
         "slug": 'riyadh-lsf-s-core-4mm-black',
         "wa_name": 'Riyadh LSF S.CORE 4MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'riyadh-lsf-s-core-4mm-black.webp',
         "name": 'Riyadh LSF S.CORE 4MM Black',
         "detail": '4MM electrical cable or wire',
         "price": 292,
@@ -3567,7 +3567,7 @@ PRODUCTS = [
     {
         "slug": 'riyadh-lsf-s-core-4mm-y-g',
         "wa_name": 'Riyadh LSF S.CORE 4MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'riyadh-lsf-s-core-4mm-y-g.webp',
         "name": 'Riyadh LSF S.CORE 4MM Y/G',
         "detail": '4MM electrical cable or wire',
         "price": 292,
@@ -3603,7 +3603,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-2-5mm-red',
         "wa_name": 'Mesc S.CORE Cable 2.5MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-2-5mm-red.webp',
         "name": 'Mesc S.CORE Cable 2.5MM Red',
         "detail": '2.5MM electrical cable or wire',
         "price": 153,
@@ -3615,7 +3615,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-4mm-red',
         "wa_name": 'Mesc S.CORE Cable 4MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-4mm-red.webp',
         "name": 'Mesc S.CORE Cable 4MM Red',
         "detail": '4MM electrical cable or wire',
         "price": 233,
@@ -3903,7 +3903,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-25mm-y-g',
         "wa_name": 'Oman S.CORE Cable 25MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-25mm-y-g.webp',
         "name": 'Oman S.CORE Cable 25MM Y/G',
         "detail": '25MM electrical cable or wire',
         "price": 23,
@@ -3915,7 +3915,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-10mm-red',
         "wa_name": 'Oman S.CORE Cable 10MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-10mm-red.webp',
         "name": 'Oman S.CORE Cable 10MM Red',
         "detail": '10MM electrical cable or wire',
         "price": 672,
@@ -3927,7 +3927,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-10mm-yellow',
         "wa_name": 'Oman S.CORE Cable 10MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-10mm-yellow.webp',
         "name": 'Oman S.CORE Cable 10MM Yellow',
         "detail": '10MM electrical cable or wire',
         "price": 672,
@@ -3939,7 +3939,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-10mm-blue',
         "wa_name": 'Oman S.CORE Cable 10MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-10mm-blue.webp',
         "name": 'Oman S.CORE Cable 10MM Blue',
         "detail": '10MM electrical cable or wire',
         "price": 672,
@@ -3951,7 +3951,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-10mm-black',
         "wa_name": 'Oman S.CORE Cable 10MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-10mm-black.webp',
         "name": 'Oman S.CORE Cable 10MM Black',
         "detail": '10MM electrical cable or wire',
         "price": 672,
@@ -3963,7 +3963,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-10mm-y-g',
         "wa_name": 'Oman S.CORE Cable 10MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-10mm-y-g.webp',
         "name": 'Oman S.CORE Cable 10MM Y/G',
         "detail": '10MM electrical cable or wire',
         "price": 672,
@@ -3975,7 +3975,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-2-5mm-yellow',
         "wa_name": 'Oman S.CORE Cable 2.5MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-2-5mm-yellow.webp',
         "name": 'Oman S.CORE Cable 2.5MM Yellow',
         "detail": '2.5MM electrical cable or wire',
         "price": 171,
@@ -3987,7 +3987,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-2-5mm-blue',
         "wa_name": 'Oman S.CORE Cable 2.5MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-2-5mm-blue.webp',
         "name": 'Oman S.CORE Cable 2.5MM Blue',
         "detail": '2.5MM electrical cable or wire',
         "price": 171,
@@ -3999,7 +3999,7 @@ PRODUCTS = [
     {
         "slug": 'oman-s-core-cable-2-5mm-red',
         "wa_name": 'Oman S.CORE Cable 2.5MM Red',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'oman-s-core-cable-2-5mm-red.webp',
         "name": 'Oman S.CORE Cable 2.5MM Red',
         "detail": '2.5MM electrical cable or wire',
         "price": 171,
@@ -4557,7 +4557,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-2-5mm-blue',
         "wa_name": 'Mesc S.CORE Cable 2.5MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-2-5mm-blue.webp',
         "name": 'Mesc S.CORE Cable 2.5MM Blue',
         "detail": '2.5MM electrical cable or wire',
         "price": 153,
@@ -4569,7 +4569,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-2-5mm-black',
         "wa_name": 'Mesc S.CORE Cable 2.5MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-2-5mm-black.webp',
         "name": 'Mesc S.CORE Cable 2.5MM Black',
         "detail": '2.5MM electrical cable or wire',
         "price": 153,
@@ -4581,7 +4581,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-2-5mm-y-g',
         "wa_name": 'Mesc S.CORE Cable 2.5MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-2-5mm-y-g.webp',
         "name": 'Mesc S.CORE Cable 2.5MM Y/G',
         "detail": '2.5MM electrical cable or wire',
         "price": 153,
@@ -4593,7 +4593,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-4mm-yellow',
         "wa_name": 'Mesc S.CORE Cable 4MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-4mm-yellow.webp',
         "name": 'Mesc S.CORE Cable 4MM Yellow',
         "detail": '4MM electrical cable or wire',
         "price": 233,
@@ -4605,7 +4605,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-4mm-blue',
         "wa_name": 'Mesc S.CORE Cable 4MM Blue',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-4mm-blue.webp',
         "name": 'Mesc S.CORE Cable 4MM Blue',
         "detail": '4MM electrical cable or wire',
         "price": 233,
@@ -4617,7 +4617,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-4mm-black',
         "wa_name": 'Mesc S.CORE Cable 4MM Black',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-4mm-black.webp',
         "name": 'Mesc S.CORE Cable 4MM Black',
         "detail": '4MM electrical cable or wire',
         "price": 233,
@@ -4629,7 +4629,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-4mm-y-g',
         "wa_name": 'Mesc S.CORE Cable 4MM Y/G',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-4mm-y-g.webp',
         "name": 'Mesc S.CORE Cable 4MM Y/G',
         "detail": '4MM electrical cable or wire',
         "price": 233,
@@ -4641,7 +4641,7 @@ PRODUCTS = [
     {
         "slug": 'mesc-s-core-cable-2-5mm-yellow',
         "wa_name": 'Mesc S.CORE Cable 2.5MM Yellow',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'mesc-s-core-cable-2-5mm-yellow.webp',
         "name": 'Mesc S.CORE Cable 2.5MM Yellow',
         "detail": '2.5MM electrical cable or wire',
         "price": 153,

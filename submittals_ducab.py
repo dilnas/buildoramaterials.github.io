@@ -145,7 +145,7 @@ ITEMS = [
         "applications": ["Transformer, generator and main switchboard tails inside plant rooms and trenches.",
                          "Large feeders on cable ladder or tray inside buildings."],
         "annex": COMMON_ANNEX + ["D1", "R1"],
-        "image": ("page", 22), "gallery": (22, 23),
+        "image": ("draw", None), "gallery": (22, 23),
         "table": (POWER_HEAD, _power_table(T["dims_1"], T["rat_1_un"], armoured=False)),
     },
     {
@@ -302,7 +302,7 @@ ITEMS = [
         "applications": ["Sub-mains and final circuits on cable tray, ladder or trunking inside buildings.",
                          "Runs in ducts where an armoured cable is not specified."],
         "annex": COMMON_ANNEX + ["D2", "R2", "D3", "R3", "D4", "R4"],
-        "image": ("page", 24), "gallery": (24, 27),
+        "image": ("draw", None), "gallery": (24, 27),
         "table": (["Cores"] + POWER_HEAD,
                   _power_table(T["dims_2"], T["rat_2_un"], armoured=False, cores="2")
                   + _power_table(T["dims_3"], T["rat_3_un"], armoured=False, cores="3")
@@ -381,7 +381,7 @@ ITEMS = [
         "applications": ["Underground cables in oil, gas and petrochemical sites where soil may hold hydrocarbons or "
                          "solvents (the EEMUA 133 purpose)."],
         "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["L1", "LR", "GL"],
-        "image": ("page", 35), "gallery": (35, 37),
+        "image": ("draw", None), "gallery": (35, 37),
         "table": (LEAD_HEAD, _lead_table([("1", T["lead1_1"]), ("2", T["lead1_2"]), ("3", T["lead1_3"]),
                                           ("4", T["lead1_4"])])),
     },
@@ -407,7 +407,7 @@ ITEMS = [
                   "ratings. Ask Buildora for Ducab's rating data for the selected size."],
         "applications": ["3.3 kV underground feeders in oil, gas and petrochemical sites (the EEMUA 133 purpose)."],
         "annex": COMMON_ANNEX + ARMOUR_ANNEX + ["L2", "LR", "GL"],
-        "image": ("page", 36), "gallery": (36, 37),
+        "image": ("draw", None), "gallery": (36, 37),
         "table": (LEAD_HEAD, _lead_table([("3", T["lead33_3"])])),
     },
 ]

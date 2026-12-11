@@ -174,7 +174,8 @@ def main(src):
         for it in ITEMS:
             kind, pg = it["image"]
             main_img = IMG_DIR / image_name(it)
-            save_webp(drawing(src, pg) if kind == "crop" else render(src, pg, 110), main_img, 800)
+            if kind != "draw":  # "draw": Buildora drawing from tools/draw_cable.py, kept in the repo
+                save_webp(drawing(src, pg) if kind == "crop" else render(src, pg, 110), main_img, 800)
             for n, gp in zip((2, 3), it["gallery"]):
                 save_webp(render(src, gp, 110), EXTRA_DIR / f"{it['slug']}-{n}.webp", 1000)
 
