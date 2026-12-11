@@ -416,6 +416,8 @@ def render(product):
     if extra.get("notes"):
         enrich_html += ('<h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes">'
                         + "".join(f"<li>{esc(a)}</li>" for a in extra["notes"]) + "</ul>")
+    if extra.get("hub"):                          # (href, text): the brand hub page (SEO-STANDARD 2.5)
+        enrich_html += f'<p class="pd-desc"><a href="{esc(extra["hub"][0])}">{esc(extra["hub"][1])}</a></p>'
     if extra.get("see_also"):                     # [(slug, why)]: links between stocked items and their range page
         names = {p["slug"]: p["name"] for p in PRODUCTS}
         enrich_html += ('<h2 class="pd-h2">See Also</h2><ul class="pd-sizes">'
