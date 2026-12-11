@@ -33,3 +33,7 @@ ENRICHMENT.update(legrand_enrichment())
 # Ducab XLPE cable families with a technical submittal (see submittals_ducab.py).
 from submittals_ducab import ducab_enrichment  # noqa: E402
 ENRICHMENT.update(ducab_enrichment())
+
+# MK Essentials items with a technical submittal (see submittals_mk.py).
+from submittals_mk import mk_enrichment  # noqa: E402
+ENRICHMENT.update(mk_enrichment())
