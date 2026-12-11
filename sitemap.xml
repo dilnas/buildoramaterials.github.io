@@ -3210,4 +3210,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://buildoramaterials.com/products/mk-essentials-1-gang-13a-double-pole-switched-socket-mv2757dpwhi.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://buildoramaterials.com/products/mk-essentials-2-gang-13a-double-pole-switched-socket-mv2747dpwhi.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
