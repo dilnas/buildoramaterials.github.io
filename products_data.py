@@ -1859,42 +1859,6 @@ PRODUCTS = [
         "sizes": ['Item: O-Ring for Thrust Lab. Seal (Rot.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
-        "slug": 'mk-essential-1g-1w-switch-4781-white',
-        "wa_name": 'MK Essential 1G 1W Switch 4781 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
-        "name": 'MK Essential 1G 1W Switch 4781 White',
-        "detail": '1W electrical wiring device',
-        "price": 7,
-        "unit": "Box",
-        "brands": ['MK'],
-        "description": 'MK Essential 1G 1W Switch 4781 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 1W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Specification: 1W', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
-        "slug": 'mk-essential-2g-1w-switch-4782-white',
-        "wa_name": 'MK Essential 2G 1W Switch 4782 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
-        "name": 'MK Essential 2G 1W Switch 4782 White',
-        "detail": '1W electrical wiring device',
-        "price": 9,
-        "unit": "Box",
-        "brands": ['MK'],
-        "description": 'MK Essential 2G 1W Switch 4782 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 1W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Specification: 1W', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
-        "slug": 'mk-essential-3g-1w-switch-4783-white',
-        "wa_name": 'MK Essential 3G 1W Switch 4783 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
-        "name": 'MK Essential 3G 1W Switch 4783 White',
-        "detail": '1W electrical wiring device',
-        "price": 16,
-        "unit": "Box",
-        "brands": ['MK'],
-        "description": 'MK Essential 3G 1W Switch 4783 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 1W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Specification: 1W', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
         "slug": 'mk-essential-13a-1g-switched-socket-mv2757-white',
         "wa_name": 'MK Essential 13A 1G Switched Socket MV2757 White',
         "category": 'switch', "image": 'prod-switch-wp.webp',
@@ -1917,30 +1881,6 @@ PRODUCTS = [
         "brands": ['MK'],
         "description": 'MK Essential 13A 2G Switched Socket MV2747 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 13A', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
-        "slug": 'mk-essential-20a-1g-dp-switch-with-neon-mv4787-white',
-        "wa_name": 'MK Essential 20A 1G DP Switch with Neon MV4787 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
-        "name": 'MK Essential 20A 1G DP Switch with Neon MV4787 White',
-        "detail": '20A electrical wiring device',
-        "price": 0,
-        "unit": "Box",
-        "brands": ['MK'],
-        "description": 'MK Essential 20A 1G DP Switch with Neon MV4787 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 20A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Specification: 20A', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
-        "slug": 'mk-essential-1g-data-socket-mv428-white',
-        "wa_name": 'MK Essential 1G Data Socket MV428 White',
-        "category": 'switch', "image": 'prod-socket.webp',
-        "name": 'MK Essential 1G Data Socket MV428 White',
-        "detail": 'Electrical wiring device',
-        "price": 0,
-        "unit": "Box",
-        "brands": ['MK'],
-        "description": 'MK Essential 1G Data Socket MV428 White from MK — an electrical wiring device stocked by Buildora Materials. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Item: MK Essential 1G Data Socket MV428 White', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
         "slug": 'novex-dimmer-1g-500w-v0351',
@@ -16641,3 +16581,7 @@ PRODUCTS += legrand_products()
 # Ducab XLPE cable families with a technical submittal (see submittals_ducab.py).
 from submittals_ducab import ducab_products  # noqa: E402
 PRODUCTS += ducab_products()
+
+# MK Essentials items with a technical submittal (see submittals_mk.py).
+from submittals_mk import mk_products  # noqa: E402
+PRODUCTS += mk_products()

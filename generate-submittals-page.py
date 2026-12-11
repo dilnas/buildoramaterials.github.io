@@ -14,6 +14,7 @@ import pypdf
 from site_seo import SITE_URL
 from submittals_data import ITEMS, submittal_path
 import submittals_ducab as ducab
+import submittals_mk as mk
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -24,8 +25,8 @@ _spec.loader.exec_module(gcp)
 esc, STYLE, HUB_CSS = gcp.esc, gcp.STYLE, gcp.HUB_CSS
 
 URL = f"{SITE_URL}/technical-submittals/"
-TITLE = "Legrand & Ducab Technical Submittals UAE (PDF) | Buildora"
-META = ("Download technical submittals for Legrand wiring accessories and Ducab XLPE cables: product data, "
+TITLE = "Legrand, MK & Ducab Technical Submittals UAE | Buildora"
+META = ("Download technical submittals for Legrand and MK wiring accessories and Ducab XLPE cables: product data, "
         "standards, size tables, approval boxes and manufacturer pages. Buildora, Ajman.")
 FAQ = [
     ("What is in each technical submittal?",
@@ -38,7 +39,8 @@ FAQ = [
      "quantities, a specification compliance statement and any deviations declared for the consultant's decision."),
     ("Are the manufacturer documents changed?",
      "No. Legrand documents are reproduced unchanged except for a Buildora page stamp in the top and bottom margins. "
-     "Ducab catalogue pages are reproduced unchanged."),
+     "Ducab catalogue pages are reproduced unchanged. MK brochure pages are reproduced unchanged, one brochure page per "
+     "sheet, with the brochure's own page number trimmed."),
 ]
 
 
@@ -64,9 +66,19 @@ def main():
             f'<td>{esc(it["construction"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
             f'<td style="white-space:nowrap"><a href="../{ducab.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
+    mk_rows = []
+    for it in mk.ITEMS:
+        f = ROOT / mk.submittal_path(it)
+        assert f.exists(), f"run build-mk-submittal.py first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        mk_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>{esc(it["ref"])}</td><td>MK Essentials</td><td>{esc(", ".join(it["standards"]))}</td>'
+            f'<td style="white-space:nowrap"><a href="../{mk.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
-        "Buildora Materials supplies Legrand wiring accessories and Ducab XLPE power cables from Ajman to contractors "
+        "Buildora Materials supplies Legrand and MK wiring accessories and Ducab XLPE power cables from Ajman to contractors "
         "across the UAE. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
         "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
         "</p></div></section>",
@@ -76,6 +88,9 @@ def main():
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Legrand wiring accessories</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Legrand ref.</th><th>Range</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">MK Essentials wiring accessories</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>MK ref.</th><th>Range</th>'
+        '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(mk_rows) + "</tbody></table></div></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
         + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
         + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '
@@ -87,7 +102,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(ITEMS)
+    listed = list(ducab.ITEMS) + list(ITEMS) + list(mk.ITEMS)
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
@@ -136,7 +151,7 @@ def main():
       <span class="sep" aria-hidden="true">/</span>
       <span>Technical Submittals</span>
     </nav>
-    <h1 class="page-h1">Technical submittals: Legrand and Ducab</h1>
+    <h1 class="page-h1">Technical submittals: Legrand, MK and Ducab</h1>
   </div>
 </div>
 {"".join(parts)}
