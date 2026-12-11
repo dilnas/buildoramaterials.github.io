@@ -39,7 +39,7 @@ CUT = 36                                           # brochure page number sits a
 A4W, A4H, MM = 595.276, 841.89, 72 / 25.4
 TOP, BOTTOM = 24 * MM, 18 * MM
 SCALE = (A4H - TOP - BOTTOM) / (H - CUT)
-OTHER_NAMES = ["Emaar", "EMAAR", "SASO"]          # back-page office address and KSA approvals: never on these pages
+OTHER_NAMES = ["Emaar", "EMAAR"]                  # back-page office address: never on these pages
 
 
 def _mul(m, n):
