@@ -15,6 +15,7 @@ from site_seo import SITE_URL
 from submittals_data import ITEMS, submittal_path
 import submittals_ducab as ducab
 import submittals_mk as mk
+import submittals_elsewedy as ew
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -25,8 +26,8 @@ _spec.loader.exec_module(gcp)
 esc, STYLE, HUB_CSS = gcp.esc, gcp.STYLE, gcp.HUB_CSS
 
 URL = f"{SITE_URL}/technical-submittals/"
-TITLE = "Legrand, MK & Ducab Technical Submittals UAE | Buildora"
-META = ("Download technical submittals for Legrand and MK wiring accessories and Ducab XLPE cables: product data, "
+TITLE = "Legrand, MK, Ducab & Elsewedy Submittals UAE | Buildora"
+META = ("Download technical submittals for Legrand and MK wiring accessories and Ducab and Elsewedy cables: product data, "
         "standards, size tables, approval boxes and manufacturer pages. Buildora, Ajman.")
 FAQ = [
     ("What is in each technical submittal?",
@@ -76,15 +77,29 @@ def main():
             f'<td>{esc(it["ref"])}</td><td>MK Essentials</td><td>{esc(", ".join(it["standards"]))}</td>'
             f'<td style="white-space:nowrap"><a href="../{mk.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
+    ew_rows = []
+    for it in ew.ITEMS:
+        f = ROOT / ew.submittal_path(it)
+        assert f.exists(), f"run build-elsewedy-submittal.py first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        std = ", ".join(x.replace(" (as printed in the catalogue)", "") for x in it["standards"][:2])
+        ew_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>{esc(it["construction"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
+            f'<td style="white-space:nowrap"><a href="../{ew.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
-        "Buildora Materials supplies Legrand and MK wiring accessories and Ducab XLPE power cables from Ajman to contractors "
+        "Buildora Materials supplies Legrand and MK wiring accessories and Ducab and Elsewedy cables from Ajman to contractors "
         "across the UAE. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
         "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
         "</p></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab XLPE power cables (copper)</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(cable_rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Elsewedy power and solar cables (copper)</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
+        '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(ew_rows) + "</tbody></table></div></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Legrand wiring accessories</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Legrand ref.</th><th>Range</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div></div></section>",
@@ -102,7 +117,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(ITEMS) + list(mk.ITEMS)
+    listed = list(ducab.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS)
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}

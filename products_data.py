@@ -16585,3 +16585,7 @@ PRODUCTS += ducab_products()
 # MK Essentials items with a technical submittal (see submittals_mk.py).
 from submittals_mk import mk_products  # noqa: E402
 PRODUCTS += mk_products()
+
+# Elsewedy cables: 18 with a technical submittal, 12 telecom without (see submittals_elsewedy.py).
+from submittals_elsewedy import elsewedy_products  # noqa: E402
+PRODUCTS += elsewedy_products()
