@@ -16,6 +16,7 @@ from submittals_data import ITEMS, submittal_path
 import submittals_ducab as ducab
 import submittals_mk as mk
 import submittals_elsewedy as ew
+import submittals_ducab_more as dm
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -77,6 +78,16 @@ def main():
             f'<td>{esc(it["ref"])}</td><td>MK Essentials</td><td>{esc(", ".join(it["standards"]))}</td>'
             f'<td style="white-space:nowrap"><a href="../{mk.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
+    dm_rows = []
+    for it in dm.ITEMS:
+        f = ROOT / dm.submittal_path(it)
+        assert f.exists(), f"run build-catalogue-submittal.py submittals_ducab_more first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        dm_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>{esc(it["construction"])}</td><td>{esc(it["range"])}</td><td>{esc(it["standards"][0])}</td>'
+            f'<td style="white-space:nowrap"><a href="../{dm.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+
     ew_rows = []
     for it in ew.ITEMS:
         f = ROOT / ew.submittal_path(it)
@@ -97,6 +108,9 @@ def main():
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab XLPE power cables (copper)</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(cable_rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab wiring, LSZH, flexible, control and instrumentation cables</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
+        '<th>Standard</th><th>Download</th></tr></thead><tbody>' + "".join(dm_rows) + "</tbody></table></div></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Elsewedy power and solar cables (copper)</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(ew_rows) + "</tbody></table></div></div></section>",
@@ -117,7 +131,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS)
+    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS)
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
