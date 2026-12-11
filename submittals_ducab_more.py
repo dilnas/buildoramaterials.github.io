@@ -535,6 +535,7 @@ def ducab_more_enrichment():
         "applications": it["applications"], "notes": it["notes"], "standards": it["standards"],
         "submittal": "/" + submittal_path(it), "submittal_docs": "the Ducab catalogue pages for this cable",
         "size_table": it["table"], "size_table_note": it["table_note"],
+        "hub": ("/ducab-cables-uae.html", "All Ducab cables and technical submittals"),
     } for it in ITEMS}
 
 

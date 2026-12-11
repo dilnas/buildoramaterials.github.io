@@ -781,6 +781,108 @@ PAGES.append({
 })
 
 
+# ---------------------------------------------------------------------------
+# 5. /ducab-cables-uae.html -- Ducab brand hub: every Ducab product page and submittal (SEO-STANDARD 2.5)
+# ---------------------------------------------------------------------------
+def _ducab_groups():
+    import pypdf
+    import submittals_ducab as d1
+    import submittals_ducab_more as d2
+    groups = [
+        ("XLPE insulated power cables (BS 5467, IEC 60502-1)", d1, list(d1.ITEMS)),
+        ("Smokemaster low smoke zero halogen cables (BS 7211, BS 6724)", d2, [i for i in d2.ITEMS if i["source"] == d2.SMOKE]),
+        ("PVC wiring and DuFlex flexible cables (BS 6004, BS 6500)", d2,
+         [i for i in d2.ITEMS if i["source"] in (d2.PVC, d2.DUFLEX)]),
+        ("Control and auxiliary cables (BS 5467, BS 6346, IEC 60502-1)", d2, [i for i in d2.ITEMS if i["source"] == d2.CTL]),
+        ("Instrumentation cables (BS 5308 Part 1)", d2, [i for i in d2.ITEMS if i["source"] == d2.INST]),
+    ]
+    out, total = [], 0
+    for title, mod, items in groups:
+        rows = []
+        for it in items:
+            f = ROOT / mod.submittal_path(it)
+            assert f.exists(), f"missing submittal {f}"
+            n = len(pypdf.PdfReader(f).pages)
+            std = it["standards"][0].split(" (")[0]
+            rows.append(f'<tr><td><a href="/products/{esc(it["slug"])}.html">{esc(it["name"])}</a></td>'
+                        f'<td>{esc(std)}</td><td>{esc(it["range"])}</td>'
+                        f'<td><a href="/{esc(mod.submittal_path(it))}" download>PDF, {n} pages</a></td></tr>')
+        total += len(items)
+        out.append(f'<h2>{esc(title)}</h2><div class="spec-table-wrap"><table class="spec-table"><thead><tr><th>Cable</th>'
+                   f'<th>Standard</th><th>Sizes</th><th>Technical submittal</th></tr></thead><tbody>{"".join(rows)}'
+                   '</tbody></table></div>')
+    return "".join(out), total
+
+
+_DUCAB_TABLES, _DUCAB_N = _ducab_groups()
+PAGES.append({
+    "slug": "ducab-cables-uae",
+    "title": "Ducab Cables Supplier in the UAE | Buildora Materials",
+    "description": f"Ducab power, LSZH, wiring, flexible, control and instrumentation cables with {_DUCAB_N} downloadable "
+                   "technical submittals. Quotes and UAE delivery from Buildora.",
+    "h1": "Ducab Cables in the UAE",
+    "subhead": (f"{_DUCAB_N} Ducab cable types with size tables, standards, UAE authority notes and a ready-to-submit "
+                "technical submittal for each, supplied by Buildora Materials from Ajman to projects across the UAE."),
+    "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20Ducab%20cables",
+    "body": f"""
+<div class="lp-section">
+  <div class="container">
+    <h2>Overview</h2>
+    <p>Ducab (Dubai Cable Company) makes low voltage power, control, wiring and instrumentation cables in the UAE, at its
+    Jebel Ali factory in Dubai. Buildora supplies Ducab cables to MEP contractors, consultants and procurement teams, and
+    has built a technical submittal for every type below from Ducab's own catalogue pages: product data, the size table,
+    standards, a site compliance box for Dubai, Abu Dhabi and the Northern Emirates, and the manufacturer pages.</p>
+    <p>Each cable links to its product page with the full size and rating table. Download the submittal, add your project
+    details and send it for consultant approval.</p>
+
+    <h2>Which Ducab range to use</h2>
+    <ul class="lp-list">
+      <li><strong>Sub-mains and feeders:</strong> XLPE/SWA/PVC armoured cable to BS 5467 (2, 3, 4 core and 4 core reduced
+      neutral). Earth the armour and run a separate earth continuity conductor for each circuit (DEWA 2017 section 7;
+      FEWA cl. 13.3).</li>
+      <li><strong>Single core AC circuits:</strong> aluminium wire armoured (AWA) cable, laid in trefoil; DEWA does not allow
+      steel armour on single core AC cable (DEWA 2017).</li>
+      <li><strong>Buildings that need low smoke cable:</strong> Smokemaster LSZH, armoured to BS 6724 or wiring cable to
+      BS 7211. The Dubai Building Code G.4.7.1 lists both for fixed wiring.</li>
+      <li><strong>Final circuits in conduit:</strong> 6491X PVC wiring cable to BS 6004, or BS 7211 LSZH wiring cable.
+      In Dubai, PVC insulated cable needs DEWA approval (DBC G.4.7.1).</li>
+      <li><strong>Appliances and panels:</strong> DuFlex flexible cords (BS 6500) and single core flexible wires.</li>
+      <li><strong>Control and instrumentation:</strong> control and multicore auxiliary cables, and BS 5308 Part 1
+      instrumentation cables (BS 5308 is now superseded by BS EN 50288-7: check your specification).</li>
+      <li><strong>Core colours:</strong> UAE fixed wiring uses red, yellow, blue phases and black neutral (DEWA App. 6,
+      DBC Table G.7, DoE App. A8, FEWA App. 8).</li>
+    </ul>
+
+    {_DUCAB_TABLES}
+
+    <p>See also <a href="/technical-submittals/">all technical submittals</a> and
+    <a href="/categories/cables.html">all cables</a>. Data comes from Ducab's catalogues; some catalogues are older
+    editions, so confirm current data with Ducab before ordering.</p>
+  </div>
+</div>
+""",
+    "faq": [
+        (("Do you have Ducab technical submittals?",
+          f"Yes. Each of the {_DUCAB_N} Ducab cables above has a downloadable technical submittal with product data, the size "
+          "table, standards, a UAE compliance box and Ducab's catalogue pages."),
+         f"Yes. Each of the {_DUCAB_N} Ducab cables has a downloadable technical submittal with product data, the size table, "
+         "standards, a UAE compliance box and Ducab's catalogue pages."),
+        (("Which Ducab cable is used for sub-mains in the UAE?",
+          "Usually XLPE/SWA/PVC armoured copper cable to BS 5467, sized for the load, voltage drop and UAE derating. "
+          "Where low smoke cable is required, Smokemaster XLPE/SWA/LSZH to BS 6724."),
+         "Usually XLPE/SWA/PVC armoured copper cable to BS 5467; where low smoke cable is required, Smokemaster "
+         "XLPE/SWA/LSZH to BS 6724."),
+        (("Can I get a quote for Ducab cable by size and length?",
+          'Yes. Send the cable type, size, number of cores and length by <a href="/contact.html">contact form</a>, '
+          "WhatsApp or email and Buildora will reply with a quotation."),
+         "Yes. Send the cable type, size, number of cores and length by contact form, WhatsApp or email for a quotation."),
+        (("Do you deliver Ducab cables outside Ajman?",
+          "Yes. Buildora delivers across the UAE, including Dubai, Sharjah and Abu Dhabi, as agreed on the order."),
+         "Yes. Buildora delivers across the UAE, including Dubai, Sharjah and Abu Dhabi, as agreed on the order."),
+    ],
+})
+
+
 def main():
     for cfg in PAGES:
         out = render_page(cfg)

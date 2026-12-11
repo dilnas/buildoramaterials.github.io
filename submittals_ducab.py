@@ -453,6 +453,7 @@ def ducab_enrichment():
         "size_table": it["table"],
         "size_table_note": "Copper conductors. Values from the Ducab XLPE catalogue; ratings for one circuit under the "
                            "stated rating conditions. Weights and diameters are approximate.",
+        "hub": ("/ducab-cables-uae.html", "All Ducab cables and technical submittals"),
     } for it in ITEMS}
 
 
