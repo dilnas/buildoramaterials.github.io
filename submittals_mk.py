@@ -2,7 +2,7 @@
 MK Essentials wiring accessories with a downloadable technical submittal.
 
 Source: MK Electric "MK Essentials" brochure UKMK448-0525-ME (© 2025 Honeywell International Inc.),
-product selector pages 14, 16 and 19 and the features page 10. Kept outside the repo in
+product selector pages 12, 14, 16 and 19 and the features page 10. Kept outside the repo in
 ~/Desktop/submital/library/switch/MK/MK-Essentials-brochure.pdf. Every value below is printed there.
 The brochure photos are 82 px, so the product images are line redraws (draw_mk_essentials.py in the
 private references repo).
@@ -18,12 +18,13 @@ FINISHES = "Matte Black (MBK), Pearl (PRL), Charcoal (CHA), Titanium (TTA), Cham
 
 # Annex pages: (title, PDF page, half of the two-page spread: 0 left, 1 right, None single page, brochure page)
 ANNEX = {
+    "A-SK": ("Product selector: switched socket outlets, flush 13 A", 7, 0, 12),
     "A-SW": ("Product selector: wide rocker switches, flush 10 A and 20 A", 9, 0, 16),
     "A-HC": ("Product selector: connection units and high current DP switches", 8, 0, 14),
     "A-DV": ("Product selector: hotel pack, Euro and Grid Plus frontplates, data sockets", 10, 1, 19),
     "G-FT": ("Range features: clip-on surround, terminals, dual earth, finish", 6, 0, 10),
 }
-STAMP_TITLE = {"A-SW": "Wide rocker switches", "A-HC": "High current DP switches",
+STAMP_TITLE = {"A-SK": "Switched socket outlets", "A-SW": "Wide rocker switches", "A-HC": "High current DP switches",
                "A-DV": "Frontplates and data sockets", "G-FT": "Range features"}
 
 _COMMON = [
@@ -60,6 +61,49 @@ def _switch(gangs, ref, price):
         "annex": ["A-SW", "G-FT"],
         "compliance": [_SWITCH + " This switch is declared by MK to IEC 60669-1:2017 (BS EN 60669-1 is the British "
                        "adoption); ask MK for the BS EN declaration if the consultant needs it."],
+    }
+
+
+_SOCKET_COMPLIANCE = [  # same authority clauses as the Legrand double-pole sockets (281116CH, 281117CH)
+    "Switching: double-pole switched BS 1363 socket, as required in Dubai and Northern Emirates (DEWA 2017 [p.42]; Dubai "
+    "Building Code G.4.13.2, Fig. G.11 [p.438]; FEWA 2020 [p.55]) and accepted in Abu Dhabi (DoE EWR 2020 cl. 7.1.1 [p.51]).",
+    "Two earth terminals where dual ECCs are used (DEWA 2017 [p.52]): fitted, per MK's dual earth note.",
+    "Protection: socket circuits on a 30 mA RCD/RCCB (DEWA 2017 [p.69]; DoE EWR 2020; FEWA 2020 [p.55]).",
+    "Mounting (Dubai): general-purpose sockets 45 cm above finished floor, kitchen 25 cm above the worktop; none within 2 m "
+    "of a sink tap and none in bathrooms (DEWA 2017 cl. 7.4.3 [p.64]).",
+]
+
+
+def _socket(gangs, ref, sp_ref, neon_ref):
+    word = {1: "1-Gang", 2: "2-Gang"}[gangs]
+    size, centres, box = (("86 x 86 mm", "60.3 mm", "35 mm, 1 gang 866ZICS6-C (for extra wiring space)") if gangs == 1 else
+                          ("86 x 146 mm", "120.6 mm", "35 mm, 2 gang 886ZICS6-C (for extra wiring space)"))
+    return {
+        "ref": ref, "price": 0,
+        "slug": f"mk-essentials-{gangs}-gang-13a-double-pole-switched-socket-{ref.lower()}",
+        "name": f"MK Essentials {word} 13A Double-Pole Switched Socket, White ({ref})",
+        "short": f"{word.lower()} 13 A double-pole switched socket with dual earth terminals",
+        "detail": f"BS 1363-2 13A {word.lower()} double-pole switched socket, {size.replace(' mm', '')} mm",
+        "seo": f"MK {ref} {word} 13A Double-Pole Socket",
+        "intro": (f"MK Essentials {word.lower()} 13 A switched socket, double-pole, with dual earth terminals, in white. "
+                  f"The double-pole version of {sp_ref}, for installations in Dubai and the Northern Emirates where "
+                  f"sockets must switch both poles. {size} plate for a 35 mm box."),
+        "specs": [("Reference", ref), ("Range", "MK Essentials"),
+                  ("Type", f"{gangs} gang DP switched socket outlet with dual earth terminals"), ("Rating", "13 A (flush)"),
+                  ("Switching", "Double-pole (DP)"),
+                  ("Earth", "Dual earth terminals: two earth terminals for a double earth connection, as specified in BS 7671"),
+                  ("Dimensions", size), ("Fixing centres", centres), ("Mounting box", box)]
+                 + _COMMON + [("Metal front plate", f"MVFP00{gangs}*** (Matte Black, Brushed Stainless Steel, Brushed Brass), "
+                               "supplied without the socket module"),
+                              ("Other finishes", FINISHES)],
+        "standards": ["BS 1363-2:2023", "SASO 2203:2018"],
+        "notes": [f"Single-pole version: {sp_ref} (not compliant in Dubai and the Northern Emirates).",
+                  f"The version with neon is {neon_ref}.",
+                  "Rated voltage is not printed in the brochure for this socket; confirm with MK where the "
+                  "specification asks for it."],
+        "applications": ["General-purpose power points in villas, apartments, offices and shops across the UAE."],
+        "annex": ["A-SK", "G-FT"],
+        "compliance": _SOCKET_COMPLIANCE,
     }
 
 
@@ -116,6 +160,8 @@ ITEMS = [
         "annex": ["A-DV", "G-FT"],
         "compliance": [_NO_RULE],
     },
+    _socket(1, "MV2757DPWHI", "MV2757WHI", "MV2657DPWHI"),
+    _socket(2, "MV2747DPWHI", "MV2747WHI", "MV2647DPWHI"),
 ]
 
 
@@ -161,6 +207,6 @@ def mk_enrichment():
     } for it in ITEMS}
 
 
-assert len({i["ref"] for i in ITEMS}) == len({i["slug"] for i in ITEMS}) == len(ITEMS) == 5
+assert len({i["ref"] for i in ITEMS}) == len({i["slug"] for i in ITEMS}) == len(ITEMS) == 7
 assert all(set(i["annex"]) <= set(ANNEX) for i in ITEMS)
 assert all(i["compliance"] for i in ITEMS), "every MK item needs a Site compliance box"
