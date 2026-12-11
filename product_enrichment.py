@@ -39,8 +39,10 @@ from submittals_mk import mk_enrichment  # noqa: E402
 ENRICHMENT.update(mk_enrichment())
 
 # Elsewedy cables (see submittals_elsewedy.py).
-from submittals_elsewedy import elsewedy_enrichment  # noqa: E402
+from submittals_elsewedy import elsewedy_enrichment, stocked_wire_links  # noqa: E402
 ENRICHMENT.update(elsewedy_enrichment())
+for _slug, _extra in stocked_wire_links().items():
+    ENRICHMENT.setdefault(_slug, {}).update(_extra)
 
 # MK Essentials single-pole sockets: say where they do not comply and name the double-pole version
 # (DEWA 2017 [p.42], DBC G.4.13.2, FEWA 2020 [p.55]; compliance gate rule bs1363-socket-switching).
