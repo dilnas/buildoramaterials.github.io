@@ -367,7 +367,19 @@ def elsewedy_enrichment():
                            "Values from the Elsewedy H1Z2Z2-K brochure as printed; ratings at 60 °C ambient.",
     } for it in ITEMS}
     e.update({t["slug"]: {"applications": t["applications"], "notes": [TELECOM_NOTE]} for t in TELECOM})
+    wire = "elsewedy-450-750v-single-core-pvc-copper-wire"
+    e[wire]["see_also"] = [(s, "Stocked size with price per roll") for s in STOCKED_WIRES]
     return e
+
+
+STOCKED_WIRES = ["elsewedy-s-core-cable-2-5mm", "elsewedy-s-core-cable-4mm"]   # older priced item pages (products_data.py)
+
+
+def stocked_wire_links():
+    """Enrichment for the older priced pages: link to the range page with the size table and submittal."""
+    return {s: {"see_also": [("elsewedy-450-750v-single-core-pvc-copper-wire",
+                               "Elsewedy data, size table and technical submittal for this wire range")]}
+            for s in STOCKED_WIRES}
 
 
 assert len(ITEMS) == 18 and len(TELECOM) == 12

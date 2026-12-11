@@ -416,6 +416,11 @@ def render(product):
     if extra.get("notes"):
         enrich_html += ('<h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes">'
                         + "".join(f"<li>{esc(a)}</li>" for a in extra["notes"]) + "</ul>")
+    if extra.get("see_also"):                     # [(slug, why)]: links between stocked items and their range page
+        names = {p["slug"]: p["name"] for p in PRODUCTS}
+        enrich_html += ('<h2 class="pd-h2">See Also</h2><ul class="pd-sizes">'
+                        + "".join(f'<li>{esc(why)}: <a href="{esc(s)}.html">{esc(names[s])}</a></li>' for s, why in extra["see_also"])
+                        + "</ul>")
     if extra.get("datasheet"):
         enrich_html += f'<p class="pd-desc"><a href="{esc(extra["datasheet"])}">Download the datasheet (PDF)</a></p>'
     submittal_html = ""
