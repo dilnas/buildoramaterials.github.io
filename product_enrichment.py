@@ -44,6 +44,10 @@ ENRICHMENT.update(elsewedy_enrichment())
 for _slug, _extra in stocked_wire_links().items():
     ENRICHMENT.setdefault(_slug, {}).update(_extra)
 
+# Ducab wiring, Smokemaster, DuFlex, instrumentation and control cables (see submittals_ducab_more.py).
+from submittals_ducab_more import ducab_more_enrichment  # noqa: E402
+ENRICHMENT.update(ducab_more_enrichment())
+
 # MK Essentials single-pole sockets: say where they do not comply and name the double-pole version
 # (DEWA 2017 [p.42], DBC G.4.13.2, FEWA 2020 [p.55]; compliance gate rule bs1363-socket-switching).
 for _slug, _dp in (("mk-essential-13a-1g-switched-socket-mv2757-white", "MV2757DPWHI"),

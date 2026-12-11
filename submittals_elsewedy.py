@@ -16,11 +16,18 @@ from elsewedy_tables import TABLES as T
 
 SUBMITTAL_DIR = "assets/submittals"
 BRAND = "Elsewedy"
+MAKER, MAKER_SHORT, DOC_CODE = "Elsewedy Electric", "Elsewedy", "EL"     # build-catalogue-submittal.py
+KEY_MISSING = "aluminium or other cable types"
+CARE_GUIDE = "drum handling and laying guide"
 CATALOGUE = "catalogue.pdf"           # build-elsewedy-submittal.py maps these keys to the source files
 SOLAR = "solar.pdf"
 EDITION = {CATALOGUE: "Elsewedy Electric “Power Cables · A Power To Rely On” catalogue, 170 pages (file dated "
                       "2 January 2024, revised 27 July 2025)",
            SOLAR: "Elsewedy Electric “PV Solar Cables · H1Z2Z2-K” brochure, 2 pages (March 2026)"}
+
+SOURCES = {CATALOGUE: {"doc": "catalogue", "pages": 170, "kicker": "power cables",
+                       "key_split": (158, "Drum handling guide")},   # the handling guide numbers its own Tables 1-3
+           SOLAR: {"doc": "brochure", "pages": 2, "kicker": "PV solar cables"}}
 
 # Annexes: (source, title, first page, last page). Catalogue PDF page = printed page.
 ANNEX = {
@@ -282,9 +289,37 @@ ITEMS = [
         "annex": ["S1"], "table": SOLAR_TABLE, "draw": "1c-sheathed", "gallery": (1, 2),
     },
 ]
+COMPLIANCE = [  # same authority texts as the Ducab submittals (REFERENCES.md)
+    "Ratings are at catalogue conditions (air 30 °C, ground 20 °C, 1.0 K.m/W, depth 0.5 m); derate with the catalogue "
+    "factors to: Dubai 48 °C air, 40 °C ground, 2.0 K.m/W (DEWA 2017 cl. 1.3); Abu Dhabi 50 °C air, 35 °C ground "
+    "(DoE EWR 2020); Northern Emirates 48 °C air, 35 °C ground (FEWA 2020).",
+    "Voltage drop: Dubai 4 % (DEWA cl. 4.2.3); Abu Dhabi 4 % in the installation (DoE EWR cl. 7.5.10); Northern "
+    "Emirates 20 V to the end of a final circuit (FEWA).",
+    "Earthing: earth the armour, and run a separate earth continuity conductor for each circuit (DEWA 2017 section 7; "
+    "FEWA cl. 13.3).",
+    "Core colours are not printed in the catalogue. UAE fixed wiring uses red, yellow, blue phases and black neutral "
+    "(DEWA App. 6, DBC Table G.7, DoE App. A8, FEWA App. 8): state them on the order.",
+    "Dubai: DBC G.4.7.1 [p.428] lists LSF/XLPE copper cable to BS 5467, BS 6004, BS 6724, BS 7211 and others for fixed "
+    "wiring; PVC insulated cable needs DEWA approval.",
+]
+COMPLIANCE_1C = ["Single core AC: no steel armour (DEWA 2017 [p.38]); lay in trefoil, non-ferrous gland plates, "
+                 "armour earthed (DEWA 2017 section 7 [p.60])."]
+COMPLIANCE_SOLAR = ["Ratings are at 60 °C ambient; apply the brochure factors (70 °C 0.92, 80 °C 0.84, 90 °C 0.75) "
+                    "for hotter locations such as roofs.",
+                    "DC string sizing, protection and earthing per the project PV design and the authority's PV rules."]
 for _it in ITEMS:
     if _it["table"] is None:
         _it["table"] = _wire_table(_it["family"])
+    _solar = _it["source"] == SOLAR
+    _it["compliance"] = COMPLIANCE_SOLAR if _solar else COMPLIANCE + (
+        COMPLIANCE_1C if _it["cores"] == "1" and _it["voltage"] != "450/750 V" else [])
+    _it["table_note"] = ("Values from the Elsewedy H1Z2Z2-K brochure as printed; current ratings at 60 °C ambient."
+                         if _solar else
+                         "Values from the Elsewedy catalogue as printed; diameters and weights are approximate. Current "
+                         "ratings for one circuit at air 30 °C, ground 20 °C, soil 1.0 K.m/W, depth 0.5 m; apply the rating "
+                         "factors in the annex for other conditions. RM = round, SM = sector, RE = round solid conductor.")
+    _it["table_title"] = "size, resistance, current rating, diameter and weight table"
+    _it["gallery"] = tuple((_it["source"], g) for g in _it["gallery"])
 
 # Telecom pages without a submittal (source: telecom copper cabling brochure).
 _COAX = {"RG-58": ("0.9 mm solid copper", "Thin, flexible, short distances"),

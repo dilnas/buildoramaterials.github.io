@@ -16589,3 +16589,7 @@ PRODUCTS += mk_products()
 # Elsewedy cables: 18 with a technical submittal, 12 telecom without (see submittals_elsewedy.py).
 from submittals_elsewedy import elsewedy_products  # noqa: E402
 PRODUCTS += elsewedy_products()
+
+# Ducab wiring, Smokemaster, DuFlex, instrumentation and control cables (see submittals_ducab_more.py).
+from submittals_ducab_more import ducab_more_products  # noqa: E402
+PRODUCTS += ducab_more_products()
