@@ -110,7 +110,7 @@ def stamps(td, rows):
            ".pg{position:relative;width:210mm;height:297mm;page-break-after:always;overflow:hidden}"
            ".pg:last-child{page-break-after:auto}"
            ".logo{position:absolute;top:9mm;left:15mm;height:6.5mm}"
-           ".an{position:absolute;top:10.5mm;right:15mm;font-size:8pt;font-weight:600;color:#0b534d}"
+           ".an{position:absolute;top:10.5mm;right:15mm;font-size:8pt;font-weight:600;color:#1a5c50}"
            ".rule{position:absolute;top:18.5mm;left:15mm;right:15mm;border-top:1px solid #f47920}"
            ".ft{position:absolute;bottom:8mm;left:15mm;right:15mm;font-size:7.5pt;color:#5f6b66;display:flex;"
            "justify-content:space-between}.ft b{color:#1c2321;font-weight:600}")
