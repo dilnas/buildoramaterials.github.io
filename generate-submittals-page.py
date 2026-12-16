@@ -17,6 +17,7 @@ import submittals_ducab as ducab
 import submittals_mk as mk
 import submittals_elsewedy as ew
 import submittals_ducab_more as dm
+import submittals_hotace as ht
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -28,8 +29,8 @@ esc, STYLE, HUB_CSS = gcp.esc, gcp.STYLE, gcp.HUB_CSS
 
 URL = f"{SITE_URL}/technical-submittals/"
 TITLE = "Legrand, MK, Ducab & Elsewedy Submittals UAE | Buildora"
-META = ("Download technical submittals for Legrand and MK wiring accessories and Ducab and Elsewedy cables: product data, "
-        "standards, size tables, approval boxes and manufacturer pages. Buildora, Ajman.")
+META = ("Technical submittals to download for Legrand and MK accessories, Ducab and Elsewedy cables and Hotace "
+        "conduit: data, standards, sizes and maker pages.")
 FAQ = [
     ("What is in each technical submittal?",
      "A cover with blank project fields and contractor and consultant review boxes, the product data table, standards and approvals, "
@@ -99,9 +100,20 @@ def main():
             f'<td>{esc(it["construction"])}</td><td>{esc(it["range"])}</td><td>{esc(std)}</td>'
             f'<td style="white-space:nowrap"><a href="../{ew.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
+    ht_rows = []
+    for it in ht.ITEMS:
+        f = ROOT / ht.submittal_path(it)
+        assert f.exists(), f"run build-hotace-submittal.py first: {f} missing"
+        n = len(pypdf.PdfReader(f).pages)
+        ht_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>OD {esc(ht.SIZES[it["nominal"]][0])} – {esc(ht.SIZES[it["nominal"]][1])} mm, wall {esc(ht.SIZES[it["nominal"]][3])} mm</td>'
+            f'<td>Black, White</td><td>BS 4607, BS EN 61386-21</td>'
+            f'<td style="white-space:nowrap"><a href="../{ht.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
-        "Buildora Materials supplies Legrand and MK wiring accessories and Ducab and Elsewedy cables from Ajman to contractors "
+        "Buildora Materials supplies Legrand and MK wiring accessories, Ducab and Elsewedy cables and Hotace conduit from Ajman to contractors "
         "across the UAE. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
         "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
         "</p></div></section>",
@@ -120,10 +132,15 @@ def main():
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">MK Essentials wiring accessories</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>MK ref.</th><th>Range</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(mk_rows) + "</tbody></table></div></div></section>",
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Hotace uPVC conduit (heavy gauge)</h2>'
+        '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Conduit</th><th>Dimensions</th><th>Colours</th>'
+        '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(ht_rows) + "</tbody></table></div>"
+        '<p class="small">Both sizes share one submittal file.</p></div></section>',
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
         + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
         + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '
           '<a href="../categories/cables.html" style="color:#1A5C50;text-decoration:underline">cables</a>, '
+          '<a href="../categories/cable-management.html" style="color:#1A5C50;text-decoration:underline">cable management</a>, '
           'or <a href="../contact.html" style="color:#1A5C50;text-decoration:underline">contact Buildora</a> for a project submittal.</p>'
         + "</div></div></section>",
     ]
@@ -131,7 +148,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS)
+    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS) + list(ht.ITEMS)
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
