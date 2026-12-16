@@ -39,8 +39,9 @@ from submittals_mk import mk_enrichment  # noqa: E402
 ENRICHMENT.update(mk_enrichment())
 
 # Hotace uPVC heavy gauge conduit with a technical submittal (see submittals_hotace.py).
-from submittals_hotace import hotace_enrichment  # noqa: E402
+from submittals_hotace import hotace_enrichment, hotace_fittings_enrichment  # noqa: E402
 ENRICHMENT.update(hotace_enrichment())
+ENRICHMENT.update(hotace_fittings_enrichment())
 
 # Elsewedy cables (see submittals_elsewedy.py).
 from submittals_elsewedy import elsewedy_enrichment, stocked_wire_links  # noqa: E402

@@ -137,3 +137,90 @@ def hotace_enrichment():
 
 
 assert len({i["ref"] for i in ITEMS}) == len({i["slug"] for i in ITEMS}) == len(ITEMS) == 2
+
+
+# ---- Fittings: one family submittal, catalogue page 3 ("uPVC electrical conduit accessories") ----
+# The catalogue gives only the available nominal sizes, colours and standards for fittings: no dimensions.
+FIT_FILE = "hotace-upvc-conduit-fittings-technical-submittal.pdf"
+FIT_CODE = "HT-UPVC-FIT"
+FIT_ANNEX_PAGE, FIT_ANNEX_TITLE = 3, "uPVC electrical conduit accessories (catalogue p. 3)"
+FIT_STANDARDS = ["BS EN 61386-21", "BS 4607", "GS 33, OS 109 (as printed by the maker)"]
+FIT_STANDARDS_ROW = "BS EN 61386-21, BS 4607, GS 33, OS 109"
+
+FIT_NOTES = [
+    "The catalogue lists only the nominal sizes of these fittings: it gives no dimensions, thread form, impact class "
+    "or temperature rating. Confirm with the maker where the specification asks for them.",
+    "Buildora lists the 20 mm and 25 mm thread adaptors as “Hotace Adaptor”: the maker makes both a male and a female "
+    "thread adaptor in these sizes. State which on the order.",
+    "Nominal sizes match the Hotace 20 mm and 25 mm uPVC heavy gauge conduit (separate Buildora submittal "
+    "BMT-TS-HT-UPVC-HG). Join with solvent cement as recommended by the maker; Hotace solvent cement is listed on "
+    "the same catalogue page.",
+    "The catalogue page also shows junction boxes, bends, saddles, boxes, duct fittings and solvent cement: only the "
+    "items in section 1 are submitted.",
+]
+
+FIT_COMPLIANCE = [
+    "Standard: PVC conduit fittings of high impact rigid PVC to BS 4607, BS EN 60423 and BS EN 61386 (DEWA 2017 [p.39]; "
+    "FEWA 2020 [p.45]); plastic conduit to BS 4607 (DoE EWR 2020 cl. 7.4.1 [p.54]). The maker states BS EN 61386-21 "
+    "and BS 4607; BS EN 60423 is not stated: ask the maker where the specification lists it.",
+    "Temperature: suitable for ambient up to 48 °C (Dubai) or 50 °C (Northern Emirates), no softening at 70 °C, "
+    "non-hygroscopic and fire retardant (DEWA 2017 [p.39]; FEWA 2020 [p.45]). Not stated in the catalogue: confirm "
+    "with the maker.",
+    "Joints: conduit ends firmly secured with the adhesive the manufacturer recommends (DEWA 2017 [p.55]).",
+    "Boxes: the circular lid closes a circular conduit box, which is not part of this submittal. Plastic boxes need "
+    "copper or brass earth terminals (DEWA 2017 [p.39]; DoE EWR 2020 cl. 7.4.9 [p.54]).",
+    "Fire risk: PVC conduit systems are not used surface-mounted in industrial areas or where there is a fire risk; "
+    "use galvanised steel there (DEWA 2017 [p.56]; FEWA 2020 [p.48]; DoE EWR 2020 cl. 7.4.5 [p.54]).",
+]
+
+# (slug kept from the first listing, Buildora code, item, sizes listed by Buildora, sizes printed by the maker, photo)
+_FIT = [
+    ("hotace-coupler-20mm", "HT-CPL20", "uPVC conduit coupler", "20 mm", "19, 20, 25, 32, 38, 50", "I97"),
+    ("hotace-adaptor-20mm", "HT-ADP20", "uPVC conduit thread adaptor, male or female", "20 mm",
+     "male 19, 20, 25; female 19, 20, 25, 32, 38, 50", "I93 I95"),
+    ("hotace-adaptor-25mm", "HT-ADP25", "uPVC conduit thread adaptor, male or female", "25 mm",
+     "male 19, 20, 25; female 19, 20, 25, 32, 38, 50", "I93 I95"),
+    ("hotace-round-lid-65mm", "HT-LID65", "uPVC circular lid for conduit boxes", "65 mm", "65, 85", "I109"),
+]
+
+FITTINGS = [{
+    "ref": ref, "slug": slug, "nominal": size,
+    "name": f"Hotace {size.replace(' ', '')} {item} (BS 4607 / BS EN 61386-21)",
+    "short": f"{size} {item}",
+    "specs": [("Manufacturer", f"{MAKER} (Hotace)"), ("Item", item[0].upper() + item[1:]), ("Nominal size", size),
+              ("Sizes made", f"{made} mm"), ("Material", "uPVC"), ("Colours", "Black, White"),
+              ("Dimensions", "not stated in the catalogue: confirm with the maker")],
+    "standards": FIT_STANDARDS, "notes": FIT_NOTES, "compliance": FIT_COMPLIANCE,
+    "photos": photos.split(),
+    "applications": ["Concealed and surface uPVC conduit installations in villas, apartments and offices."],
+} for slug, ref, item, size, made, photos in _FIT]
+
+
+def fittings_family():
+    rows = [("Manufacturer", f"{MAKER} (Hotace brand)"), ("Type", "uPVC electrical conduit fittings")]
+    rows += [("Coupler", "20 mm (made in 19, 20, 25, 32, 38, 50 mm)"),
+             ("Male thread adaptor", "20 mm, 25 mm (made in 19, 20, 25 mm)"),
+             ("Female thread adaptor", "20 mm, 25 mm (made in 19, 20, 25, 32, 38, 50 mm)"),
+             ("Circular lid", "65 mm (made in 65, 85 mm)"),
+             ("Material", "uPVC"), ("Colours", "Black, White"),
+             ("Dimensions", "not stated in the catalogue: confirm with the maker")]
+    return {"specs": rows, "standards": FIT_STANDARDS, "notes": FIT_NOTES, "compliance": FIT_COMPLIANCE,
+            "applications": FITTINGS[0]["applications"] + [
+                "Joining 20 mm conduit lengths (coupler); connecting conduit to threaded box entries and accessories "
+                "(thread adaptors); closing circular conduit boxes (lid)."]}
+
+
+def fittings_path():
+    return f"{SUBMITTAL_DIR}/{FIT_FILE}"
+
+
+def hotace_fittings_enrichment():
+    """Submittal link and data for the four existing fitting pages (names and images unchanged)."""
+    return {it["slug"]: {
+        "applications": fittings_family()["applications"], "notes": FIT_NOTES, "standards": FIT_STANDARDS,
+        "submittal": "/" + fittings_path(),
+        "submittal_docs": "page 3 of the Hotace uPVC electrical conduit catalogue",
+    } for it in FITTINGS}
+
+
+assert len({i["slug"] for i in FITTINGS}) == len(FITTINGS) == 4
