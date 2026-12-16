@@ -4951,30 +4951,6 @@ PRODUCTS = [
         "sizes": ['Item: Roller Compactor', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
-        "slug": 'hotace-conduit-hd-20mm',
-        "wa_name": 'Hotace Conduit HD 20MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
-        "name": 'Hotace Conduit HD 20MM',
-        "detail": '20MM cable management accessory',
-        "price": 4,
-        "unit": "Length",
-        "brands": ['Hotace'],
-        "description": 'Hotace Conduit HD 20MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
-        "sizes": ['Specification: 20MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
-    },
-    {
-        "slug": 'hotace-conduit-hd-25mm',
-        "wa_name": 'Hotace Conduit HD 25MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
-        "name": 'Hotace Conduit HD 25MM',
-        "detail": '25MM cable management accessory',
-        "price": 6,
-        "unit": "Nos",
-        "brands": ['Hotace'],
-        "description": 'Hotace Conduit HD 25MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
-        "sizes": ['Specification: 25MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
-    },
-    {
         "slug": 'hotace-coupler-20mm',
         "wa_name": 'Hotace Coupler 20MM',
         "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
@@ -16585,6 +16561,10 @@ PRODUCTS += ducab_products()
 # MK Essentials items with a technical submittal (see submittals_mk.py).
 from submittals_mk import mk_products  # noqa: E402
 PRODUCTS += mk_products()
+
+# Hotace uPVC heavy gauge conduit, 20 and 25 mm, with a technical submittal (see submittals_hotace.py).
+from submittals_hotace import hotace_products  # noqa: E402
+PRODUCTS += hotace_products()
 
 # Elsewedy cables: 18 with a technical submittal, 12 telecom without (see submittals_elsewedy.py).
 from submittals_elsewedy import elsewedy_products  # noqa: E402
