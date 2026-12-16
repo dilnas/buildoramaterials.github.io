@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Hotace uPVC heavy gauge conduit technical submittal (20 mm and 25 mm, one family submittal) in the reference format:
-3 Buildora pages (cover, product data, documents and scope), then page 1 of the Hotace catalogue, unchanged except
-for re-compressed photos, on A4 with a Buildora page stamp in the top and bottom margins.
+Hotace technical submittals in the reference format: 3 Buildora pages (cover, product data, documents and scope),
+then one Hotace catalogue page, unchanged except for re-compressed photos, on A4 with a Buildora page stamp.
+  conduit:  uPVC heavy gauge conduit 20 mm and 25 mm, catalogue page 1
+  fittings: coupler, male/female thread adaptors, circular lid, catalogue page 3
 
-    python3 build-hotace-submittal.py "<Hotace-conduit-Sentor-4page.pdf>" <out dir>
+    python3 build-hotace-submittal.py "<Hotace-conduit-Sentor-4page.pdf>" <out dir> [conduit|fittings ...]
 """
 import importlib.util
 import io
@@ -16,7 +17,8 @@ from pathlib import Path
 import pypdf
 from pypdf import Transformation
 
-from submittals_hotace import (ANNEX_PAGE, ANNEX_TITLE, CODE, EDITION, ITEMS, MAKER, STANDARDS_ROW, family,
+from submittals_hotace import (ANNEX_PAGE, ANNEX_TITLE, CODE, EDITION, FIT_ANNEX_PAGE, FIT_ANNEX_TITLE, FIT_CODE,
+                               FIT_STANDARDS_ROW, ITEMS, MAKER, STANDARDS_ROW, family, fittings_family, fittings_path,
                                submittal_path)
 
 ROOT = Path(__file__).parent
@@ -74,14 +76,14 @@ def cover_item():
     }
 
 
-def small_page(src, td):
-    """Catalogue page 1 with each photo stream re-saved as JPEG q70: same pixels, colour space, ICC profile and
+def small_page(src, td, page_no):
+    """Catalogue page with each photo stream re-saved as JPEG q70: same pixels, colour space, ICC profile and
     masks; fonts and text untouched (Ghostscript was tried: it breaks the "fi" text mapping).
     Checked by build(): the rendered annex matches the source page."""
     from pypdf.generic import NameObject, NumberObject
     from PIL import Image
     w = pypdf.PdfWriter(clone_from=src)
-    page = w.pages[ANNEX_PAGE - 1]
+    page = w.pages[page_no - 1]
     for o in (v.get_object() for v in page["/Resources"]["/XObject"].values()):
         if o.get("/Subtype") != "/Image" or o.get("/BitsPerComponent") != 8 or "/Decode" in o:
             continue
@@ -107,15 +109,83 @@ def small_page(src, td):
     return pypdf.PdfReader(out).pages[0]
 
 
-def build(src, out_dir, td):
-    n_cover = 3
-    rows = [("A1", f"Hotace catalogue: {ANNEX_TITLE}", f"{n_cover + 1}")]
-    stamp_rows = [("Annex A1: Hotace catalogue, uPVC electrical conduits · sheet 1 of 1", n_cover + 1, n_cover + 1)]
+def fittings_item():
+    f = fittings_family()
+    return {
+        "ref": FIT_CODE,
+        "short": "uPVC conduit fittings: coupler, thread adaptors, circular lid",
+        "specs": f["specs"],
+        "standards": [FIT_STANDARDS_ROW + " (as stated by the maker)"],
+        "notes": f["notes"],
+        "applications": f["applications"],
+        "doc_ref": f"BMT-TS-{FIT_CODE} · Rev 00 · {ISSUE}",
+        "kicker": f"Manufacturer: {MAKER} · Brand: Hotace",
+        "subtitle_html": ("uPVC conduit fittings, 20 mm and 25 mm: coupler, male and female thread adaptors, circular lid, "
+                          "black and white · <b>Hotace</b>"),
+        "id_rows": [("Manufacturer", MAKER), ("Brand", "Hotace"), ("Product", "uPVC electrical conduit fittings"),
+                    ("Items", "Coupler 20 mm; male and female thread adaptors 20 mm and 25 mm; circular lid 65 mm"),
+                    ("Colours", "Black, White"), ("Standards", FIT_STANDARDS_ROW)],
+        "docs_note": "Manufacturer page unchanged except: Buildora stamp and page number added; photos re-compressed to keep the file small.",
+        "docs_extra_html": (
+            f'<p class="small">Source: {esc(EDITION)}. The page lists all Hotace conduit accessories and duct fittings: '
+            "only the coupler, the male and female thread adaptors and the circular lid in the sizes in section 1 are "
+            "submitted. Logos and approval marks on the page are the maker's own; Buildora has not seen the certificates "
+            "behind them and they are not part of this submittal. The photos in section 1 are the maker's, from this "
+            "page.</p>"),
+        "compliance": f["compliance"],
+        "compliance_scope": "UAE authorities",
+        "scope": ("Supply of the listed fittings in the stated size, type, colour and quantity; manufacturer documents and "
+                  "submittal coordination; delivery to site in the UAE as per the approved order."),
+        "scope_others": ("Conduit layout; conduit, boxes, saddles and solvent cement; installation and jointing; testing, "
+                         "commissioning and as-built records; receiving and shaded, secure storage on site."),
+        "care": ("Store in the cartons, out of direct sun. Join with solvent cement as recommended by the manufacturer "
+                 "(DEWA 2017 [p.55]).\n"
+                 "Buildora provides the manufacturer documents, the delivery schedule and warranty documents at handover. "
+                 "Certificate of origin can be issued with delivery on request."),
+    }
 
-    hp = td / "hotace.html"
-    hp.write_text(bs.cover_html(cover_item(), rows, (ROOT / "assets/images/products/extra" / f"{ITEMS[0]['slug']}-2.webp").as_uri()),
-                  encoding="utf-8")
-    cp = td / "hotace-cover.pdf"
+
+def fittings_picture(src, td):
+    """The maker's own cut-out photos from catalogue page 3, on white, labelled (submittal page 2 only)."""
+    from PIL import Image, ImageDraw, ImageFont
+    imgs = {i.name.split(".")[0]: i.image.convert("RGBA") for i in pypdf.PdfReader(src).pages[FIT_ANNEX_PAGE - 1].images}
+    cells = [("I97", "Coupler"), ("I93", "Male thread adaptor"), ("I95", "Female thread adaptor"), ("I109", "Circular lid")]
+    font = ImageFont.truetype(str(Path.home() / ".local/share/fonts/buildora/Inter-SemiBold.ttf"), 30)
+    pic = Image.new("RGB", (800, 800), "white")
+    d = ImageDraw.Draw(pic)
+    for k, (name, label) in enumerate(cells):
+        im = imgs[name]
+        im.thumbnail((300, 300))                    # photos are 125-280 px: never enlarged
+        cx, cy = 200 + (k % 2) * 400, 185 + (k // 2) * 400
+        pic.paste(im, (cx - im.width // 2, cy - im.height // 2), im)
+        d.text((cx, cy + 175), label, font=font, fill="#1c2321", anchor="mm")
+    out = td / "fittings.png"
+    pic.save(out)
+    return out
+
+
+KINDS = {
+    "conduit": dict(item=cover_item, page=ANNEX_PAGE, title=ANNEX_TITLE, path=submittal_path,
+                    stamp="uPVC electrical conduits",
+                    picture=lambda src, td: ROOT / "assets/images/products/extra" / f"{ITEMS[0]['slug']}-2.webp",
+                    meta=("Technical submittal: Hotace uPVC heavy gauge electrical conduit, 20 mm and 25 mm",
+                          "Hotace uPVC heavy gauge conduit product data and manufacturer documents")),
+    "fittings": dict(item=fittings_item, page=FIT_ANNEX_PAGE, title=FIT_ANNEX_TITLE, path=fittings_path,
+                     stamp="uPVC conduit accessories", picture=fittings_picture,
+                     meta=("Technical submittal: Hotace uPVC conduit fittings (coupler, thread adaptors, circular lid)",
+                           "Hotace uPVC conduit fittings product data and manufacturer documents")),
+}
+
+
+def build(src, out_dir, td, kind):
+    k = KINDS[kind]
+    n_cover = 3
+    rows = [("A1", f"Hotace catalogue: {k['title']}", f"{n_cover + 1}")]
+    stamp_rows = [(f"Annex A1: Hotace catalogue, {k['stamp']} · sheet 1 of 1", n_cover + 1, n_cover + 1)]
+
+    hp = td / f"hotace-{kind}.html"
+    hp.write_text(bs.cover_html(k["item"](), rows, Path(k["picture"](src, td)).as_uri()), encoding="utf-8")
+    cp = td / f"hotace-{kind}-cover.pdf"
     bs.chrome_pdf(hp, cp)
     cover = pypdf.PdfReader(cp).pages
     assert len(cover) == n_cover, f"cover has {len(cover)} pages, expected {n_cover}"
@@ -123,18 +193,16 @@ def build(src, out_dir, td):
     w = pypdf.PdfWriter()
     for p in cover:
         w.add_page(p)
-    pg = small_page(src, td)
+    pg = small_page(src, td, k['page'])
     pw, ph = float(pg.mediabox.width), float(pg.mediabox.height)
     scale = min((A4H - TOP - BOTTOM) / ph, (A4W - 2 * 10 * MM) / pw)
     stamp = bdc.stamps(td, stamp_rows)[0]
     stamp.merge_transformed_page(pg, Transformation().scale(scale, scale).translate((A4W - pw * scale) / 2, BOTTOM))
     w.add_page(stamp).compress_content_streams()
-    print(f"review map: {len(w.pages)}:{ANNEX_PAGE}")
-    w.add_metadata({"/Title": "Technical submittal: Hotace uPVC heavy gauge electrical conduit, 20 mm and 25 mm",
-                    "/Author": "Buildora Materials Trading LLC",
-                    "/Subject": "Hotace uPVC heavy gauge conduit product data and manufacturer documents"})
+    print(f"review map: {len(w.pages)}:{k['page']}")
+    w.add_metadata({"/Title": k["meta"][0], "/Author": "Buildora Materials Trading LLC", "/Subject": k["meta"][1]})
     w.compress_identical_objects(remove_identicals=True, remove_orphans=True)
-    out = Path(out_dir) / Path(submittal_path()).name
+    out = Path(out_dir) / Path(k['path']()).name
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "wb") as fh:
         w.write(fh)
@@ -144,9 +212,10 @@ def build(src, out_dir, td):
     print(f"{out}  {len(w.pages)} pages  {out.stat().st_size / 1e6:.2f} MB")
 
 
-def main(src, out_dir):
+def main(src, out_dir, *kinds):
     with tempfile.TemporaryDirectory() as td:
-        build(src, out_dir, Path(td))
+        for kind in kinds or KINDS:
+            build(src, out_dir, Path(td), kind)
 
 
 if __name__ == "__main__":

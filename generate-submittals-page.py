@@ -110,6 +110,14 @@ def main():
             f'<td>OD {esc(ht.SIZES[it["nominal"]][0])} – {esc(ht.SIZES[it["nominal"]][1])} mm, wall {esc(ht.SIZES[it["nominal"]][3])} mm</td>'
             f'<td>Black, White</td><td>BS 4607, BS EN 61386-21</td>'
             f'<td style="white-space:nowrap"><a href="../{ht.submittal_path(it)}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+    f = ROOT / ht.fittings_path()
+    assert f.exists(), f"run build-hotace-submittal.py first: {f} missing"
+    n = len(pypdf.PdfReader(f).pages)
+    for it in ht.FITTINGS:
+        ht_rows.append(
+            f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
+            f'<td>Dimensions not stated by the maker</td><td>Black, White</td><td>BS 4607, BS EN 61386-21</td>'
+            f'<td style="white-space:nowrap"><a href="../{ht.fittings_path()}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
@@ -132,10 +140,10 @@ def main():
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">MK Essentials wiring accessories</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>MK ref.</th><th>Range</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(mk_rows) + "</tbody></table></div></div></section>",
-        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Hotace uPVC conduit (heavy gauge)</h2>'
+        '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Hotace uPVC conduit (heavy gauge) and fittings</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Conduit</th><th>Dimensions</th><th>Colours</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(ht_rows) + "</tbody></table></div>"
-        '<p class="small">Both sizes share one submittal file.</p></div></section>',
+        '<p class="small">The two conduit sizes share one submittal file; the four fittings share another.</p></div></section>',
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
         + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
         + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '
@@ -148,7 +156,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS) + list(ht.ITEMS)
+    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS) + list(ht.ITEMS) + list(ht.FITTINGS)
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}
