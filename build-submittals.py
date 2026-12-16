@@ -30,7 +30,7 @@ ROOT = Path(__file__).parent
 IMG_DIR = ROOT / "assets/images/products"
 EXTRA_DIR = IMG_DIR / "extra"
 ISSUE = date.today().strftime("%d %B %Y")
-GREEN, ORANGE = "#0b534d", "#f47920"
+GREEN, ORANGE = "#1a5c50", "#f47920"
 BANNED = ("private", "private", "private", " of 63")
 
 
