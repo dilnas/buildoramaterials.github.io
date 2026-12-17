@@ -113,6 +113,14 @@ def main():
     f = ROOT / ht.fittings_path()
     assert f.exists(), f"run build-hotace-submittal.py first: {f} missing"
     n = len(pypdf.PdfReader(f).pages)
+    f = ROOT / ht.boxes_path()
+    assert f.exists(), f"run build-hotace-submittal.py first: {f} missing"
+    nb = len(pypdf.PdfReader(f).pages)
+    ht_rows.append(
+        f'<tr><td><a href="../products/{ht.BOX_SLUG}.html">Junction boxes, nine types (terminal, angle, straight, tee, '
+        f'four way, U, Y, H, loop in)</a></td><td>19, 20, 25 mm entries; box size not stated by the maker</td>'
+        f'<td>Black, White</td><td>BS 4607, BS EN 61386-21</td>'
+        f'<td style="white-space:nowrap"><a href="../{ht.boxes_path()}" download>PDF · {nb} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
     for it in ht.FITTINGS:
         ht_rows.append(
             f'<tr><td><a href="../products/{it["slug"]}.html">{esc(it["short"][0].upper() + it["short"][1:])}</a></td>'
@@ -156,7 +164,7 @@ def main():
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
         {"@type": "ListItem", "position": 2, "name": "Technical Submittals", "item": URL}]}
-    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS) + list(ht.ITEMS) + list(ht.FITTINGS)
+    listed = list(ducab.ITEMS) + list(dm.ITEMS) + list(ew.ITEMS) + list(ITEMS) + list(mk.ITEMS) + list(ht.ITEMS) + list(ht.FITTINGS) + [{'name': 'Hotace uPVC Conduit Junction Boxes', 'slug': ht.BOX_SLUG}]
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Technical submittals", "url": URL,
                 "numberOfItems": len(listed), "itemListElement": [
         {"@type": "ListItem", "position": i, "name": it["name"], "url": f"{SITE_URL}/products/{it['slug']}.html"}

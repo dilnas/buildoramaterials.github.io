@@ -4,8 +4,9 @@ Hotace technical submittals in the reference format: 3 Buildora pages (cover, pr
 then one Hotace catalogue page, unchanged except for re-compressed photos, on A4 with a Buildora page stamp.
   conduit:  uPVC heavy gauge conduit 20 mm and 25 mm, catalogue page 1
   fittings: coupler, male/female thread adaptors, circular lid, catalogue page 3
+  boxes:    nine junction box types, 19/20/25 mm entries, catalogue page 3
 
-    python3 build-hotace-submittal.py "<Hotace-conduit-Sentor-4page.pdf>" <out dir> [conduit|fittings ...]
+    python3 build-hotace-submittal.py "<Hotace-conduit-Sentor-4page.pdf>" <out dir> [conduit|fittings|boxes ...]
 """
 import importlib.util
 import io
@@ -17,7 +18,8 @@ from pathlib import Path
 import pypdf
 from pypdf import Transformation
 
-from submittals_hotace import (ANNEX_PAGE, ANNEX_TITLE, CODE, EDITION, FIT_ANNEX_PAGE, FIT_ANNEX_TITLE, FIT_CODE,
+from submittals_hotace import (ANNEX_PAGE, ANNEX_TITLE, BOX_CODE, BOX_STANDARDS_ROW, BOX_TYPES, CODE, boxes_family,
+                               boxes_path, EDITION, FIT_ANNEX_PAGE, FIT_ANNEX_TITLE, FIT_CODE,
                                FIT_STANDARDS_ROW, ITEMS, MAKER, STANDARDS_ROW, family, fittings_family, fittings_path,
                                submittal_path)
 
@@ -164,6 +166,61 @@ def fittings_picture(src, td):
     return out
 
 
+def boxes_item():
+    f = boxes_family()
+    return {
+        "ref": BOX_CODE,
+        "short": "uPVC conduit junction boxes, 19, 20 and 25 mm entries",
+        "specs": f["specs"],
+        "standards": [BOX_STANDARDS_ROW + " (as stated by the maker)"],
+        "notes": f["notes"],
+        "applications": f["applications"],
+        "doc_ref": f"BMT-TS-{BOX_CODE} · Rev 00 · {ISSUE}",
+        "kicker": f"Manufacturer: {MAKER} · Brand: Hotace",
+        "subtitle_html": "uPVC conduit junction boxes, nine types, 19, 20 and 25 mm entries, black and white · <b>Hotace</b>",
+        "id_rows": [("Manufacturer", MAKER), ("Brand", "Hotace"), ("Product", "uPVC electrical conduit junction boxes"),
+                    ("Types", "Terminal one way, two way angle, two way straight, tee three way, intersection four way, "
+                              "U way, Y way, H way, loop in box (back entry)"),
+                    ("Entries", "19, 20, 25 mm"), ("Colours", "Black, White"), ("Standards", BOX_STANDARDS_ROW)],
+        "docs_note": "Manufacturer page unchanged except: Buildora stamp and page number added; photos re-compressed to keep the file small.",
+        "docs_extra_html": (
+            f'<p class="small">Source: {esc(EDITION)}. The page lists all Hotace conduit accessories and duct fittings: '
+            "only the nine junction box types in section 1 are submitted. Logos and approval marks on the page are the "
+            "maker's own; Buildora has not seen the certificates behind them and they are not part of this submittal. "
+            "The photos in section 1 are the maker's, from this page.</p>"),
+        "compliance": f["compliance"],
+        "compliance_scope": "UAE authorities",
+        "scope": ("Supply of the listed junction boxes in the stated type, entry size, colour and quantity; manufacturer "
+                  "documents and submittal coordination; delivery to site in the UAE as per the approved order."),
+        "scope_others": ("Conduit layout; conduit, lids, earth terminals where not supplied with the box, saddles and "
+                         "solvent cement; installation and jointing; testing, commissioning and as-built records; "
+                         "receiving and shaded, secure storage on site."),
+        "care": ("Store in the cartons, out of direct sun. Join with solvent cement as recommended by the manufacturer "
+                 "(DEWA 2017 [p.55]).\n"
+                 "Buildora provides the manufacturer documents, the delivery schedule and warranty documents at handover. "
+                 "Certificate of origin can be issued with delivery on request."),
+    }
+
+
+def boxes_picture(src, td):
+    """The maker's nine junction box photos from catalogue page 3, on white, labelled (submittal page 2 only)."""
+    from PIL import Image, ImageDraw, ImageFont
+    imgs = {i.name.split(".")[0]: i.image.convert("RGBA") for i in pypdf.PdfReader(src).pages[FIT_ANNEX_PAGE - 1].images}
+    font = ImageFont.truetype(str(Path.home() / ".local/share/fonts/buildora/Inter-SemiBold.ttf"), 21)
+    pic = Image.new("RGB", (800, 800), "white")
+    d = ImageDraw.Draw(pic)
+    for k, (label, name) in enumerate(BOX_TYPES):
+        im = imgs[name]
+        im.thumbnail((190, 190))                    # photos are 175-300 px: reduced, never enlarged
+        cx, cy = 135 + (k % 3) * 265, 110 + (k // 3) * 265
+        pic.paste(im, (cx - im.width // 2, cy - im.height // 2), im)
+        short = label.replace(" junction box", "").replace(" (back entry)", ", back entry")
+        d.text((cx, cy + 118), short[0].upper() + short[1:], font=font, fill="#1c2321", anchor="mm")
+    out = td / "boxes.png"
+    pic.save(out)
+    return out
+
+
 KINDS = {
     "conduit": dict(item=cover_item, page=ANNEX_PAGE, title=ANNEX_TITLE, path=submittal_path,
                     stamp="uPVC electrical conduits",
@@ -174,6 +231,10 @@ KINDS = {
                      stamp="uPVC conduit accessories", picture=fittings_picture,
                      meta=("Technical submittal: Hotace uPVC conduit fittings (coupler, thread adaptors, circular lid)",
                            "Hotace uPVC conduit fittings product data and manufacturer documents")),
+    "boxes": dict(item=boxes_item, page=FIT_ANNEX_PAGE, title=FIT_ANNEX_TITLE, path=boxes_path,
+                  stamp="uPVC conduit accessories", picture=boxes_picture,
+                  meta=("Technical submittal: Hotace uPVC conduit junction boxes, 19, 20 and 25 mm entries",
+                        "Hotace uPVC conduit junction boxes product data and manufacturer documents")),
 }
 
 

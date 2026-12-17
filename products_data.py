@@ -16563,8 +16563,9 @@ from submittals_mk import mk_products  # noqa: E402
 PRODUCTS += mk_products()
 
 # Hotace uPVC heavy gauge conduit, 20 and 25 mm, with a technical submittal (see submittals_hotace.py).
-from submittals_hotace import hotace_products  # noqa: E402
+from submittals_hotace import hotace_boxes_products, hotace_products  # noqa: E402
 PRODUCTS += hotace_products()
+PRODUCTS += hotace_boxes_products()
 
 # Elsewedy cables: 18 with a technical submittal, 12 telecom without (see submittals_elsewedy.py).
 from submittals_elsewedy import elsewedy_products  # noqa: E402

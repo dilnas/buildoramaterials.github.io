@@ -224,3 +224,103 @@ def hotace_fittings_enrichment():
 
 
 assert len({i["slug"] for i in FITTINGS}) == len(FITTINGS) == 4
+
+
+# ---- Junction boxes: one family submittal, catalogue page 3; sizes only, no dimensions printed ----
+BOX_FILE = "hotace-upvc-conduit-junction-boxes-technical-submittal.pdf"
+BOX_CODE = "HT-UPVC-JB"
+BOX_STANDARDS_ROW = FIT_STANDARDS_ROW
+
+# (box type as printed by the maker, photo on catalogue page 3)
+BOX_TYPES = [("Terminal one way junction box", "I119"), ("Two way angle junction box", "I117"),
+             ("Two way straight junction box", "I115"), ("Tee three way junction box", "I113"),
+             ("Intersection four way junction box", "I111"), ("U way junction box", "I107"),
+             ("Y way junction box", "I105"), ("H way junction box", "I103"), ("Loop in box (back entry)", "I101")]
+
+BOX_NOTES = [
+    "The catalogue lists only the box types and the conduit entry sizes (19, 20 and 25 mm): it gives no box diameter, "
+    "depth, fixing centres, thread or temperature rating. Confirm with the maker where the specification asks for them.",
+    "Earth terminal: the catalogue does not say whether the boxes have a copper or brass earth terminal. The brass "
+    "inserts visible in the maker's photos look like lid fixing points; the catalogue does not describe them. Confirm "
+    "with the maker (see Site compliance).",
+    "Lids: Hotace circular lid 65 mm or 85 mm (separate Buildora submittal BMT-TS-HT-UPVC-FIT covers the 65 mm lid); "
+    "confirm which lid fits which box with the maker.",
+    "Entry sizes match the Hotace 20 mm and 25 mm uPVC heavy gauge conduit (Buildora submittal BMT-TS-HT-UPVC-HG). "
+    "Join with solvent cement as recommended by the maker.",
+    "The catalogue page also shows other fittings, boxes and duct fittings: only the junction boxes in section 1 are "
+    "submitted.",
+]
+
+BOX_COMPLIANCE = [
+    "Standard: PVC conduit fittings of high impact rigid PVC to BS 4607, BS EN 60423 and BS EN 61386 (DEWA 2017 [p.39]; "
+    "FEWA 2020 [p.45]); plastic conduit to BS 4607 (DoE EWR 2020 cl. 7.4.1 [p.54]). The maker states BS EN 61386-21 "
+    "and BS 4607; BS EN 60423 is not stated: ask the maker where the specification lists it.",
+    "Earth terminal: PVC conduit systems are provided with copper or brass terminals (DEWA 2017 [p.39]; FEWA 2020 "
+    "[p.45]); plastic boxes for accessories have copper or brass earth terminals (DoE EWR 2020 cl. 7.4.9 [p.54]). Not "
+    "stated in the catalogue: confirm with the maker or fit on site.",
+    "Temperature: suitable for ambient up to 48 °C (Dubai) or 50 °C (Northern Emirates), no softening at 70 °C, "
+    "non-hygroscopic and fire retardant (DEWA 2017 [p.39]; FEWA 2020 [p.45]). Not stated in the catalogue: confirm "
+    "with the maker.",
+    "Installation: boxes fixed to the structure independently of the conduit; conduit ends secured with the adhesive "
+    "the manufacturer recommends (DEWA 2017 [p.55]). Concealed boxes with the lid flush with the finished surface "
+    "(DEWA 2017 [p.56]); maximum two 90° bends between inspection or pulling points (DoE EWR 2020 cl. 7.4.13 [p.55]).",
+    "Fire risk: PVC conduit systems are not used surface-mounted in industrial areas or where there is a fire risk; "
+    "use galvanised steel there (DEWA 2017 [p.56]; FEWA 2020 [p.48]; DoE EWR 2020 cl. 7.4.5 [p.54]).",
+]
+
+BOXES = [{"ref": f"HT-JB-{k + 1}", "name": f"Hotace uPVC conduit {t[0].lower() + t[1:]}",
+          "short": f"uPVC conduit {t[0].lower() + t[1:]}, 19, 20 and 25 mm entries", "specs": [("Entries", "19, 20, 25 mm")],
+          "standards": FIT_STANDARDS, "compliance": BOX_COMPLIANCE} for k, (t, _) in enumerate(BOX_TYPES)]
+
+
+def boxes_family():
+    rows = [("Manufacturer", f"{MAKER} (Hotace brand)"), ("Type", "uPVC electrical conduit junction boxes")]
+    rows += [(t.replace(" junction box", "").replace("Loop in box (back entry)", "Loop in box, back entry"),
+              "19, 20, 25 mm") for t, _ in BOX_TYPES]
+    rows += [("Material", "uPVC"), ("Colours", "Black, White"),
+             ("Dimensions", "not stated in the catalogue: confirm with the maker")]
+    return {"specs": rows, "standards": FIT_STANDARDS, "notes": BOX_NOTES, "compliance": BOX_COMPLIANCE,
+            "applications": ["Junction, pull and outlet points in concealed and surface uPVC conduit installations in "
+                             "villas, apartments and offices.",
+                             "Loop in box (back entry) for ceiling points fed from conduit in the slab."]}
+
+
+def boxes_path():
+    return f"{SUBMITTAL_DIR}/{BOX_FILE}"
+
+
+assert len(BOX_TYPES) == 9
+
+
+BOX_SLUG = "hotace-upvc-conduit-junction-boxes"
+
+
+def hotace_boxes_products():
+    """One product page for the nine junction box types (price on request)."""
+    f = boxes_family()
+    return [{
+        "slug": BOX_SLUG,
+        "wa_name": "Hotace uPVC Conduit Junction Boxes",
+        "category": "cable-management",
+        "image": f"{BOX_SLUG}.webp",
+        "name": "Hotace uPVC Conduit Junction Boxes, 19/20/25 mm (BS 4607 / BS EN 61386-21)",
+        "detail": "Nine junction box types for 19, 20 and 25 mm uPVC conduit, black or white",
+        "price": 0,
+        "unit": "Nos",
+        "brands": [BRAND],
+        "description": (f"uPVC electrical conduit junction boxes made by {MAKER} under the Hotace brand to BS 4607 and "
+                        "BS EN 61386-21: terminal one way, two way angle, two way straight, tee three way, intersection "
+                        "four way, U way, Y way and H way junction boxes and the loop in box (back entry), each with "
+                        "19, 20 or 25 mm conduit entries, in black or white."),
+        "sizes": [f"{k}: {v}" for k, v in f["specs"]],
+        "seo_title": "Hotace uPVC Conduit Junction Boxes BS 4607 | Buildora",
+    }]
+
+
+def hotace_boxes_enrichment():
+    f = boxes_family()
+    return {BOX_SLUG: {
+        "applications": f["applications"], "notes": BOX_NOTES, "standards": FIT_STANDARDS,
+        "submittal": "/" + boxes_path(),
+        "submittal_docs": "page 3 of the Hotace uPVC electrical conduit catalogue",
+    }}
