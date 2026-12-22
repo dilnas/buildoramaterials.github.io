@@ -52,14 +52,14 @@ HEAD_ASSETS = """  <link rel="icon" href="/favicon.ico" sizes="any"/>
     }
 
     h1, h2, h3, h4, h5, h6 { font-family: 'Barlow Condensed', sans-serif; line-height: 1.2; }
-    .section-eyebrow { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 10px; }
+    .section-eyebrow { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #B8530A; display: block; margin-bottom: 10px; }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; border-radius: var(--radius-sm); padding: 12px 28px; min-height: 48px; transition: all 0.22s ease; white-space: nowrap; }
-    .btn-orange { background: var(--orange); color: var(--white); }
+    .btn-orange { background: var(--orange); color: #1C2321; }
     .btn-orange:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(245,160,32,0.35); }
     .btn-green-outline { background: transparent; color: var(--green); border: 2px solid var(--green); }
     .btn-green-outline:hover { background: var(--green); color: var(--white); transform: translateY(-1px); }
-    .btn-wa { display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #25D366; color: var(--white); padding: 12px 24px; border-radius: 4px; transition: background 0.2s; min-height: 48px; }
+    .btn-wa { display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #25D366; color: #1C2321; padding: 12px 24px; border-radius: 4px; transition: background 0.2s; min-height: 48px; }
     .btn-wa:hover { background: #1daa52; }
 
     #top-bar { background: var(--green); color: var(--white); height: var(--topbar-h); display: flex; align-items: center; font-size: 12.5px; font-weight: 500; position: relative; z-index: 100; }
@@ -162,9 +162,9 @@ HEAD_ASSETS = """  <link rel="icon" href="/favicon.ico" sizes="any"/>
     .footer-contact-list a:hover { color: var(--white); }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding: 20px 0; }
     .footer-bottom-inner { max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer-bottom p { color: rgba(255,255,255,0.55); font-size: 13px; }
+    .footer-bottom p { color: rgba(255,255,255,0.72); font-size: 13px; }
     .footer-bottom-links { display: flex; gap: 20px; }
-    .footer-bottom-links a { color: rgba(255,255,255,0.55); font-size: 13px; transition: color 0.18s; }
+    .footer-bottom-links a { color: rgba(255,255,255,0.72); font-size: 13px; transition: color 0.18s; }
     .footer-bottom-links a:hover { color: var(--white); }
     #footer { background: var(--green-dark); }
 
@@ -176,7 +176,8 @@ HEAD_ASSETS = """  <link rel="icon" href="/favicon.ico" sizes="any"/>
       .footer-brand { grid-column: 1 / -1; }
     }
     @media (max-width: 640px) {
-      .topbar-left a span, .topbar-left .sep { display: none; }
+      .topbar-left .sep { display: none; }
+      .topbar-left a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
       .cta-inner { flex-direction: column; align-items: flex-start; }
     }
     @media (max-width: 480px) {
@@ -186,6 +187,10 @@ HEAD_ASSETS = """  <link rel="icon" href="/favicon.ico" sizes="any"/>
     }
     @media (max-width: 375px) {
       :root { --topbar-h: 0px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
     }
   </style>
     <script type="text/javascript">

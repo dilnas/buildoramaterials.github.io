@@ -281,7 +281,7 @@
       transition: all 0.22s ease;
       white-space: nowrap;
     }
-    .btn-orange { background: var(--orange); color: var(--white); }
+    .btn-orange { background: var(--orange); color: #1C2321; }
     .btn-orange:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(245,160,32,0.35); }
     .btn-green-outline { background: transparent; color: var(--green); border: 2px solid var(--green); }
     .btn-green-outline:hover { background: var(--green); color: var(--white); transform: translateY(-1px); }
@@ -719,7 +719,7 @@
       cursor: pointer;
       transition: background 0.18s, color 0.18s;
     }
-    .show-more-btn:hover { background: var(--orange); color: var(--white); }
+    .show-more-btn:hover { background: var(--orange); color: #1C2321; }
     .show-more-btn.hidden { display: none; }
 
     .item-img {
@@ -821,7 +821,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
       background: #25D366;
-      color: var(--white);
+      color: #1C2321;
       padding: 12px 24px;
       border-radius: 4px;
       transition: background 0.2s;
@@ -875,7 +875,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
       background: var(--orange);
-      color: var(--white);
+      color: #1C2321;
       padding: 14px 32px;
       border-radius: 4px;
       transition: background 0.2s;
@@ -963,9 +963,9 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-    .footer-bottom p { color: rgba(255,255,255,0.55); font-size: 13px; }
+    .footer-bottom p { color: rgba(255,255,255,0.72); font-size: 13px; }
     .footer-bottom-links { display: flex; gap: 20px; }
-    .footer-bottom-links a { color: rgba(255,255,255,0.55); font-size: 13px; transition: color 0.18s; }
+    .footer-bottom-links a { color: rgba(255,255,255,0.72); font-size: 13px; transition: color 0.18s; }
     .footer-bottom-links a:hover { color: var(--white); }
 
     /* =========================================================
@@ -1017,6 +1017,10 @@
     }
     @media (max-width: 480px) { .items-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 375px) { .items-grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
   </style>
     <script type="text/javascript">
         (function(c,l,a,r,i,t,y){

@@ -125,7 +125,7 @@ STYLE = """
     .logo-bottom.green { color: var(--green); }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; border-radius: 4px; padding: 12px 28px; min-height: 48px; transition: all 0.22s ease; white-space: nowrap; }
-    .btn-orange { background: var(--orange); color: var(--white); }
+    .btn-orange { background: var(--orange); color: #1C2321; }
     .btn-orange:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(245,160,32,0.35); }
     .btn-green-outline { background: transparent; color: var(--green); border: 2px solid var(--green); }
     .btn-green-outline:hover { background: var(--green); color: var(--white); transform: translateY(-1px); }
@@ -192,6 +192,7 @@ STYLE = """
     .pd-main-img-wrap { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--grey-bg); }
     .pd-main-img { width: 100%; height: 420px; object-fit: cover; display: block; }
     .pd-thumbs { display: flex; gap: 10px; margin-top: 12px; }
+    .pd-thumb-btn { padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; border-radius: 6px; }
     .pd-thumb { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; border: 2px solid var(--border); cursor: pointer; opacity: 0.75; transition: opacity 0.18s, border-color 0.18s; }
     .pd-thumb:hover { opacity: 1; }
     .pd-thumb.active { opacity: 1; border-color: var(--green); }
@@ -233,9 +234,9 @@ STYLE = """
     .footer-contact-list a:hover { color: var(--white); }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding: 20px 0; }
     .footer-bottom-inner { max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer-bottom p { color: rgba(255,255,255,0.55); font-size: 13px; }
+    .footer-bottom p { color: rgba(255,255,255,0.72); font-size: 13px; }
     .footer-bottom-links { display: flex; gap: 20px; }
-    .footer-bottom-links a { color: rgba(255,255,255,0.55); font-size: 13px; transition: color 0.18s; }
+    .footer-bottom-links a { color: rgba(255,255,255,0.72); font-size: 13px; transition: color 0.18s; }
     .footer-bottom-links a:hover { color: var(--white); }
     #footer { background: var(--green-dark); }
 
@@ -249,8 +250,13 @@ STYLE = """
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; padding-bottom: 0; }
       .footer-brand { grid-column: 1 / -1; }
     }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
     @media (max-width: 640px) {
-      .topbar-left a span, .topbar-left .sep { display: none; }
+      .topbar-left .sep { display: none; }
+      .topbar-left a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
       .pd-main-img { height: 280px; }
       .pd-thumb { width: 64px; height: 64px; }
       .related-grid { grid-template-columns: repeat(2, 1fr); }
@@ -296,11 +302,21 @@ def render(product):
         og_img, og_w, og_h = main_img, og_img_w, og_img_h
     extra1 = f"assets/images/products/extra/{slug}-2.webp"
     extra2 = f"assets/images/products/extra/{slug}-3.webp"
-    # Extra gallery files may not exist yet on a first run (seeded as a copy
-    # of main_img further down) -- fall back to the main image's own size,
-    # since that's exactly what the placeholder copy will be.
-    extra1_w, extra1_h = img_size(extra1) if (ROOT / extra1).exists() else (og_img_w, og_img_h)
-    extra2_w, extra2_h = img_size(extra2) if (ROOT / extra2).exists() else (og_img_w, og_img_h)
+    # Only photos that differ: main() seeds missing extra photos as copies of the main one.
+    gallery = []
+    for g in (main_img, extra1, extra2):
+        if (ROOT / g).exists() and all((ROOT / g).read_bytes() != (ROOT / k).read_bytes() for k in gallery):
+            gallery.append(g)
+    thumbs_html = ""
+    if len(gallery) > 1:
+        show = ("var i=this.firstElementChild;document.getElementById('mainImg').src=i.src;"
+                "document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.toggle('active',t===i));")
+        thumbs = []
+        for n, g in enumerate(gallery, 1):
+            w, h = img_size(g)
+            thumbs.append(f'          <button type="button" class="pd-thumb-btn" aria-label="Show photo {n} of {len(gallery)}" onclick="{show}">'
+                          f'<img class="pd-thumb{" active" if n == 1 else ""}" src="../{g}" alt="" width="{w}" height="{h}" loading="lazy"></button>\n')
+        thumbs_html = '<div class="pd-thumbs">\n' + "".join(thumbs) + "        </div>"
     page_url = f"{SITE_URL}/products/{slug}.html"
 
     # "<Product> – <Type> Supplier UAE | Buildora", max 60 chars. Falls back to
@@ -357,7 +373,7 @@ def render(product):
         "@type": "Product",
         "name": name,
         "description": description,
-        "image": [f"{SITE_URL}/{main_img}", f"{SITE_URL}/{extra1}", f"{SITE_URL}/{extra2}"],
+        "image": [f"{SITE_URL}/{g}" for g in gallery],
         "category": cat["title"],
         "url": page_url,
     }
@@ -613,11 +629,7 @@ def render(product):
         <div class="pd-main-img-wrap">
           <img class="pd-main-img" id="mainImg" src="../{main_img}" alt="{esc(name)}" width="{og_img_w}" height="{og_img_h}">
         </div>
-        <div class="pd-thumbs">
-          <img class="pd-thumb active" src="../{main_img}" alt="{esc(name)} thumbnail 1" width="{og_img_w}" height="{og_img_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
-          <img class="pd-thumb" src="../{extra1}" alt="{esc(name)} thumbnail 2" width="{extra1_w}" height="{extra1_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
-          <img class="pd-thumb" src="../{extra2}" alt="{esc(name)} thumbnail 3" width="{extra2_w}" height="{extra2_h}" loading="lazy" onclick="document.getElementById('mainImg').src=this.src; document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.remove('active')); this.classList.add('active');">
-        </div>{credit_html}
+        {thumbs_html}{credit_html}
       </div>
 
       <div class="pd-info">

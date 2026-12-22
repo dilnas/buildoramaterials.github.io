@@ -138,12 +138,12 @@
     if (!overlay || !drawer) return;
     var mobileMenu = document.getElementById('mobile-menu');
     var hamburger = document.getElementById('hamburger-btn');
+    openedFrom = document.activeElement;
     /* through the page's own toggle, so its open/closed state stays right */
     if (mobileMenu && hamburger && mobileMenu.classList.contains('open')) hamburger.click();
     overlay.classList.add('open');
     drawer.classList.add('open');
     document.body.style.overflow = 'hidden';
-    openedFrom = document.activeElement;
     drawer.querySelector('.cart-drawer-close').focus();
   };
 
@@ -154,7 +154,8 @@
     overlay.classList.remove('open');
     drawer.classList.remove('open');
     document.body.style.overflow = '';
-    if (openedFrom && openedFrom.focus) openedFrom.focus();
+    var back = openedFrom && openedFrom.offsetParent ? openedFrom : document.getElementById('hamburger-btn');
+    if (back) back.focus();
   };
 
   function quoteText() {
@@ -207,9 +208,11 @@
     var body = document.getElementById('cartDrawerBody');
     var footer = document.getElementById('cartDrawerFooter');
     if (!body || !footer) return;
+    var fields = 'button,input,select', held = [].indexOf.call(body.querySelectorAll(fields), document.activeElement);
     if (!cart.length) {
       body.innerHTML = '<div class="cart-empty">Your quote list is empty.<br>Browse products and tap the <strong>+</strong> button to add items.</div>' + BOQ_NOTE;
       footer.style.display = 'none';
+      if (held > -1) document.querySelector('.cart-drawer-close').focus();
       return;
     }
     footer.style.display = 'flex';
@@ -229,6 +232,10 @@
         '</div>';
     }
     body.innerHTML = html + BOQ_NOTE;
+    if (held > -1) {   /* redrawing must not throw keyboard focus to the top of the page */
+      var again = body.querySelectorAll(fields);
+      again[Math.min(held, again.length - 1)].focus();
+    }
   }
 
   var toastTimer;
@@ -264,9 +271,9 @@
       'transition:opacity .25s;z-index:100000;}' +
       '.cart-overlay.open{opacity:1;visibility:visible;}' +
       '.cart-drawer{position:fixed;top:0;right:0;height:100vh;width:min(400px,92vw);background:#fff;' +
-      'transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility .3s;' +
+      'transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s;' +
       'z-index:100001;display:flex;flex-direction:column;font-family:"Inter",sans-serif;}' +
-      '.cart-drawer.open{transform:translateX(0);visibility:visible;box-shadow:-8px 0 32px rgba(0,0,0,0.18);}' +
+      '.cart-drawer.open{transform:translateX(0);visibility:visible;transition:transform .3s ease;box-shadow:-8px 0 32px rgba(0,0,0,0.18);}' +
       '.cart-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;' +
       'border-bottom:1px solid var(--border,#e0e0e0);}' +
       '.cart-drawer-header h3{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:800;' +
@@ -289,7 +296,7 @@
       '.cart-details .check{flex-direction:row;align-items:center;gap:8px;font-size:14px;}' +
       '.cart-boq{font-size:13.5px;line-height:1.5;color:#1C2321;padding:12px 0;margin:0;}.cart-boq a{color:var(--green,#1A5C50);text-decoration:underline;}' +
       '.cart-clear{background:none;border:none;color:#5F6B66;font-size:13px;text-decoration:underline;cursor:pointer;padding:4px;}' +
-      '.cart-item-remove{background:none;border:none;font-size:20px;color:#bbb;cursor:pointer;flex-shrink:0;padding:2px 4px;}' +
+      '.cart-item-remove{background:none;border:none;font-size:20px;color:#5F6B66;cursor:pointer;flex-shrink:0;padding:2px 4px;}' +
       '.cart-item-remove:hover{color:#e53935;}' +
       '.cart-drawer-footer{display:flex;flex-direction:column;gap:10px;padding:18px 22px 22px;' +
       'border-top:1px solid var(--border,#e0e0e0);}' +
@@ -432,10 +439,20 @@
     var toast = document.createElement('div');
     toast.id = 'cartToast';
     toast.className = 'cart-toast';
+    toast.setAttribute('role', 'status');
     document.body.appendChild(toast);
 
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') window.closeCart();
+      if (e.key === 'Escape') {
+        window.closeCart();
+        var burger = document.getElementById('hamburger-btn');
+        if (burger && burger.classList.contains('open')) { burger.click(); burger.focus(); }
+      }
+      if (e.key === 'Tab' && drawer.classList.contains('open')) {
+        var stops = [].filter.call(drawer.querySelectorAll('button,input,select,a[href]'), function (b) { return b.offsetParent; });
+        var last = stops[stops.length - 1];
+        if (document.activeElement === (e.shiftKey ? stops[0] : last)) { e.preventDefault(); (e.shiftKey ? last : stops[0]).focus(); }
+      }
     });
   }
 

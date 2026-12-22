@@ -74,13 +74,13 @@
     }
 
     h1, h2, h3, h4, h5, h6 { font-family: 'Barlow Condensed', sans-serif; line-height: 1.2; }
-    .section-eyebrow { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 10px; }
+    .section-eyebrow { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #B8530A; display: block; margin-bottom: 10px; }
     .section-title { font-size: clamp(28px, 4vw, 42px); font-weight: 800; color: var(--green); margin-bottom: 12px; }
     .section-header { text-align: center; margin-bottom: 56px; }
     .section-subtitle { font-size: 16px; color: var(--grey-text); max-width: 560px; margin: 8px auto 0; }
 
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; border-radius: var(--radius-sm); padding: 12px 28px; min-height: 48px; transition: all 0.22s ease; white-space: nowrap; }
-    .btn-orange { background: var(--orange); color: var(--white); }
+    .btn-orange { background: var(--orange); color: #1C2321; }
     .btn-orange:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(245,160,32,0.35); }
     .btn-green-outline { background: transparent; color: var(--green); border: 2px solid var(--green); }
     .btn-green-outline:hover { background: var(--green); color: var(--white); transform: translateY(-1px); }
@@ -159,7 +159,7 @@
     .cta-text h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 36px; font-weight: 800; color: var(--white); margin-bottom: 8px; line-height: 1.1; }
     .cta-text p { color: rgba(255,255,255,0.78); font-size: 15px; }
     .cta-btns { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn-wa { display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #25D366; color: var(--white); padding: 12px 24px; border-radius: 4px; transition: background 0.2s; min-height: 48px; }
+    .btn-wa { display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #25D366; color: #1C2321; padding: 12px 24px; border-radius: 4px; transition: background 0.2s; min-height: 48px; }
     .btn-wa:hover { background: #1daa52; }
     .btn-email-outline { display: inline-flex; align-items: center; gap: 8px; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.55); padding: 12px 24px; border-radius: 4px; transition: background 0.2s, border-color 0.2s; min-height: 48px; }
     .btn-email-outline:hover { background: rgba(255,255,255,0.12); border-color: var(--white); }
@@ -184,9 +184,9 @@
     .footer-contact-list a:hover { color: var(--white); }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding: 20px 0; }
     .footer-bottom-inner { max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer-bottom p { color: rgba(255,255,255,0.55); font-size: 13px; }
+    .footer-bottom p { color: rgba(255,255,255,0.72); font-size: 13px; }
     .footer-bottom-links { display: flex; gap: 20px; }
-    .footer-bottom-links a { color: rgba(255,255,255,0.55); font-size: 13px; transition: color 0.18s; }
+    .footer-bottom-links a { color: rgba(255,255,255,0.72); font-size: 13px; transition: color 0.18s; }
     .footer-bottom-links a:hover { color: var(--white); }
     #footer { background: var(--green-dark); }
 
@@ -201,7 +201,8 @@
       .footer-brand { grid-column: 1 / -1; }
     }
     @media (max-width: 640px) {
-      .topbar-left a span, .topbar-left .sep { display: none; }
+      .topbar-left .sep { display: none; }
+      .topbar-left a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
       .brands-grid { grid-template-columns: repeat(3, 1fr); }
       .cta-inner { flex-direction: column; align-items: flex-start; }
     }
@@ -216,6 +217,10 @@
     }
     @media (max-width: 375px) {
       :root { --topbar-h: 0px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
     }
   </style>
     <script type="text/javascript">
@@ -373,16 +378,16 @@
         <div class="stat-label">Global Brands</div>
       </div>
       <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number">14<span>+</span></div>
+        <div class="stat-number">21</div>
         <div class="stat-label">Product Categories</div>
       </div>
       <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number" style="font-size:36px;">ESMA</div>
-        <div class="stat-label">&amp; GCC Certified</div>
+        <div class="stat-number">1,600<span>+</span></div>
+        <div class="stat-label">Products Listed</div>
       </div>
       <div class="stat-item reveal reveal-delay-3">
-        <div class="stat-number">100<span>%</span></div>
-        <div class="stat-label">Genuine Products</div>
+        <div class="stat-number">89</div>
+        <div class="stat-label">Technical Submittals to Download</div>
       </div>
     </div>
   </div>
