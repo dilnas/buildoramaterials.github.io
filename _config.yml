@@ -1,0 +1,13 @@
+# GitHub Pages: files that stay in the repo but are not published on the website.
+exclude:
+  - "*.md"
+  - "*.py"
+  - "*.csv"
+  - __pycache__
+  - node_modules
+  - package.json
+  - package-lock.json
+  - jest.config.js
+  - jest.setup.js
+  - redact-band.js
+  - redact-words.js

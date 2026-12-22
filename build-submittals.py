@@ -3,7 +3,7 @@
 Build one public technical submittal PDF per Legrand item, plus the product
 photos and gallery images, from the project submittal PDF.
 
-    python3 build-submittals.py "<path to private-001 Rev00.pdf>"
+    python3 build-submittals.py "<path to the project submittal PDF>"
 
 The project PDF itself is never copied into the repo: it names the project and
 client. Each output has a new cover and data pages (no project, client or
@@ -31,7 +31,12 @@ IMG_DIR = ROOT / "assets/images/products"
 EXTRA_DIR = IMG_DIR / "extra"
 ISSUE = date.today().strftime("%d %B %Y")
 GREEN, ORANGE = "#1a5c50", "#f47920"
-BANNED = ("private", "private", "private", " of 63")
+# This repo is public. Project and client names stay in the private references repo, one per line,
+# the project name printed in the page stamp first. A missing file stops the build.
+PRIVATE_NAMES = (ROOT.parent / "buildora-submittal-references/private-names.txt").read_text(encoding="utf-8").split("\n")
+PRIVATE_NAMES = [n.strip() for n in PRIVATE_NAMES if n.strip()]
+assert PRIVATE_NAMES, "private-names.txt is empty"
+BANNED = (*(n.lower() for n in PRIVATE_NAMES), " of 63")
 
 
 def esc(t):
@@ -42,7 +47,7 @@ def clean_annex_page(page):
     """Blank the project line and the old 'Page n of 63' in the page stamp."""
     stream = page["/Contents"].get_object()
     data = stream.get_data()
-    new, n1 = re.subn(rb"\((?:[^()\\]|\\.)*private\) Tj", b"() Tj", data)
+    new, n1 = re.subn(rb"\((?:[^()\\]|\\.)*" + re.escape(PRIVATE_NAMES[0].encode()) + rb"\) Tj", b"() Tj", data)
     new, n2 = re.subn(rb"\(Page \d+ of 63\) Tj", b"() Tj", new)
     assert n1 == 1 and n2 == 1, f"stamp not found as expected ({n1}, {n2})"
     stream.set_data(new)

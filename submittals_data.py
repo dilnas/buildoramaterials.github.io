@@ -1,7 +1,7 @@
 """
 Legrand wiring accessories with a downloadable technical submittal.
 
-Source: Buildora technical submittal private-001 Rev 00 (08 Dec 2026) and the
+Source: a private Buildora project submittal (08 Dec 2026) and the
 original Legrand datasheets in its annex. Every value below is taken from that
 document. The public submittals made by build-submittals.py carry no project,
 client or quantity details: those stay in the original project file.

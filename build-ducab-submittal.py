@@ -44,7 +44,7 @@ CLIP = (21, 58, 595.276, 862.89 - 58)          # catalogue footer bar (with its 
 TOP, BOTTOM = 24 * MM, 18 * MM              # stamp margins
 SCALE = (A4H - TOP - BOTTOM) / TRIM[3]
 OTHER_NAMES = ["BICC", "ADWEA", "BASEC", "RoSPA", "Telcleat", "Ranger", "Easypac", "Raychem", "Hawke", "CMP",  # DEWA, DoE, FEWA allowed: cited as authorities in the compliance box
-               "private", "private", "LCIE", "Nexans", "Prysmian"]
+               "LCIE", "Nexans", "Prysmian", *bs.PRIVATE_NAMES]
 
 
 EDITION = "Ducab “XLPE Insulated Low Voltage Cables” catalogue (undated; PDF issued 14 June 2015)"
