@@ -307,12 +307,20 @@ COMPLIANCE_1C = ["Single core AC: no steel armour (DEWA 2017 [p.38]); lay in tre
 COMPLIANCE_SOLAR = ["Ratings are at 60 °C ambient; apply the brochure factors (70 °C 0.92, 80 °C 0.84, 90 °C 0.75) "
                     "for hotter locations such as roofs.",
                     "DC string sizing, protection and earthing per the project PV design and the authority's PV rules."]
+_NO_ARMOUR = {
+    COMPLIANCE[2]: "Earthing: this cable has no armour; run a separate earth continuity conductor for each circuit (DEWA 2017 "
+                   "section 7; FEWA cl. 13.3).",
+    COMPLIANCE_1C[0]: "Single core AC: lay in trefoil, with non-ferrous gland plates (DEWA 2017 section 7 [p.60]).",
+}
 for _it in ITEMS:
     if _it["table"] is None:
         _it["table"] = _wire_table(_it["family"])
     _solar = _it["source"] == SOLAR
     _it["compliance"] = COMPLIANCE_SOLAR if _solar else COMPLIANCE + (
         COMPLIANCE_1C if _it["cores"] == "1" and _it["voltage"] != "450/750 V" else [])
+    if not _solar and not any(a in _it["construction"] for a in ("ATA", "AWA", "STA", "SWA")):
+        _it["compliance"] = [_NO_ARMOUR.get(c, c) for c in _it["compliance"]]
+        _it["rev"] = "01"                                   # 22 Dec 2026: armour wording removed
     _it["table_note"] = ("Values from the Elsewedy H1Z2Z2-K brochure as printed; current ratings at 60 °C ambient."
                          if _solar else
                          "Values from the Elsewedy catalogue as printed; diameters and weights are approximate. Current "

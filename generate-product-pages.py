@@ -634,7 +634,7 @@ def render(product):
         {enrich_html}
 
         <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('{wa_name}')">Request a Quote via WhatsApp</button>{submittal_html}
+          <button class="btn btn-orange" onclick="openWA('{esc(wa_name.replace(chr(92), chr(92) * 2).replace(chr(39), chr(92) + chr(39)))}')">Request a Quote via WhatsApp</button>{submittal_html}
         </div>
       </div>
 

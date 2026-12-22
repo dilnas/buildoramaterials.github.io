@@ -61,6 +61,24 @@ COMPLIANCE = [  # checked against the DEWA, DBC, DoE and FEWA texts
     "DBC G.4.7.1 [p.428] lists BS 5467 for fixed wiring; LSZH sheath on request where low smoke cable is required.",
     "Catalogue worked examples are illustrative; recalculate for the project.",
 ]
+def compliance(it):
+    """Site compliance lines for this family; cables without armour get no armour wording."""
+    lines = COMPLIANCE + COMPLIANCE_BY_CORES.get(it["cores"], [])
+    if "unarmoured" not in it["slug"]:
+        return lines
+    single = it["cores"] == "1"
+    swap = {
+        "Earthing:": "Earthing: this cable has no armour; run a separate earth continuity conductor for each circuit (DEWA 2017 "
+                     "section 7; FEWA cl. 13.3).",
+        "DBC G.4.7.1": ("DBC G.4.7.1 [p.428] lists BS 7889 for fixed wiring; LSZH sheath on request where low smoke cable is required."
+                        if single else
+                        "DBC G.4.7.1 [p.428] does not list IEC 60502-1 for fixed wiring: for Dubai, obtain DEWA or consultant "
+                        "acceptance first, or use the armoured cable to BS 5467."),
+        "Single core AC:": "Single core AC: lay in trefoil, with non-ferrous gland plates (DEWA 2017 section 7 [p.60]).",
+    }
+    return [next((new for key, new in swap.items() if line.startswith(key)), line) for line in lines]
+
+
 OUTDATED = ("The catalogue cites the IEE Wiring Regulations 16th Edition and ERA reports; the current wiring "
             "regulations are BS 7671:2018+A4:2026.")
 COMPLIANCE_BY_CORES = {
@@ -154,7 +172,7 @@ def build(src, it, out_dir, td):
                          "maker's footer bar trimmed; former partner marks removed. Tables that also list aluminium "
                          "conductors apply here to the copper columns only.")
     item["notes"] = it["notes"] + [OUTDATED]
-    item["compliance"], item["compliance_scope"] = COMPLIANCE + COMPLIANCE_BY_CORES.get(it["cores"], []), "UAE authorities"
+    item["compliance"], item["compliance_scope"] = compliance(it), "UAE authorities"
     key_rows = []
     rating = [p for a in annex if a.startswith(RATING_ANNEX) for p in range(ANNEX[a][1], ANNEX[a][2] + 1)]
     for ref, at in sorted(table_refs(pypdf.PdfReader(src).pages, pages).items(), key=lambda x: x[1]):

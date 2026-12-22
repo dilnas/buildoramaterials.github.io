@@ -54,10 +54,12 @@ def cover_item(it):
         changes.append("the maker's footer bar (old page number and former partner mark) trimmed")
     if any(se.SOURCES[s].get("redact_words") for s in used):
         changes.append("former partner marks removed")
+    if any(se.SOURCES[s].get("mask_images") for s in used):
+        changes.append("the former partner mark on the cable photo covered")
     return {
         "ref": it["code"], "range": f"{se.MAKER_SHORT} cables", "short": it["short"], "specs": it["specs"],
         "standards": it["standards"], "notes": it["notes"], "applications": it["applications"],
-        "doc_ref": f"BMT-TS-{se.DOC_CODE}-{it['code']} · Rev 00 · {bs.ISSUE}",
+        "doc_ref": f"BMT-TS-{se.DOC_CODE}-{it['code']} · Rev {it.get('rev', '00')} · {bs.ISSUE}",
         "kicker": f"Manufacturer: {se.MAKER} · {src['kicker']}",
         "subtitle_html": f"{esc(it['short'])} · <b>{esc(it['construction'])}</b>",
         "id_rows": [("Manufacturer", se.MAKER), ("Product", it["short"]), ("Construction", it["construction"]),
@@ -133,7 +135,12 @@ def table_key(readers, pages, n_cover):
     texts = [(readers[src].pages[p - 1].extract_text() or "", src, p) for src, p in pages]
     heads = {}
     for k, (t, src, p) in enumerate(texts):
-        for num in re.findall(r"(?m)^\s*Table (\d+)\s*$", t):
+        # a title is "Table N" ending its line, or "TABLE N NAME" / "Table N   Ducab ..." starting it; not "see Table N"
+        for num in re.findall(r"(?m)^\s*(?:Table|TABLE) (\d+)\s+(?:Ducab|[A-Z]{4,})|", t) + re.findall(
+                r"(?m)^\s*(?:Copper conductor cables )?(?:Table \d+ )*?Table (\d+)(?=(?: Table \d+)*\s*$)", t) + re.findall(
+                r"(?m)^\s*Table \d+ Table (\d+)\s*$", t):
+            if not num:
+                continue
             heads.setdefault((part(src, p)[0], int(num)), n_cover + 1 + k)
     refs = {}                                               # (part label, submittal pages) -> references
     for k, (t, src, p) in enumerate(texts):
@@ -214,6 +221,26 @@ def build(srcs, it, out_dir, td, n_cover=None):
     return n_cover
 
 
+def mask_images(src, out, masks):
+    """Cover a word printed on a photo: each pixel row in the box is blended from the pixels just left and right of it."""
+    w = pypdf.PdfWriter(clone_from=src)
+    for size, (pgs, boxes) in masks.items():
+        for p in pgs:
+            hit = [i for i in w.pages[p - 1].images if i.image.size == size]
+            assert len(hit) == 1, f"page {p}: {len(hit)} images of size {size}"
+            im = hit[0].image.convert("RGB")
+            px = im.load()
+            for x0, y0, x1, y1 in boxes:
+                for y in range(y0, y1):
+                    a, b = ([sum(px[x, y][c] for x in xs) / len(xs) for c in range(3)]
+                            for xs in (range(x0 - 5, x0), range(x1, x1 + 5)))
+                    for x in range(x0, x1):
+                        f = (x - x0) / (x1 - x0)
+                        px[x, y] = tuple(round(a[c] * (1 - f) + b[c] * f) for c in range(3))
+            hit[0].replace(im, quality=95)
+    w.write(out)
+
+
 def prepare_sources(args, td):
     """key=path pairs -> {key: path}; sources with redact_bottom get a copy with that footer text removed."""
     srcs = {}
@@ -228,6 +255,10 @@ def prepare_sources(args, td):
             out = td / f"words-{key}"
             subprocess.run(["mutool", "run", str(ROOT / "redact-words.js"), path, str(out), word, ",".join(map(str, pgs))],
                            check=True)
+            path = str(out)
+        if info.get("mask_images"):
+            out = td / f"photo-{key}"
+            mask_images(path, out, info["mask_images"])
             path = str(out)
         band = info.get("redact_bottom")
         if band:

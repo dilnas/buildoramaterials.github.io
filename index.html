@@ -2004,6 +2004,8 @@
               <label for="cf-message">Message / Requirements *</label>
               <textarea id="cf-message" name="message" placeholder="Please describe your requirements, quantities, project details or any specific products you need..." required></textarea>
             </div>
+            <input type="text" id="cf-web" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <p style="font-size:14px;line-height:1.5;margin:0 0 12px;"><strong>Have a BOQ?</strong> Attach the file in <a href="https://wa.me/971501018048?text=Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20a%20BOQ.%20I%20am%20attaching%20the%20file." target="_blank" rel="noopener" style="color:var(--green);text-decoration:underline;">WhatsApp</a> or email it to <a href="mailto:sales@buildoramaterials.com?subject=BOQ%20for%20quotation" style="color:var(--green);text-decoration:underline;">sales@buildoramaterials.com</a>.</p>
             <button type="submit" class="btn btn-orange form-submit">Send Enquiry</button>
           </form>
         </div>
@@ -2362,7 +2364,7 @@
       submitBtn.disabled = true;
       submitBtn.style.opacity = '0.7';
 
-      fetch('https://formsubmit.co/ajax/dilnaskasim007@gmail.com', {
+      fetch('https://formsubmit.co/ajax/sales@buildoramaterials.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({
@@ -2373,6 +2375,7 @@
           company: company || '—',
           message: message,
           _subject: 'New Enquiry from Buildora Website — ' + name,
+          _honey: form.querySelector('#cf-web').value,
           _template: 'table'
         })
       })
@@ -2394,7 +2397,7 @@
           errMsg = document.createElement('p');
           errMsg.id = 'form-send-error';
           errMsg.style.cssText = 'color:#e53935;font-size:13px;margin-top:10px;';
-          errMsg.textContent = 'Something went wrong. Please email us directly at info@buildoramaterials.com';
+          errMsg.textContent = 'Something went wrong. Please email us directly at sales@buildoramaterials.com';
           form.appendChild(errMsg);
         }
       });

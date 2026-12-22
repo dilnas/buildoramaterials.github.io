@@ -89,7 +89,7 @@ ITEMS = [
         ] + MALLIA_COMMON,
         "standards": ["Legrand declares conformity with installation and manufacturing standards (datasheet F03233EN-00)"],
         "notes": [
-            "Multistandard socket, not a BS 1363 socket. Use BS 13A sockets (281111CH, 281113CH) for general-purpose outlets.",
+            "Multistandard socket, not a BS 1363 socket. For general-purpose outlets use the BS 13A double-pole sockets 281116CH (1-gang) or 281117CH (2-gang).",
             "Single-pole switched. Check against the project specification where double-pole switching is required.",
             "Fast-charge USB Power Delivery version 281125ACH (18W) is available on request (Mallia Senses catalogue page 56).",
         ],
@@ -120,7 +120,7 @@ ITEMS = [
         ] + MALLIA_COMMON,
         "standards": ["Legrand declares conformity with installation and manufacturing standards (datasheet F03233EN-00)"],
         "notes": [
-            "Multistandard sockets, not BS 1363. Use 281113CH where a BS twin socket is specified.",
+            "Multistandard sockets, not BS 1363. Use the double-pole 281117CH where a BS twin socket is specified.",
             "USB output is 15W shared across the A and C ports. A 27W Power Delivery version, 281138CH, is available on request.",
         ],
         "applications": ["Living rooms, studies and kitchens where two appliances and a device charge from one plate."],
@@ -147,7 +147,7 @@ ITEMS = [
         ] + MALLIA_COMMON,
         "standards": ["BS 1363-2", "SS 145-2", "MS 589-2", "CB test certificate FR_719315 (LCIE)"],
         "notes": [
-            "Single-pole switched. The double-pole version in the same range and finish is 281116CH, available on request.",
+            "Single-pole switched. The double-pole version in the same range and finish is 281116CH.",
             "CB certificate FR_719315 lists the single-pole references only.",
         ],
         "applications": ["General-purpose BS socket outlets in villas, apartments and offices."],
@@ -175,7 +175,7 @@ ITEMS = [
         "standards": ["BS 1363-2", "SS 145-2", "MS 589-2", "CB test certificate FR_719315 (LCIE)"],
         "notes": [
             "Single-pole switched. The double-pole version in the same range and finish is 281117CH (Legrand datasheet "
-            "F03251EN-00, same dimensions), available on request.",
+            "F03251EN-00, same dimensions).",
         ],
         "compliance": BS_SOCKET_SP_COMPLIANCE,
         "applications": ["Twin socket positions in living areas, kitchens and offices."],
@@ -418,7 +418,7 @@ ITEMS = [
         ] + MALLIA_COMMON,
         "standards": ["BS 1363-4"],
         "notes": ["BS 1363-4 is the product standard for fused connection units."],
-        "applications": ["Fused supply to extractor fans, water heaters, kitchen appliances and other fixed equipment."],
+        "applications": ["Fused supply to extractor fans, kitchen appliances and other fixed equipment."],
         "annex": ["A7", "C1-57"],
     },
     {
@@ -661,7 +661,8 @@ def legrand_enrichment():
     """Entries in the product_enrichment.py shape."""
     out = {}
     for it in ITEMS:
-        e = {"applications": it["applications"], "notes": it["notes"], "submittal": "/" + submittal_path(it)}
+        limits = [c for c in it["compliance"] if c.startswith(("Socket type:", "Switching:", "Outdoor (Dubai):"))]
+        e = {"applications": it["applications"], "notes": it["notes"] + limits, "submittal": "/" + submittal_path(it)}
         if it["standards"]:
             e["standards"] = it["standards"]
         out[it["slug"]] = e
@@ -690,7 +691,9 @@ COMPLIANCE = {
                  "FEWA 2020 [p.55]).", _RCD],
     "281123CH": [_BS1363_ONLY, "Switching: single-pole; Dubai and Northern Emirates require double-pole (DEWA 2017 [p.42]; "
                  "FEWA 2020 [p.55]).", _RCD],
-    "281111CH": BS_SOCKET_SP_COMPLIANCE,
+    "281111CH": [BS_SOCKET_SP_COMPLIANCE[0],
+                 "Shutters: fitted. Two earth terminals for dual ECCs (DEWA 2017 [p.42], [p.52]): the datasheet states them for "
+                 "281113CH only; confirm with Legrand.", *BS_SOCKET_SP_COMPLIANCE[2:]],
     "281061CH": [_DP_APPLIANCE + " This switch is double-pole with indicator.", _SWITCH],
     "281071CH": [_DP_APPLIANCE + " This switch is double-pole with indicator.", _SWITCH],
     "281001CH": [_SWITCH + " This switch is declared to BS EN 60669-1."],
@@ -717,5 +720,7 @@ COMPLIANCE = {
     "281162CH": [_NO_RULE],
 }
 for _it in ITEMS:
+    if _it["ref"] in ("281111CH", "281113CH", "281123CH", "281125CH", "281142CH"):
+        _it["rev"] = "01"                                   # 22 Dec 2026: double-pole alternatives, earth terminals, applications
     _it.setdefault("compliance", COMPLIANCE.get(_it["ref"], []))
 assert all(_it["compliance"] for _it in ITEMS), "every Legrand item needs a Site compliance box"

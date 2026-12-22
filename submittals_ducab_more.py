@@ -20,10 +20,14 @@ BRAND = "Ducab"
 MAKER, MAKER_SHORT, DOC_CODE = "Ducab (Dubai Cable Company)", "Ducab", "DC"
 PVC, SMOKE, DUFLEX, INST, CTL = "pvc.pdf", "smoke.pdf", "duflex.pdf", "inst.pdf", "ctl.pdf"
 FOOT = 40      # points: the 2009 catalogues' footer bar (former partner mark "BICC", old page number)
+# The word BICC printed on the DuFlex cable photos (and its reflection): {image size: (pages, [x0, y0, x1, y1 in pixels])}
+_CORD = [(184, 74, 247, 100), (184, 130, 252, 166)]
+BICC_ON_PHOTO = {(451, 120): ([8], [(216, 33, 281, 58)]), (430, 206): ([15], _CORD), (477, 190): ([19], _CORD), (477, 188): ([21], _CORD)}
 SOURCES = {
     PVC: {"doc": "catalogue", "pages": 11, "kicker": "PVC insulated wiring cables", "redact_bottom": FOOT, "clip_bottom": FOOT},
     SMOKE: {"doc": "catalogue", "pages": 20, "kicker": "Smokemaster LSZH cables", "redact_words": ("BICC", [11, 12])},
-    DUFLEX: {"doc": "catalogue", "pages": 23, "kicker": "DuFlex flexible cables", "redact_bottom": FOOT, "clip_bottom": FOOT},
+    DUFLEX: {"doc": "catalogue", "pages": 23, "kicker": "DuFlex flexible cables", "redact_bottom": FOOT, "clip_bottom": FOOT,
+             "mask_images": BICC_ON_PHOTO},
     INST: {"doc": "catalogue", "pages": 17, "kicker": "instrumentation cables", "redact_bottom": FOOT, "clip_bottom": FOOT},
     CTL: {"doc": "catalogue", "pages": 12, "kicker": "control and auxiliary cables", "redact_bottom": FOOT, "clip_bottom": FOOT},
 }
@@ -200,7 +204,7 @@ ITEMS.append(_item(
            ("Core colours", "Red, black, yellow, blue, green/yellow as standard; others to order"),
            ("Marking", "Ducab Smokemaster LSZH BS 7211 legend on the insulation"),
            ("Rating conditions", "Bunched, enclosed in conduit on a wall or in trunking (method 3), ambient 30 °C")],
-    standards=["BS 7211", "IEC 60754-1 and -2 (acid gas)", "IEC 60332-3 Category C (flame propagation)"],
+    standards=["BS 7211", "IEC 60754-1 and -2 (acid gas)", "IEC 60332-1, now IEC 60332-1-2 (flame propagation)"],
     notes=[OLD_EDITION.format("2013")],
     applications=["Wiring in conduit and trunking in buildings where low smoke zero halogen cable is required (catalogue).",
                   "Final circuits and sub-circuits in public buildings, car parks and high-rise buildings."],
@@ -520,6 +524,8 @@ def seo_title(it):
 
 for _it in ITEMS:
     _it["table_title"] = "size and dimensions table"
+    if _it["source"] in (SMOKE, DUFLEX, CTL):
+        _it["rev"] = "01"                                   # 22 Dec 2026: table references, partner mark on photo, BS 7211 standard
 
 
 def ducab_more_products():

@@ -141,7 +141,7 @@ def cover_item(it):
         "standards": it["standards"],
         "notes": it["notes"],
         "applications": it["applications"],
-        "doc_ref": f"BMT-TS-DC-{it['code']} · Rev 00 · {ISSUE}",
+        "doc_ref": f"BMT-TS-DC-{it['code']} · Rev {it.get('rev', '00')} · {ISSUE}",
         "kicker": f"Manufacturer: {BRAND} (Dubai Cable Company) · XLPE insulated low voltage cables",
         "subtitle_html": f"{esc(it['short'])} · <b>{esc(it['construction'])}</b>",
         "id_rows": [("Manufacturer", f"{BRAND} (Dubai Cable Company), UAE"), ("Product", it["short"]),

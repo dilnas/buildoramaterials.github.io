@@ -457,6 +457,9 @@ def ducab_enrichment():
     } for it in ITEMS}
 
 
+for _it in ITEMS:
+    if "unarmoured" in _it["slug"] or "lead-sheathed" in _it["slug"]:
+        _it["rev"] = "01"                                   # 22 Dec 2026: product drawing instead of a catalogue page; armour wording
 assert len({i["slug"] for i in ITEMS}) == len({i["code"] for i in ITEMS}) == len(ITEMS) == 11
 assert all(set(i["annex"]) <= set(ANNEX) for i in ITEMS)
 assert all(len(i["table"][1]) >= 8 and all(len(r) == len(i["table"][0]) for r in i["table"][1]) for i in ITEMS)

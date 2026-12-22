@@ -97,7 +97,7 @@ def cover_html(it, annex_rows, photo_rel):
     apps = "".join(f"<li>{esc(s)}</li>" for s in it["applications"])
     docs = "".join(f"<tr><td>{esc(a)}</td><td>{esc(t)}</td><td>{p}</td></tr>" for a, t, p in annex_rows)
     ref = it["ref"]
-    doc_ref = it.get("doc_ref") or f"BMT-TS-LG-{ref} · Rev 00 · {ISSUE}"
+    doc_ref = it.get("doc_ref") or f"BMT-TS-LG-{ref} · Rev {it.get('rev', '00')} · {ISSUE}"
     id_rows = it.get("id_rows") or [("Manufacturer", "Legrand"), ("Range", it["range"]), ("Reference", ref), ("Finish", it["finish"])]
     id_html = "".join(f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in id_rows)
     kicker = it.get("kicker") or f"Manufacturer: Legrand · Range: {it['range']}"

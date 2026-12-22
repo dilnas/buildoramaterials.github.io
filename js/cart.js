@@ -10,7 +10,11 @@
   'use strict';
 
   var STORAGE_KEY = 'buildoraCart';
+  var DETAILS_KEY = 'buildoraQuoteDetails';
   var WA_NUMBER = '971501018048';
+  var QUOTE_EMAIL = 'sales@buildoramaterials.com';
+  var UNITS = ['pcs', 'm', 'length', 'roll', 'coil', 'drum', 'box', 'pack', 'set', 'sheet', 'bag', 'kg', 'litre'];
+  var EMIRATES = ['Abu Dhabi', 'Ajman', 'Dubai', 'Fujairah', 'Ras Al Khaimah', 'Sharjah', 'Umm Al Quwain'];
   var CART_ICON_SVG =
     '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" ' +
     'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
@@ -18,6 +22,7 @@
     '<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>';
 
   var cart = readCart();
+  var details = readDetails();
 
   function readCart() {
     try {
@@ -37,6 +42,19 @@
     }
   }
 
+  function readDetails() {
+    try {
+      var d = JSON.parse(localStorage.getItem(DETAILS_KEY));
+      return d && typeof d === 'object' ? d : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function writeDetails() {
+    try { localStorage.setItem(DETAILS_KEY, JSON.stringify(details)); } catch (e) { /* kept in memory for this page view */ }
+  }
+
   function slugify(name) {
     return name
       .toLowerCase()
@@ -52,7 +70,7 @@
   }
 
   function totalCount() {
-    return cart.reduce(function (sum, i) { return sum + i.qty; }, 0);
+    return cart.length;
   }
 
   function saveAndRender() {
@@ -72,7 +90,7 @@
       cart.push({ id: id, name: name, category: category || '', qty: 1 });
     }
     saveAndRender();
-    showToast(name + ' added to cart');
+    showToast(name + ' added to quote list');
     if (typeof fbq !== 'undefined') {
       fbq('track', 'AddToCart', { content_name: name, content_category: category || 'Building Materials' });
     }
@@ -93,42 +111,77 @@
     saveAndRender();
   };
 
+  window.setCartQty = function (id, value) {
+    var item = cart.filter(function (i) { return i.id === id; })[0];
+    if (!item) return;
+    var n = Math.round(parseFloat(value) * 100) / 100;
+    if (n > 0) item.qty = n;
+    saveAndRender();
+  };
+
+  window.setCartUnit = function (id, unit) {
+    var item = cart.filter(function (i) { return i.id === id; })[0];
+    if (!item || UNITS.indexOf(unit) === -1) return;
+    item.unit = unit;
+    writeCart();
+  };
+
   window.clearCart = function () {
     cart = [];
     saveAndRender();
   };
 
+  var openedFrom;
   window.openCart = function () {
     var overlay = document.getElementById('cartOverlay');
     var drawer = document.getElementById('cartDrawer');
     if (!overlay || !drawer) return;
+    var mobileMenu = document.getElementById('mobile-menu');
+    var hamburger = document.getElementById('hamburger-btn');
+    /* through the page's own toggle, so its open/closed state stays right */
+    if (mobileMenu && hamburger && mobileMenu.classList.contains('open')) hamburger.click();
     overlay.classList.add('open');
     drawer.classList.add('open');
     document.body.style.overflow = 'hidden';
-    var mobileMenu = document.getElementById('mobile-menu');
-    var hamburger = document.getElementById('hamburger-btn');
-    if (mobileMenu) mobileMenu.classList.remove('open');
-    if (hamburger) hamburger.classList.remove('open');
+    openedFrom = document.activeElement;
+    drawer.querySelector('.cart-drawer-close').focus();
   };
 
   window.closeCart = function () {
     var overlay = document.getElementById('cartOverlay');
     var drawer = document.getElementById('cartDrawer');
-    if (!overlay || !drawer) return;
+    if (!overlay || !drawer || !drawer.classList.contains('open')) return;
     overlay.classList.remove('open');
     drawer.classList.remove('open');
     document.body.style.overflow = '';
+    if (openedFrom && openedFrom.focus) openedFrom.focus();
+  };
+
+  function quoteText() {
+    var lines = cart.map(function (i, idx) {
+      return (idx + 1) + '. ' + i.name + ' (Qty: ' + i.qty + ' ' + (i.unit || UNITS[0]) + ')';
+    });
+    var extra = [];
+    if (details.emirate) extra.push('Delivery to: ' + details.emirate);
+    if (details.date) extra.push('Needed by: ' + details.date);
+    if (details.ref) extra.push('LPO / project ref: ' + details.ref);
+    if (details.submittals) extra.push('Please include the technical submittals.');
+    return 'Hello Buildora, I would like a quote for the following:\n\n' + lines.join('\n') +
+      (extra.length ? '\n\n' + extra.join('\n') : '');
+  }
+
+  window.emailCartQuote = function () {
+    if (!cart.length) return;
+    window.location.href = 'mailto:' + QUOTE_EMAIL + '?subject=' +
+      encodeURIComponent('Quote request' + (details.ref ? ' - ' + details.ref : '')) + '&body=' + encodeURIComponent(quoteText());
   };
 
   window.sendCartQuote = function () {
     if (!cart.length) return;
-    var lines = cart.map(function (i, idx) {
-      return (idx + 1) + '. ' + i.name + ' (Qty: ' + i.qty + ')';
-    });
-    var msg = 'Hello Buildora, I would like a quote for the following:\n\n' + lines.join('\n');
+    var msg = quoteText();
     window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
     if (typeof fbq !== 'undefined') {
-      fbq('track', 'InitiateCheckout', { num_items: cart.length, value: totalCount(), currency: 'AED' });
+      fbq('track', 'InitiateCheckout', { num_items: cart.length });
     }
   };
 
@@ -141,12 +194,21 @@
     }
   }
 
+  var BOQ_NOTE = '<p class="cart-boq">Have a BOQ? Attach the file in <a href="https://wa.me/' + WA_NUMBER +
+    '?text=' + encodeURIComponent('Hello Buildora, I would like a quote for a BOQ. I am attaching the file.') +
+    '" target="_blank" rel="noopener">WhatsApp</a> or email it to <a href="mailto:' + QUOTE_EMAIL + '?subject=' +
+    encodeURIComponent('BOQ for quotation') + '">' + QUOTE_EMAIL + '</a>.</p>';
+
+  function options(list, chosen) {
+    return list.map(function (v) { return '<option' + (v === chosen ? ' selected' : '') + '>' + v + '</option>'; }).join('');
+  }
+
   function renderDrawer() {
     var body = document.getElementById('cartDrawerBody');
     var footer = document.getElementById('cartDrawerFooter');
     if (!body || !footer) return;
     if (!cart.length) {
-      body.innerHTML = '<div class="cart-empty">Your cart is empty.<br>Browse products and tap the <strong>+</strong> button to add items.</div>';
+      body.innerHTML = '<div class="cart-empty">Your quote list is empty.<br>Browse products and tap the <strong>+</strong> button to add items.</div>' + BOQ_NOTE;
       footer.style.display = 'none';
       return;
     }
@@ -159,13 +221,14 @@
           '<div class="cart-item-name">' + esc(item.name) + '</div>' +
           '<div class="cart-item-qty">' +
             '<button type="button" onclick="changeCartQty(\'' + item.id + '\', -1)" aria-label="Decrease quantity">−</button>' +
-            '<span>' + item.qty + '</span>' +
+            '<input type="number" min="0.01" step="any" inputmode="decimal" value="' + Number(item.qty) + '" onchange="setCartQty(\'' + item.id + '\', this.value)" aria-label="Quantity of ' + esc(item.name) + '">' +
             '<button type="button" onclick="changeCartQty(\'' + item.id + '\', 1)" aria-label="Increase quantity">+</button>' +
+            '<select onchange="setCartUnit(\'' + item.id + '\', this.value)" aria-label="Unit for ' + esc(item.name) + '">' + options(UNITS, item.unit || UNITS[0]) + '</select>' +
           '</div>' +
           '<button type="button" class="cart-item-remove" onclick="removeFromCart(\'' + item.id + '\')" aria-label="Remove ' + esc(item.name) + '">&times;</button>' +
         '</div>';
     }
-    body.innerHTML = html;
+    body.innerHTML = html + BOQ_NOTE;
   }
 
   var toastTimer;
@@ -187,23 +250,23 @@
       '.cart-trigger-btn:hover{background:var(--green,#1A5C50);color:#fff;}' +
       '.cart-trigger-btn-mobile{width:100%;border-radius:var(--radius-sm,4px);gap:8px;}' +
       '.cart-badge{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 4px;' +
-      'border-radius:9px;background:var(--orange,#F5A020);color:#fff;font-family:"Barlow Condensed",sans-serif;' +
+      'border-radius:9px;background:var(--orange,#F5A020);color:#1C2321;font-family:"Barlow Condensed",sans-serif;' +
       'font-size:11px;font-weight:700;align-items:center;justify-content:center;display:none;}' +
       '.cart-trigger-btn-mobile .cart-badge{position:static;margin-left:4px;display:inline-flex;}' +
       '.item-cart-btn{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;' +
       'border:none;background:#fff;color:var(--green,#1A5C50);box-shadow:0 2px 8px rgba(0,0,0,0.18);' +
       'font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;' +
       'z-index:2;transition:background .18s,color .18s,transform .18s;}' +
-      '.item-cart-btn:hover{background:var(--orange,#F5A020);color:#fff;transform:scale(1.08);}' +
+      '.item-cart-btn:hover{background:var(--orange,#F5A020);color:#1C2321;transform:scale(1.08);}' +
       '.item-cart-btn.added{background:var(--green,#1A5C50);color:#fff;}' +
       '.pd-cart-btn{margin-left:10px;}' +
       '.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.45);opacity:0;visibility:hidden;' +
       'transition:opacity .25s;z-index:100000;}' +
       '.cart-overlay.open{opacity:1;visibility:visible;}' +
       '.cart-drawer{position:fixed;top:0;right:0;height:100vh;width:min(400px,92vw);background:#fff;' +
-      'box-shadow:-8px 0 32px rgba(0,0,0,0.18);transform:translateX(100%);transition:transform .3s ease;' +
+      'transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility .3s;' +
       'z-index:100001;display:flex;flex-direction:column;font-family:"Inter",sans-serif;}' +
-      '.cart-drawer.open{transform:translateX(0);}' +
+      '.cart-drawer.open{transform:translateX(0);visibility:visible;box-shadow:-8px 0 32px rgba(0,0,0,0.18);}' +
       '.cart-drawer-header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;' +
       'border-bottom:1px solid var(--border,#e0e0e0);}' +
       '.cart-drawer-header h3{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:800;' +
@@ -212,13 +275,20 @@
       '.cart-drawer-close:hover{color:var(--orange,#F5A020);}' +
       '.cart-drawer-body{flex:1;overflow-y:auto;padding:10px 22px;}' +
       '.cart-empty{padding:40px 0;text-align:center;color:var(--grey-text,#666);font-size:14px;line-height:1.6;}' +
-      '.cart-item{display:flex;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--border,#e0e0e0);}' +
-      '.cart-item-name{flex:1;font-size:14px;font-weight:600;color:#222;line-height:1.35;}' +
+      '.cart-item{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--border,#e0e0e0);}' +
+      '.cart-item-name{flex:1 1 100%;font-size:14px;font-weight:600;color:#222;line-height:1.35;}' +
       '.cart-item-qty{display:flex;align-items:center;gap:8px;flex-shrink:0;}' +
       '.cart-item-qty button{width:24px;height:24px;border-radius:50%;border:1px solid var(--border,#e0e0e0);' +
       'background:#fff;cursor:pointer;font-size:14px;line-height:1;display:flex;align-items:center;justify-content:center;}' +
       '.cart-item-qty button:hover{border-color:var(--orange,#F5A020);color:var(--orange,#F5A020);}' +
-      '.cart-item-qty span{min-width:16px;text-align:center;font-weight:700;font-size:14px;}' +
+      '.cart-item-qty input,.cart-item-qty select,.cart-details input,.cart-details select{border:1px solid #8a9490;border-radius:4px;' +
+      'background:#fff;color:#1C2321;font:inherit;font-size:16px;padding:5px 6px;}' +
+      '.cart-item-qty input{width:72px;text-align:center;font-weight:700;}' +
+      '.cart-details{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;font-size:13px;color:#1C2321;}' +
+      '.cart-details label{display:flex;flex-direction:column;gap:3px;min-width:0;}.cart-details .wide{grid-column:1/-1;}' +
+      '.cart-details .check{flex-direction:row;align-items:center;gap:8px;font-size:14px;}' +
+      '.cart-boq{font-size:13.5px;line-height:1.5;color:#1C2321;padding:12px 0;margin:0;}.cart-boq a{color:var(--green,#1A5C50);text-decoration:underline;}' +
+      '.cart-clear{background:none;border:none;color:#5F6B66;font-size:13px;text-decoration:underline;cursor:pointer;padding:4px;}' +
       '.cart-item-remove{background:none;border:none;font-size:20px;color:#bbb;cursor:pointer;flex-shrink:0;padding:2px 4px;}' +
       '.cart-item-remove:hover{color:#e53935;}' +
       '.cart-drawer-footer{display:flex;flex-direction:column;gap:10px;padding:18px 22px 22px;' +
@@ -239,10 +309,10 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = mobile ? 'btn btn-green-outline cart-trigger-btn cart-trigger-btn-mobile' : 'cart-trigger-btn';
-    btn.setAttribute('aria-label', 'Open cart');
+    btn.setAttribute('aria-label', 'Open quote list');
     btn.addEventListener('click', window.openCart);
     if (mobile) {
-      btn.innerHTML = CART_ICON_SVG + ' View Cart <span class="cart-badge">0</span>';
+      btn.innerHTML = CART_ICON_SVG + ' View Quote List <span class="cart-badge">0</span>';
     } else {
       btn.innerHTML = CART_ICON_SVG + '<span class="cart-badge">0</span>';
     }
@@ -274,8 +344,8 @@
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'item-cart-btn';
-      btn.title = 'Add to cart';
-      btn.setAttribute('aria-label', 'Add ' + name + ' to cart');
+      btn.title = 'Add to quote list';
+      btn.setAttribute('aria-label', 'Add ' + name + ' to quote list');
       btn.textContent = '+';
       (function (btn, name) {
         btn.addEventListener('click', function (e) {
@@ -300,8 +370,8 @@
     var waBtn = pdCta.querySelector('button[onclick*="openWA"]');
     var name = '';
     if (waBtn) {
-      var m = waBtn.getAttribute('onclick').match(/openWA\('([^']+)'\)/);
-      if (m) name = m[1].replace(/&amp;/g, '&');
+      var m = waBtn.getAttribute('onclick').match(/openWA\('((?:[^'\\]|\\.)+)'\)/);
+      if (m) name = m[1].replace(/\\(.)/g, '$1').replace(/&amp;/g, '&');
     }
     if (!name) {
       var h1 = document.querySelector('.page-h1');
@@ -311,7 +381,7 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'btn btn-green-outline pd-cart-btn';
-    btn.textContent = '+ Add to Cart';
+    btn.textContent = '+ Add to Quote List';
     btn.addEventListener('click', function () { window.addToCart(name); });
     pdCta.appendChild(btn);
   }
@@ -330,18 +400,34 @@
     drawer.className = 'cart-drawer';
     drawer.setAttribute('role', 'dialog');
     drawer.setAttribute('aria-modal', 'true');
-    drawer.setAttribute('aria-label', 'Quote cart');
+    drawer.setAttribute('aria-label', 'Quote list');
     drawer.innerHTML =
       '<div class="cart-drawer-header">' +
-        '<h3>Your Quote Cart</h3>' +
-        '<button type="button" class="cart-drawer-close" onclick="closeCart()" aria-label="Close cart">&times;</button>' +
+        '<h3>Your Quote List</h3>' +
+        '<button type="button" class="cart-drawer-close" onclick="closeCart()" aria-label="Close quote list">&times;</button>' +
       '</div>' +
       '<div class="cart-drawer-body" id="cartDrawerBody"></div>' +
       '<div class="cart-drawer-footer" id="cartDrawerFooter">' +
-        '<button type="button" class="btn btn-green-outline" onclick="clearCart()">Clear Cart</button>' +
+        '<div class="cart-details">' +
+          '<label>Delivery to<select data-detail="emirate"><option value="">Choose emirate</option>' + options(EMIRATES, details.emirate) + '</select></label>' +
+          '<label>Needed by<input type="date" data-detail="date"></label>' +
+          '<label class="wide">LPO / project ref (optional)<input type="text" maxlength="80" data-detail="ref"></label>' +
+          '<label class="wide check"><input type="checkbox" data-detail="submittals"> Include technical submittals</label>' +
+        '</div>' +
         '<button type="button" class="btn btn-orange" onclick="sendCartQuote()">Send Quote Request via WhatsApp</button>' +
+        '<button type="button" class="btn btn-green-outline" onclick="emailCartQuote()">Send by Email</button>' +
+        '<button type="button" class="cart-clear" onclick="clearCart()">Clear list</button>' +
       '</div>';
     document.body.appendChild(drawer);
+    drawer.querySelectorAll('[data-detail]').forEach(function (field) {
+      var key = field.getAttribute('data-detail');
+      if (field.type === 'checkbox') field.checked = !!details[key];
+      else field.value = details[key] || '';
+      field.addEventListener('change', function () {
+        details[key] = field.type === 'checkbox' ? field.checked : field.value.trim();
+        writeDetails();
+      });
+    });
 
     var toast = document.createElement('div');
     toast.id = 'cartToast';
