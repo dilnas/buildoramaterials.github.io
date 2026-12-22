@@ -268,6 +268,8 @@ def render(product):
     name = product["name"]
     slug = product["slug"]
     wa_name = product["wa_name"]
+    # inside a JavaScript string in an HTML attribute; the data holds some names already HTML-escaped
+    wa_js = html.escape(html.unescape(wa_name).replace("\\", "\\\\").replace("'", "\\'"), quote=True)
     status = brand_status(product)
     brands = display_brands(product)
     description = clean_description(product)
@@ -634,7 +636,7 @@ def render(product):
         {enrich_html}
 
         <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('{esc(wa_name.replace(chr(92), chr(92) * 2).replace(chr(39), chr(92) + chr(39)))}')">Request a Quote via WhatsApp</button>{submittal_html}
+          <button class="btn btn-orange" onclick="openWA('{wa_js}')">Request a Quote via WhatsApp</button>{submittal_html}
         </div>
       </div>
 
