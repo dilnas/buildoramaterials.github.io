@@ -90,7 +90,7 @@ PRODUCTS = [
     {
         "slug": "power-factor-capacitor-bank-components",
         "wa_name": "Power Factor Capacitor Bank Components",
-        "category": "electrical", "image": "prod-capacitor.webp",
+        "category": "electrical", "image": "alfanar-power-factor-correction-panel.webp",
         "name": "Power Factor Capacitor Bank Components",
         "detail": "Capacitors, controllers, contactors for PFC panels",
         "price": 3000,
@@ -189,12 +189,12 @@ PRODUCTS = [
     {
         "slug": "cable-jointing-systems",
         "wa_name": "Cable Jointing Systems",
-        "category": "cable-management", "image": "prod-cable-joint.webp",
+        "category": "cable-management", "image": "cellpack-heat-shrink-straight-joint.webp",
         "name": "Cable Jointing Systems",
         "detail": "Heat shrink, cold shrink joints and termination kits",
         "price": 500,
-        "brands": ["Cellpack", "BICC"],
-        "description": "Heat-shrink and cold-shrink jointing kits and termination kits for LV and MV cable splicing and end termination. Cellpack and BICC kits give a fully insulated, weatherproof, mechanically protected joint for underground and indoor cable runs.",
+        "brands": ["Cellpack"],
+        "description": "Heat-shrink and cold-shrink jointing kits and termination kits for LV and MV cable splicing and end termination. Cellpack kits give a fully insulated, weatherproof, mechanically protected joint for underground and indoor cable runs.",
         "sizes": ["Voltage range: LV (0.6/1kV) to MV (11kV/33kV)", "Cable size range: 25mm²–400mm²", "Type: heat-shrink, cold-shrink, resin-filled joints", "Cores: 1-core to 4-core kits"],
     },
     {
@@ -211,7 +211,7 @@ PRODUCTS = [
     {
         "slug": "solar-cables",
         "wa_name": "Solar Cables",
-        "category": "cables", "image": "prod-solar-cable.webp",
+        "category": "cables", "image": "elsewedy-h1z2z2-k-solar-pv-cable.webp",
         "name": "Solar Cables",
         "detail": "PV1-F solar DC cables, UV resistant, double insulated",
         "price": 1200,
@@ -222,7 +222,7 @@ PRODUCTS = [
     {
         "slug": "co-axial-cables",
         "wa_name": "Co-axial Cables",
-        "category": "cables", "image": "prod-coaxial.webp",
+        "category": "cables", "image": "elsewedy-rg-6-coaxial-cable.webp",
         "name": "Co-axial Cables",
         "detail": "RG6, RG11, RG59 coaxial cables for TV and CCTV",
         "price": 800,
@@ -233,7 +233,7 @@ PRODUCTS = [
     {
         "slug": "single-core-wires",
         "wa_name": "Single Core Wires",
-        "category": "cables", "image": "prod-single-wire.webp",
+        "category": "cables", "image": "ducab-6491x-single-core-pvc-insulated-wiring-cable-bs-6004.webp",
         "name": "Single Core Wires",
         "detail": "1.5mm² to 300mm² single core PVC and XLPE insulated",
         "price": 800,
@@ -244,7 +244,7 @@ PRODUCTS = [
     {
         "slug": "xlpe-insulated-cables",
         "wa_name": "XLPE Insulated Cables",
-        "category": "cables", "image": "prod-xlpe-cable.webp",
+        "category": "cables", "image": "ducab-4-core-xlpe-swa-pvc-armoured-copper-cable.webp",
         "name": "XLPE Insulated Cables",
         "detail": "0.6/1kV to 33kV XLPE power cables, armoured and unarmoured",
         "price": 2500,
@@ -266,7 +266,7 @@ PRODUCTS = [
     {
         "slug": "multicore-industrial-cables",
         "wa_name": "Multicore Industrial Cables",
-        "category": "cables", "image": "prod-multicore.webp",
+        "category": "cables", "image": "ducab-auxiliary-multicore-cable-cu-pvc-pvc-unarmoured-iec-60502-1.webp",
         "name": "Multicore Industrial Cables",
         "detail": "2 to 61 core control cables, screened and unscreened",
         "price": 3000,
@@ -288,7 +288,7 @@ PRODUCTS = [
     {
         "slug": "panel-switchboard-battery-cables",
         "wa_name": "Panel Switchboard &amp; Battery Cables",
-        "category": "cables", "image": "prod-battery-cable.webp",
+        "category": "cables", "image": "ducab-duflex-h07v-k-single-core-flexible-pvc-cable.webp",
         "name": "Panel, Switchboard & Battery Cables",
         "detail": "Flexible panel wiring cables, battery interconnect cables",
         "price": 1500,
@@ -310,7 +310,7 @@ PRODUCTS = [
     {
         "slug": "ppr-pipes-fittings",
         "wa_name": "PPR Pipes &amp; Fittings",
-        "category": "plumbing", "image": "prod-ppr-pipe.webp",
+        "category": "plumbing", "image": "raktherm-ppr-pipe-fittings-range.webp",
         "name": "PPR Pipes & Fittings",
         "detail": "PN20 PPR pipes and fittings for hot and cold water systems",
         "price": 361,
@@ -398,7 +398,7 @@ PRODUCTS = [
     {
         "slug": "pop-up-switches",
         "wa_name": "Pop-up Switches",
-        "category": "switch", "image": "prod-popup-switch.webp",
+        "category": "switch", "image": "legrand-054022.webp",
         "name": "Pop-up Switches",
         "detail": "Flush pop-up socket outlets for desks and worktops",
         "price": 500,
@@ -662,7 +662,7 @@ PRODUCTS = [
     {
         "slug": "hilti-systems",
         "wa_name": "Hilti Systems",
-        "category": "tools", "image": "prod-hilti.webp",
+        "category": "tools", "image": "hilti-hst3-expansion-anchor.webp",
         "name": "Hilti Systems",
         "detail": "Hilti anchor systems, fastening, cutting and measuring tools",
         "price": 2000,
@@ -684,7 +684,7 @@ PRODUCTS = [
     {
         "slug": "earthing-systems",
         "wa_name": "Earthing Systems",
-        "category": "earthing", "image": "prod-earthing.webp",
+        "category": "earthing", "image": "furse-earthing-range.webp",
         "name": "Earthing Systems",
         "detail": "Earth rods, earth plates, chemical earth electrodes",
         "price": 1500,
@@ -695,7 +695,7 @@ PRODUCTS = [
     {
         "slug": "furse-copper-tape",
         "wa_name": "Furse Copper Tape",
-        "category": "earthing", "image": "prod-copper-tape.webp",
+        "category": "earthing", "image": "furse-copper-tape-25x3.webp",
         "name": "Furse Copper Tape",
         "detail": "25x3mm and 40x4mm bare copper tape for earthing",
         "price": 500,
@@ -708,11 +708,11 @@ PRODUCTS = [
         "wa_name": "Furse Air Terminals",
         "category": "earthing", "image": "prod-air-terminal.webp",
         "name": "Furse Air Terminals",
-        "detail": "Stainless steel air terminals, masts and mounting hardware",
+        "detail": "Copper and aluminium air rods, bases and fixings",
         "price": 1000,
         "brands": ["Furse"],
-        "description": "Stainless steel air terminals, masts and mounting hardware forming the strike-interception point of a lightning protection system. Furse air terminals are corrosion-resistant for long-term rooftop exposure.",
-        "sizes": ["Terminal length: 300mm–6,000mm masts", "Material: 316 stainless steel", "Mounting: base plate, wall bracket, guy-wire kit", "Diameter: 10mm–16mm rod"],
+        "description": "Furse air rods, bases and fixings that form the strike-interception point of a lightning protection system. The rods are high conductivity hard drawn copper or aluminium with rolled threads, supplied with a locknut.",
+        "sizes": ["Rod length: 500, 1,000, 1,500, 2,000 and 3,000 mm (15 mm rod); 500 and 1,000 mm (10 mm rod)", "Material: copper or aluminium", "Diameter: 15 mm (M16 thread) or 10 mm (M10 thread)", "Free-standing air rods: 0.5 m to 10 m height, with concrete bases"],
     },
     {
         "slug": "protection-accessories",
@@ -959,7 +959,7 @@ PRODUCTS = [
     {
         "slug": "panel-lights",
         "wa_name": "Panel Lights",
-        "category": "lighting", "image": "prod-panel-light.webp",
+        "category": "lighting", "image": "philips-led-panel-600x600.webp",
         "name": "Panel Lights",
         "detail": "LED panel lights 600x600, 1200x600, back-lit and edge-lit",
         "price": 400,
@@ -1025,7 +1025,7 @@ PRODUCTS = [
     {
         "slug": "pressure-kit-pressure-sets",
         "wa_name": "Pressure Kit Pressure Sets",
-        "category": "pumps", "image": "prod-pressure-pump.webp",
+        "category": "pumps", "image": "espa-cke2-prisma-pressure-set.webp",
         "name": "Pressure Kit / Pressure Sets",
         "detail": "Complete pressure booster sets with pressure tank and controls",
         "price": 3000,
@@ -1069,7 +1069,7 @@ PRODUCTS = [
     {
         "slug": "submersible-pumps",
         "wa_name": "Submersible Pumps",
-        "category": "pumps", "image": "prod-submersible.webp",
+        "category": "pumps", "image": "espa-acuaria-submersible-pump.webp",
         "name": "Submersible Pumps",
         "detail": "Borehole and drainage submersible pumps, various head ratings",
         "price": 5000,
@@ -1861,7 +1861,7 @@ PRODUCTS = [
     {
         "slug": 'mk-essential-13a-1g-switched-socket-mv2757-white',
         "wa_name": 'MK Essential 13A 1G Switched Socket MV2757 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
+        "category": 'switch', "image": 'mk-mv2757whi.webp',
         "name": 'MK Essential 13A 1G Switched Socket MV2757 White',
         "detail": '13A electrical wiring device',
         "price": 7,
@@ -1873,7 +1873,7 @@ PRODUCTS = [
     {
         "slug": 'mk-essential-13a-2g-switched-socket-mv2747-white',
         "wa_name": 'MK Essential 13A 2G Switched Socket MV2747 White',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
+        "category": 'switch', "image": 'mk-mv2747whi.webp',
         "name": 'MK Essential 13A 2G Switched Socket MV2747 White',
         "detail": '13A electrical wiring device',
         "price": 12,
@@ -2573,7 +2573,7 @@ PRODUCTS = [
     {
         "slug": 'ducab-flexible-cable-2-5mmx3c',
         "wa_name": 'Ducab Flexible Cable 2.5MMX3C',
-        "category": 'cables', "image": 'prod-multicore.webp',
+        "category": 'cables', "image": 'ducab-duflex-h05vv-f-ordinary-duty-pvc-flexible-cord.webp',
         "name": 'Ducab Flexible Cable 2.5MMX3C',
         "detail": '2.5MM electrical cable or wire',
         "price": 554,
@@ -3579,7 +3579,7 @@ PRODUCTS = [
     {
         "slug": 'elsewedy-s-core-cable-2-5mm',
         "wa_name": 'Elsewedy S.CORE Cable 2.5MM',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'elsewedy-450-750v-single-core-pvc-copper-wire.webp',
         "name": 'Elsewedy S.CORE Cable 2.5MM',
         "detail": '2.5MM electrical cable or wire',
         "price": 155,
@@ -3591,7 +3591,7 @@ PRODUCTS = [
     {
         "slug": 'elsewedy-s-core-cable-4mm',
         "wa_name": 'Elsewedy S.CORE Cable 4MM',
-        "category": 'cables', "image": 'prod-single-wire.webp',
+        "category": 'cables', "image": 'elsewedy-450-750v-single-core-pvc-copper-wire.webp',
         "name": 'Elsewedy S.CORE Cable 4MM',
         "detail": '4MM electrical cable or wire',
         "price": 241,
@@ -3879,7 +3879,7 @@ PRODUCTS = [
     {
         "slug": 'unitech-gi-cable-tray-100x50x1mm',
         "wa_name": 'Unitech GI Cable Tray 100X50X1MM',
-        "category": 'cable-management', "image": 'prod-cable-tray.webp',
+        "category": 'cable-management', "image": 'unitech-gi-cable-tray-100x50.webp',
         "name": 'Unitech GI Cable Tray 100X50X1MM',
         "detail": '1MM cable management accessory',
         "price": 52,
@@ -4247,7 +4247,7 @@ PRODUCTS = [
     {
         "slug": 'hattersley-fig-33x-bronze-gate-valve',
         "wa_name": 'Hattersley FIG. 33X Bronze Gate Valve',
-        "category": 'plumbing', "image": 'prod-valve.webp',
+        "category": 'plumbing', "image": 'hattersley-33x-bronze-gate-valve.webp',
         "name": 'Hattersley FIG. 33X Bronze Gate Valve',
         "detail": 'Plumbing pipe or fitting',
         "price": 150,
@@ -6921,7 +6921,7 @@ PRODUCTS = [
     {
         "slug": 'dc-spd',
         "wa_name": 'DC SPD',
-        "category": 'electrical', "image": 'prod-isolator.webp',
+        "category": 'electrical', "image": 'dc-spd-pv.webp',
         "name": 'DC SPD',
         "detail": 'Type 2 PV',
         "brands": ['ABB'],
@@ -10401,7 +10401,7 @@ PRODUCTS = [
     {
         "slug": 'vfd-wall-mount-ip55',
         "wa_name": 'VFD, Wall-mount IP55',
-        "category": 'electrical', "image": 'prod-control-panel.webp',
+        "category": 'electrical', "image": 'schneider-ath650-ip55-wall-drive.webp',
         "name": 'VFD, Wall-mount IP55',
         "detail": 'HVAC / pumping',
         "brands": ['Schneider'],
