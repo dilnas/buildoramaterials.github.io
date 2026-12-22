@@ -662,6 +662,8 @@ def legrand_enrichment():
     out = {}
     for it in ITEMS:
         limits = [c for c in it["compliance"] if c.startswith(("Socket type:", "Switching:", "Outdoor (Dubai):"))]
+        if it["range"].startswith("Plexo"):
+            limits.append("Temperature: the maker states use up to +40 °C. UAE design air temperature is 48 to 50 °C: confirm outdoor use with Legrand.")
         e = {"applications": it["applications"], "notes": it["notes"] + limits, "submittal": "/" + submittal_path(it)}
         if it["standards"]:
             e["standards"] = it["standards"]

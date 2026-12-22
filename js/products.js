@@ -19,7 +19,7 @@ function _init() {
       }
       const productName = name ? name.textContent : 'a building material';
       window.open(
-        'https://wa.me/9710501018048?text=Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%3A%20' +
+        'https://wa.me/971501018048?text=Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%3A%20' +
           encodeURIComponent(productName),
         '_blank'
       );

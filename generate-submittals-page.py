@@ -42,7 +42,7 @@ FAQ = [
      "quantities, a specification compliance statement and any deviations declared for the consultant's decision."),
     ("Are the manufacturer documents changed?",
      "No. Legrand documents are reproduced unchanged except for a Buildora page stamp in the top and bottom margins. "
-     "Ducab catalogue pages are reproduced unchanged. MK brochure pages are reproduced unchanged, one brochure page per "
+     "Ducab catalogue pages keep all their data; page stamps are added, and the footer bar and former partner marks are removed. MK brochure pages are reproduced unchanged, one brochure page per "
      "sheet, with the brochure's own page number trimmed."),
 ]
 

@@ -580,7 +580,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", 500),
+        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", None),
         ("rak-pex-pipe-16mm-white", "RAK PEX Pipe 16MM White", "16MM plumbing distribution", 230),
         ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
     ])}
@@ -641,7 +641,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", 500),
+        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", None),
     ])}
     <p style="margin-top:16px;"><a href="/pex-pipes-dubai.html" class="btn btn-green-outline">See all PEX pipe brands we supply &rarr;</a></p>
   </div>
@@ -704,8 +704,8 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("sanitary-fittings-ware", "Sanitary Fittings & Ware", "WC pans, cisterns, bidets, washbasins", 800),
-        ("ceramics-tiles", "Ceramics & Tiles", "Porcelain and ceramic floor/wall tiles", 500),
+        ("sanitary-fittings-ware", "Sanitary Fittings & Ware", "WC pans, cisterns, bidets, washbasins", None),
+        ("ceramics-tiles", "Ceramics & Tiles", "Porcelain and ceramic floor/wall tiles", None),
     ])}
   </div>
 </div>""",
@@ -754,7 +754,7 @@ PAGES.append({
     <ul class="lp-list">
       <li>Cold water supply and general plumbing distribution (UPVC)</li>
       <li>Water mains and sewerage (HDPE)</li>
-      <li>General plumbing and conduit runs (PVC white pipe)</li>
+      <li>General plumbing (PVC white pipe)</li>
       <li>Hot/cold water distribution (16mm PEX)</li>
     </ul>
 
@@ -766,9 +766,9 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("upvc-pipes-fittings", "UPVC Pipes & Fittings", "Pressure pipe, Class B/C/D", 500),
-        ("hdpe-pipes-fittings", "HDPE Pipes & Fittings", "Water mains and sewerage", 600),
-        ("pvc-white-pipes", "PVC White Pipes", "General plumbing conduit and pipe", 400),
+        ("upvc-pipes-fittings", "UPVC Pipes & Fittings", "Pressure pipe, Class B/C/D", None),
+        ("hdpe-pipes-fittings", "HDPE Pipes & Fittings", "Water mains and sewerage", None),
+        ("pvc-white-pipes", "PVC White Pipes", "General plumbing pipe", None),
         ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
     ])}
   </div>
