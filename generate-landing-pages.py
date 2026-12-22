@@ -168,6 +168,7 @@ HEAD_ASSETS = """  <link rel="icon" href="/favicon.ico" sizes="any"/>
     .footer-bottom-links a:hover { color: var(--white); }
     #footer { background: var(--green-dark); }
 
+    @media (min-width: 993px) and (max-width: 1340px) { .nav-actions .btn-green-outline { display: none; } .nav-links a { padding: 8px 5px; } }
     @media (max-width: 992px) {
       .nav-links, .nav-actions { display: none; }
       .hamburger { display: flex; }
@@ -253,7 +254,7 @@ HEADER_FOOTER_SCRIPT = """
       <a href="/contact.html" role="menuitem">Contact</a>
     </div>
     <div class="nav-actions">
-      <a href="/assets/brochure.pdf" download class="btn btn-green-outline">Download Brochure</a>
+      <a href="/technical-submittals/" class="btn btn-green-outline">Technical Submittals</a>
       <a href="/contact.html" class="btn btn-orange">Get a Quote</a>
     </div>
     <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
@@ -271,7 +272,7 @@ HEADER_FOOTER_SCRIPT = """
   <a href="/why-us.html">Why Us</a>
   <a href="/contact.html">Contact</a>
   <div class="mobile-btns">
-    <a href="/assets/brochure.pdf" download class="btn btn-green-outline">Download Brochure</a>
+    <a href="/technical-submittals/" class="btn btn-green-outline">Technical Submittals</a>
     <a href="/contact.html" class="btn btn-orange">Get a Quote</a>
   </div>
 </div>
@@ -314,7 +315,7 @@ FOOTER = """
         <a href="/brands.html">Our Brands</a>
         <a href="/why-us.html">Why Buildora</a>
         <a href="/contact.html">Contact Us</a>
-        <a href="/assets/brochure.pdf" download>Download Brochure</a>
+        <a href="/technical-submittals/">Technical Submittals</a>
       </nav>
     </div>
     <div class="footer-col">
@@ -567,7 +568,7 @@ PAGES.append({
     </ul>
 
     <h2>Why Buy PEX Pipes From Buildora</h2>
-    <p>We supply PEX pipe from our Ajman base with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE. Stock is held against active project demand — tell us the brand, diameter and coil length on your BOQ and we'll confirm availability and lead time before you commit.</p>
+    <p>We supply PEX pipe from our Ajman base with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE. Tell us the brand, diameter and coil length on your BOQ and we'll confirm availability and lead time before you commit.</p>
 
     <h2>Delivery Areas</h2>
     <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
@@ -608,7 +609,7 @@ PAGES.append({
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>RAKtherm is one of the PEX pipe ranges we stock at Buildora Materials, used on UAE projects for underfloor heating loops, radiant cooling/heating systems and general hot and cold water plumbing distribution. We supply RAKtherm PEX pipe in coil form from our Ajman base, with delivery available to Dubai, Sharjah, Abu Dhabi and sites across the wider UAE.</p>
+    <p>RAKtherm is one of the PEX pipe ranges we supply at Buildora Materials, used on UAE projects for underfloor heating loops, radiant cooling/heating systems and general hot and cold water plumbing distribution. We supply RAKtherm PEX pipe in coil form from our Ajman base, with delivery available to Dubai, Sharjah, Abu Dhabi and sites across the wider UAE.</p>
     <p>PEX's main advantage over rigid pipe on these runs is continuity: a single coil can run from manifold to outlet with no joints in the slab or screed, which matters directly for underfloor heating where an in-slab leak is expensive to trace and repair.</p>
 
     <h2>Sizes & Specifications</h2>
@@ -667,7 +668,7 @@ PAGES.append({
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>RAK Ceramics is one of the brands we stock across two product lines: sanitary fittings and ware (WC pans, cisterns, basins) and porcelain/ceramic floor and wall tiles. We supply both ranges from our Ajman base to contractors and developers working on residential, commercial and hospitality fit-outs across Dubai and the wider UAE.</p>
+    <p>RAK Ceramics is one of the brands we supply across two product lines: sanitary fittings and ware (WC pans, cisterns, basins) and porcelain/ceramic floor and wall tiles. We supply both ranges from our Ajman base to contractors and developers working on residential, commercial and hospitality fit-outs across Dubai and the wider UAE.</p>
     <p>Both ranges are available alongside the rest of our plumbing and finishing catalogue, so a bathroom fit-out order covering sanitaryware, tiles, pipe and fittings can be quoted and delivered as one order rather than several.</p>
     <p>RAK Ceramics is headquartered in Ras Al Khaimah, UAE, and is one of the larger regional manufacturers of ceramic and porcelain tiles and sanitaryware, which keeps lead times short for UAE buyers compared with imported alternatives — relevant for contractors working to a fixed fit-out schedule where a late tile delivery holds up the whole handover.</p>
 
@@ -711,8 +712,8 @@ PAGES.append({
           "300x300mm, 300x600mm, 600x600mm and 600x1200mm, in matt, polished and textured/anti-slip finishes."),
          "300x300mm, 300x600mm, 600x600mm and 600x1200mm, in matt, polished and textured/anti-slip finishes."),
         (("Can I order RAK Ceramics sanitaryware and tiles together?",
-          "Yes. Since we stock both lines, a bathroom fit-out order covering sanitaryware and tiles can be quoted and delivered together."),
-         "Yes. Since we stock both lines, a bathroom fit-out order covering sanitaryware and tiles can be quoted and delivered together."),
+          "Yes. Since we supply both lines, a bathroom fit-out order covering sanitaryware and tiles can be quoted and delivered together."),
+         "Yes. Since we supply both lines, a bathroom fit-out order covering sanitaryware and tiles can be quoted and delivered together."),
     ],
 })
 
@@ -730,8 +731,8 @@ PAGES.append({
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>Cosmoplast is one of the pipe manufacturers we stock across several product lines: UPVC pressure pipe and fittings, HDPE pipe for water mains and sewerage, PVC white pipe for general plumbing, and 16mm PEX for plumbing distribution. We supply these ranges from our Ajman base to contractors across the UAE, usually alongside valves, fittings and solvent cement needed to complete the run.</p>
-    <p>Cosmoplast appears on several of our pipe product pages alongside other brands we stock in the same category (RAK, Atlas, GF, Hepworth, Prime) — if your BOQ specifies Cosmoplast specifically, tell us when requesting a quote and we'll confirm it against current stock.</p>
+    <p>Cosmoplast is one of the pipe manufacturers we supply across several product lines: UPVC pressure pipe and fittings, HDPE pipe for water mains and sewerage, PVC white pipe for general plumbing, and 16mm PEX for plumbing distribution. We supply these ranges from our Ajman base to contractors across the UAE, usually alongside valves, fittings and solvent cement needed to complete the run.</p>
+    <p>Cosmoplast appears on several of our pipe product pages alongside other brands we supply in the same category (RAK, Atlas, GF, Hepworth, Prime) — if your BOQ specifies Cosmoplast specifically, tell us when requesting a quote and we'll confirm price and lead time.</p>
 
     <h2>Sizes & Specifications</h2>
     {spec_table([
@@ -753,7 +754,7 @@ PAGES.append({
     </ul>
 
     <h2>Why Buy Cosmoplast Pipes From Buildora</h2>
-    <p>We quote Cosmoplast pipe ranges alongside the fittings, valves and jointing materials your installation actually needs, from our Ajman stock, with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE.</p>
+    <p>We quote Cosmoplast pipe ranges alongside the fittings, valves and jointing materials your installation actually needs, from Ajman, with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE.</p>
 
     <h2>Delivery Areas</h2>
     <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>

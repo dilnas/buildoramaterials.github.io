@@ -411,7 +411,7 @@ def elsewedy_enrichment():
     } for it in ITEMS}
     e.update({t["slug"]: {"applications": t["applications"], "notes": [TELECOM_NOTE]} for t in TELECOM})
     wire = "elsewedy-450-750v-single-core-pvc-copper-wire"
-    e[wire]["see_also"] = [(s, "Stocked size with price per roll") for s in STOCKED_WIRES]
+    e[wire]["see_also"] = [(s, "Size with price per roll") for s in STOCKED_WIRES]
     return e
 
 

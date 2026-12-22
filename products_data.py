@@ -942,7 +942,7 @@ PRODUCTS = [
         "detail": "Filter driers, sight glasses, service valves, flaring tools",
         "price": 1000,
         "brands": ["Maksal", "Mueller"],
-        "description": "Filter driers, sight glasses, service valves and flaring tools completing the accessory range for AC and refrigeration installation and servicing work. Maksal and Mueller accessories are stocked to support routine maintenance as well as new installations.",
+        "description": "Filter driers, sight glasses, service valves and flaring tools completing the accessory range for AC and refrigeration installation and servicing work. Maksal and Mueller accessories are supplied to support routine maintenance as well as new installations.",
         "sizes": ["Filter drier: 1/4\"–7/8\" line sizes", "Sight glass: with moisture indicator", "Service valve: ball type, 1/4\"–1-3/8\"", "Flaring tool: eccentric and standard flare kits"],
     },
     {
@@ -1255,7 +1255,7 @@ PRODUCTS = [
         "price": 1380,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Amplifier 120W 100V from Ahuja — a PA and public-address system component stocked by Buildora Materials. Specification: 120W, 100V. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Amplifier 120W 100V from Ahuja — a PA and public-address system component supplied by Buildora Materials. Specification: 120W, 100V. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Specification: 120W, 100V', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1267,7 +1267,7 @@ PRODUCTS = [
         "price": 350,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Ceiling Mount Speaker 60W — a PA and public-address system component stocked by Buildora Materials. Specification: 60W. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ceiling Mount Speaker 60W — a PA and public-address system component supplied by Buildora Materials. Specification: 60W. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Specification: 60W', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1279,7 +1279,7 @@ PRODUCTS = [
         "price": 82,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Headset Microphone from Ahuja — a PA and public-address system component stocked by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Headset Microphone from Ahuja — a PA and public-address system component supplied by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Item: Ahuja Headset Microphone', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1291,7 +1291,7 @@ PRODUCTS = [
         "price": 103,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Dynamic Microphone from Ahuja — a PA and public-address system component stocked by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Dynamic Microphone from Ahuja — a PA and public-address system component supplied by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Item: Ahuja Dynamic Microphone', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1303,7 +1303,7 @@ PRODUCTS = [
         "price": 103,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Mic Stand from Ahuja — a PA and public-address system component stocked by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Mic Stand from Ahuja — a PA and public-address system component supplied by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Item: Ahuja Mic Stand', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1315,7 +1315,7 @@ PRODUCTS = [
         "price": 80,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Table Top Mic Stand from Ahuja — a PA and public-address system component stocked by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Table Top Mic Stand from Ahuja — a PA and public-address system component supplied by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Item: Ahuja Table Top Mic Stand', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1327,7 +1327,7 @@ PRODUCTS = [
         "price": 334,
         "unit": "Pieces",
         "brands": ['Tolaye'],
-        "description": 'Tolaye Speaker Cable from Tolaye — a PA and public-address system component stocked by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Tolaye Speaker Cable from Tolaye — a PA and public-address system component supplied by Buildora Materials. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Item: Tolaye Speaker Cable', 'Brand: Tolaye', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1339,8 +1339,8 @@ PRODUCTS = [
         "price": 30,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Impeller O-Ring Teflon (PTFE) — a pump mechanical-seal or impeller o-ring stocked by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Stocked for pump maintenance and MEP service contracts across the UAE.',
-        "sizes": ['Item: Impeller O-Ring Teflon (PTFE)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
+        "description": 'Impeller O-Ring Teflon (PTFE) — a pump mechanical-seal or impeller o-ring supplied by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Supplied for pump maintenance and MEP service contracts across the UAE.',
+        "sizes": ['Item: Impeller O-Ring Teflon (PTFE)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Supplied for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
         "slug": 'bearing-housing-o-ring-buna-n-nbr',
@@ -1351,8 +1351,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Bearing Housing O-Ring Buna-N (NBR) — a pump mechanical-seal or impeller o-ring stocked by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Stocked for pump maintenance and MEP service contracts across the UAE.',
-        "sizes": ['Item: Bearing Housing O-Ring Buna-N (NBR)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
+        "description": 'Bearing Housing O-Ring Buna-N (NBR) — a pump mechanical-seal or impeller o-ring supplied by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Supplied for pump maintenance and MEP service contracts across the UAE.',
+        "sizes": ['Item: Bearing Housing O-Ring Buna-N (NBR)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Supplied for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
         "slug": 'o-ring-for-thrust-lab-seal-stat-viton-fkm',
@@ -1363,8 +1363,8 @@ PRODUCTS = [
         "price": 11,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'O-Ring for Thrust Lab. Seal (Stat.) Viton (FKM) — a pump mechanical-seal or impeller o-ring stocked by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Stocked for pump maintenance and MEP service contracts across the UAE.',
-        "sizes": ['Item: O-Ring for Thrust Lab. Seal (Stat.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
+        "description": 'O-Ring for Thrust Lab. Seal (Stat.) Viton (FKM) — a pump mechanical-seal or impeller o-ring supplied by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Supplied for pump maintenance and MEP service contracts across the UAE.',
+        "sizes": ['Item: O-Ring for Thrust Lab. Seal (Stat.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Supplied for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
         "slug": 'o-ring-for-radial-lab-seal-stat-viton-fkm',
@@ -1375,8 +1375,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'O-Ring for Radial Lab. Seal (Stat.) Viton (FKM) — a pump mechanical-seal or impeller o-ring stocked by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Stocked for pump maintenance and MEP service contracts across the UAE.',
-        "sizes": ['Item: O-Ring for Radial Lab. Seal (Stat.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
+        "description": 'O-Ring for Radial Lab. Seal (Stat.) Viton (FKM) — a pump mechanical-seal or impeller o-ring supplied by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Supplied for pump maintenance and MEP service contracts across the UAE.',
+        "sizes": ['Item: O-Ring for Radial Lab. Seal (Stat.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Supplied for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
         "slug": 'ahuja-ceiling-mount-speaker-15w',
@@ -1387,7 +1387,7 @@ PRODUCTS = [
         "price": 345,
         "unit": "Pieces",
         "brands": ['Ahuja'],
-        "description": 'Ahuja Ceiling Mount Speaker 15W from Ahuja — a PA and public-address system component stocked by Buildora Materials. Specification: 15W. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
+        "description": 'Ahuja Ceiling Mount Speaker 15W from Ahuja — a PA and public-address system component supplied by Buildora Materials. Specification: 15W. Used for paging, background music and emergency announcements in commercial, retail and residential buildings. Supplied for UAE PA and ELV system installations.',
         "sizes": ['Specification: 15W', 'Brand: Ahuja', 'Used for paging, background music and emergency announcements in commercial, retail and residential buildings.', 'Supplied for UAE PA and ELV system installations.'],
     },
     {
@@ -1399,7 +1399,7 @@ PRODUCTS = [
         "price": 27,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Gypsum Board Fire Proof 12MM — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 12MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Gypsum Board Fire Proof 12MM — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 12MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 12MM', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1411,7 +1411,7 @@ PRODUCTS = [
         "price": 7,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI Track 72MM — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 72MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Track 72MM — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 72MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 72MM', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1423,7 +1423,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI Stud 70MM — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 70MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Stud 70MM — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 70MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 70MM', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1435,7 +1435,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI Furring Channel — a drywall, partition and ceiling framing material stocked by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Furring Channel — a drywall, partition and ceiling framing material supplied by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Item: GI Furring Channel', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1447,7 +1447,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI Wall Angle 3MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 3MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Wall Angle 3MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 3MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 3MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1459,8 +1459,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Steel Nail 1" — a general construction hardware item stocked by Buildora Materials. Specification: 1". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 1"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Steel Nail 1" — a general construction hardware item supplied by Buildora Materials. Specification: 1". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 1"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'channel-screw-7-16x6',
@@ -1471,8 +1471,8 @@ PRODUCTS = [
         "price": 21,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Channel Screw 7/16X6 — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Channel Screw 7/16X6', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Channel Screw 7/16X6 — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Channel Screw 7/16X6', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gypsum-joint-compound-handycoat-28kg',
@@ -1483,7 +1483,7 @@ PRODUCTS = [
         "price": 55,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Gypsum Joint Compound Handycoat 28KG — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 28KG. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Gypsum Joint Compound Handycoat 28KG — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 28KG. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 28KG', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1495,7 +1495,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Joint Tape 90MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 90MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Joint Tape 90MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 90MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 90MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1507,8 +1507,8 @@ PRODUCTS = [
         "price": 60,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Plastic Emulsion WHITE-800-18LTR — a painting material or decorating accessory stocked by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 18LTR', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Plastic Emulsion WHITE-800-18LTR — a painting material or decorating accessory supplied by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 18LTR', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'national-pva-primer-18ltr',
@@ -1519,8 +1519,8 @@ PRODUCTS = [
         "price": 63,
         "unit": "Box",
         "brands": ['National Paints'],
-        "description": 'National Pva Primer 18LTR from National Paints — a painting material or decorating accessory stocked by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 18LTR', 'Brand: National Paints', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'National Pva Primer 18LTR from National Paints — a painting material or decorating accessory supplied by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 18LTR', 'Brand: National Paints', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'white-wood-2x2-3-8mtr',
@@ -1531,8 +1531,8 @@ PRODUCTS = [
         "price": 26,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'White Wood 2X2 3.8MTR — a construction timber or plywood panel stocked by Buildora Materials. Specification: 3.8MTR. Used for shuttering, carpentry, furniture backing and general construction work. Stocked for UAE joinery, formwork and fit-out projects.',
-        "sizes": ['Specification: 3.8MTR', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Stocked for UAE joinery, formwork and fit-out projects.'],
+        "description": 'White Wood 2X2 3.8MTR — a construction timber or plywood panel supplied by Buildora Materials. Specification: 3.8MTR. Used for shuttering, carpentry, furniture backing and general construction work. Supplied for UAE joinery, formwork and fit-out projects.',
+        "sizes": ['Specification: 3.8MTR', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Supplied for UAE joinery, formwork and fit-out projects.'],
     },
     {
         "slug": 'dry-wall-screw-fine-6x1',
@@ -1543,8 +1543,8 @@ PRODUCTS = [
         "price": 18,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Dry Wall Screw Fine 6X1 — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Dry Wall Screw Fine 6X1', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Dry Wall Screw Fine 6X1 — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Dry Wall Screw Fine 6X1', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'poly-drop-sheet-4x5',
@@ -1555,8 +1555,8 @@ PRODUCTS = [
         "price": 5,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Poly Drop Sheet 4X5 — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Poly Drop Sheet 4X5', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Poly Drop Sheet 4X5 — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Poly Drop Sheet 4X5', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'cartoon-roll-10kg',
@@ -1567,8 +1567,8 @@ PRODUCTS = [
         "price": 40,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Cartoon Roll 10KG — a general construction hardware item stocked by Buildora Materials. Specification: 10KG. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10KG', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Cartoon Roll 10KG — a general construction hardware item supplied by Buildora Materials. Specification: 10KG. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10KG', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'empty-bag',
@@ -1579,8 +1579,8 @@ PRODUCTS = [
         "price": 1,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Empty Bag — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Empty Bag', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Empty Bag — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Empty Bag', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'tile-glue-white-white-102',
@@ -1591,7 +1591,7 @@ PRODUCTS = [
         "price": 13,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Tile Glue White White 102 — a sanitary fixture or fitting stocked by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Tile Glue White White 102 — a sanitary fixture or fitting supplied by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Item: Tile Glue White White 102', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -1603,7 +1603,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Maxi Tile Grout Off White MG02 — a sanitary fixture or fitting stocked by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Maxi Tile Grout Off White MG02 — a sanitary fixture or fitting supplied by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Item: Maxi Tile Grout Off White MG02', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -1615,8 +1615,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Knife Cutter — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Knife Cutter', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Knife Cutter — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Knife Cutter', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'glue-mixer-small-hd',
@@ -1627,8 +1627,8 @@ PRODUCTS = [
         "price": 11,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Glue Mixer Small HD — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Glue Mixer Small HD', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Glue Mixer Small HD — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Glue Mixer Small HD', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'tile-cross-1-5mm',
@@ -1639,7 +1639,7 @@ PRODUCTS = [
         "price": 2,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Tile Cross 1.5MM — a sanitary fixture or fitting stocked by Buildora Materials. Specification: 1.5MM. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Tile Cross 1.5MM — a sanitary fixture or fitting supplied by Buildora Materials. Specification: 1.5MM. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Specification: 1.5MM', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -1651,8 +1651,8 @@ PRODUCTS = [
         "price": 52,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Diamond Tile Cutting Wheel RIM Black ROCK4.5 — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Diamond Tile Cutting Wheel RIM Black ROCK4.5', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Diamond Tile Cutting Wheel RIM Black ROCK4.5 — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Diamond Tile Cutting Wheel RIM Black ROCK4.5', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'paint-brush-2',
@@ -1663,8 +1663,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Paint Brush 2" — a painting material or decorating accessory stocked by Buildora Materials. Specification: 2". Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 2"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Paint Brush 2" — a painting material or decorating accessory supplied by Buildora Materials. Specification: 2". Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 2"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'roller-9',
@@ -1675,8 +1675,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Roller 9" — a painting material or decorating accessory stocked by Buildora Materials. Specification: 9". Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 9"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Roller 9" — a painting material or decorating accessory supplied by Buildora Materials. Specification: 9". Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 9"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'refill-9',
@@ -1687,8 +1687,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Refill 9" — a painting material or decorating accessory stocked by Buildora Materials. Specification: 9". Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 9"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Refill 9" — a painting material or decorating accessory supplied by Buildora Materials. Specification: 9". Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 9"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'radiator-refill',
@@ -1699,8 +1699,8 @@ PRODUCTS = [
         "price": 2,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Radiator Refill — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Radiator Refill', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Radiator Refill — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Radiator Refill', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'masking-tape-2',
@@ -1711,8 +1711,8 @@ PRODUCTS = [
         "price": 40,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Masking Tape 2" — a painting material or decorating accessory stocked by Buildora Materials. Specification: 2". Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 2"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Masking Tape 2" — a painting material or decorating accessory supplied by Buildora Materials. Specification: 2". Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 2"', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'gi-cable-tray-100x50mm',
@@ -1723,7 +1723,7 @@ PRODUCTS = [
         "price": 25,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI Cable Tray 100X50MM — a cable management accessory stocked by Buildora Materials. Specification: 50MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'GI Cable Tray 100X50MM — a cable management accessory supplied by Buildora Materials. Specification: 50MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 50MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1735,8 +1735,8 @@ PRODUCTS = [
         "price": 5,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Thread Bar 8MM — a general construction hardware item stocked by Buildora Materials. Specification: 8MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 8MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Thread Bar 8MM — a general construction hardware item supplied by Buildora Materials. Specification: 8MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 8MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gi-c-channel-41x21',
@@ -1747,7 +1747,7 @@ PRODUCTS = [
         "price": 16,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'GI C Channel 41X21 — a drywall, partition and ceiling framing material stocked by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI C Channel 41X21 — a drywall, partition and ceiling framing material supplied by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Item: GI C Channel 41X21', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1759,7 +1759,7 @@ PRODUCTS = [
         "price": 21,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Mirror 40X60 — a sanitary fixture or fitting stocked by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Mirror 40X60 — a sanitary fixture or fitting supplied by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Item: Mirror 40X60', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -1771,7 +1771,7 @@ PRODUCTS = [
         "price": 2,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Tape — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'PVC Tape — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: PVC Tape', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1783,7 +1783,7 @@ PRODUCTS = [
         "price": 14,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Flexible Pipe Black 25MM — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Flexible Pipe Black 25MM — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1795,7 +1795,7 @@ PRODUCTS = [
         "price": 184,
         "unit": "Box",
         "brands": ['Aricol'],
-        "description": 'Aricol Flexible Cable 2.5MMX3C from Aricol — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Aricol Flexible Cable 2.5MMX3C from Aricol — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Aricol', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -1807,7 +1807,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['DD'],
-        "description": 'DD Conduit 25MM from DD — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'DD Conduit 25MM from DD — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: DD', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1819,8 +1819,8 @@ PRODUCTS = [
         "price": 17,
         "unit": "Box",
         "brands": ['Fevicol'],
-        "description": 'Fevicol Glue CA777 from Fevicol — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Fevicol Glue CA777', 'Brand: Fevicol', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Fevicol Glue CA777 from Fevicol — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Fevicol Glue CA777', 'Brand: Fevicol', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'asmaco-silicon-gp-white',
@@ -1831,8 +1831,8 @@ PRODUCTS = [
         "price": 9,
         "unit": "Box",
         "brands": ['Asmaco'],
-        "description": 'Asmaco Silicon GP White from Asmaco — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Asmaco Silicon GP White', 'Brand: Asmaco', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Asmaco Silicon GP White from Asmaco — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Asmaco Silicon GP White', 'Brand: Asmaco', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'warning-tape-2',
@@ -1843,7 +1843,7 @@ PRODUCTS = [
         "price": 10,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Warning Tape 2" — a personal protective equipment (PPE) item stocked by Buildora Materials. Specification: 2". Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
+        "description": 'Warning Tape 2" — a personal protective equipment (PPE) item supplied by Buildora Materials. Specification: 2". Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
         "sizes": ['Specification: 2"', 'Worn or used on site to protect workers and the public in line with UAE site safety requirements.', 'Supplied for UAE construction site HSE and safety compliance programmes.'],
     },
     {
@@ -1855,8 +1855,8 @@ PRODUCTS = [
         "price": 8,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'O-Ring for Thrust Lab. Seal (Rot.) Viton (FKM) — a pump mechanical-seal or impeller o-ring stocked by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Stocked for pump maintenance and MEP service contracts across the UAE.',
-        "sizes": ['Item: O-Ring for Thrust Lab. Seal (Rot.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Stocked for pump maintenance and MEP service contracts across the UAE.'],
+        "description": 'O-Ring for Thrust Lab. Seal (Rot.) Viton (FKM) — a pump mechanical-seal or impeller o-ring supplied by Buildora Materials. Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade. Supplied for pump maintenance and MEP service contracts across the UAE.',
+        "sizes": ['Item: O-Ring for Thrust Lab. Seal (Rot.) Viton (FKM)', 'Fits centrifugal pump impeller housings and mechanical seal faces, sealing against water, chemicals and process fluids depending on elastomer grade.', 'Supplied for pump maintenance and MEP service contracts across the UAE.'],
     },
     {
         "slug": 'mk-essential-13a-1g-switched-socket-mv2757-white',
@@ -1867,7 +1867,7 @@ PRODUCTS = [
         "price": 7,
         "unit": "Box",
         "brands": ['MK'],
-        "description": 'MK Essential 13A 1G Switched Socket MV2757 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'MK Essential 13A 1G Switched Socket MV2757 White from MK — an electrical wiring device supplied by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 13A', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -1879,7 +1879,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Box",
         "brands": ['MK'],
-        "description": 'MK Essential 13A 2G Switched Socket MV2747 White from MK — an electrical wiring device stocked by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'MK Essential 13A 2G Switched Socket MV2747 White from MK — an electrical wiring device supplied by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 13A', 'Brand: MK', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -1891,7 +1891,7 @@ PRODUCTS = [
         "price": 25,
         "unit": "Box",
         "brands": ['Novex'],
-        "description": 'Novex Dimmer 1G 500W V0351 from Novex — an electrical wiring device stocked by Buildora Materials. Specification: 500W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'Novex Dimmer 1G 500W V0351 from Novex — an electrical wiring device supplied by Buildora Materials. Specification: 500W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 500W', 'Brand: Novex', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -1903,7 +1903,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Novex'],
-        "description": 'Novex Dimmer 2G 500W V0352 from Novex — an electrical wiring device stocked by Buildora Materials. Specification: 500W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'Novex Dimmer 2G 500W V0352 from Novex — an electrical wiring device supplied by Buildora Materials. Specification: 500W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 500W', 'Brand: Novex', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -1915,8 +1915,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Stucco Filler Drum — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Stucco Filler Drum', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Stucco Filler Drum — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Stucco Filler Drum', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'cable-tie-100x2-5-black',
@@ -1927,7 +1927,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Tie 100X2.5 Black — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Tie 100X2.5 Black — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Cable Tie 100X2.5 Black', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1939,7 +1939,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Wire Connecter 16MM — a cable management accessory stocked by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Wire Connecter 16MM — a cable management accessory supplied by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 16MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -1951,8 +1951,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Bison Kit 650ML — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Bison Kit 650ML', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Bison Kit 650ML — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Bison Kit 650ML', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'flexible-cable-2-5mmx3c',
@@ -1963,7 +1963,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Flexible Cable 2.5MMX3C — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Flexible Cable 2.5MMX3C — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -1975,7 +1975,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Gypsum Corner Protector — a drywall, partition and ceiling framing material stocked by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Gypsum Corner Protector — a drywall, partition and ceiling framing material supplied by Buildora Materials. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Item: Gypsum Corner Protector', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -1987,7 +1987,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Tile Leveling System — a sanitary fixture or fitting stocked by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Tile Leveling System — a sanitary fixture or fitting supplied by Buildora Materials. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Item: Tile Leveling System', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -1999,7 +1999,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Roll",
         "brands": ['Cosmoplast'],
-        "description": 'Cosmoplast PEX Pipe 16MM White from Cosmoplast — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 16MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmoplast PEX Pipe 16MM White from Cosmoplast — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 16MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 16MM', 'Brand: Cosmoplast', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2011,7 +2011,7 @@ PRODUCTS = [
         "price": 39,
         "unit": "Metre",
         "brands": ['RAK'],
-        "description": 'RAK Blue Sleeve 25MM from RAK — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'RAK Blue Sleeve 25MM from RAK — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: RAK', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2023,7 +2023,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK Brass Elbow 16X1/2 with Box Red from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK Brass Elbow 16X1/2 with Box Red from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: RAK Brass Elbow 16X1/2 with Box Red', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2035,7 +2035,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK Brass Elbow 16X1/2 with Box Blue from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK Brass Elbow 16X1/2 with Box Blue from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: RAK Brass Elbow 16X1/2 with Box Blue', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2047,8 +2047,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Wheel Barrow with Solid Tyre — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Wheel Barrow with Solid Tyre', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wheel Barrow with Solid Tyre — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Wheel Barrow with Solid Tyre', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'hand-shovel-with-handle',
@@ -2059,8 +2059,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Hand Shovel with Handle — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Hand Shovel with Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Hand Shovel with Handle — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Hand Shovel with Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'water-hose-1-x50yrd',
@@ -2071,8 +2071,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Water Hose 1"X50YRD — a hand or power tool stocked by Buildora Materials. Specification: 1", 50YRD. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 1", 50YRD', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Water Hose 1"X50YRD — a hand or power tool supplied by Buildora Materials. Specification: 1", 50YRD. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 1", 50YRD', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'pvc-bucket-yellow-with-handle',
@@ -2083,8 +2083,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Bucket Yellow with Handle — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: PVC Bucket Yellow with Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'PVC Bucket Yellow with Handle — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: PVC Bucket Yellow with Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'line-dori',
@@ -2099,8 +2099,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Line Dori — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Line Dori', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Line Dori — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Line Dori', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'aluminium-patti-6-mtr',
@@ -2111,8 +2111,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Aluminium Patti 6 Mtr — a general construction hardware item stocked by Buildora Materials. Specification: 6 Mtr. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 6 Mtr', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Aluminium Patti 6 Mtr — a general construction hardware item supplied by Buildora Materials. Specification: 6 Mtr. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 6 Mtr', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'nail-gun',
@@ -2123,8 +2123,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Nail Gun — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Nail Gun', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Nail Gun — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Nail Gun', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'gun-nail',
@@ -2135,8 +2135,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Gun Nail — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Gun Nail', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Gun Nail — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Gun Nail', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'steel-adhesive-re500',
@@ -2147,8 +2147,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Steel Adhesive RE500 — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Steel Adhesive RE500', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Steel Adhesive RE500 — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Steel Adhesive RE500', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'dispenser-gun-for-steel-adhesive',
@@ -2159,8 +2159,8 @@ PRODUCTS = [
         "price": 0,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Dispenser Gun for Steel Adhesive — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Dispenser Gun for Steel Adhesive', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Dispenser Gun for Steel Adhesive — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Dispenser Gun for Steel Adhesive', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'rak-pex-pipe-16mm-white',
@@ -2171,7 +2171,7 @@ PRODUCTS = [
         "price": 230,
         "unit": "Roll",
         "brands": ['RAK'],
-        "description": 'RAK PEX Pipe 16MM White from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 16MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK PEX Pipe 16MM White from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 16MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 16MM', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2183,7 +2183,7 @@ PRODUCTS = [
         "price": 26,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Pipe 50 Mm x 4 Mtr from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50 Mm, 4 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Pipe 50 Mm x 4 Mtr from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50 Mm, 4 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50 Mm, 4 Mtr', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2195,7 +2195,7 @@ PRODUCTS = [
         "price": 65,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas HP Pipe 50 Mm 6MTR from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50 Mm, 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas HP Pipe 50 Mm 6MTR from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50 Mm, 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50 Mm, 6MTR', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2207,7 +2207,7 @@ PRODUCTS = [
         "price": 62,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Pipe 3" x 6 Mtr from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Pipe 3" x 6 Mtr from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3", 6 Mtr', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2219,7 +2219,7 @@ PRODUCTS = [
         "price": 92,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Pipe 4" x 6 Mtr from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Pipe 4" x 6 Mtr from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4", 6 Mtr', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2231,7 +2231,7 @@ PRODUCTS = [
         "price": 137,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Pipe 6" x 6MTR from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Pipe 6" x 6MTR from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6", 6MTR', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2243,7 +2243,7 @@ PRODUCTS = [
         "price": 329,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Pipe 8" x 6 Mtr from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Pipe 8" x 6 Mtr from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8", 6 Mtr. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8", 6 Mtr', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2255,7 +2255,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 50MM x 90 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 50MM x 90 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2267,7 +2267,7 @@ PRODUCTS = [
         "price": 2,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 50MM x 45 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 50MM x 45 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2279,7 +2279,7 @@ PRODUCTS = [
         "price": 5,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 3" x 45 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 3" x 45 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2291,7 +2291,7 @@ PRODUCTS = [
         "price": 7,
         "unit": "Pieces",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 3" x 90 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 3" x 90 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2303,7 +2303,7 @@ PRODUCTS = [
         "price": 40,
         "unit": "Pieces",
         "brands": ['BG'],
-        "description": 'BG Metal Clad 13A 1G Switched Socket from BG — an electrical wiring device stocked by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'BG Metal Clad 13A 1G Switched Socket from BG — an electrical wiring device supplied by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 13A', 'Brand: BG', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -2315,7 +2315,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC R/BUSH 4" x 3" from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4", 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC R/BUSH 4" x 3" from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4", 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4", 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2327,7 +2327,7 @@ PRODUCTS = [
         "price": 7,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas PVC Elbow 50 Mm x 90 from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas PVC Elbow 50 Mm x 90 from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50 Mm', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2339,7 +2339,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Pieces",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Tee 3" from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Tee 3" from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2351,7 +2351,7 @@ PRODUCTS = [
         "price": 5,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Socket 3" from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Socket 3" from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2363,7 +2363,7 @@ PRODUCTS = [
         "price": 8,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 4" x 45 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 4" x 45 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2375,7 +2375,7 @@ PRODUCTS = [
         "price": 8,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 4" x 90 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 4" x 90 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2387,7 +2387,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['GF'],
-        "description": 'GF UPVC Socket 4" Push from GF — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'GF UPVC Socket 4" Push from GF — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: GF', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2399,7 +2399,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['GF'],
-        "description": 'GF UPVC Y Branch 4" Push from GF — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'GF UPVC Y Branch 4" Push from GF — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: GF', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2411,7 +2411,7 @@ PRODUCTS = [
         "price": 31,
         "unit": "Pieces",
         "brands": ['Atlas'],
-        "description": 'Atlas UPVC Reducer Y 4"X 3" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4", 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas UPVC Reducer Y 4"X 3" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4", 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4", 3"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2423,7 +2423,7 @@ PRODUCTS = [
         "price": 16,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Floor Trap 110 x 75 x 50 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Floor Trap 110 x 75 x 50 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: RAK UPVC Floor Trap 110 x 75 x 50', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2435,7 +2435,7 @@ PRODUCTS = [
         "price": 11,
         "unit": "Nos",
         "brands": ['ERA'],
-        "description": 'ERA UPVC R/TEE 110 Mm x 50 Mm from ERA — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 110 Mm, 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'ERA UPVC R/TEE 110 Mm x 50 Mm from ERA — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 110 Mm, 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 110 Mm, 50 Mm', 'Brand: ERA', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2447,7 +2447,7 @@ PRODUCTS = [
         "price": 3,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Socket 50MM from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Socket 50MM from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2459,7 +2459,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Pieces",
         "brands": ['Atlas'],
-        "description": 'Atlas PVC Socket 50 Mm from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas PVC Socket 50 Mm from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50 Mm. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50 Mm', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2471,7 +2471,7 @@ PRODUCTS = [
         "price": 66,
         "unit": "Nos",
         "brands": ['GF'],
-        "description": 'GF UPVC Reducer Y 6"X 4" Push from GF — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6", 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'GF UPVC Reducer Y 6"X 4" Push from GF — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6", 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6", 4"', 'Brand: GF', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2483,7 +2483,7 @@ PRODUCTS = [
         "price": 30,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 6" x 45 Push from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 6" x 45 Push from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2495,7 +2495,7 @@ PRODUCTS = [
         "price": 29,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Elbow 6" x 90 from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Elbow 6" x 90 from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2507,7 +2507,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['GF'],
-        "description": 'GF UPVC Socket 6" Push from GF — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'GF UPVC Socket 6" Push from GF — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6"', 'Brand: GF', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2519,7 +2519,7 @@ PRODUCTS = [
         "price": 23,
         "unit": "Nos",
         "brands": ['Flowplast'],
-        "description": 'Flowplast Lubricant 946 Ml from Flowplast — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Flowplast Lubricant 946 Ml from Flowplast — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: Flowplast Lubricant 946 Ml', 'Brand: Flowplast', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2531,8 +2531,8 @@ PRODUCTS = [
         "price": 23,
         "unit": "Nos",
         "brands": ['Touch'],
-        "description": 'Touch PVC Glue 500ML from Touch — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Touch PVC Glue 500ML', 'Brand: Touch', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Touch PVC Glue 500ML from Touch — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Touch PVC Glue 500ML', 'Brand: Touch', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'gewiss-4-module-elcb-box-gw40001',
@@ -2543,7 +2543,7 @@ PRODUCTS = [
         "price": 70,
         "unit": "Nos",
         "brands": ['Gewiss'],
-        "description": 'Gewiss 4 Module ELCB Box GW40001 from Gewiss — an electrical circuit protection device stocked by Buildora Materials. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Gewiss 4 Module ELCB Box GW40001 from Gewiss — an electrical circuit protection device supplied by Buildora Materials. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Item: Gewiss 4 Module ELCB Box GW40001', 'Brand: Gewiss', 'Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults.', 'IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -2555,7 +2555,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Pieces",
         "brands": ['Schneider'],
-        "description": 'Schneider MCB 6A SP 6KA EZ9F56106 from Schneider — an electrical circuit protection device stocked by Buildora Materials. Specification: 6A, 6KA. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Schneider MCB 6A SP 6KA EZ9F56106 from Schneider — an electrical circuit protection device supplied by Buildora Materials. Specification: 6A, 6KA. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Specification: 6A, 6KA', 'Brand: Schneider', 'Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults.', 'IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -2567,7 +2567,7 @@ PRODUCTS = [
         "price": 28,
         "unit": "Nos",
         "brands": ['Schneider'],
-        "description": 'Schneider MCB 6A 2P 6KA EZ9F56206 from Schneider — an electrical circuit protection device stocked by Buildora Materials. Specification: 6A, 6KA. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Schneider MCB 6A 2P 6KA EZ9F56206 from Schneider — an electrical circuit protection device supplied by Buildora Materials. Specification: 6A, 6KA. Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults. IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Specification: 6A, 6KA', 'Brand: Schneider', 'Protects final circuits and distribution boards against overload, short-circuit and earth-leakage faults.', 'IEC-compliant and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -2579,7 +2579,7 @@ PRODUCTS = [
         "price": 554,
         "unit": "Roll",
         "brands": ['Ducab'],
-        "description": 'Ducab Flexible Cable 2.5MMX3C from Ducab — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Ducab Flexible Cable 2.5MMX3C from Ducab — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Ducab', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -2591,7 +2591,7 @@ PRODUCTS = [
         "price": 18,
         "unit": "Pieces",
         "brands": ['Opterna'],
-        "description": 'Opterna Patch Cable Blue 3MTR from Opterna — an electrical cable or wire stocked by Buildora Materials. Specification: 3MTR. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Opterna Patch Cable Blue 3MTR from Opterna — an electrical cable or wire supplied by Buildora Materials. Specification: 3MTR. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 3MTR', 'Brand: Opterna', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -2603,7 +2603,7 @@ PRODUCTS = [
         "price": 40,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Tee 6" Push from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Tee 6" Push from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2615,7 +2615,7 @@ PRODUCTS = [
         "price": 108,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Y Branch 6" Push from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Y Branch 6" Push from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 6". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 6"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2627,7 +2627,7 @@ PRODUCTS = [
         "price": 11,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'GF RAK UPVC Tee 4" Push from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'GF RAK UPVC Tee 4" Push from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2639,7 +2639,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK UPVC Access Cap 4" Push from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK UPVC Access Cap 4" Push from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 4". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 4"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2651,7 +2651,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['DD'],
-        "description": 'DD Coupler 25MM from DD — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'DD Coupler 25MM from DD — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: DD', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2663,7 +2663,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['DD'],
-        "description": 'DD Saddle Clip 25MM from DD — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'DD Saddle Clip 25MM from DD — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: DD', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2675,7 +2675,7 @@ PRODUCTS = [
         "price": 14,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Black Pipe 75MMX2.7MTR — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM, 2.7MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'PVC Black Pipe 75MMX2.7MTR — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM, 2.7MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM, 2.7MTR', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -2687,8 +2687,8 @@ PRODUCTS = [
         "price": 16,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Z700 PVC Glue — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Z700 PVC Glue', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Z700 PVC Glue — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Z700 PVC Glue', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'nylon-rope-6mm',
@@ -2699,8 +2699,8 @@ PRODUCTS = [
         "price": 17,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'Nylon Rope 6MM — a general construction hardware item stocked by Buildora Materials. Specification: 6MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 6MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Nylon Rope 6MM — a general construction hardware item supplied by Buildora Materials. Specification: 6MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 6MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'boss-rotary-hammer-2200w',
@@ -2711,8 +2711,8 @@ PRODUCTS = [
         "price": 207,
         "unit": "Nos",
         "brands": ['Boss'],
-        "description": 'Boss Rotary Hammer 2200W from Boss — a hand or power tool stocked by Buildora Materials. Specification: 2200W. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 2200W', 'Brand: Boss', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Boss Rotary Hammer 2200W from Boss — a hand or power tool supplied by Buildora Materials. Specification: 2200W. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 2200W', 'Brand: Boss', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'pulling-spring-25mm',
@@ -2723,7 +2723,7 @@ PRODUCTS = [
         "price": 14,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Pulling Spring 25MM — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Pulling Spring 25MM — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2735,8 +2735,8 @@ PRODUCTS = [
         "price": 109,
         "unit": "Roll",
         "brands": ['Modi'],
-        "description": 'Modi Extension Reel 25MTR from Modi — a hand or power tool stocked by Buildora Materials. Specification: 25MTR. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 25MTR', 'Brand: Modi', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Modi Extension Reel 25MTR from Modi — a hand or power tool supplied by Buildora Materials. Specification: 25MTR. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 25MTR', 'Brand: Modi', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'bending-spring-25mm',
@@ -2747,7 +2747,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Bending Spring 25MM — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Bending Spring 25MM — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2757,8 +2757,8 @@ PRODUCTS = [
         "name": 'Rubber Mallet White 8OZ',
         "detail": '8OZ hand or power tool',
         "brands": ['Buildora Materials'],
-        "description": 'Rubber Mallet White 8OZ — a hand or power tool stocked by Buildora Materials. Specification: 8OZ. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 8OZ', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Rubber Mallet White 8OZ — a hand or power tool supplied by Buildora Materials. Specification: 8OZ. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 8OZ', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'boss-cordless-drill',
@@ -2769,8 +2769,8 @@ PRODUCTS = [
         "price": 155,
         "unit": "Nos",
         "brands": ['Boss'],
-        "description": 'Boss Cordless Drill from Boss — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Boss Cordless Drill', 'Brand: Boss', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Boss Cordless Drill from Boss — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Boss Cordless Drill', 'Brand: Boss', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'screw-driver-6x125',
@@ -2781,8 +2781,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Screw Driver 6X125+ — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Screw Driver 6X125+', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Screw Driver 6X125+ — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Screw Driver 6X125+', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'hacksaw-blade-24t',
@@ -2793,8 +2793,8 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Hacksaw Blade 24T — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Hacksaw Blade 24T', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Hacksaw Blade 24T — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Hacksaw Blade 24T', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'yx-measuring-tape-5mtr',
@@ -2805,8 +2805,8 @@ PRODUCTS = [
         "price": 7,
         "unit": "Nos",
         "brands": ['YX'],
-        "description": 'YX Measuring Tape 5MTR from YX — a hand or power tool stocked by Buildora Materials. Specification: 5MTR. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 5MTR', 'Brand: YX', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'YX Measuring Tape 5MTR from YX — a hand or power tool supplied by Buildora Materials. Specification: 5MTR. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 5MTR', 'Brand: YX', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'wrecking-bar-24',
@@ -2817,8 +2817,8 @@ PRODUCTS = [
         "price": 23,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Wrecking Bar 24" — a hand or power tool stocked by Buildora Materials. Specification: 24". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 24"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Wrecking Bar 24" — a hand or power tool supplied by Buildora Materials. Specification: 24". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 24"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'wrecking-bar-18',
@@ -2829,8 +2829,8 @@ PRODUCTS = [
         "price": 21,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Wrecking Bar 18" — a hand or power tool stocked by Buildora Materials. Specification: 18". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 18"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Wrecking Bar 18" — a hand or power tool supplied by Buildora Materials. Specification: 18". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 18"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'sds-plus-drill-bit-25x310mm',
@@ -2841,8 +2841,8 @@ PRODUCTS = [
         "price": 29,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'SDS Plus Drill Bit 25X310MM — a hand or power tool stocked by Buildora Materials. Specification: 310MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 310MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'SDS Plus Drill Bit 25X310MM — a hand or power tool supplied by Buildora Materials. Specification: 310MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 310MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'newbeat-angle-grinder-4-5',
@@ -2853,8 +2853,8 @@ PRODUCTS = [
         "price": 172,
         "unit": "Nos",
         "brands": ['Newbeat'],
-        "description": 'Newbeat Angle Grinder 4.5" from Newbeat — a hand or power tool stocked by Buildora Materials. Specification: 4.5". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 4.5"', 'Brand: Newbeat', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Newbeat Angle Grinder 4.5" from Newbeat — a hand or power tool supplied by Buildora Materials. Specification: 4.5". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 4.5"', 'Brand: Newbeat', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'silicon-gun',
@@ -2865,8 +2865,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Silicon Gun — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Silicon Gun', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Silicon Gun — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Silicon Gun', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'silicon-clear',
@@ -2877,8 +2877,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Silicon Clear — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Silicon Clear', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Silicon Clear — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Silicon Clear', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'soft-brush-with-stick',
@@ -2889,8 +2889,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Soft Brush with Stick — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Soft Brush with Stick', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Soft Brush with Stick — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Soft Brush with Stick', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'dry-wall-screw-fine-6x1-12',
@@ -2901,8 +2901,8 @@ PRODUCTS = [
         "price": 18,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Dry Wall Screw Fine 6X1/12 — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Dry Wall Screw Fine 6X1/12', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Dry Wall Screw Fine 6X1/12 — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Dry Wall Screw Fine 6X1/12', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'wall-plug-6mm',
@@ -2913,8 +2913,8 @@ PRODUCTS = [
         "price": 5,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Wall Plug 6MM — a general construction hardware item stocked by Buildora Materials. Specification: 6MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 6MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wall Plug 6MM — a general construction hardware item supplied by Buildora Materials. Specification: 6MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 6MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'machine-screw-4x25mm',
@@ -2925,8 +2925,8 @@ PRODUCTS = [
         "price": 10,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Machine Screw 4X25MM — a general construction hardware item stocked by Buildora Materials. Specification: 25MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 25MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Machine Screw 4X25MM — a general construction hardware item supplied by Buildora Materials. Specification: 25MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 25MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'machine-screw-4x20mm',
@@ -2937,8 +2937,8 @@ PRODUCTS = [
         "price": 10,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Machine Screw 4X20MM — a general construction hardware item stocked by Buildora Materials. Specification: 20MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 20MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Machine Screw 4X20MM — a general construction hardware item supplied by Buildora Materials. Specification: 20MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 20MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'pvc-black-round-lid-20mm',
@@ -2949,7 +2949,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Black Round Lid 20MM — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'PVC Black Round Lid 20MM — a cable management accessory supplied by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 20MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2961,7 +2961,7 @@ PRODUCTS = [
         "price": 17,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'Flexible Pipe Black 20MM — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Flexible Pipe Black 20MM — a cable management accessory supplied by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 20MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2973,7 +2973,7 @@ PRODUCTS = [
         "price": 16,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Connector 10MM — a cable management accessory stocked by Buildora Materials. Specification: 10MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'PVC Connector 10MM — a cable management accessory supplied by Buildora Materials. Specification: 10MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 10MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2985,7 +2985,7 @@ PRODUCTS = [
         "price": 23,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Connector 16MM — a cable management accessory stocked by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'PVC Connector 16MM — a cable management accessory supplied by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 16MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -2997,8 +2997,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'TCT Hole Saw 20MM — a hand or power tool stocked by Buildora Materials. Specification: 20MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 20MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'TCT Hole Saw 20MM — a hand or power tool supplied by Buildora Materials. Specification: 20MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 20MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'tct-hole-saw-25mm',
@@ -3009,8 +3009,8 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'TCT Hole Saw 25MM — a hand or power tool stocked by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'TCT Hole Saw 25MM — a hand or power tool supplied by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'tester',
@@ -3021,8 +3021,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Tester — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Tester', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Tester — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Tester', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'dupro-pvc-saddle-20mm',
@@ -3033,7 +3033,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Dupro'],
-        "description": 'Dupro PVC Saddle 20MM from Dupro — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 20MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Dupro PVC Saddle 20MM from Dupro — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 20MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 20MM', 'Brand: Dupro', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3045,7 +3045,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Dupro'],
-        "description": 'Dupro PVC Saddle 25MM from Dupro — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 25MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Dupro PVC Saddle 25MM from Dupro — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 25MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 25MM', 'Brand: Dupro', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3057,7 +3057,7 @@ PRODUCTS = [
         "price": 24,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'GI Flexible Conduit 20MM — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'GI Flexible Conduit 20MM — a cable management accessory supplied by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 20MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3069,7 +3069,7 @@ PRODUCTS = [
         "price": 28,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'GI Flexible Conduit 25MM — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'GI Flexible Conduit 25MM — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3081,8 +3081,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Spray Paint Red — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Spray Paint Red', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Spray Paint Red — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Spray Paint Red', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'metal-cutting-disc-hk-101115x1-0x22-23mm',
@@ -3093,8 +3093,8 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Metal Cutting Disc Hk 101115X1.0X22.23MM — a hand or power tool stocked by Buildora Materials. Specification: 22.23MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 22.23MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Metal Cutting Disc Hk 101115X1.0X22.23MM — a hand or power tool supplied by Buildora Materials. Specification: 22.23MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 22.23MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'national-redoxide-primer-4ltr',
@@ -3105,8 +3105,8 @@ PRODUCTS = [
         "price": 40,
         "unit": "Gallon",
         "brands": ['National Paints'],
-        "description": 'National Redoxide Primer 4LTR from National Paints — a painting material or decorating accessory stocked by Buildora Materials. Specification: 4LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 4LTR', 'Brand: National Paints', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'National Redoxide Primer 4LTR from National Paints — a painting material or decorating accessory supplied by Buildora Materials. Specification: 4LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 4LTR', 'Brand: National Paints', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'thinner',
@@ -3117,8 +3117,8 @@ PRODUCTS = [
         "price": 29,
         "unit": "Gallon",
         "brands": ['Buildora Materials'],
-        "description": 'Thinner — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Thinner', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Thinner — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Thinner', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'canvas-cloth',
@@ -3129,8 +3129,8 @@ PRODUCTS = [
         "price": 21,
         "unit": "Bundle",
         "brands": ['Buildora Materials'],
-        "description": 'Canvas Cloth — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Canvas Cloth', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Canvas Cloth — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Canvas Cloth', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'foster-euro-coat-30-36',
@@ -3141,8 +3141,8 @@ PRODUCTS = [
         "price": 44,
         "unit": "Nos",
         "brands": ['Foster'],
-        "description": 'Foster Euro Coat 30-36 from Foster — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Foster Euro Coat 30-36', 'Brand: Foster', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Foster Euro Coat 30-36 from Foster — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Foster Euro Coat 30-36', 'Brand: Foster', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'gi-saddle-clip-3-4',
@@ -3153,7 +3153,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'GI Saddle Clip 3/4" — a cable management accessory stocked by Buildora Materials. Specification: 4". Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'GI Saddle Clip 3/4" — a cable management accessory supplied by Buildora Materials. Specification: 4". Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 4"', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3165,7 +3165,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'GI Saddle Clip 1" — a cable management accessory stocked by Buildora Materials. Specification: 1". Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'GI Saddle Clip 1" — a cable management accessory supplied by Buildora Materials. Specification: 1". Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 1"', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3177,8 +3177,8 @@ PRODUCTS = [
         "price": 34,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Shellac — a painting material or decorating accessory stocked by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Item: Shellac', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Shellac — a painting material or decorating accessory supplied by Buildora Materials. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Item: Shellac', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'adhesive-inst-glue',
@@ -3189,8 +3189,8 @@ PRODUCTS = [
         "price": 150,
         "unit": "Drum",
         "brands": ['Buildora Materials'],
-        "description": 'Adhesive Inst Glue — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Adhesive Inst Glue', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Adhesive Inst Glue — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Adhesive Inst Glue', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'rubber-support-insert-rs13-4x25mm',
@@ -3201,8 +3201,8 @@ PRODUCTS = [
         "price": 4,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Rubber Support Insert RS13/4X25MM — a hand or power tool stocked by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Rubber Support Insert RS13/4X25MM — a hand or power tool supplied by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'rubber-block-1x25mm',
@@ -3213,8 +3213,8 @@ PRODUCTS = [
         "price": 5,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Rubber Block 1X25MM — a hand or power tool stocked by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Rubber Block 1X25MM — a hand or power tool supplied by Buildora Materials. Specification: 25MM. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 25MM', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'clarke-hammer-drill',
@@ -3225,8 +3225,8 @@ PRODUCTS = [
         "price": 299,
         "unit": "Nos",
         "brands": ['Clarke'],
-        "description": 'Clarke Hammer Drill from Clarke — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Clarke Hammer Drill', 'Brand: Clarke', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Clarke Hammer Drill from Clarke — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Clarke Hammer Drill', 'Brand: Clarke', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'dymo-label-marker',
@@ -3237,8 +3237,8 @@ PRODUCTS = [
         "price": 288,
         "unit": "Nos",
         "brands": ['Dymo'],
-        "description": 'Dymo Label Marker from Dymo — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Dymo Label Marker', 'Brand: Dymo', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Dymo Label Marker from Dymo — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Dymo Label Marker', 'Brand: Dymo', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'nci-s-core-wire-2-5mm-red-100yrd',
@@ -3249,7 +3249,7 @@ PRODUCTS = [
         "price": 166,
         "unit": "Roll",
         "brands": ['NCI'],
-        "description": 'NCI S.CORE Wire 2.5MM Red 100YRD from NCI — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NCI S.CORE Wire 2.5MM Red 100YRD from NCI — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM, 100YRD', 'Brand: NCI', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3261,7 +3261,7 @@ PRODUCTS = [
         "price": 166,
         "unit": "Roll",
         "brands": ['NCI'],
-        "description": 'NCI S.CORE WIRE2.5MM Black 100YRD from NCI — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NCI S.CORE WIRE2.5MM Black 100YRD from NCI — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM, 100YRD', 'Brand: NCI', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3273,7 +3273,7 @@ PRODUCTS = [
         "price": 166,
         "unit": "Roll",
         "brands": ['NCI'],
-        "description": 'NCI S.CORE Wire 2.5MM Yellow 100YRD from NCI — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NCI S.CORE Wire 2.5MM Yellow 100YRD from NCI — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM, 100YRD', 'Brand: NCI', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3285,7 +3285,7 @@ PRODUCTS = [
         "price": 246,
         "unit": "Roll",
         "brands": ['NCI'],
-        "description": 'NCI S.CORE Wire 4MM Red 100YRD from NCI — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NCI S.CORE Wire 4MM Red 100YRD from NCI — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM, 100YRD. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM, 100YRD', 'Brand: NCI', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3297,7 +3297,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Marker 0 to 8 — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Marker 0 to 8 — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Cable Marker 0 to 8', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3309,7 +3309,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Marker R-y-b — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Marker R-y-b — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Cable Marker R-y-b', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3321,7 +3321,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Nos",
         "brands": ['HB'],
-        "description": 'HB 10A 1G 1W Switch White G301 from HB — an electrical wiring device stocked by Buildora Materials. Specification: 10A, 1W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'HB 10A 1G 1W Switch White G301 from HB — an electrical wiring device supplied by Buildora Materials. Specification: 10A, 1W. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 10A, 1W', 'Brand: HB', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -3333,7 +3333,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Nos",
         "brands": ['HB'],
-        "description": 'HB 13A 1G Socket G405 from HB — an electrical wiring device stocked by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
+        "description": 'HB 13A 1G Socket G405 from HB — an electrical wiring device supplied by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
         "sizes": ['Specification: 13A', 'Brand: HB', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
     },
     {
@@ -3345,7 +3345,7 @@ PRODUCTS = [
         "price": 16,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Batten Fitting 1X20 with Tube — a light fitting stocked by Buildora Materials. Used for general interior illumination in residential, commercial and industrial spaces. Supplied for UAE electrical and lighting fit-out projects.',
+        "description": 'Batten Fitting 1X20 with Tube — a light fitting supplied by Buildora Materials. Used for general interior illumination in residential, commercial and industrial spaces. Supplied for UAE electrical and lighting fit-out projects.',
         "sizes": ['Item: Batten Fitting 1X20 with Tube', 'Used for general interior illumination in residential, commercial and industrial spaces.', 'Supplied for UAE electrical and lighting fit-out projects.'],
     },
     {
@@ -3357,7 +3357,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Tie 300X3.6 Black — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Tie 300X3.6 Black — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Cable Tie 300X3.6 Black', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3369,7 +3369,7 @@ PRODUCTS = [
         "price": 11,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Brass Cable Gland 25L — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Brass Cable Gland 25L — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Brass Cable Gland 25L', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3381,7 +3381,7 @@ PRODUCTS = [
         "price": 27,
         "unit": "Metre",
         "brands": ['NIC'],
-        "description": 'NIC Armourd Cable 10MMX2C from NIC — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NIC Armourd Cable 10MMX2C from NIC — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: NIC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3393,7 +3393,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Metre",
         "brands": ['NCI'],
-        "description": 'NCI S.CORE Wire 10MM Y/G from NCI — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'NCI S.CORE Wire 10MM Y/G from NCI — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: NCI', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3405,7 +3405,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 2.5MM Red from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 2.5MM Red from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3417,7 +3417,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 2.5MM Yellow from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 2.5MM Yellow from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3429,7 +3429,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 2.5MM Blue from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 2.5MM Blue from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3441,7 +3441,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 2.5MM Black from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 2.5MM Black from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3453,7 +3453,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 2.5MM Y/G from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 2.5MM Y/G from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3465,7 +3465,7 @@ PRODUCTS = [
         "price": 156,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 4MM Red from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 4MM Red from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3477,7 +3477,7 @@ PRODUCTS = [
         "price": 245,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 4MM Yellow from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 4MM Yellow from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3489,7 +3489,7 @@ PRODUCTS = [
         "price": 245,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 4MM Blue from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 4MM Blue from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3501,7 +3501,7 @@ PRODUCTS = [
         "price": 245,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 4MM Black from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 4MM Black from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3513,7 +3513,7 @@ PRODUCTS = [
         "price": 245,
         "unit": "Nos",
         "brands": ['RR Cables'],
-        "description": 'RR S.CORE 4MM Y/G from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR S.CORE 4MM Y/G from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3525,7 +3525,7 @@ PRODUCTS = [
         "price": 292,
         "unit": "Pieces",
         "brands": ['Riyadh Cables'],
-        "description": 'Riyadh LSF S.CORE 4MM Red from Riyadh Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Riyadh LSF S.CORE 4MM Red from Riyadh Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Riyadh Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3537,7 +3537,7 @@ PRODUCTS = [
         "price": 292,
         "unit": "Roll",
         "brands": ['Riyadh Cables'],
-        "description": 'Riyadh LSF S.CORE 4MM Yellow from Riyadh Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Riyadh LSF S.CORE 4MM Yellow from Riyadh Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Riyadh Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3549,7 +3549,7 @@ PRODUCTS = [
         "price": 292,
         "unit": "Roll",
         "brands": ['Riyadh Cables'],
-        "description": 'Riyadh LSF S.CORE 4MM Blue from Riyadh Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Riyadh LSF S.CORE 4MM Blue from Riyadh Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Riyadh Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3561,7 +3561,7 @@ PRODUCTS = [
         "price": 292,
         "unit": "Roll",
         "brands": ['Riyadh Cables'],
-        "description": 'Riyadh LSF S.CORE 4MM Black from Riyadh Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Riyadh LSF S.CORE 4MM Black from Riyadh Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Riyadh Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3573,7 +3573,7 @@ PRODUCTS = [
         "price": 292,
         "unit": "Roll",
         "brands": ['Riyadh Cables'],
-        "description": 'Riyadh LSF S.CORE 4MM Y/G from Riyadh Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Riyadh LSF S.CORE 4MM Y/G from Riyadh Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Riyadh Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3585,7 +3585,7 @@ PRODUCTS = [
         "price": 155,
         "unit": "Roll",
         "brands": ['Elsewedy'],
-        "description": 'Elsewedy S.CORE Cable 2.5MM from Elsewedy — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Elsewedy S.CORE Cable 2.5MM from Elsewedy — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Elsewedy', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3597,7 +3597,7 @@ PRODUCTS = [
         "price": 241,
         "unit": "Roll",
         "brands": ['Elsewedy'],
-        "description": 'Elsewedy S.CORE Cable 4MM from Elsewedy — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Elsewedy S.CORE Cable 4MM from Elsewedy — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: Elsewedy', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3609,7 +3609,7 @@ PRODUCTS = [
         "price": 153,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 2.5MM Red from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 2.5MM Red from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3621,7 +3621,7 @@ PRODUCTS = [
         "price": 233,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 4MM Red from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 4MM Red from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3633,8 +3633,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Monkey Screw 6mm x 1/2" — a general construction hardware item stocked by Buildora Materials. Specification: 6mm, 2". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 6mm, 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Monkey Screw 6mm x 1/2" — a general construction hardware item supplied by Buildora Materials. Specification: 6mm, 2". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 6mm, 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'black-star-screw-6mm-x-1',
@@ -3645,8 +3645,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Black Star Screw 6mm x 1½" — a general construction hardware item stocked by Buildora Materials. Specification: 6mm. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 6mm', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Black Star Screw 6mm x 1½" — a general construction hardware item supplied by Buildora Materials. Specification: 6mm. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 6mm', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'aluminium-tape',
@@ -3657,7 +3657,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Box",
         "brands": ['Buildora Materials'],
-        "description": 'Aluminium Tape — an HVAC and ducting accessory stocked by Buildora Materials. Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
+        "description": 'Aluminium Tape — an HVAC and ducting accessory supplied by Buildora Materials. Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
         "sizes": ['Item: Aluminium Tape', 'Used in ductwork insulation, sealing and ventilation installations.', 'Supplied to UAE HVAC and MEP contractors.'],
     },
     {
@@ -3669,8 +3669,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Chalk Line with Powder — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Chalk Line with Powder', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Chalk Line with Powder — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Chalk Line with Powder', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'star-screw-driver-bit',
@@ -3681,8 +3681,8 @@ PRODUCTS = [
         "price": 12,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Star Screw Driver Bit — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Star Screw Driver Bit', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Star Screw Driver Bit — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Star Screw Driver Bit', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'cosmo-ppr-pipe-40mmx4mtr',
@@ -3693,7 +3693,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Length",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Pipe 40MMX4MTR from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 40MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Pipe 40MMX4MTR from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 40MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 40MM, 4MTR', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3705,7 +3705,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Pipe 34MMX4MTR from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 34MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Pipe 34MMX4MTR from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 34MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 34MM, 4MTR', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3717,7 +3717,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Pipe 50MMX4MTR from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Pipe 50MMX4MTR from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM, 4MTR', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3729,7 +3729,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Pipe 75MMX4MTR from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Pipe 75MMX4MTR from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM, 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM, 4MTR', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3741,7 +3741,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Tee 40MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Tee 40MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 40MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3753,7 +3753,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Tee 75MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Tee 75MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3765,7 +3765,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Tee 50MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Tee 50MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3777,7 +3777,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Tee 75X32MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Tee 75X32MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 32MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3789,7 +3789,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Elbow 40MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Elbow 40MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 40MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3801,7 +3801,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Elbow 32MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Elbow 32MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 32MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3813,7 +3813,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR Elbow 75MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR Elbow 75MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3825,7 +3825,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR R.SOCKET 40MMX32MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 40MM, 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR R.SOCKET 40MMX32MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 40MM, 32MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 40MM, 32MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3837,7 +3837,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR R.SOCKET 50MMX40MM. from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 50MM, 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR R.SOCKET 50MMX40MM. from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 50MM, 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 50MM, 40MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3849,7 +3849,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR R.SOCKET 32MMX25MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 32MM, 25MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR R.SOCKET 32MMX25MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 32MM, 25MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 32MM, 25MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3861,7 +3861,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR R.SOCKET 75MMX50MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM, 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR R.SOCKET 75MMX50MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM, 50MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM, 50MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3873,7 +3873,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Cosmo'],
-        "description": 'Cosmo PPR R.SOCKET 75MMX40MM from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 75MM, 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo PPR R.SOCKET 75MMX40MM from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 75MM, 40MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 75MM, 40MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -3885,7 +3885,7 @@ PRODUCTS = [
         "price": 52,
         "unit": "Nos",
         "brands": ['Unitech'],
-        "description": 'Unitech GI Cable Tray 100X50X1MM from Unitech — a cable management accessory stocked by Buildora Materials. Specification: 1MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Unitech GI Cable Tray 100X50X1MM from Unitech — a cable management accessory supplied by Buildora Materials. Specification: 1MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 1MM', 'Brand: Unitech', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -3897,7 +3897,7 @@ PRODUCTS = [
         "price": 150,
         "unit": "Metre",
         "brands": ['Oman Cables'],
-        "description": 'Oman Armoured Cable 50MMX4C from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 50MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman Armoured Cable 50MMX4C from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 50MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 50MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3909,7 +3909,7 @@ PRODUCTS = [
         "price": 23,
         "unit": "Metre",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 25MM Y/G from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 25MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 25MM Y/G from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 25MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 25MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3921,7 +3921,7 @@ PRODUCTS = [
         "price": 672,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 10MM Red from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 10MM Red from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3933,7 +3933,7 @@ PRODUCTS = [
         "price": 672,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 10MM Yellow from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 10MM Yellow from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3945,7 +3945,7 @@ PRODUCTS = [
         "price": 672,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 10MM Blue from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 10MM Blue from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3957,7 +3957,7 @@ PRODUCTS = [
         "price": 672,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 10MM Black from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 10MM Black from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3969,7 +3969,7 @@ PRODUCTS = [
         "price": 672,
         "unit": "Nos",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 10MM Y/G from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 10MM Y/G from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 10MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 10MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3981,7 +3981,7 @@ PRODUCTS = [
         "price": 171,
         "unit": "Pieces",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 2.5MM Yellow from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 2.5MM Yellow from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -3993,7 +3993,7 @@ PRODUCTS = [
         "price": 171,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 2.5MM Blue from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 2.5MM Blue from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4005,7 +4005,7 @@ PRODUCTS = [
         "price": 171,
         "unit": "Roll",
         "brands": ['Oman Cables'],
-        "description": 'Oman S.CORE Cable 2.5MM Red from Oman Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Oman S.CORE Cable 2.5MM Red from Oman Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: Oman Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4017,7 +4017,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Nos",
         "brands": ['Giffex'],
-        "description": 'Giffex PVC Box 300MMX220MMX120 from Giffex — a cable management accessory stocked by Buildora Materials. Specification: 300MM, 220MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Giffex PVC Box 300MMX220MMX120 from Giffex — a cable management accessory supplied by Buildora Materials. Specification: 300MM, 220MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 300MM, 220MM', 'Brand: Giffex', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4029,7 +4029,7 @@ PRODUCTS = [
         "price": 1420,
         "unit": "Roll",
         "brands": ['Belcab'],
-        "description": 'Belcab BMS Cable B14302FE from Belcab — an electrical cable or wire stocked by Buildora Materials. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Belcab BMS Cable B14302FE from Belcab — an electrical cable or wire supplied by Buildora Materials. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Item: Belcab BMS Cable B14302FE', 'Brand: Belcab', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4041,7 +4041,7 @@ PRODUCTS = [
         "price": 753,
         "unit": "Nos",
         "brands": ['Ariston'],
-        "description": 'Ariston Water Heater V 100LTR Italy from Ariston — a sanitary fixture or fitting stocked by Buildora Materials. Specification: 100LTR. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Ariston Water Heater V 100LTR Italy from Ariston — a sanitary fixture or fitting supplied by Buildora Materials. Specification: 100LTR. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Specification: 100LTR', 'Brand: Ariston', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -4053,7 +4053,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'GI Slotted Channel 41X41 2.5MM — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 2.5MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Slotted Channel 41X41 2.5MM — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 2.5MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 2.5MM', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -4065,8 +4065,8 @@ PRODUCTS = [
         "price": 5,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'GI Thread Bar 10MM — a general construction hardware item stocked by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'GI Thread Bar 10MM — a general construction hardware item supplied by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gi-bolt-10mm',
@@ -4077,8 +4077,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "KG",
         "brands": ['Buildora Materials'],
-        "description": 'GI Bolt 10MM — a general construction hardware item stocked by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'GI Bolt 10MM — a general construction hardware item supplied by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gi-washer-10mm',
@@ -4089,8 +4089,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "KG",
         "brands": ['Buildora Materials'],
-        "description": 'GI Washer 10MM — a general construction hardware item stocked by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'GI Washer 10MM — a general construction hardware item supplied by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gi-nut-10mm',
@@ -4101,8 +4101,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "KG",
         "brands": ['Buildora Materials'],
-        "description": 'GI Nut 10MM — a general construction hardware item stocked by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'GI Nut 10MM — a general construction hardware item supplied by Buildora Materials. Specification: 10MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'gi-washer-outlet-4x5',
@@ -4113,8 +4113,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "KG",
         "brands": ['Buildora Materials'],
-        "description": 'GI Washer Outlet 4X5 — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: GI Washer Outlet 4X5', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'GI Washer Outlet 4X5 — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: GI Washer Outlet 4X5', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'insulation-11-8x1',
@@ -4125,7 +4125,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Insulation 11/8X1" — an HVAC and ducting accessory stocked by Buildora Materials. Specification: 1". Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
+        "description": 'Insulation 11/8X1" — an HVAC and ducting accessory supplied by Buildora Materials. Specification: 1". Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
         "sizes": ['Specification: 1"', 'Used in ductwork insulation, sealing and ventilation installations.', 'Supplied to UAE HVAC and MEP contractors.'],
     },
     {
@@ -4137,7 +4137,7 @@ PRODUCTS = [
         "price": 22,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Flexible 25MM — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'PVC Flexible 25MM — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4149,8 +4149,8 @@ PRODUCTS = [
         "price": 84,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Plywood 9MM — a construction timber or plywood panel stocked by Buildora Materials. Specification: 9MM. Used for shuttering, carpentry, furniture backing and general construction work. Stocked for UAE joinery, formwork and fit-out projects.',
-        "sizes": ['Specification: 9MM', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Stocked for UAE joinery, formwork and fit-out projects.'],
+        "description": 'Plywood 9MM — a construction timber or plywood panel supplied by Buildora Materials. Specification: 9MM. Used for shuttering, carpentry, furniture backing and general construction work. Supplied for UAE joinery, formwork and fit-out projects.',
+        "sizes": ['Specification: 9MM', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Supplied for UAE joinery, formwork and fit-out projects.'],
     },
     {
         "slug": 'white-wood-3x3-3-8mtr',
@@ -4161,8 +4161,8 @@ PRODUCTS = [
         "price": 34,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'White Wood 3X3 3.8MTR — a construction timber or plywood panel stocked by Buildora Materials. Specification: 3.8MTR. Used for shuttering, carpentry, furniture backing and general construction work. Stocked for UAE joinery, formwork and fit-out projects.',
-        "sizes": ['Specification: 3.8MTR', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Stocked for UAE joinery, formwork and fit-out projects.'],
+        "description": 'White Wood 3X3 3.8MTR — a construction timber or plywood panel supplied by Buildora Materials. Specification: 3.8MTR. Used for shuttering, carpentry, furniture backing and general construction work. Supplied for UAE joinery, formwork and fit-out projects.',
+        "sizes": ['Specification: 3.8MTR', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Supplied for UAE joinery, formwork and fit-out projects.'],
     },
     {
         "slug": 'door-hinges-3',
@@ -4173,8 +4173,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Door Hinges 3" — a general construction hardware item stocked by Buildora Materials. Specification: 3". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 3"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Door Hinges 3" — a general construction hardware item supplied by Buildora Materials. Specification: 3". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 3"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'door-aldrop-10',
@@ -4185,8 +4185,8 @@ PRODUCTS = [
         "price": 22,
         "unit": "Set",
         "brands": ['Buildora Materials'],
-        "description": 'Door Aldrop 10" — a general construction hardware item stocked by Buildora Materials. Specification: 10". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 10"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Door Aldrop 10" — a general construction hardware item supplied by Buildora Materials. Specification: 10". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 10"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'steel-nail-1-5mm-13kg',
@@ -4195,8 +4195,8 @@ PRODUCTS = [
         "name": 'Steel Nail 1.5MM 13KG',
         "detail": '1.5MM, 13KG general construction hardware item',
         "brands": ['Buildora Materials'],
-        "description": 'Steel Nail 1.5MM 13KG — a general construction hardware item stocked by Buildora Materials. Specification: 1.5MM, 13KG. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 1.5MM, 13KG', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Steel Nail 1.5MM 13KG — a general construction hardware item supplied by Buildora Materials. Specification: 1.5MM, 13KG. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 1.5MM, 13KG', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'wire-nail-2-10kg',
@@ -4205,8 +4205,8 @@ PRODUCTS = [
         "name": 'Wire Nail 2" 10KG',
         "detail": '2", 10KG general construction hardware item',
         "brands": ['Buildora Materials'],
-        "description": 'Wire Nail 2" 10KG — a general construction hardware item stocked by Buildora Materials. Specification: 2", 10KG. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2", 10KG', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wire Nail 2" 10KG — a general construction hardware item supplied by Buildora Materials. Specification: 2", 10KG. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2", 10KG', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'wooden-screw-11-2',
@@ -4217,8 +4217,8 @@ PRODUCTS = [
         "price": 9,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Wooden Screw 11/2" — a general construction hardware item stocked by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wooden Screw 11/2" — a general construction hardware item supplied by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'pad-lock-with-key',
@@ -4229,8 +4229,8 @@ PRODUCTS = [
         "price": 14,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Pad Lock with Key — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Pad Lock with Key', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Pad Lock with Key — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Pad Lock with Key', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'acsys-motorized-valve-actuator-sr13g21532b1-e',
@@ -4241,7 +4241,7 @@ PRODUCTS = [
         "price": 230,
         "unit": "Pieces",
         "brands": ['ACSYS'],
-        "description": 'ACSYS Motorized Valve Actuator SR13G21532B1-E from ACSYS — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'ACSYS Motorized Valve Actuator SR13G21532B1-E from ACSYS — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: ACSYS Motorized Valve Actuator SR13G21532B1-E', 'Brand: ACSYS', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4253,7 +4253,7 @@ PRODUCTS = [
         "price": 150,
         "unit": "Nos",
         "brands": ['Hattersley'],
-        "description": 'Hattersley FIG. 33X Bronze Gate Valve from Hattersley — a plumbing pipe or fitting stocked by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Hattersley FIG. 33X Bronze Gate Valve from Hattersley — a plumbing pipe or fitting supplied by Buildora Materials. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Item: Hattersley FIG. 33X Bronze Gate Valve', 'Brand: Hattersley', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4265,8 +4265,8 @@ PRODUCTS = [
         "price": 615,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Xlpe Sheet Adhesive 25MM 10MTR — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Specification: 25MM, 10MTR. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Specification: 25MM, 10MTR', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Xlpe Sheet Adhesive 25MM 10MTR — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Specification: 25MM, 10MTR. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Specification: 25MM, 10MTR', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'hp-pipe-2-6mtr',
@@ -4277,7 +4277,7 @@ PRODUCTS = [
         "price": 80,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'HP Pipe 2" 6MTR — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'HP Pipe 2" 6MTR — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2", 6MTR', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4289,7 +4289,7 @@ PRODUCTS = [
         "price": 13,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas HP Elbow 2" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas HP Elbow 2" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4301,7 +4301,7 @@ PRODUCTS = [
         "price": 9,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas HP Socket 2" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas HP Socket 2" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4313,7 +4313,7 @@ PRODUCTS = [
         "price": 29,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas HP Pipe 1" 6MTR from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 1", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas HP Pipe 1" 6MTR from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 1", 6MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 1", 6MTR', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4325,7 +4325,7 @@ PRODUCTS = [
         "price": 47,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK PPR Socket 11/2" from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK PPR Socket 11/2" from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4337,7 +4337,7 @@ PRODUCTS = [
         "price": 12,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas HP Male Adopter 2" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas HP Male Adopter 2" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4349,7 +4349,7 @@ PRODUCTS = [
         "price": 26,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas UPVC R Tee 4X3" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas UPVC R Tee 4X3" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 3". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 3"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4361,7 +4361,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas UPVC R Tee 3X2" from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas UPVC R Tee 3X2" from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2"', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4373,7 +4373,7 @@ PRODUCTS = [
         "price": 23,
         "unit": "Nos",
         "brands": ['Atlas'],
-        "description": 'Atlas UPVC Pipe 2" 4MTR from Atlas — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 2", 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Atlas UPVC Pipe 2" 4MTR from Atlas — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 2", 4MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 2", 4MTR', 'Brand: Atlas', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4385,7 +4385,7 @@ PRODUCTS = [
         "price": 30,
         "unit": "Nos",
         "brands": ['RAK'],
-        "description": 'RAK R Socket 110X90MM from RAK — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 90MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'RAK R Socket 110X90MM from RAK — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 90MM. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 90MM', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4397,7 +4397,7 @@ PRODUCTS = [
         "price": 7,
         "unit": "Nos",
         "brands": ['DD'],
-        "description": 'DD HD Conduit 25MM from DD — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'DD HD Conduit 25MM from DD — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: DD', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4409,7 +4409,7 @@ PRODUCTS = [
         "price": 155,
         "unit": "Roll",
         "brands": ['RR Cables'],
-        "description": 'RR Cable Reel 4G 25MTR from RR Cables — an electrical cable or wire stocked by Buildora Materials. Specification: 25MTR. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'RR Cable Reel 4G 25MTR from RR Cables — an electrical cable or wire supplied by Buildora Materials. Specification: 25MTR. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 25MTR', 'Brand: RR Cables', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4421,7 +4421,7 @@ PRODUCTS = [
         "price": 80,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Warning Tape 4" — a personal protective equipment (PPE) item stocked by Buildora Materials. Specification: 4". Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
+        "description": 'Warning Tape 4" — a personal protective equipment (PPE) item supplied by Buildora Materials. Specification: 4". Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
         "sizes": ['Specification: 4"', 'Worn or used on site to protect workers and the public in line with UAE site safety requirements.', 'Supplied for UAE construction site HSE and safety compliance programmes.'],
     },
     {
@@ -4433,8 +4433,8 @@ PRODUCTS = [
         "price": 33,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Sausage Gun — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Sausage Gun', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Sausage Gun — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Sausage Gun', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'sausage-silicon-white',
@@ -4445,8 +4445,8 @@ PRODUCTS = [
         "price": 19,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Sausage Silicon White — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Sausage Silicon White', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Sausage Silicon White — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Sausage Silicon White', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'marine-plywood-18mm',
@@ -4457,8 +4457,8 @@ PRODUCTS = [
         "price": 241,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Marine Plywood 18MM — a construction timber or plywood panel stocked by Buildora Materials. Specification: 18MM. Used for shuttering, carpentry, furniture backing and general construction work. Stocked for UAE joinery, formwork and fit-out projects.',
-        "sizes": ['Specification: 18MM', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Stocked for UAE joinery, formwork and fit-out projects.'],
+        "description": 'Marine Plywood 18MM — a construction timber or plywood panel supplied by Buildora Materials. Specification: 18MM. Used for shuttering, carpentry, furniture backing and general construction work. Supplied for UAE joinery, formwork and fit-out projects.',
+        "sizes": ['Specification: 18MM', 'Used for shuttering, carpentry, furniture backing and general construction work.', 'Supplied for UAE joinery, formwork and fit-out projects.'],
     },
     {
         "slug": 'wire-nail-2-5x20kg',
@@ -4467,8 +4467,8 @@ PRODUCTS = [
         "name": 'Wire Nail 2.5X20KG',
         "detail": '20KG general construction hardware item',
         "brands": ['Buildora Materials'],
-        "description": 'Wire Nail 2.5X20KG — a general construction hardware item stocked by Buildora Materials. Specification: 20KG. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 20KG', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wire Nail 2.5X20KG — a general construction hardware item supplied by Buildora Materials. Specification: 20KG. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 20KG', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'roofing-nail-2',
@@ -4479,8 +4479,8 @@ PRODUCTS = [
         "price": 52,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Roofing Nail 2" — a general construction hardware item stocked by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Roofing Nail 2" — a general construction hardware item supplied by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'wooden-screw-2',
@@ -4491,8 +4491,8 @@ PRODUCTS = [
         "price": 32,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Wooden Screw 2" — a general construction hardware item stocked by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Wooden Screw 2" — a general construction hardware item supplied by Buildora Materials. Specification: 2". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'cosmo-upvc-pipe-red-8-x5-8mtr',
@@ -4503,7 +4503,7 @@ PRODUCTS = [
         "price": 321,
         "unit": "Pieces",
         "brands": ['Cosmo'],
-        "description": 'Cosmo UPVC Pipe Red 8"X5.8MTR from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8", 5.8MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo UPVC Pipe Red 8"X5.8MTR from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8", 5.8MTR. Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8", 5.8MTR', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4515,7 +4515,7 @@ PRODUCTS = [
         "price": 56,
         "unit": "Pieces",
         "brands": ['Cosmo'],
-        "description": 'Cosmo UPVC Socket Red 8" from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo UPVC Socket Red 8" from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8"', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4527,7 +4527,7 @@ PRODUCTS = [
         "price": 97,
         "unit": "Pieces",
         "brands": ['Cosmo'],
-        "description": 'Cosmo UPVC Elbow Red 8" from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo UPVC Elbow Red 8" from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8"', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4539,7 +4539,7 @@ PRODUCTS = [
         "price": 60,
         "unit": "Pieces",
         "brands": ['Cosmo'],
-        "description": 'Cosmo UPVC Elbow 45* Red 8" from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo UPVC Elbow 45* Red 8" from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8"', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4551,7 +4551,7 @@ PRODUCTS = [
         "price": 119,
         "unit": "Pieces",
         "brands": ['Cosmo'],
-        "description": 'Cosmo UPVC Y Branch Red 8" from Cosmo — a plumbing pipe or fitting stocked by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
+        "description": 'Cosmo UPVC Y Branch Red 8" from Cosmo — a plumbing pipe or fitting supplied by Buildora Materials. Specification: 8". Used in domestic and commercial water supply, drainage and distribution pipework installations. Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.',
         "sizes": ['Specification: 8"', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
@@ -4563,7 +4563,7 @@ PRODUCTS = [
         "price": 153,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 2.5MM Blue from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 2.5MM Blue from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4575,7 +4575,7 @@ PRODUCTS = [
         "price": 153,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 2.5MM Black from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 2.5MM Black from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4587,7 +4587,7 @@ PRODUCTS = [
         "price": 153,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 2.5MM Y/G from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 2.5MM Y/G from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4599,7 +4599,7 @@ PRODUCTS = [
         "price": 233,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 4MM Yellow from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 4MM Yellow from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4611,7 +4611,7 @@ PRODUCTS = [
         "price": 233,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 4MM Blue from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 4MM Blue from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4623,7 +4623,7 @@ PRODUCTS = [
         "price": 233,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 4MM Black from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 4MM Black from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4635,7 +4635,7 @@ PRODUCTS = [
         "price": 233,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 4MM Y/G from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 4MM Y/G from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 4MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 4MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4647,7 +4647,7 @@ PRODUCTS = [
         "price": 153,
         "unit": "Roll",
         "brands": ['MESC'],
-        "description": 'Mesc S.CORE Cable 2.5MM Yellow from MESC — an electrical cable or wire stocked by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
+        "description": 'Mesc S.CORE Cable 2.5MM Yellow from MESC — an electrical cable or wire supplied by Buildora Materials. Specification: 2.5MM. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.',
         "sizes": ['Specification: 2.5MM', 'Brand: MESC', 'Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations.', 'Supplied to UAE electrical contractors for new-build and renovation projects.'],
     },
     {
@@ -4659,8 +4659,8 @@ PRODUCTS = [
         "price": 115,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Digital Clamp Meter — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Digital Clamp Meter', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Digital Clamp Meter — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Digital Clamp Meter', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'tool-box',
@@ -4671,8 +4671,8 @@ PRODUCTS = [
         "price": 86,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Tool Box — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Tool Box', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Tool Box — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Tool Box', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'cable-lug-70mm',
@@ -4683,7 +4683,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Lug 70MM — a cable management accessory stocked by Buildora Materials. Specification: 70MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Lug 70MM — a cable management accessory supplied by Buildora Materials. Specification: 70MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 70MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4695,7 +4695,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Cable Lug 16MM — a cable management accessory stocked by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Cable Lug 16MM — a cable management accessory supplied by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 16MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4707,7 +4707,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Crimping Tool — a cable management accessory stocked by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Crimping Tool — a cable management accessory supplied by Buildora Materials. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Item: Crimping Tool', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4719,7 +4719,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Metre",
         "brands": ['Buildora Materials'],
-        "description": 'Sleeve 16MM — a cable management accessory stocked by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Sleeve 16MM — a cable management accessory supplied by Buildora Materials. Specification: 16MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 16MM', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4731,8 +4731,8 @@ PRODUCTS = [
         "price": 241,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Circular Saw 7" — a hand or power tool stocked by Buildora Materials. Specification: 7". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 7"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Circular Saw 7" — a hand or power tool supplied by Buildora Materials. Specification: 7". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 7"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'jigsaw',
@@ -4743,8 +4743,8 @@ PRODUCTS = [
         "price": 150,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Jigsaw — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Jigsaw', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Jigsaw — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Jigsaw', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'screw-tightener',
@@ -4755,8 +4755,8 @@ PRODUCTS = [
         "price": 172,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Screw Tightener — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Screw Tightener', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Screw Tightener — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Screw Tightener', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'steel-bending-machine',
@@ -4767,7 +4767,7 @@ PRODUCTS = [
         "price": 656,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Steel Bending Machine — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Steel Bending Machine — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Steel Bending Machine', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4779,7 +4779,7 @@ PRODUCTS = [
         "price": 293,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Steel Cutting Machine — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Steel Cutting Machine — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Steel Cutting Machine', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4791,7 +4791,7 @@ PRODUCTS = [
         "price": 230,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Concrete Vibrator — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Concrete Vibrator — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Concrete Vibrator', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4803,8 +4803,8 @@ PRODUCTS = [
         "price": 293,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Grinder 9" — a hand or power tool stocked by Buildora Materials. Specification: 9". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 9"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Grinder 9" — a hand or power tool supplied by Buildora Materials. Specification: 9". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 9"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'grinder-4-5',
@@ -4815,8 +4815,8 @@ PRODUCTS = [
         "price": 144,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Grinder 4.5" — a hand or power tool stocked by Buildora Materials. Specification: 4.5". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 4.5"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Grinder 4.5" — a hand or power tool supplied by Buildora Materials. Specification: 4.5". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 4.5"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'hammer-drill-machine',
@@ -4827,8 +4827,8 @@ PRODUCTS = [
         "price": 172,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Hammer Drill Machine — a hand or power tool stocked by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Item: Hammer Drill Machine', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Hammer Drill Machine — a hand or power tool supplied by Buildora Materials. Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Item: Hammer Drill Machine', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'jack-hammer-16kg',
@@ -4839,7 +4839,7 @@ PRODUCTS = [
         "price": 690,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Jack Hammer 16KG — a piece of construction site equipment stocked by Buildora Materials. Specification: 16KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Jack Hammer 16KG — a piece of construction site equipment supplied by Buildora Materials. Specification: 16KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Specification: 16KG', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4851,7 +4851,7 @@ PRODUCTS = [
         "price": 431,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Jack Hammer 10KG — a piece of construction site equipment stocked by Buildora Materials. Specification: 10KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Jack Hammer 10KG — a piece of construction site equipment supplied by Buildora Materials. Specification: 10KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Specification: 10KG', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4863,7 +4863,7 @@ PRODUCTS = [
         "price": 230,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Jack Hammer 5KG — a piece of construction site equipment stocked by Buildora Materials. Specification: 5KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Jack Hammer 5KG — a piece of construction site equipment supplied by Buildora Materials. Specification: 5KG. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Specification: 5KG', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4875,7 +4875,7 @@ PRODUCTS = [
         "price": 862,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Air Compressor with Hose — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Air Compressor with Hose — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Air Compressor with Hose', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4887,7 +4887,7 @@ PRODUCTS = [
         "price": 8625,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Tank 5000GLN — a sanitary fixture or fitting stocked by Buildora Materials. Specification: 5000GLN. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'PVC Tank 5000GLN — a sanitary fixture or fitting supplied by Buildora Materials. Specification: 5000GLN. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Specification: 5000GLN', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -4899,7 +4899,7 @@ PRODUCTS = [
         "price": 11500,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Grp Tank 5000GLN — a sanitary fixture or fitting stocked by Buildora Materials. Specification: 5000GLN. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
+        "description": 'Grp Tank 5000GLN — a sanitary fixture or fitting supplied by Buildora Materials. Specification: 5000GLN. Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation. Supplied to UAE plumbing contractors and fit-out projects.',
         "sizes": ['Specification: 5000GLN', 'Fitted in bathrooms, kitchens and utility areas as part of the sanitary and water supply installation.', 'Supplied to UAE plumbing contractors and fit-out projects.'],
     },
     {
@@ -4911,7 +4911,7 @@ PRODUCTS = [
         "price": 632,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Exhaust Fan 24" — an HVAC and ducting accessory stocked by Buildora Materials. Specification: 24". Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
+        "description": 'Exhaust Fan 24" — an HVAC and ducting accessory supplied by Buildora Materials. Specification: 24". Used in ductwork insulation, sealing and ventilation installations. Supplied to UAE HVAC and MEP contractors.',
         "sizes": ['Specification: 24"', 'Used in ductwork insulation, sealing and ventilation installations.', 'Supplied to UAE HVAC and MEP contractors.'],
     },
     {
@@ -4923,7 +4923,7 @@ PRODUCTS = [
         "price": 2875,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Power Float — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Power Float — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Power Float', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4935,7 +4935,7 @@ PRODUCTS = [
         "price": 2588,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Plate Compactor — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Plate Compactor — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Plate Compactor', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4947,7 +4947,7 @@ PRODUCTS = [
         "price": 14375,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Roller Compactor — a piece of construction site equipment stocked by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
+        "description": 'Roller Compactor — a piece of construction site equipment supplied by Buildora Materials. Used for compaction, demolition, cutting and material handling on civil and infrastructure sites. Available to UAE contractors for construction and earthworks projects.',
         "sizes": ['Item: Roller Compactor', 'Used for compaction, demolition, cutting and material handling on civil and infrastructure sites.', 'Available to UAE contractors for construction and earthworks projects.'],
     },
     {
@@ -4959,7 +4959,7 @@ PRODUCTS = [
         "price": 0,
         "unit": "Nos",
         "brands": ['Hotace'],
-        "description": 'Hotace Coupler 20MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Hotace Coupler 20MM from Hotace — a cable management accessory supplied by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 20MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4971,7 +4971,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Hotace'],
-        "description": 'Hotace Adaptor 20MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Hotace Adaptor 20MM from Hotace — a cable management accessory supplied by Buildora Materials. Specification: 20MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 20MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4983,7 +4983,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Hotace'],
-        "description": 'Hotace Adaptor 25MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Hotace Adaptor 25MM from Hotace — a cable management accessory supplied by Buildora Materials. Specification: 25MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 25MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -4995,7 +4995,7 @@ PRODUCTS = [
         "price": 1,
         "unit": "Nos",
         "brands": ['Hotace'],
-        "description": 'Hotace Round Lid 65MM from Hotace — a cable management accessory stocked by Buildora Materials. Specification: 65MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
+        "description": 'Hotace Round Lid 65MM from Hotace — a cable management accessory supplied by Buildora Materials. Specification: 65MM. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
         "sizes": ['Specification: 65MM', 'Brand: Hotace', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
     },
     {
@@ -5007,8 +5007,8 @@ PRODUCTS = [
         "price": 17,
         "unit": "Tin",
         "brands": ['DD'],
-        "description": 'DD Glue 250ML from DD — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: DD Glue 250ML', 'Brand: DD', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'DD Glue 250ML from DD — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: DD Glue 250ML', 'Brand: DD', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'gi-slotted-channel-41x41-3mm',
@@ -5019,7 +5019,7 @@ PRODUCTS = [
         "price": 70,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'GI Slotted Channel 41X41 3MM — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 3MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Slotted Channel 41X41 3MM — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 3MM. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 3MM', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -5031,7 +5031,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'Metar Wing Connection 8HOLE 206 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'Metar Wing Connection 8HOLE 206 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: Metar Wing Connection 8HOLE 206', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5043,7 +5043,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Metar Wing Connection 3HOLE 205 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'Metar Wing Connection 3HOLE 205 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: Metar Wing Connection 3HOLE 205', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5055,7 +5055,7 @@ PRODUCTS = [
         "price": 40,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Metar Double Corner Connection 6HOLE 204 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'Metar Double Corner Connection 6HOLE 204 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: Metar Double Corner Connection 6HOLE 204', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5067,7 +5067,7 @@ PRODUCTS = [
         "price": 23,
         "unit": "Pieces",
         "brands": ['Buildora Materials'],
-        "description": 'MT-C-LL1 Angle connector Angle connector MT-C-LL1 #2272047 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'MT-C-LL1 Angle connector Angle connector MT-C-LL1 #2272047 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: MT-C-LL1 Angle connector Angle connector MT-C-LL1 #2272047', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5079,7 +5079,7 @@ PRODUCTS = [
         "price": 57,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Mt-b-t Light-duty baseplate 2-hole Baseplate Mt-b-t #2272090 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'Mt-b-t Light-duty baseplate 2-hole Baseplate Mt-b-t #2272090 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: Mt-b-t Light-duty baseplate 2-hole Baseplate Mt-b-t #2272090', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5091,7 +5091,7 @@ PRODUCTS = [
         "price": 37,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Mt-c-t 3D/3 Wing fitting Connector Mt-c-t 3D/3 transversal #2272060 — a scaffolding and formwork connector stocked by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
+        "description": 'Mt-c-t 3D/3 Wing fitting Connector Mt-c-t 3D/3 transversal #2272060 — a scaffolding and formwork connector supplied by Buildora Materials. Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site. Supplied to UAE scaffolding and formwork contractors.',
         "sizes": ['Item: Mt-c-t 3D/3 Wing fitting Connector Mt-c-t 3D/3 transversal #2272060', 'Used to join tube-and-fitting scaffold and formwork components into a rigid, load-rated structure on site.', 'Supplied to UAE scaffolding and formwork contractors.'],
     },
     {
@@ -5103,7 +5103,7 @@ PRODUCTS = [
         "price": 78,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'Fiber Glass Plaster Mesh 1"X50MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 1", 50MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Fiber Glass Plaster Mesh 1"X50MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 1", 50MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 1", 50MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -5115,7 +5115,7 @@ PRODUCTS = [
         "price": 78,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'Fibre Glass Plaster Mesh 1"X50MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 1", 50MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'Fibre Glass Plaster Mesh 1"X50MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 1", 50MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 1", 50MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -5127,7 +5127,7 @@ PRODUCTS = [
         "price": 4,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'GI Angle Bead 50MMX50MMX3MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 50MM, 3MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Angle Bead 50MMX50MMX3MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 50MM, 3MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 50MM, 3MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -5139,7 +5139,7 @@ PRODUCTS = [
         "price": 42,
         "unit": "Roll",
         "brands": ['Buildora Materials'],
-        "description": 'GI Coil Lath 200MMX30MTR — a drywall, partition and ceiling framing material stocked by Buildora Materials. Specification: 200MM, 30MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
+        "description": 'GI Coil Lath 200MMX30MTR — a drywall, partition and ceiling framing material supplied by Buildora Materials. Specification: 200MM, 30MTR. Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects. Supplied to UAE contractors for gypsum partition and false-ceiling works.',
         "sizes": ['Specification: 200MM, 30MTR', 'Used to build gypsum board partitions, bulkheads and suspended ceiling systems on fit-out and construction projects.', 'Supplied to UAE contractors for gypsum partition and false-ceiling works.'],
     },
     {
@@ -5151,8 +5151,8 @@ PRODUCTS = [
         "price": 16,
         "unit": "Packet",
         "brands": ['Buildora Materials'],
-        "description": 'Bullet Nail 1" with Washer — a general construction hardware item stocked by Buildora Materials. Specification: 1". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 1"', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Bullet Nail 1" with Washer — a general construction hardware item supplied by Buildora Materials. Specification: 1". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 1"', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'uken-pvc-gurumala',
@@ -5163,8 +5163,8 @@ PRODUCTS = [
         "price": 7,
         "unit": "Nos",
         "brands": ['Uken'],
-        "description": 'Uken PVC Gurumala from Uken — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Uken PVC Gurumala', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Uken PVC Gurumala from Uken — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Uken PVC Gurumala', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'pvc-bucket-yellow-h-d',
@@ -5175,8 +5175,8 @@ PRODUCTS = [
         "price": 9,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'PVC Bucket Yellow H/D — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: PVC Bucket Yellow H/D', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'PVC Bucket Yellow H/D — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: PVC Bucket Yellow H/D', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'aluminium-patti-3mtr',
@@ -5187,8 +5187,8 @@ PRODUCTS = [
         "price": 60,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Aluminium Patti 3MTR — a general construction hardware item stocked by Buildora Materials. Specification: 3MTR. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 3MTR', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Aluminium Patti 3MTR — a general construction hardware item supplied by Buildora Materials. Specification: 3MTR. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 3MTR', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'uken-steel-gurumala-12-wooden-handle',
@@ -5199,8 +5199,8 @@ PRODUCTS = [
         "price": 17,
         "unit": "Nos",
         "brands": ['Uken'],
-        "description": 'Uken Steel Gurumala 12" Wooden Handle from Uken — a general construction hardware item stocked by Buildora Materials. Specification: 12". Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 12"', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Uken Steel Gurumala 12" Wooden Handle from Uken — a general construction hardware item supplied by Buildora Materials. Specification: 12". Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 12"', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'noora-brush',
@@ -5211,8 +5211,8 @@ PRODUCTS = [
         "price": 3,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Noora Brush — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Noora Brush', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Noora Brush — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Noora Brush', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'uken-hand-shovel-long',
@@ -5223,8 +5223,8 @@ PRODUCTS = [
         "price": 24,
         "unit": "Nos",
         "brands": ['Uken'],
-        "description": 'Uken Hand Shovel Long from Uken — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Uken Hand Shovel Long', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Uken Hand Shovel Long from Uken — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Uken Hand Shovel Long', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'shovel-handle',
@@ -5235,8 +5235,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Shovel Handle — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Shovel Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Shovel Handle — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Shovel Handle', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'empty-drum-200l',
@@ -5247,8 +5247,8 @@ PRODUCTS = [
         "price": 172,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Empty Drum 200L — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Empty Drum 200L', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Empty Drum 200L — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Empty Drum 200L', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'stanley-manual-hydraulic-trolley-5ton',
@@ -5259,8 +5259,8 @@ PRODUCTS = [
         "price": 3668,
         "unit": "Nos",
         "brands": ['Stanley'],
-        "description": 'Stanley Manual Hydraulic Trolley 5TON from Stanley — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Stanley Manual Hydraulic Trolley 5TON', 'Brand: Stanley', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Stanley Manual Hydraulic Trolley 5TON from Stanley — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Stanley Manual Hydraulic Trolley 5TON', 'Brand: Stanley', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'berger-royale-matt-emulsion-base-w-18ltr-rai9010',
@@ -5271,8 +5271,8 @@ PRODUCTS = [
         "price": 339,
         "unit": "Drum",
         "brands": ['Berger'],
-        "description": 'Berger Royale Matt Emulsion Base W 18LTR RAI9010 from Berger — a painting material or decorating accessory stocked by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 18LTR', 'Brand: Berger', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Berger Royale Matt Emulsion Base W 18LTR RAI9010 from Berger — a painting material or decorating accessory supplied by Buildora Materials. Specification: 18LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 18LTR', 'Brand: Berger', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'berger-royale-matt-emulsion-base-w-4ltr-rai9010',
@@ -5283,8 +5283,8 @@ PRODUCTS = [
         "price": 115,
         "unit": "Litre",
         "brands": ['Berger'],
-        "description": 'Berger Royale Matt Emulsion Base W 4LTR RAI9010 from Berger — a painting material or decorating accessory stocked by Buildora Materials. Specification: 4LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Stocked for UAE painting and decorating contractors.',
-        "sizes": ['Specification: 4LTR', 'Brand: Berger', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Stocked for UAE painting and decorating contractors.'],
+        "description": 'Berger Royale Matt Emulsion Base W 4LTR RAI9010 from Berger — a painting material or decorating accessory supplied by Buildora Materials. Specification: 4LTR. Used in surface preparation, priming and finishing for interior and exterior painting work. Supplied for UAE painting and decorating contractors.',
+        "sizes": ['Specification: 4LTR', 'Brand: Berger', 'Used in surface preparation, priming and finishing for interior and exterior painting work.', 'Supplied for UAE painting and decorating contractors.'],
     },
     {
         "slug": 'polypropylene-sheet-2mm-blue',
@@ -5295,8 +5295,8 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Polypropylene Sheet 2MM Blue — a general construction hardware item stocked by Buildora Materials. Specification: 2MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2MM', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Polypropylene Sheet 2MM Blue — a general construction hardware item supplied by Buildora Materials. Specification: 2MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2MM', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'stc-csk-screw-8x1-1000',
@@ -5307,8 +5307,8 @@ PRODUCTS = [
         "price": 33,
         "unit": "Packet",
         "brands": ['STC'],
-        "description": 'STC CSK Screw 8X1(1000) from STC — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: STC CSK Screw 8X1(1000)', 'Brand: STC', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'STC CSK Screw 8X1(1000) from STC — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: STC CSK Screw 8X1(1000)', 'Brand: STC', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'master-star-bit-ph2100mm-mt27305',
@@ -5319,8 +5319,8 @@ PRODUCTS = [
         "price": 3,
         "unit": "Nos",
         "brands": ['Master'],
-        "description": 'Master Star Bit PH2100MM MT27305 from Master — a general construction hardware item stocked by Buildora Materials. Specification: 2100MM. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Specification: 2100MM', 'Brand: Master', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Master Star Bit PH2100MM MT27305 from Master — a general construction hardware item supplied by Buildora Materials. Specification: 2100MM. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Specification: 2100MM', 'Brand: Master', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'uken-gloves-nitrile-grey-grip',
@@ -5331,8 +5331,8 @@ PRODUCTS = [
         "price": 37,
         "unit": "Dozen",
         "brands": ['Uken'],
-        "description": 'Uken Gloves Nitrile Grey Grip from Uken — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Uken Gloves Nitrile Grey Grip', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Uken Gloves Nitrile Grey Grip from Uken — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Uken Gloves Nitrile Grey Grip', 'Brand: Uken', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'foam-spray-750ml',
@@ -5343,8 +5343,8 @@ PRODUCTS = [
         "price": 22,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Foam Spray 750ML — a construction adhesive, sealant or bonding compound stocked by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Stocked for day-to-day site use on UAE construction and maintenance projects.',
-        "sizes": ['Item: Foam Spray 750ML', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Stocked for day-to-day site use on UAE construction and maintenance projects.'],
+        "description": 'Foam Spray 750ML — a construction adhesive, sealant or bonding compound supplied by Buildora Materials. Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work. Supplied for day-to-day site use on UAE construction and maintenance projects.',
+        "sizes": ['Item: Foam Spray 750ML', 'Used for bonding, sealing and weatherproofing joints across plumbing, tiling, glazing and general construction work.', 'Supplied for day-to-day site use on UAE construction and maintenance projects.'],
     },
     {
         "slug": 'garbage-bag-h-d',
@@ -5355,8 +5355,8 @@ PRODUCTS = [
         "price": 120,
         "unit": "Bundle",
         "brands": ['Buildora Materials'],
-        "description": 'Garbage Bag H/D — a general construction hardware item stocked by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Stocked for UAE contractors and maintenance teams.',
-        "sizes": ['Item: Garbage Bag H/D', 'Used across general construction, fit-out and maintenance work on site.', 'Stocked for UAE contractors and maintenance teams.'],
+        "description": 'Garbage Bag H/D — a general construction hardware item supplied by Buildora Materials. Used across general construction, fit-out and maintenance work on site. Supplied for UAE contractors and maintenance teams.',
+        "sizes": ['Item: Garbage Bag H/D', 'Used across general construction, fit-out and maintenance work on site.', 'Supplied for UAE contractors and maintenance teams.'],
     },
     {
         "slug": 'veevex-face-mask-3-layer-50pcs-pkt',
@@ -5367,7 +5367,7 @@ PRODUCTS = [
         "price": 8,
         "unit": "Packet",
         "brands": ['Veevex'],
-        "description": 'Veevex Face Mask 3 Layer 50PCS/PKT from Veevex — a personal protective equipment (PPE) item stocked by Buildora Materials. Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
+        "description": 'Veevex Face Mask 3 Layer 50PCS/PKT from Veevex — a personal protective equipment (PPE) item supplied by Buildora Materials. Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
         "sizes": ['Item: Veevex Face Mask 3 Layer 50PCS/PKT', 'Brand: Veevex', 'Worn or used on site to protect workers and the public in line with UAE site safety requirements.', 'Supplied for UAE construction site HSE and safety compliance programmes.'],
     },
     {
@@ -5379,7 +5379,7 @@ PRODUCTS = [
         "price": 6,
         "unit": "Nos",
         "brands": ['Safe Plus'],
-        "description": 'Safe Plus Safety Goggle Clear #SP-110C from Safe Plus — a personal protective equipment (PPE) item stocked by Buildora Materials. Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
+        "description": 'Safe Plus Safety Goggle Clear #SP-110C from Safe Plus — a personal protective equipment (PPE) item supplied by Buildora Materials. Worn or used on site to protect workers and the public in line with UAE site safety requirements. Supplied for UAE construction site HSE and safety compliance programmes.',
         "sizes": ['Item: Safe Plus Safety Goggle Clear #SP-110C', 'Brand: Safe Plus', 'Worn or used on site to protect workers and the public in line with UAE site safety requirements.', 'Supplied for UAE construction site HSE and safety compliance programmes.'],
     },
     {
@@ -5391,8 +5391,8 @@ PRODUCTS = [
         "price": 46,
         "unit": "Nos",
         "brands": ['Uken'],
-        "description": 'Uken Wrecking Bar 36" Wisdom S/D from Uken — a hand or power tool stocked by Buildora Materials. Specification: 36". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 36"', 'Brand: Uken', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Uken Wrecking Bar 36" Wisdom S/D from Uken — a hand or power tool supplied by Buildora Materials. Specification: 36". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 36"', 'Brand: Uken', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'water-level-hose-3-8-x-50-yard',
@@ -5403,8 +5403,8 @@ PRODUCTS = [
         "price": 90,
         "unit": "Nos",
         "brands": ['Buildora Materials'],
-        "description": 'Water Level Hose 3/8" x 50 Yard — a hand or power tool stocked by Buildora Materials. Specification: 8". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 8"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Water Level Hose 3/8" x 50 Yard — a hand or power tool supplied by Buildora Materials. Specification: 8". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 8"', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'uken-circular-saw-blade-9-x-60t-x-30-25-16-wood',
@@ -5415,8 +5415,8 @@ PRODUCTS = [
         "price": 73,
         "unit": "Nos",
         "brands": ['Uken'],
-        "description": 'Uken Circular Saw Blade 9" x 60T x 30-25-16 Wood from Uken — a hand or power tool stocked by Buildora Materials. Specification: 9". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Stocked for UAE contractors, maintenance teams and site crews.',
-        "sizes": ['Specification: 9"', 'Brand: Uken', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Stocked for UAE contractors, maintenance teams and site crews.'],
+        "description": 'Uken Circular Saw Blade 9" x 60T x 30-25-16 Wood from Uken — a hand or power tool supplied by Buildora Materials. Specification: 9". Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work. Supplied for UAE contractors, maintenance teams and site crews.',
+        "sizes": ['Specification: 9"', 'Brand: Uken', 'Used by tradesmen on site for cutting, drilling, fixing, measuring and general construction work.', 'Supplied for UAE contractors, maintenance teams and site crews.'],
     },
     {
         "slug": 'spn-distribution-board',
@@ -5425,7 +5425,7 @@ PRODUCTS = [
         "name": 'SPN Distribution Board',
         "detail": '4, 6, 8, 12, 16, 20 ways. Single or double door.',
         "brands": ['Hager'],
-        "description": 'SPN Distribution Board — distribution board enclosure / accessory from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4, 6, 8, 12, 16, 20 ways. Single or double door.. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SPN Distribution Board — distribution board enclosure / accessory from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4, 6, 8, 12, 16, 20 ways. Single or double door.. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 4, 6, 8, 12, 16, 20 ways. Single or double door.', 'Brand: Hager', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5435,7 +5435,7 @@ PRODUCTS = [
         "name": 'TPN Distribution Board',
         "detail": '4, 6, 8, 12 ways (x3 phases)',
         "brands": ['Schneider'],
-        "description": 'TPN Distribution Board — distribution board enclosure / accessory from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4, 6, 8, 12 ways (x3 phases). Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'TPN Distribution Board — distribution board enclosure / accessory from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4, 6, 8, 12 ways (x3 phases). Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 4, 6, 8, 12 ways (x3 phases)', 'Brand: Schneider', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5445,7 +5445,7 @@ PRODUCTS = [
         "name": 'VTPN (Vertical TPN) DB',
         "detail": 'Phase-wise vertical layout with a separate incomer chamber',
         "brands": ['Havells'],
-        "description": 'VTPN (Vertical TPN) DB — distribution board enclosure / accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Phase-wise vertical layout with a separate incomer chamber. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'VTPN (Vertical TPN) DB — distribution board enclosure / accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Phase-wise vertical layout with a separate incomer chamber. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Phase-wise vertical layout with a separate incomer chamber', 'Brand: Havells', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5455,7 +5455,7 @@ PRODUCTS = [
         "name": 'PPI (Phase Per Isolation) DB',
         "detail": 'Separate isolation for each phase',
         "brands": ['Hager'],
-        "description": 'PPI (Phase Per Isolation) DB — distribution board enclosure / accessory from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Separate isolation for each phase. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'PPI (Phase Per Isolation) DB — distribution board enclosure / accessory from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Separate isolation for each phase. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Separate isolation for each phase', 'Brand: Hager', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5465,7 +5465,7 @@ PRODUCTS = [
         "name": 'Consumer Unit',
         "detail": 'Residential, with split-load or dual-RCD configurations',
         "brands": ['Schneider'],
-        "description": 'Consumer Unit — distribution board enclosure / accessory from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Residential, with split-load or dual-RCD configurations. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Consumer Unit — distribution board enclosure / accessory from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Residential, with split-load or dual-RCD configurations. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Residential, with split-load or dual-RCD configurations', 'Brand: Schneider', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5475,7 +5475,7 @@ PRODUCTS = [
         "name": 'Weatherproof / IP65 Enclosure',
         "detail": 'Polycarbonate, for outdoor or industrial use',
         "brands": ['Havells'],
-        "description": 'Weatherproof / IP65 Enclosure — distribution board enclosure / accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Polycarbonate, for outdoor or industrial use. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Weatherproof / IP65 Enclosure — distribution board enclosure / accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Polycarbonate, for outdoor or industrial use. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Polycarbonate, for outdoor or industrial use', 'Brand: Havells', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5485,7 +5485,7 @@ PRODUCTS = [
         "name": 'Flush / Surface Mount Box',
         "detail": 'Metal (CRCA) or plastic',
         "brands": ['Hager'],
-        "description": 'Flush / Surface Mount Box — distribution board enclosure / accessory from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Metal (CRCA) or plastic. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Flush / Surface Mount Box — distribution board enclosure / accessory from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Metal (CRCA) or plastic. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Metal (CRCA) or plastic', 'Brand: Hager', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5495,7 +5495,7 @@ PRODUCTS = [
         "name": 'Meter Board / Meter Enclosure',
         "detail": 'DIN space plus a meter window',
         "brands": ['Schneider'],
-        "description": 'Meter Board / Meter Enclosure — distribution board enclosure / accessory from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: DIN space plus a meter window. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Meter Board / Meter Enclosure — distribution board enclosure / accessory from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: DIN space plus a meter window. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: DIN space plus a meter window', 'Brand: Schneider', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5505,7 +5505,7 @@ PRODUCTS = [
         "name": 'Empty Modular Enclosure',
         "detail": '2M, 4M, 6M, 8M, 12M',
         "brands": ['Havells'],
-        "description": 'Empty Modular Enclosure — distribution board enclosure / accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2M, 4M, 6M, 8M, 12M. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Empty Modular Enclosure — distribution board enclosure / accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2M, 4M, 6M, 8M, 12M. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 2M, 4M, 6M, 8M, 12M', 'Brand: Havells', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5515,7 +5515,7 @@ PRODUCTS = [
         "name": 'DIN Rail (35 mm, top hat)',
         "detail": 'Slotted or plain, 7.5 / 15 mm depth',
         "brands": ['Hager'],
-        "description": 'DIN Rail (35 mm, top hat) — distribution board enclosure / accessory from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Slotted or plain, 7.5 / 15 mm depth. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'DIN Rail (35 mm, top hat) — distribution board enclosure / accessory from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Slotted or plain, 7.5 / 15 mm depth. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Slotted or plain, 7.5 / 15 mm depth', 'Brand: Hager', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5525,7 +5525,7 @@ PRODUCTS = [
         "name": 'DIN Rail End Stopper / Clamp',
         "detail": 'Keeps devices from sliding along the rail',
         "brands": ['Schneider'],
-        "description": 'DIN Rail End Stopper / Clamp — distribution board enclosure / accessory from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Keeps devices from sliding along the rail. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'DIN Rail End Stopper / Clamp — distribution board enclosure / accessory from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Keeps devices from sliding along the rail. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Keeps devices from sliding along the rail', 'Brand: Schneider', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5535,7 +5535,7 @@ PRODUCTS = [
         "name": 'Blanking Plate / Filler Module',
         "detail": '1M covers for empty slots',
         "brands": ['Havells'],
-        "description": 'Blanking Plate / Filler Module — distribution board enclosure / accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M covers for empty slots. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Blanking Plate / Filler Module — distribution board enclosure / accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M covers for empty slots. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 1M covers for empty slots', 'Brand: Havells', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5545,7 +5545,7 @@ PRODUCTS = [
         "name": 'Door Lock / Key Lock Kit',
         "detail": 'For locking DBs',
         "brands": ['Hager'],
-        "description": 'Door Lock / Key Lock Kit — distribution board enclosure / accessory from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For locking DBs. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Door Lock / Key Lock Kit — distribution board enclosure / accessory from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For locking DBs. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: For locking DBs', 'Brand: Hager', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5555,7 +5555,7 @@ PRODUCTS = [
         "name": 'Gland Plate / Cable Glands',
         "detail": 'PG / metric sizes',
         "brands": ['Schneider'],
-        "description": 'Gland Plate / Cable Glands — distribution board enclosure / accessory from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: PG / metric sizes. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Gland Plate / Cable Glands — distribution board enclosure / accessory from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: PG / metric sizes. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: PG / metric sizes', 'Brand: Schneider', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5565,7 +5565,7 @@ PRODUCTS = [
         "name": 'Earthing Stud / Door Earth Strap',
         "detail": 'Bonds the door to the enclosure for safety',
         "brands": ['Havells'],
-        "description": 'Earthing Stud / Door Earth Strap — distribution board enclosure / accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bonds the door to the enclosure for safety. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Earthing Stud / Door Earth Strap — distribution board enclosure / accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bonds the door to the enclosure for safety. Forms part of a code-compliant distribution board build for residential, commercial and industrial installations. Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Bonds the door to the enclosure for safety', 'Brand: Havells', 'Forms part of a code-compliant distribution board build for residential, commercial and industrial installations.', 'Built to IEC 60439-3 / IEC 61439 enclosure standards and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5575,7 +5575,7 @@ PRODUCTS = [
         "name": 'Isolator / Main Switch',
         "detail": 'SP, DP, TP, TPN, 4P. 40-125 A.',
         "brands": ['Schneider'],
-        "description": 'Isolator / Main Switch — incoming isolation device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: SP, DP, TP, TPN, 4P. 40-125 A.. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Isolator / Main Switch — incoming isolation device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: SP, DP, TP, TPN, 4P. 40-125 A.. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: SP, DP, TP, TPN, 4P. 40-125 A.', 'Brand: Schneider', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5585,7 +5585,7 @@ PRODUCTS = [
         "name": 'Switch Disconnector',
         "detail": 'Load-break rated, AC-22/AC-23',
         "brands": ['ABB'],
-        "description": 'Switch Disconnector — incoming isolation device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Load-break rated, AC-22/AC-23. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Switch Disconnector — incoming isolation device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Load-break rated, AC-22/AC-23. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Load-break rated, AC-22/AC-23', 'Brand: ABB', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5595,7 +5595,7 @@ PRODUCTS = [
         "name": 'Changeover Switch (Manual)',
         "detail": 'DP/4P, 40-125 A, Mains-Off-Generator',
         "brands": ['Havells'],
-        "description": 'Changeover Switch (Manual) — incoming isolation device from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: DP/4P, 40-125 A, Mains-Off-Generator. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Changeover Switch (Manual) — incoming isolation device from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: DP/4P, 40-125 A, Mains-Off-Generator. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: DP/4P, 40-125 A, Mains-Off-Generator', 'Brand: Havells', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5605,7 +5605,7 @@ PRODUCTS = [
         "name": 'ATS (Automatic Transfer Switch), modular',
         "detail": '2P/4P, 16-125 A',
         "brands": ['Schneider'],
-        "description": 'ATS (Automatic Transfer Switch), modular — incoming isolation device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 16-125 A. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'ATS (Automatic Transfer Switch), modular — incoming isolation device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 16-125 A. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 2P/4P, 16-125 A', 'Brand: Schneider', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5615,7 +5615,7 @@ PRODUCTS = [
         "name": 'Rotary Isolator (DIN)',
         "detail": 'For PV/DC or motor isolation',
         "brands": ['ABB'],
-        "description": 'Rotary Isolator (DIN) — incoming isolation device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For PV/DC or motor isolation. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Rotary Isolator (DIN) — incoming isolation device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For PV/DC or motor isolation. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: For PV/DC or motor isolation', 'Brand: ABB', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5625,7 +5625,7 @@ PRODUCTS = [
         "name": 'Fuse Carrier / Fuse Disconnector',
         "detail": '10x38, 14x51, 22x58 cylindrical fuses',
         "brands": ['Havells'],
-        "description": 'Fuse Carrier / Fuse Disconnector — incoming isolation device from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 10x38, 14x51, 22x58 cylindrical fuses. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Fuse Carrier / Fuse Disconnector — incoming isolation device from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 10x38, 14x51, 22x58 cylindrical fuses. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 10x38, 14x51, 22x58 cylindrical fuses', 'Brand: Havells', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5635,7 +5635,7 @@ PRODUCTS = [
         "name": 'HRC Fuse (cylindrical)',
         "detail": 'gG / aM / gPV types',
         "brands": ['Schneider'],
-        "description": 'HRC Fuse (cylindrical) — incoming isolation device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: gG / aM / gPV types. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'HRC Fuse (cylindrical) — incoming isolation device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: gG / aM / gPV types. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: gG / aM / gPV types', 'Brand: Schneider', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5645,7 +5645,7 @@ PRODUCTS = [
         "name": 'Modular MCCB (compact)',
         "detail": 'Up to 125 A, DIN-mount versions',
         "brands": ['ABB'],
-        "description": 'Modular MCCB (compact) — incoming isolation device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to 125 A, DIN-mount versions. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Modular MCCB (compact) — incoming isolation device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to 125 A, DIN-mount versions. Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board. Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Up to 125 A, DIN-mount versions', 'Brand: ABB', 'Provides safe manual or automatic isolation of the incoming supply ahead of the protection devices in a distribution board.', 'Built to IEC 60947-3 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5655,7 +5655,7 @@ PRODUCTS = [
         "name": 'MCB, B Curve',
         "detail": '0.5-63 A, SP/DP/TP/TPN/4P',
         "brands": ['Legrand'],
-        "description": 'MCB, B Curve — miniature circuit breaker from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A, SP/DP/TP/TPN/4P. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'MCB, B Curve — miniature circuit breaker from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A, SP/DP/TP/TPN/4P. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 0.5-63 A, SP/DP/TP/TPN/4P', 'Brand: Legrand', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5665,7 +5665,7 @@ PRODUCTS = [
         "name": 'MCB, C Curve',
         "detail": '0.5-63 A (some up to 125 A)',
         "brands": ['Schneider'],
-        "description": 'MCB, C Curve — miniature circuit breaker from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A (some up to 125 A). Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'MCB, C Curve — miniature circuit breaker from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A (some up to 125 A). Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 0.5-63 A (some up to 125 A)', 'Brand: Schneider', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5675,7 +5675,7 @@ PRODUCTS = [
         "name": 'MCB, D Curve',
         "detail": '0.5-63 A',
         "brands": ['ABB'],
-        "description": 'MCB, D Curve — miniature circuit breaker from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'MCB, D Curve — miniature circuit breaker from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-63 A. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 0.5-63 A', 'Brand: ABB', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5685,7 +5685,7 @@ PRODUCTS = [
         "name": 'MCB, K / Z Curve',
         "detail": 'K for motors, Z for semiconductors and electronics',
         "brands": ['Hager'],
-        "description": 'MCB, K / Z Curve — miniature circuit breaker from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: K for motors, Z for semiconductors and electronics. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'MCB, K / Z Curve — miniature circuit breaker from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: K for motors, Z for semiconductors and electronics. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: K for motors, Z for semiconductors and electronics', 'Brand: Hager', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5695,7 +5695,7 @@ PRODUCTS = [
         "name": 'High-Current MCB',
         "detail": '80-125 A, 10-15 kA breaking',
         "brands": ['Legrand'],
-        "description": 'High-Current MCB — miniature circuit breaker from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 80-125 A, 10-15 kA breaking. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'High-Current MCB — miniature circuit breaker from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 80-125 A, 10-15 kA breaking. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 80-125 A, 10-15 kA breaking', 'Brand: Legrand', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5705,7 +5705,7 @@ PRODUCTS = [
         "name": 'DC MCB (Schneider, 250-1000V)',
         "detail": '250/500/1000 V DC, for solar PV and battery systems',
         "brands": ['Schneider'],
-        "description": 'DC MCB — miniature circuit breaker from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 250/500/1000 V DC, for solar PV and battery systems. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'DC MCB — miniature circuit breaker from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 250/500/1000 V DC, for solar PV and battery systems. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 250/500/1000 V DC, for solar PV and battery systems', 'Brand: Schneider', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5715,7 +5715,7 @@ PRODUCTS = [
         "name": 'SP+N MCB (1P+N)',
         "detail": 'Single module with a switched neutral',
         "brands": ['ABB'],
-        "description": 'SP+N MCB (1P+N) — miniature circuit breaker from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Single module with a switched neutral. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SP+N MCB (1P+N) — miniature circuit breaker from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Single module with a switched neutral. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Single module with a switched neutral', 'Brand: ABB', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5725,7 +5725,7 @@ PRODUCTS = [
         "name": 'Motor Protection Circuit Breaker (MPCB)',
         "detail": '0.1-32 A, adjustable thermal setting',
         "brands": ['Hager'],
-        "description": 'Motor Protection Circuit Breaker (MPCB) — miniature circuit breaker from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.1-32 A, adjustable thermal setting. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Motor Protection Circuit Breaker (MPCB) — miniature circuit breaker from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.1-32 A, adjustable thermal setting. Protects final circuits and sub-mains against overload and short-circuit faults. Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 0.1-32 A, adjustable thermal setting', 'Brand: Hager', 'Protects final circuits and sub-mains against overload and short-circuit faults.', 'Built to IEC 60898 / IEC 60947-2 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5735,7 +5735,7 @@ PRODUCTS = [
         "name": 'RCCB, AC Type',
         "detail": '2P/4P, 25-100 A, 30/100/300 mA',
         "brands": ['Schneider'],
-        "description": 'RCCB, AC Type — residual current / earth-leakage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 25-100 A, 30/100/300 mA. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCCB, AC Type — residual current / earth-leakage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 25-100 A, 30/100/300 mA. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 2P/4P, 25-100 A, 30/100/300 mA', 'Brand: Schneider', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5745,7 +5745,7 @@ PRODUCTS = [
         "name": 'RCCB, A Type',
         "detail": 'Detects pulsating DC (needed for modern electronics)',
         "brands": ['Hager'],
-        "description": 'RCCB, A Type — residual current / earth-leakage protection device from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Detects pulsating DC (needed for modern electronics). Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCCB, A Type — residual current / earth-leakage protection device from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Detects pulsating DC (needed for modern electronics). Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Detects pulsating DC (needed for modern electronics)', 'Brand: Hager', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5755,7 +5755,7 @@ PRODUCTS = [
         "name": 'RCCB, F Type',
         "detail": 'For VFDs and inverters (mixed frequency)',
         "brands": ['ABB'],
-        "description": 'RCCB, F Type — residual current / earth-leakage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For VFDs and inverters (mixed frequency). Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCCB, F Type — residual current / earth-leakage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For VFDs and inverters (mixed frequency). Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: For VFDs and inverters (mixed frequency)', 'Brand: ABB', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5765,7 +5765,7 @@ PRODUCTS = [
         "name": 'RCCB, B Type',
         "detail": 'Smooth DC: EV chargers, PV, VFDs',
         "brands": ['Schneider'],
-        "description": 'RCCB, B Type — residual current / earth-leakage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Smooth DC: EV chargers, PV, VFDs. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCCB, B Type — residual current / earth-leakage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Smooth DC: EV chargers, PV, VFDs. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Smooth DC: EV chargers, PV, VFDs', 'Brand: Schneider', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5775,7 +5775,7 @@ PRODUCTS = [
         "name": 'RCCB, S Type (Selective / Time-delayed)',
         "detail": 'Upstream discrimination',
         "brands": ['Hager'],
-        "description": 'RCCB, S Type (Selective / Time-delayed) — residual current / earth-leakage protection device from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Upstream discrimination. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCCB, S Type (Selective / Time-delayed) — residual current / earth-leakage protection device from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Upstream discrimination. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Upstream discrimination', 'Brand: Hager', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5785,7 +5785,7 @@ PRODUCTS = [
         "name": 'RCBO (MCB + RCCB)',
         "detail": '1P+N, 2P, 4P, 6-63 A',
         "brands": ['ABB'],
-        "description": 'RCBO (MCB + RCCB) — residual current / earth-leakage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1P+N, 2P, 4P, 6-63 A. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'RCBO (MCB + RCCB) — residual current / earth-leakage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1P+N, 2P, 4P, 6-63 A. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 1P+N, 2P, 4P, 6-63 A', 'Brand: ABB', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5795,7 +5795,7 @@ PRODUCTS = [
         "name": 'ELCB (legacy)',
         "detail": 'Voltage-operated type, now obsolete',
         "brands": ['Schneider'],
-        "description": 'ELCB (legacy) — residual current / earth-leakage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Voltage-operated type, now obsolete. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'ELCB (legacy) — residual current / earth-leakage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Voltage-operated type, now obsolete. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Voltage-operated type, now obsolete', 'Brand: Schneider', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5805,7 +5805,7 @@ PRODUCTS = [
         "name": 'Add-on RCD Block',
         "detail": 'Clips onto an MCB to make an RCBO',
         "brands": ['Hager'],
-        "description": 'Add-on RCD Block — residual current / earth-leakage protection device from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Clips onto an MCB to make an RCBO. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Add-on RCD Block — residual current / earth-leakage protection device from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Clips onto an MCB to make an RCBO. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Clips onto an MCB to make an RCBO', 'Brand: Hager', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5815,7 +5815,7 @@ PRODUCTS = [
         "name": 'AFDD (Arc Fault Detection Device)',
         "detail": 'Fire protection, IEC 62606',
         "brands": ['ABB'],
-        "description": 'AFDD (Arc Fault Detection Device) — residual current / earth-leakage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fire protection, IEC 62606. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'AFDD (Arc Fault Detection Device) — residual current / earth-leakage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fire protection, IEC 62606. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Fire protection, IEC 62606', 'Brand: ABB', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5825,7 +5825,7 @@ PRODUCTS = [
         "name": 'AFDD + RCBO Combo',
         "detail": 'All-in-one protection',
         "brands": ['Schneider'],
-        "description": 'AFDD + RCBO Combo — residual current / earth-leakage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: All-in-one protection. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'AFDD + RCBO Combo — residual current / earth-leakage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: All-in-one protection. Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire. Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: All-in-one protection', 'Brand: Schneider', 'Detects earth-leakage current and disconnects the circuit to protect people and property against electric shock and fire.', 'Built to IEC 61008 / IEC 61009 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5835,7 +5835,7 @@ PRODUCTS = [
         "name": 'SPD Type 1',
         "detail": 'Direct lightning, Iimp 12.5-25 kA',
         "brands": ['Legrand'],
-        "description": 'SPD Type 1 — surge / voltage protection device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct lightning, Iimp 12.5-25 kA. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SPD Type 1 — surge / voltage protection device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct lightning, Iimp 12.5-25 kA. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Direct lightning, Iimp 12.5-25 kA', 'Brand: Legrand', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5845,7 +5845,7 @@ PRODUCTS = [
         "name": 'SPD Type 2',
         "detail": 'Indirect surges, In 20 kA / Imax 40 kA',
         "brands": ['ABB'],
-        "description": 'SPD Type 2 — surge / voltage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Indirect surges, In 20 kA / Imax 40 kA. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SPD Type 2 — surge / voltage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Indirect surges, In 20 kA / Imax 40 kA. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Indirect surges, In 20 kA / Imax 40 kA', 'Brand: ABB', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5855,7 +5855,7 @@ PRODUCTS = [
         "name": 'SPD Type 1+2 Combined',
         "detail": 'Main panels',
         "brands": ['Schneider'],
-        "description": 'SPD Type 1+2 Combined — surge / voltage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Main panels. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SPD Type 1+2 Combined — surge / voltage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Main panels. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Main panels', 'Brand: Schneider', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5865,7 +5865,7 @@ PRODUCTS = [
         "name": 'SPD Type 3',
         "detail": 'Fine protection near sensitive loads',
         "brands": ['Legrand'],
-        "description": 'SPD Type 3 — surge / voltage protection device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fine protection near sensitive loads. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'SPD Type 3 — surge / voltage protection device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fine protection near sensitive loads. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Fine protection near sensitive loads', 'Brand: Legrand', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5875,7 +5875,7 @@ PRODUCTS = [
         "name": 'DC SPD (PV)',
         "detail": '600/1000/1500 V DC',
         "brands": ['ABB'],
-        "description": 'DC SPD (PV) — surge / voltage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 600/1000/1500 V DC. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'DC SPD (PV) — surge / voltage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 600/1000/1500 V DC. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 600/1000/1500 V DC', 'Brand: ABB', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5885,7 +5885,7 @@ PRODUCTS = [
         "name": 'Data / Signal SPD',
         "detail": 'For RS-485, Ethernet and 4-20 mA lines',
         "brands": ['Schneider'],
-        "description": 'Data / Signal SPD — surge / voltage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For RS-485, Ethernet and 4-20 mA lines. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Data / Signal SPD — surge / voltage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For RS-485, Ethernet and 4-20 mA lines. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: For RS-485, Ethernet and 4-20 mA lines', 'Brand: Schneider', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5895,7 +5895,7 @@ PRODUCTS = [
         "name": 'Over / Under Voltage Protector (OV/UV relay)',
         "detail": 'Auto-reconnect type, for the Gulf and India',
         "brands": ['Legrand'],
-        "description": 'Over / Under Voltage Protector (OV/UV relay) — surge / voltage protection device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto-reconnect type, for the Gulf and India. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Over / Under Voltage Protector (OV/UV relay) — surge / voltage protection device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto-reconnect type, for the Gulf and India. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Auto-reconnect type, for the Gulf and India', 'Brand: Legrand', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5905,7 +5905,7 @@ PRODUCTS = [
         "name": 'Voltage Monitoring Relay (3-phase)',
         "detail": 'Phase loss, sequence and unbalance',
         "brands": ['ABB'],
-        "description": 'Voltage Monitoring Relay (3-phase) — surge / voltage protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Phase loss, sequence and unbalance. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Voltage Monitoring Relay (3-phase) — surge / voltage protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Phase loss, sequence and unbalance. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Phase loss, sequence and unbalance', 'Brand: ABB', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5915,7 +5915,7 @@ PRODUCTS = [
         "name": 'Phase Failure Relay',
         "detail": 'Motor protection',
         "brands": ['Schneider'],
-        "description": 'Phase Failure Relay — surge / voltage protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Motor protection. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Phase Failure Relay — surge / voltage protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Motor protection. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Motor protection', 'Brand: Schneider', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5925,7 +5925,7 @@ PRODUCTS = [
         "name": 'Under-voltage Release / Shunt Trip Accessory',
         "detail": 'Remote tripping of MCBs/RCCBs',
         "brands": ['Legrand'],
-        "description": 'Under-voltage Release / Shunt Trip Accessory — surge / voltage protection device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote tripping of MCBs/RCCBs. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Under-voltage Release / Shunt Trip Accessory — surge / voltage protection device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote tripping of MCBs/RCCBs. Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage. Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Remote tripping of MCBs/RCCBs', 'Brand: Legrand', 'Protects downstream equipment from lightning-induced and switching transient overvoltages, or from abnormal supply voltage.', 'Built to IEC 61643-11 and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -5935,7 +5935,7 @@ PRODUCTS = [
         "name": 'Auxiliary Contact (AUX)',
         "detail": 'Signals ON/OFF status to a PLC or SCADA',
         "brands": ['ABB'],
-        "description": 'Auxiliary Contact (AUX) — breaker accessory module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Signals ON/OFF status to a PLC or SCADA. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Auxiliary Contact (AUX) — breaker accessory module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Signals ON/OFF status to a PLC or SCADA. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Signals ON/OFF status to a PLC or SCADA', 'Brand: ABB', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5945,7 +5945,7 @@ PRODUCTS = [
         "name": 'Fault Signal Contact (SD / Alarm)',
         "detail": 'Signals a trip',
         "brands": ['Schneider'],
-        "description": 'Fault Signal Contact (SD / Alarm) — breaker accessory module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Signals a trip. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Fault Signal Contact (SD / Alarm) — breaker accessory module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Signals a trip. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Signals a trip', 'Brand: Schneider', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5955,7 +5955,7 @@ PRODUCTS = [
         "name": 'Shunt Trip Coil (MX)',
         "detail": 'Remote trip, for example from a fire alarm',
         "brands": ['Hager'],
-        "description": 'Shunt Trip Coil (MX) — breaker accessory module from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote trip, for example from a fire alarm. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Shunt Trip Coil (MX) — breaker accessory module from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote trip, for example from a fire alarm. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Remote trip, for example from a fire alarm', 'Brand: Hager', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5965,7 +5965,7 @@ PRODUCTS = [
         "name": 'Undervoltage Release (MN)',
         "detail": 'Trips when voltage is lost',
         "brands": ['ABB'],
-        "description": 'Undervoltage Release (MN) — breaker accessory module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Trips when voltage is lost. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Undervoltage Release (MN) — breaker accessory module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Trips when voltage is lost. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Trips when voltage is lost', 'Brand: ABB', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5975,7 +5975,7 @@ PRODUCTS = [
         "name": 'Motor Operator / Remote Control Unit',
         "detail": 'Remote ON/OFF/reset of MCB/RCCB',
         "brands": ['Schneider'],
-        "description": 'Motor Operator / Remote Control Unit — breaker accessory module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote ON/OFF/reset of MCB/RCCB. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Motor Operator / Remote Control Unit — breaker accessory module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote ON/OFF/reset of MCB/RCCB. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Remote ON/OFF/reset of MCB/RCCB', 'Brand: Schneider', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5985,7 +5985,7 @@ PRODUCTS = [
         "name": 'Auto-Recloser for RCCB',
         "detail": 'Auto-reset after nuisance trips (remote sites)',
         "brands": ['Hager'],
-        "description": 'Auto-Recloser for RCCB — breaker accessory module from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto-reset after nuisance trips (remote sites). Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Auto-Recloser for RCCB — breaker accessory module from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto-reset after nuisance trips (remote sites). Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Auto-reset after nuisance trips (remote sites)', 'Brand: Hager', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -5995,7 +5995,7 @@ PRODUCTS = [
         "name": 'Padlock Device / Lockout',
         "detail": 'LOTO safety',
         "brands": ['ABB'],
-        "description": 'Padlock Device / Lockout — breaker accessory module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: LOTO safety. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Padlock Device / Lockout — breaker accessory module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: LOTO safety. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: LOTO safety', 'Brand: ABB', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -6005,7 +6005,7 @@ PRODUCTS = [
         "name": 'Handle Locking Clip',
         "detail": 'Prevents unauthorized operation',
         "brands": ['Schneider'],
-        "description": 'Handle Locking Clip — breaker accessory module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Prevents unauthorized operation. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Handle Locking Clip — breaker accessory module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Prevents unauthorized operation. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Prevents unauthorized operation', 'Brand: Schneider', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -6015,7 +6015,7 @@ PRODUCTS = [
         "name": 'Interlock Kit',
         "detail": 'Mechanical interlock between two breakers',
         "brands": ['Hager'],
-        "description": 'Interlock Kit — breaker accessory module from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mechanical interlock between two breakers. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
+        "description": 'Interlock Kit — breaker accessory module from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mechanical interlock between two breakers. Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality. Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.',
         "sizes": ['Variants / Ratings: Mechanical interlock between two breakers', 'Brand: Hager', 'Clips onto a modular MCB, RCCB or RCBO to add remote signalling, tripping, locking or interlocking functionality.', 'Compatible with standard 35 mm DIN-rail modular breakers used across UAE distribution boards.'],
     },
     {
@@ -6025,7 +6025,7 @@ PRODUCTS = [
         "name": 'Modular Contactor',
         "detail": '16-100 A, 1NO-4NO, AC/DC coil',
         "brands": ['Schneider'],
-        "description": 'Modular Contactor — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 16-100 A, 1NO-4NO, AC/DC coil. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Modular Contactor — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 16-100 A, 1NO-4NO, AC/DC coil. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 16-100 A, 1NO-4NO, AC/DC coil', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6035,7 +6035,7 @@ PRODUCTS = [
         "name": 'Silent (Hum-free) Contactor',
         "detail": 'For residential and hotels',
         "brands": ['ABB'],
-        "description": 'Silent (Hum-free) Contactor — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For residential and hotels. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Silent (Hum-free) Contactor — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For residential and hotels. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: For residential and hotels', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6045,7 +6045,7 @@ PRODUCTS = [
         "name": 'Manual Override Contactor',
         "detail": 'Auto / Off / Force-On',
         "brands": ['Legrand'],
-        "description": 'Manual Override Contactor — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto / Off / Force-On. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Manual Override Contactor — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Auto / Off / Force-On. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Auto / Off / Force-On', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6055,7 +6055,7 @@ PRODUCTS = [
         "name": 'Impulse Relay (Latching Relay)',
         "detail": 'Push-button lighting control',
         "brands": ['Schneider'],
-        "description": 'Impulse Relay (Latching Relay) — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Push-button lighting control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Impulse Relay (Latching Relay) — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Push-button lighting control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Push-button lighting control', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6065,7 +6065,7 @@ PRODUCTS = [
         "name": 'Modular Relay / Interface Relay',
         "detail": '1CO-4CO, 12/24/230 V coil',
         "brands": ['ABB'],
-        "description": 'Modular Relay / Interface Relay — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1CO-4CO, 12/24/230 V coil. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Modular Relay / Interface Relay — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1CO-4CO, 12/24/230 V coil. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 1CO-4CO, 12/24/230 V coil', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6075,7 +6075,7 @@ PRODUCTS = [
         "name": 'Solid State Relay (DIN)',
         "detail": 'Heaters, fast switching',
         "brands": ['Legrand'],
-        "description": 'Solid State Relay (DIN) — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Heaters, fast switching. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Solid State Relay (DIN) — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Heaters, fast switching. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Heaters, fast switching', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6085,7 +6085,7 @@ PRODUCTS = [
         "name": 'Modular Push Button',
         "detail": 'NO/NC, illuminated',
         "brands": ['Schneider'],
-        "description": 'Modular Push Button — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: NO/NC, illuminated. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Modular Push Button — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: NO/NC, illuminated. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: NO/NC, illuminated', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6095,7 +6095,7 @@ PRODUCTS = [
         "name": 'Modular Selector Switch',
         "detail": '2/3 position, Auto-Off-Manual',
         "brands": ['ABB'],
-        "description": 'Modular Selector Switch — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2/3 position, Auto-Off-Manual. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Modular Selector Switch — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2/3 position, Auto-Off-Manual. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 2/3 position, Auto-Off-Manual', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6105,7 +6105,7 @@ PRODUCTS = [
         "name": 'Modular Rotary Cam Switch',
         "detail": 'Ammeter/voltmeter selector',
         "brands": ['Legrand'],
-        "description": 'Modular Rotary Cam Switch — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ammeter/voltmeter selector. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Modular Rotary Cam Switch — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ammeter/voltmeter selector. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Ammeter/voltmeter selector', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6115,7 +6115,7 @@ PRODUCTS = [
         "name": 'Load Shedding Relay',
         "detail": 'Priority-based load control',
         "brands": ['Schneider'],
-        "description": 'Load Shedding Relay — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Priority-based load control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Load Shedding Relay — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Priority-based load control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Priority-based load control', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6125,7 +6125,7 @@ PRODUCTS = [
         "name": 'Staircase Timer',
         "detail": '0.5-20 min auto-off lights',
         "brands": ['ABB'],
-        "description": 'Staircase Timer — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-20 min auto-off lights. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Staircase Timer — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.5-20 min auto-off lights. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 0.5-20 min auto-off lights', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6135,7 +6135,7 @@ PRODUCTS = [
         "name": 'Analog Time Switch',
         "detail": '24 h / 7-day mechanical',
         "brands": ['Legrand'],
-        "description": 'Analog Time Switch — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 24 h / 7-day mechanical. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Analog Time Switch — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 24 h / 7-day mechanical. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 24 h / 7-day mechanical', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6145,7 +6145,7 @@ PRODUCTS = [
         "name": 'Digital Time Switch',
         "detail": 'Weekly/yearly programs',
         "brands": ['Schneider'],
-        "description": 'Digital Time Switch — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Weekly/yearly programs. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Digital Time Switch — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Weekly/yearly programs. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Weekly/yearly programs', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6155,7 +6155,7 @@ PRODUCTS = [
         "name": 'Astronomical Time Switch',
         "detail": 'Sunrise/sunset street lighting',
         "brands": ['ABB'],
-        "description": 'Astronomical Time Switch — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Sunrise/sunset street lighting. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Astronomical Time Switch — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Sunrise/sunset street lighting. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Sunrise/sunset street lighting', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6165,7 +6165,7 @@ PRODUCTS = [
         "name": 'Multi-function Timer Relay',
         "detail": 'On-delay, off-delay, cyclic, star-delta',
         "brands": ['Legrand'],
-        "description": 'Multi-function Timer Relay — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: On-delay, off-delay, cyclic, star-delta. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Multi-function Timer Relay — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: On-delay, off-delay, cyclic, star-delta. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: On-delay, off-delay, cyclic, star-delta', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6175,7 +6175,7 @@ PRODUCTS = [
         "name": 'Twilight Switch / Photocell Controller',
         "detail": 'LUX-based switching',
         "brands": ['Schneider'],
-        "description": 'Twilight Switch / Photocell Controller — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: LUX-based switching. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Twilight Switch / Photocell Controller — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: LUX-based switching. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: LUX-based switching', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6185,7 +6185,7 @@ PRODUCTS = [
         "name": 'Thermostat (DIN)',
         "detail": 'Panel heating and cooling',
         "brands": ['ABB'],
-        "description": 'Thermostat (DIN) — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Panel heating and cooling. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Thermostat (DIN) — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Panel heating and cooling. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Panel heating and cooling', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6195,7 +6195,7 @@ PRODUCTS = [
         "name": 'Hygrostat (DIN)',
         "detail": 'Anti-condensation control',
         "brands": ['Legrand'],
-        "description": 'Hygrostat (DIN) — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Anti-condensation control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Hygrostat (DIN) — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Anti-condensation control. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Anti-condensation control', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6205,7 +6205,7 @@ PRODUCTS = [
         "name": 'Dimmer (Modular)',
         "detail": 'Leading/trailing edge, 0-10 V, DALI',
         "brands": ['Schneider'],
-        "description": 'Dimmer (Modular) — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Leading/trailing edge, 0-10 V, DALI. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Dimmer (Modular) — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Leading/trailing edge, 0-10 V, DALI. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Leading/trailing edge, 0-10 V, DALI', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6215,7 +6215,7 @@ PRODUCTS = [
         "name": 'Level Controller Relay',
         "detail": 'Water tank and pump automation',
         "brands": ['ABB'],
-        "description": 'Level Controller Relay — modular switching and control device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Water tank and pump automation. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Level Controller Relay — modular switching and control device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Water tank and pump automation. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Water tank and pump automation', 'Brand: ABB', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6225,7 +6225,7 @@ PRODUCTS = [
         "name": 'Soft Starter (DIN, small)',
         "detail": 'Up to ~15 kW motors',
         "brands": ['Legrand'],
-        "description": 'Soft Starter (DIN, small) — modular switching and control device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to ~15 kW motors. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Soft Starter (DIN, small) — modular switching and control device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to ~15 kW motors. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: Up to ~15 kW motors', 'Brand: Legrand', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6235,7 +6235,7 @@ PRODUCTS = [
         "name": 'Mini VFD (DIN-mount)',
         "detail": '0.2-2.2 kW',
         "brands": ['Schneider'],
-        "description": 'Mini VFD (DIN-mount) — modular switching and control device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.2-2.2 kW. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
+        "description": 'Mini VFD (DIN-mount) — modular switching and control device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 0.2-2.2 kW. Used for manual or automatic switching, timing and control functions within a distribution board or control panel. Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.',
         "sizes": ['Variants / Ratings: 0.2-2.2 kW', 'Brand: Schneider', 'Used for manual or automatic switching, timing and control functions within a distribution board or control panel.', 'Built to IEC 60947-4 / IEC 60669 as applicable and suited to UAE residential, commercial and industrial installations.'],
     },
     {
@@ -6245,7 +6245,7 @@ PRODUCTS = [
         "name": 'Single-phase Energy Meter (kWh)',
         "detail": '1M/2M, direct 5(32) A, 10(60) A',
         "brands": ['Schneider'],
-        "description": 'Single-phase Energy Meter (kWh) — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M/2M, direct 5(32) A, 10(60) A. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Single-phase Energy Meter (kWh) — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M/2M, direct 5(32) A, 10(60) A. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: 1M/2M, direct 5(32) A, 10(60) A', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6255,7 +6255,7 @@ PRODUCTS = [
         "name": 'Three-phase Energy Meter',
         "detail": 'Direct 100 A or CT-operated',
         "brands": ['Havells'],
-        "description": 'Three-phase Energy Meter — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct 100 A or CT-operated. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Three-phase Energy Meter — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct 100 A or CT-operated. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Direct 100 A or CT-operated', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6265,7 +6265,7 @@ PRODUCTS = [
         "name": 'MID-certified Energy Meter',
         "detail": 'Billing-grade',
         "brands": ['ABB'],
-        "description": 'MID-certified Energy Meter — metering and monitoring instrument from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Billing-grade. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'MID-certified Energy Meter — metering and monitoring instrument from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Billing-grade. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Billing-grade', 'Brand: ABB', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6275,7 +6275,7 @@ PRODUCTS = [
         "name": 'Multifunction Meter (MFM)',
         "detail": 'V, A, kW, kVAr, PF, Hz, THD',
         "brands": ['Schneider'],
-        "description": 'Multifunction Meter (MFM) — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: V, A, kW, kVAr, PF, Hz, THD. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Multifunction Meter (MFM) — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: V, A, kW, kVAr, PF, Hz, THD. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: V, A, kW, kVAr, PF, Hz, THD', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6285,7 +6285,7 @@ PRODUCTS = [
         "name": 'Modbus RS-485 Energy Meter',
         "detail": 'For SCADA/BMS integration',
         "brands": ['Havells'],
-        "description": 'Modbus RS-485 Energy Meter — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: For SCADA/BMS integration. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Modbus RS-485 Energy Meter — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: For SCADA/BMS integration. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: For SCADA/BMS integration', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6295,7 +6295,7 @@ PRODUCTS = [
         "name": 'Wi-Fi / Zigbee / LoRa Smart Meter',
         "detail": 'IoT energy monitoring',
         "brands": ['ABB'],
-        "description": 'Wi-Fi / Zigbee / LoRa Smart Meter — metering and monitoring instrument from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: IoT energy monitoring. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Wi-Fi / Zigbee / LoRa Smart Meter — metering and monitoring instrument from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: IoT energy monitoring. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: IoT energy monitoring', 'Brand: ABB', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6305,7 +6305,7 @@ PRODUCTS = [
         "name": 'Digital Voltmeter',
         "detail": '1M/3M',
         "brands": ['Schneider'],
-        "description": 'Digital Voltmeter — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M/3M. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Digital Voltmeter — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1M/3M. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: 1M/3M', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6315,7 +6315,7 @@ PRODUCTS = [
         "name": 'Digital Ammeter',
         "detail": 'Direct or with CT',
         "brands": ['Havells'],
-        "description": 'Digital Ammeter — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct or with CT. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Digital Ammeter — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Direct or with CT. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Direct or with CT', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6325,7 +6325,7 @@ PRODUCTS = [
         "name": 'Volt-Amp Combo Meter',
         "detail": 'LED display',
         "brands": ['ABB'],
-        "description": 'Volt-Amp Combo Meter — metering and monitoring instrument from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: LED display. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Volt-Amp Combo Meter — metering and monitoring instrument from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: LED display. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: LED display', 'Brand: ABB', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6335,7 +6335,7 @@ PRODUCTS = [
         "name": 'Frequency Meter',
         "detail": '45-65 Hz',
         "brands": ['Schneider'],
-        "description": 'Frequency Meter — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 45-65 Hz. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Frequency Meter — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 45-65 Hz. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: 45-65 Hz', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6345,7 +6345,7 @@ PRODUCTS = [
         "name": 'Power Factor Meter / APFC Relay',
         "detail": 'Capacitor bank control',
         "brands": ['Havells'],
-        "description": 'Power Factor Meter / APFC Relay — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Capacitor bank control. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Power Factor Meter / APFC Relay — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Capacitor bank control. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Capacitor bank control', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6355,7 +6355,7 @@ PRODUCTS = [
         "name": 'Hour Meter (Run-hour counter)',
         "detail": 'Maintenance tracking',
         "brands": ['ABB'],
-        "description": 'Hour Meter (Run-hour counter) — metering and monitoring instrument from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Maintenance tracking. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Hour Meter (Run-hour counter) — metering and monitoring instrument from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Maintenance tracking. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Maintenance tracking', 'Brand: ABB', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6365,7 +6365,7 @@ PRODUCTS = [
         "name": 'Pulse Counter',
         "detail": 'Event counting',
         "brands": ['Schneider'],
-        "description": 'Pulse Counter — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Event counting. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Pulse Counter — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Event counting. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Event counting', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6375,7 +6375,7 @@ PRODUCTS = [
         "name": 'Modular Current Transformer',
         "detail": 'Split-core or solid',
         "brands": ['Havells'],
-        "description": 'Modular Current Transformer — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Split-core or solid. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Modular Current Transformer — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Split-core or solid. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Split-core or solid', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6385,7 +6385,7 @@ PRODUCTS = [
         "name": 'Insulation Monitoring Device (IMD)',
         "detail": 'IT (ungrounded) systems',
         "brands": ['ABB'],
-        "description": 'Insulation Monitoring Device (IMD) — metering and monitoring instrument from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: IT (ungrounded) systems. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Insulation Monitoring Device (IMD) — metering and monitoring instrument from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: IT (ungrounded) systems. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: IT (ungrounded) systems', 'Brand: ABB', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6395,7 +6395,7 @@ PRODUCTS = [
         "name": 'Earth Leakage Monitoring Relay',
         "detail": 'Alarm-only, no trip',
         "brands": ['Schneider'],
-        "description": 'Earth Leakage Monitoring Relay — metering and monitoring instrument from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Alarm-only, no trip. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Earth Leakage Monitoring Relay — metering and monitoring instrument from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Alarm-only, no trip. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Alarm-only, no trip', 'Brand: Schneider', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6405,7 +6405,7 @@ PRODUCTS = [
         "name": 'Temperature Monitoring Relay (PT100)',
         "detail": 'Motor windings, panels',
         "brands": ['Havells'],
-        "description": 'Temperature Monitoring Relay (PT100) — metering and monitoring instrument from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Motor windings, panels. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
+        "description": 'Temperature Monitoring Relay (PT100) — metering and monitoring instrument from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Motor windings, panels. Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration. Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.',
         "sizes": ['Variants / Ratings: Motor windings, panels', 'Brand: Havells', 'Measures and displays electrical parameters for billing, energy management or SCADA/BMS integration.', 'Panel/DIN-mount, suited to UAE utility and facilities-management metering requirements.'],
     },
     {
@@ -6415,7 +6415,7 @@ PRODUCTS = [
         "name": 'Phase Indicator Lamp (Pilot Light)',
         "detail": 'R/Y/B LED, 1M',
         "brands": ['Legrand'],
-        "description": 'Phase Indicator Lamp (Pilot Light) — panel indication device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: R/Y/B LED, 1M. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
+        "description": 'Phase Indicator Lamp (Pilot Light) — panel indication device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: R/Y/B LED, 1M. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
         "sizes": ['Variants / Ratings: R/Y/B LED, 1M', 'Brand: Legrand', 'Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia.', '35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.'],
     },
     {
@@ -6425,7 +6425,7 @@ PRODUCTS = [
         "name": 'Triple Phase Indicator',
         "detail": '3 LEDs in 1 module',
         "brands": ['ABB'],
-        "description": 'Triple Phase Indicator — panel indication device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 3 LEDs in 1 module. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
+        "description": 'Triple Phase Indicator — panel indication device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 3 LEDs in 1 module. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
         "sizes": ['Variants / Ratings: 3 LEDs in 1 module', 'Brand: ABB', 'Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia.', '35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.'],
     },
     {
@@ -6435,7 +6435,7 @@ PRODUCTS = [
         "name": 'Modular Buzzer / Bell',
         "detail": '8-230 V',
         "brands": ['Schneider'],
-        "description": 'Modular Buzzer / Bell — panel indication device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 8-230 V. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
+        "description": 'Modular Buzzer / Bell — panel indication device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 8-230 V. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
         "sizes": ['Variants / Ratings: 8-230 V', 'Brand: Schneider', 'Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia.', '35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.'],
     },
     {
@@ -6445,7 +6445,7 @@ PRODUCTS = [
         "name": 'Signal Tower Module (DIN)',
         "detail": 'Multi-color status',
         "brands": ['Legrand'],
-        "description": 'Signal Tower Module (DIN) — panel indication device from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Multi-color status. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
+        "description": 'Signal Tower Module (DIN) — panel indication device from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Multi-color status. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
         "sizes": ['Variants / Ratings: Multi-color status', 'Brand: Legrand', 'Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia.', '35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.'],
     },
     {
@@ -6455,7 +6455,7 @@ PRODUCTS = [
         "name": 'Trip Indication Module',
         "detail": 'Shows which breaker tripped',
         "brands": ['ABB'],
-        "description": 'Trip Indication Module — panel indication device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Shows which breaker tripped. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
+        "description": 'Trip Indication Module — panel indication device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Shows which breaker tripped. Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia. 35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.',
         "sizes": ['Variants / Ratings: Shows which breaker tripped', 'Brand: ABB', 'Gives a clear visual or audible indication of circuit or phase status on the distribution board fascia.', '35 mm DIN-rail or modular mount, for residential, commercial and industrial panels across the UAE.'],
     },
     {
@@ -6465,7 +6465,7 @@ PRODUCTS = [
         "name": 'DIN Rail SMPS',
         "detail": '5/12/24/48 V DC, 10-960 W',
         "brands": ['Legrand'],
-        "description": 'DIN Rail SMPS — DIN-rail power supply module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 5/12/24/48 V DC, 10-960 W. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'DIN Rail SMPS — DIN-rail power supply module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 5/12/24/48 V DC, 10-960 W. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: 5/12/24/48 V DC, 10-960 W', 'Brand: Legrand', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6475,7 +6475,7 @@ PRODUCTS = [
         "name": 'Bell Transformer',
         "detail": '8/12/24 V AC',
         "brands": ['ABB'],
-        "description": 'Bell Transformer — DIN-rail power supply module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 8/12/24 V AC. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'Bell Transformer — DIN-rail power supply module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 8/12/24 V AC. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: 8/12/24 V AC', 'Brand: ABB', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6485,7 +6485,7 @@ PRODUCTS = [
         "name": 'Safety Isolating Transformer',
         "detail": '230/24 V',
         "brands": ['Schneider'],
-        "description": 'Safety Isolating Transformer — DIN-rail power supply module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 230/24 V. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'Safety Isolating Transformer — DIN-rail power supply module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 230/24 V. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: 230/24 V', 'Brand: Schneider', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6495,7 +6495,7 @@ PRODUCTS = [
         "name": 'DC-DC Converter (DIN)',
         "detail": 'Voltage conversion',
         "brands": ['Legrand'],
-        "description": 'DC-DC Converter (DIN) — DIN-rail power supply module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Voltage conversion. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'DC-DC Converter (DIN) — DIN-rail power supply module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Voltage conversion. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: Voltage conversion', 'Brand: Legrand', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6505,7 +6505,7 @@ PRODUCTS = [
         "name": 'DC UPS / Buffer Module',
         "detail": 'Ride-through for PLCs',
         "brands": ['ABB'],
-        "description": 'DC UPS / Buffer Module — DIN-rail power supply module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ride-through for PLCs. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'DC UPS / Buffer Module — DIN-rail power supply module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ride-through for PLCs. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: Ride-through for PLCs', 'Brand: ABB', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6515,7 +6515,7 @@ PRODUCTS = [
         "name": 'Redundancy Module',
         "detail": 'Dual SMPS setups',
         "brands": ['Schneider'],
-        "description": 'Redundancy Module — DIN-rail power supply module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Dual SMPS setups. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'Redundancy Module — DIN-rail power supply module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Dual SMPS setups. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: Dual SMPS setups', 'Brand: Schneider', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6525,7 +6525,7 @@ PRODUCTS = [
         "name": 'Battery Charger (DIN)',
         "detail": '12/24 V lead-acid / Li',
         "brands": ['Legrand'],
-        "description": 'Battery Charger (DIN) — DIN-rail power supply module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 12/24 V lead-acid / Li. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'Battery Charger (DIN) — DIN-rail power supply module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 12/24 V lead-acid / Li. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: 12/24 V lead-acid / Li', 'Brand: Legrand', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6535,7 +6535,7 @@ PRODUCTS = [
         "name": 'EV Charger Controller (DIN)',
         "detail": 'Mode 3 charging logic',
         "brands": ['ABB'],
-        "description": 'EV Charger Controller (DIN) — DIN-rail power supply module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mode 3 charging logic. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
+        "description": 'EV Charger Controller (DIN) — DIN-rail power supply module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mode 3 charging logic. Converts and conditions supply voltage for control, automation and charging circuits within the panel. 35 mm DIN-rail mount, for control panels and distribution boards across the UAE.',
         "sizes": ['Variants / Ratings: Mode 3 charging logic', 'Brand: ABB', 'Converts and conditions supply voltage for control, automation and charging circuits within the panel.', '35 mm DIN-rail mount, for control panels and distribution boards across the UAE.'],
     },
     {
@@ -6545,7 +6545,7 @@ PRODUCTS = [
         "name": 'Modular Socket (Universal / Schuko / BS / Indian)',
         "detail": '6/10/16 A',
         "brands": ['Havells'],
-        "description": 'Modular Socket (Universal / Schuko / BS / Indian) — DIN-mounted socket outlet from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 6/10/16 A. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
+        "description": 'Modular Socket (Universal / Schuko / BS / Indian) — DIN-mounted socket outlet from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 6/10/16 A. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
         "sizes": ['Variants / Ratings: 6/10/16 A', 'Brand: Havells', 'Provides a service power, data or USB outlet integrated into the distribution board or control panel.', 'Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.'],
     },
     {
@@ -6555,7 +6555,7 @@ PRODUCTS = [
         "name": 'RJ45 / USB DIN Module',
         "detail": 'Network/USB service ports',
         "brands": ['Schneider'],
-        "description": 'RJ45 / USB DIN Module — DIN-mounted socket outlet from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Network/USB service ports. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
+        "description": 'RJ45 / USB DIN Module — DIN-mounted socket outlet from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Network/USB service ports. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
         "sizes": ['Variants / Ratings: Network/USB service ports', 'Brand: Schneider', 'Provides a service power, data or USB outlet integrated into the distribution board or control panel.', 'Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.'],
     },
     {
@@ -6565,7 +6565,7 @@ PRODUCTS = [
         "name": 'Industrial Socket (DIN)',
         "detail": 'CEE 16 A',
         "brands": ['Legrand'],
-        "description": 'Industrial Socket (DIN) — DIN-mounted socket outlet from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: CEE 16 A. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
+        "description": 'Industrial Socket (DIN) — DIN-mounted socket outlet from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: CEE 16 A. Provides a service power, data or USB outlet integrated into the distribution board or control panel. Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.',
         "sizes": ['Variants / Ratings: CEE 16 A', 'Brand: Legrand', 'Provides a service power, data or USB outlet integrated into the distribution board or control panel.', 'Built to IEC 60884 / IEC 60309 as applicable, for UAE residential, commercial and industrial panels.'],
     },
     {
@@ -6575,7 +6575,7 @@ PRODUCTS = [
         "name": 'Pin Type Comb Busbar',
         "detail": '1P/2P/3P/4P, 63-100 A, 12/18/57 modules',
         "brands": ['Schneider'],
-        "description": 'Pin Type Comb Busbar — busbar / connection hardware from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1P/2P/3P/4P, 63-100 A, 12/18/57 modules. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Pin Type Comb Busbar — busbar / connection hardware from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1P/2P/3P/4P, 63-100 A, 12/18/57 modules. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 1P/2P/3P/4P, 63-100 A, 12/18/57 modules', 'Brand: Schneider', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6585,7 +6585,7 @@ PRODUCTS = [
         "name": 'Fork Type Comb Busbar',
         "detail": 'Same as above, fork connection',
         "brands": ['ABB'],
-        "description": 'Fork Type Comb Busbar — busbar / connection hardware from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Same as above, fork connection. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Fork Type Comb Busbar — busbar / connection hardware from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Same as above, fork connection. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Same as above, fork connection', 'Brand: ABB', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6595,7 +6595,7 @@ PRODUCTS = [
         "name": 'Busbar End Cover / Shroud',
         "detail": 'Insulation',
         "brands": ['Hager'],
-        "description": 'Busbar End Cover / Shroud — busbar / connection hardware from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Insulation. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Busbar End Cover / Shroud — busbar / connection hardware from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Insulation. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Insulation', 'Brand: Hager', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6605,7 +6605,7 @@ PRODUCTS = [
         "name": 'Busbar Feed-in Terminal',
         "detail": 'Feeds busbars with larger cables',
         "brands": ['Schneider'],
-        "description": 'Busbar Feed-in Terminal — busbar / connection hardware from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Feeds busbars with larger cables. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Busbar Feed-in Terminal — busbar / connection hardware from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Feeds busbars with larger cables. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Feeds busbars with larger cables', 'Brand: Schneider', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6615,7 +6615,7 @@ PRODUCTS = [
         "name": 'Neutral Link (Neutral Bar)',
         "detail": '4-24 ways',
         "brands": ['ABB'],
-        "description": 'Neutral Link (Neutral Bar) — busbar / connection hardware from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4-24 ways. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Neutral Link (Neutral Bar) — busbar / connection hardware from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4-24 ways. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 4-24 ways', 'Brand: ABB', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6625,7 +6625,7 @@ PRODUCTS = [
         "name": 'Earth Bar (PE Bar)',
         "detail": '4-24 ways',
         "brands": ['Hager'],
-        "description": 'Earth Bar (PE Bar) — busbar / connection hardware from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4-24 ways. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Earth Bar (PE Bar) — busbar / connection hardware from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 4-24 ways. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 4-24 ways', 'Brand: Hager', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6635,7 +6635,7 @@ PRODUCTS = [
         "name": 'Distribution Block (Power Splitter)',
         "detail": '1 in, multiple out, 80-500 A',
         "brands": ['Schneider'],
-        "description": 'Distribution Block (Power Splitter) — busbar / connection hardware from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1 in, multiple out, 80-500 A. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Distribution Block (Power Splitter) — busbar / connection hardware from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 1 in, multiple out, 80-500 A. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: 1 in, multiple out, 80-500 A', 'Brand: Schneider', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6645,7 +6645,7 @@ PRODUCTS = [
         "name": 'Busbar Support Insulator',
         "detail": 'Mounts busbars',
         "brands": ['ABB'],
-        "description": 'Busbar Support Insulator — busbar / connection hardware from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mounts busbars. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Busbar Support Insulator — busbar / connection hardware from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Mounts busbars. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Mounts busbars', 'Brand: ABB', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6655,7 +6655,7 @@ PRODUCTS = [
         "name": 'Tooth Comb Isolation Shroud',
         "detail": 'Covers unused busbar pins',
         "brands": ['Hager'],
-        "description": 'Tooth Comb Isolation Shroud — busbar / connection hardware from Hager, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Covers unused busbar pins. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
+        "description": 'Tooth Comb Isolation Shroud — busbar / connection hardware from Hager, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Covers unused busbar pins. Distributes supply from the incomer across multiple modular devices within the distribution board. Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.',
         "sizes": ['Variants / Ratings: Covers unused busbar pins', 'Brand: Hager', 'Distributes supply from the incomer across multiple modular devices within the distribution board.', 'Built to IEC 60947 busbar requirements and suited to DEWA and civil-defence approved installations across the UAE.'],
     },
     {
@@ -6665,7 +6665,7 @@ PRODUCTS = [
         "name": 'Screw Terminal Block',
         "detail": '2.5-95 mm2',
         "brands": ['Schneider'],
-        "description": 'Screw Terminal Block — DIN rail terminal block from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2.5-95 mm2. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Screw Terminal Block — DIN rail terminal block from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2.5-95 mm2. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: 2.5-95 mm2', 'Brand: Schneider', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6675,7 +6675,7 @@ PRODUCTS = [
         "name": 'Spring / Push-in Terminal',
         "detail": 'Fast wiring',
         "brands": ['Legrand'],
-        "description": 'Spring / Push-in Terminal — DIN rail terminal block from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fast wiring. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Spring / Push-in Terminal — DIN rail terminal block from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Fast wiring. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Fast wiring', 'Brand: Legrand', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6685,7 +6685,7 @@ PRODUCTS = [
         "name": 'Earth (PE) Terminal Block',
         "detail": 'Green-yellow, rail-bonded',
         "brands": ['ABB'],
-        "description": 'Earth (PE) Terminal Block — DIN rail terminal block from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Green-yellow, rail-bonded. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Earth (PE) Terminal Block — DIN rail terminal block from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Green-yellow, rail-bonded. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Green-yellow, rail-bonded', 'Brand: ABB', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6695,7 +6695,7 @@ PRODUCTS = [
         "name": 'Fuse Terminal Block',
         "detail": '5x20 mm glass fuse, with LED',
         "brands": ['Schneider'],
-        "description": 'Fuse Terminal Block — DIN rail terminal block from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 5x20 mm glass fuse, with LED. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Fuse Terminal Block — DIN rail terminal block from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 5x20 mm glass fuse, with LED. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: 5x20 mm glass fuse, with LED', 'Brand: Schneider', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6705,7 +6705,7 @@ PRODUCTS = [
         "name": 'Disconnect / Knife Terminal',
         "detail": 'Test isolation',
         "brands": ['Legrand'],
-        "description": 'Disconnect / Knife Terminal — DIN rail terminal block from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Test isolation. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Disconnect / Knife Terminal — DIN rail terminal block from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Test isolation. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Test isolation', 'Brand: Legrand', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6715,7 +6715,7 @@ PRODUCTS = [
         "name": 'Double / Triple Deck Terminal',
         "detail": 'Space saving',
         "brands": ['ABB'],
-        "description": 'Double / Triple Deck Terminal — DIN rail terminal block from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Space saving. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Double / Triple Deck Terminal — DIN rail terminal block from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Space saving. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Space saving', 'Brand: ABB', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6725,7 +6725,7 @@ PRODUCTS = [
         "name": 'Sensor / Actuator Terminal',
         "detail": '3-wire field devices',
         "brands": ['Schneider'],
-        "description": 'Sensor / Actuator Terminal — DIN rail terminal block from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 3-wire field devices. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Sensor / Actuator Terminal — DIN rail terminal block from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 3-wire field devices. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: 3-wire field devices', 'Brand: Schneider', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6735,7 +6735,7 @@ PRODUCTS = [
         "name": 'Diode / LED Terminal Block',
         "detail": 'Logic and indication',
         "brands": ['Legrand'],
-        "description": 'Diode / LED Terminal Block — DIN rail terminal block from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Logic and indication. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Diode / LED Terminal Block — DIN rail terminal block from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Logic and indication. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Logic and indication', 'Brand: Legrand', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6745,7 +6745,7 @@ PRODUCTS = [
         "name": 'Jumper Bars / Cross-connectors',
         "detail": 'Bridge terminals',
         "brands": ['ABB'],
-        "description": 'Jumper Bars / Cross-connectors — DIN rail terminal block from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bridge terminals. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Jumper Bars / Cross-connectors — DIN rail terminal block from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bridge terminals. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Bridge terminals', 'Brand: ABB', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6755,7 +6755,7 @@ PRODUCTS = [
         "name": 'End Plates & End Clamps',
         "detail": 'Terminate rows',
         "brands": ['Schneider'],
-        "description": 'End Plates & End Clamps — DIN rail terminal block from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Terminate rows. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'End Plates & End Clamps — DIN rail terminal block from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Terminate rows. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Terminate rows', 'Brand: Schneider', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6765,7 +6765,7 @@ PRODUCTS = [
         "name": 'Marker Strips / Tags',
         "detail": 'Identification',
         "brands": ['Legrand'],
-        "description": 'Marker Strips / Tags — DIN rail terminal block from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Identification. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
+        "description": 'Marker Strips / Tags — DIN rail terminal block from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Identification. Provides a secure, code-compliant termination point for field wiring within the panel. 35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.',
         "sizes": ['Variants / Ratings: Identification', 'Brand: Legrand', 'Provides a secure, code-compliant termination point for field wiring within the panel.', '35 mm DIN-rail mount, built to IEC 60947-7 and suited to UAE panel-building practice.'],
     },
     {
@@ -6775,7 +6775,7 @@ PRODUCTS = [
         "name": 'Wi-Fi Smart Breaker (Smart MCB)',
         "detail": 'Remote ON/OFF plus energy monitoring',
         "brands": ['Legrand'],
-        "description": 'Wi-Fi Smart Breaker (Smart MCB) — smart / building automation module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote ON/OFF plus energy monitoring. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Wi-Fi Smart Breaker (Smart MCB) — smart / building automation module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Remote ON/OFF plus energy monitoring. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Remote ON/OFF plus energy monitoring', 'Brand: Legrand', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6785,7 +6785,7 @@ PRODUCTS = [
         "name": 'Smart RCBO',
         "detail": 'Leakage alerts via app',
         "brands": ['Schneider'],
-        "description": 'Smart RCBO — smart / building automation module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Leakage alerts via app. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Smart RCBO — smart / building automation module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Leakage alerts via app. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Leakage alerts via app', 'Brand: Schneider', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6795,7 +6795,7 @@ PRODUCTS = [
         "name": 'Zigbee / Wi-Fi DIN Relay Module',
         "detail": 'Home automation (Tuya, Sonoff, Shelly)',
         "brands": ['ABB'],
-        "description": 'Zigbee / Wi-Fi DIN Relay Module — smart / building automation module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Home automation (Tuya, Sonoff, Shelly). Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Zigbee / Wi-Fi DIN Relay Module — smart / building automation module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Home automation (Tuya, Sonoff, Shelly). Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Home automation (Tuya, Sonoff, Shelly)', 'Brand: ABB', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6805,7 +6805,7 @@ PRODUCTS = [
         "name": 'KNX Actuators (Switch / Dimmer / Blind)',
         "detail": 'Building automation',
         "brands": ['Legrand'],
-        "description": 'KNX Actuators (Switch / Dimmer / Blind) — smart / building automation module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Building automation. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'KNX Actuators (Switch / Dimmer / Blind) — smart / building automation module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Building automation. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Building automation', 'Brand: Legrand', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6815,7 +6815,7 @@ PRODUCTS = [
         "name": 'KNX Power Supply & IP Router',
         "detail": 'KNX bus infrastructure',
         "brands": ['Schneider'],
-        "description": 'KNX Power Supply & IP Router — smart / building automation module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: KNX bus infrastructure. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'KNX Power Supply & IP Router — smart / building automation module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: KNX bus infrastructure. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: KNX bus infrastructure', 'Brand: Schneider', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6825,7 +6825,7 @@ PRODUCTS = [
         "name": 'DALI Gateway / Controller',
         "detail": 'Lighting control',
         "brands": ['ABB'],
-        "description": 'DALI Gateway / Controller — smart / building automation module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Lighting control. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'DALI Gateway / Controller — smart / building automation module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Lighting control. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Lighting control', 'Brand: ABB', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6835,7 +6835,7 @@ PRODUCTS = [
         "name": 'Modbus Gateway (RS-485 to TCP)',
         "detail": 'Integrates meters with SCADA',
         "brands": ['Legrand'],
-        "description": 'Modbus Gateway (RS-485 to TCP) — smart / building automation module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Integrates meters with SCADA. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Modbus Gateway (RS-485 to TCP) — smart / building automation module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Integrates meters with SCADA. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Integrates meters with SCADA', 'Brand: Legrand', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6845,7 +6845,7 @@ PRODUCTS = [
         "name": 'Micro PLC / Logic Module',
         "detail": 'e.g. Siemens LOGO!, Schneider Zelio, ABB CL',
         "brands": ['Schneider'],
-        "description": 'Micro PLC / Logic Module — smart / building automation module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: e.g. Siemens LOGO!, Schneider Zelio, ABB CL. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Micro PLC / Logic Module — smart / building automation module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: e.g. Siemens LOGO!, Schneider Zelio, ABB CL. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: e.g. Siemens LOGO!, Schneider Zelio, ABB CL', 'Brand: Schneider', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6855,7 +6855,7 @@ PRODUCTS = [
         "name": 'Remote I/O Module (DIN)',
         "detail": 'Digital/analog I/O over Modbus',
         "brands": ['ABB'],
-        "description": 'Remote I/O Module (DIN) — smart / building automation module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Digital/analog I/O over Modbus. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Remote I/O Module (DIN) — smart / building automation module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Digital/analog I/O over Modbus. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Digital/analog I/O over Modbus', 'Brand: ABB', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6865,7 +6865,7 @@ PRODUCTS = [
         "name": 'GSM / 4G Controller',
         "detail": 'SMS/remote pump and gate control',
         "brands": ['Legrand'],
-        "description": 'GSM / 4G Controller — smart / building automation module from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: SMS/remote pump and gate control. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'GSM / 4G Controller — smart / building automation module from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: SMS/remote pump and gate control. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: SMS/remote pump and gate control', 'Brand: Legrand', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6875,7 +6875,7 @@ PRODUCTS = [
         "name": 'IoT Edge Gateway (DIN)',
         "detail": 'MQTT/cloud data',
         "brands": ['Schneider'],
-        "description": 'IoT Edge Gateway (DIN) — smart / building automation module from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: MQTT/cloud data. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'IoT Edge Gateway (DIN) — smart / building automation module from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: MQTT/cloud data. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: MQTT/cloud data', 'Brand: Schneider', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6885,7 +6885,7 @@ PRODUCTS = [
         "name": 'Smart Load Controller',
         "detail": 'Solar export / load priority',
         "brands": ['ABB'],
-        "description": 'Smart Load Controller — smart / building automation module from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Solar export / load priority. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
+        "description": 'Smart Load Controller — smart / building automation module from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Solar export / load priority. Adds remote monitoring, control or building-automation integration to the distribution board or panel. DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.',
         "sizes": ['Variants / Ratings: Solar export / load priority', 'Brand: ABB', 'Adds remote monitoring, control or building-automation integration to the distribution board or panel.', 'DIN-rail mount, for smart home and building management system (BMS) integration across the UAE.'],
     },
     {
@@ -6895,7 +6895,7 @@ PRODUCTS = [
         "name": 'DC Isolator',
         "detail": '2P/4P, 1000 V DC',
         "brands": ['ABB'],
-        "description": 'DC Isolator — DC-side solar PV protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 1000 V DC. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
+        "description": 'DC Isolator — DC-side solar PV protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 2P/4P, 1000 V DC. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
         "sizes": ['Variants / Ratings: 2P/4P, 1000 V DC', 'Brand: ABB', 'Protects and isolates the DC side of a solar PV installation.', 'Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.'],
     },
     {
@@ -6905,7 +6905,7 @@ PRODUCTS = [
         "name": 'PV String Fuse Holder',
         "detail": '10x38 gPV',
         "brands": ['Schneider'],
-        "description": 'PV String Fuse Holder — DC-side solar PV protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: 10x38 gPV. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
+        "description": 'PV String Fuse Holder — DC-side solar PV protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: 10x38 gPV. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
         "sizes": ['Variants / Ratings: 10x38 gPV', 'Brand: Schneider', 'Protects and isolates the DC side of a solar PV installation.', 'Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.'],
     },
     {
@@ -6915,7 +6915,7 @@ PRODUCTS = [
         "name": 'DC MCB (Alfanar, up to 1000V)',
         "detail": 'Up to 1000 V',
         "brands": ['Alfanar'],
-        "description": 'DC MCB — DC-side solar PV protection device from Alfanar, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to 1000 V. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
+        "description": 'DC MCB — DC-side solar PV protection device from Alfanar, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Up to 1000 V. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
         "sizes": ['Variants / Ratings: Up to 1000 V', 'Brand: Alfanar', 'Protects and isolates the DC side of a solar PV installation.', 'Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.'],
     },
     {
@@ -6925,7 +6925,7 @@ PRODUCTS = [
         "name": 'DC SPD',
         "detail": 'Type 2 PV',
         "brands": ['ABB'],
-        "description": 'DC SPD — DC-side solar PV protection device from ABB, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Type 2 PV. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
+        "description": 'DC SPD — DC-side solar PV protection device from ABB, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Type 2 PV. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
         "sizes": ['Variants / Ratings: Type 2 PV', 'Brand: ABB', 'Protects and isolates the DC side of a solar PV installation.', 'Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.'],
     },
     {
@@ -6935,7 +6935,7 @@ PRODUCTS = [
         "name": 'Reverse Current Protection Diode',
         "detail": 'String protection',
         "brands": ['Schneider'],
-        "description": 'Reverse Current Protection Diode — DC-side solar PV protection device from Schneider, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: String protection. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
+        "description": 'Reverse Current Protection Diode — DC-side solar PV protection device from Schneider, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: String protection. Protects and isolates the DC side of a solar PV installation. Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.',
         "sizes": ['Variants / Ratings: String protection', 'Brand: Schneider', 'Protects and isolates the DC side of a solar PV installation.', 'Built to IEC 60947-3 / IEC 61643-31 DC ratings, for UAE solar PV installations.'],
     },
     {
@@ -6945,7 +6945,7 @@ PRODUCTS = [
         "name": 'Pin / Bootlace Ferrules',
         "detail": 'Wire termination',
         "brands": ['Gewiss'],
-        "description": 'Pin / Bootlace Ferrules — panel wiring accessory from Gewiss, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Wire termination. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Pin / Bootlace Ferrules — panel wiring accessory from Gewiss, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Wire termination. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Wire termination', 'Brand: Gewiss', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -6955,7 +6955,7 @@ PRODUCTS = [
         "name": 'Ring / Fork Lugs',
         "detail": 'Stud terminals',
         "brands": ['Legrand'],
-        "description": 'Ring / Fork Lugs — panel wiring accessory from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Stud terminals. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Ring / Fork Lugs — panel wiring accessory from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Stud terminals. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Stud terminals', 'Brand: Legrand', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -6965,7 +6965,7 @@ PRODUCTS = [
         "name": 'Cable Trunking (Slotted Duct)',
         "detail": 'Wire routing',
         "brands": ['Havells'],
-        "description": 'Cable Trunking (Slotted Duct) — panel wiring accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Wire routing. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Cable Trunking (Slotted Duct) — panel wiring accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Wire routing. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Wire routing', 'Brand: Havells', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -6975,7 +6975,7 @@ PRODUCTS = [
         "name": 'Spiral Wrap / Cable Ties',
         "detail": 'Bundling',
         "brands": ['Gewiss'],
-        "description": 'Spiral Wrap / Cable Ties — panel wiring accessory from Gewiss, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bundling. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Spiral Wrap / Cable Ties — panel wiring accessory from Gewiss, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Bundling. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Bundling', 'Brand: Gewiss', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -6985,7 +6985,7 @@ PRODUCTS = [
         "name": 'Wire Markers / Heat-shrink Labels',
         "detail": 'Circuit ID',
         "brands": ['Legrand'],
-        "description": 'Wire Markers / Heat-shrink Labels — panel wiring accessory from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Circuit ID. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Wire Markers / Heat-shrink Labels — panel wiring accessory from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Circuit ID. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Circuit ID', 'Brand: Legrand', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -6995,7 +6995,7 @@ PRODUCTS = [
         "name": 'Circuit Legend Card / Chart Holder',
         "detail": 'Required by regulations',
         "brands": ['Havells'],
-        "description": 'Circuit Legend Card / Chart Holder — panel wiring accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Required by regulations. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Circuit Legend Card / Chart Holder — panel wiring accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Required by regulations. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Required by regulations', 'Brand: Havells', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -7005,7 +7005,7 @@ PRODUCTS = [
         "name": 'Panel Fan & Filter (DIN-controlled)',
         "detail": 'Ventilation',
         "brands": ['Gewiss'],
-        "description": 'Panel Fan & Filter (DIN-controlled) — panel wiring accessory from Gewiss, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ventilation. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Panel Fan & Filter (DIN-controlled) — panel wiring accessory from Gewiss, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Ventilation. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Ventilation', 'Brand: Gewiss', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -7015,7 +7015,7 @@ PRODUCTS = [
         "name": 'Anti-condensation Heater',
         "detail": 'Moisture control',
         "brands": ['Legrand'],
-        "description": 'Anti-condensation Heater — panel wiring accessory from Legrand, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Moisture control. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Anti-condensation Heater — panel wiring accessory from Legrand, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Moisture control. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Moisture control', 'Brand: Legrand', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
@@ -7025,7 +7025,7 @@ PRODUCTS = [
         "name": 'Panel LED Light + Door Switch',
         "detail": 'Maintenance lighting',
         "brands": ['Havells'],
-        "description": 'Panel LED Light + Door Switch — panel wiring accessory from Havells, stocked by Buildora Materials for distribution boards and control panels across the UAE. Available in: Maintenance lighting. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
+        "description": 'Panel LED Light + Door Switch — panel wiring accessory from Havells, supplied by Buildora Materials for distribution boards and control panels across the UAE. Available in: Maintenance lighting. Used for wire termination, routing, identification or panel ventilation inside the distribution board. Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.',
         "sizes": ['Variants / Ratings: Maintenance lighting', 'Brand: Havells', 'Used for wire termination, routing, identification or panel ventilation inside the distribution board.', 'Standard panel-building accessory for UAE residential, commercial and industrial distribution boards.'],
     },
     {
