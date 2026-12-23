@@ -78,6 +78,48 @@ _add("omron-e2v-all-metal-proximity-sensor", ["Size and sensing distance", "Conn
     for m, x, far in (("M12", 2, 0), ("M12", 4, 1), ("M18", 5, 0), ("M18", 8, 1), ("M30", 10, 0), ("M30", 15, 1))
     for c, s, only_no in (("Pre-wired, 2 m", " 2M", 0), ("M12 connector", "-M1", 0), ("M12 pre-wired connector, 0.3 m", "-M1TJ 0.3M", 1))[:3 if far else 1]
     for o, p in (("PNP", "B"), ("NPN", "C")) for k, n in (("NO", 1), ("NC", 2))[:1 if only_no else 2]}, "E2V-X2B1 2M")
+_add("omron-e2a-cylindrical-proximity-sensor", ["Size and sensing distance", "Barrel", "Connection", "Output", "Contact"], {
+    (f"{m}, {int(d)} mm, {'shielded' if h == 'S' else 'non-shielded'}", b, c, o, k): f"E2A-{body}{m[1:].zfill(2)}{x}{h}{d}-{w}-{p}{n}{' 2M' if w == 'WP' else ''}"
+    for m, h, d, barrels in (("M8", "S", "02", "KL"), ("M8", "N", "04", "KL"), ("M12", "S", "04", "KL"), ("M12", "N", "08", "KL"), ("M18", "S", "08", "KL"),
+                             ("M18", "N", "16", "KL"), ("M30", "S", "15", "KL"), ("M30", "N", "20", "K"), ("M30", "N", "30", "L"))
+    for b, x in (("Short", "K"), ("Long", "L")) if x in barrels
+    for c, w, body in ((("Pre-wired 2 m, stainless steel", "WP", "S"), ("M12 connector, stainless steel", "M1", "S"), ("M12 connector, brass", "M1", "M"),
+                        ("M8 connector, stainless steel", "M5", "S")) if m == "M8" else (("Pre-wired 2 m, brass", "WP", "M"), ("M12 connector, brass", "M1", "M")))
+    for o, p in (("PNP", "B"), ("NPN", "C")) for k, n in (("NO", 1), ("NC", 2))}, "E2A-M12KS04-WP-B1 2M")
+_add("omron-e2e-small-diameter-proximity-sensor", ["Size and sensing distance", "Connection", "Output", "Contact"], {
+    (f"{m}, {d} mm, {h}", c, o, k): f"E2E-{x}-{w}-{p}{n}{s}"
+    for m, d, h, x, conns in (
+        ("3 mm dia.", "0.8", "shielded", "C03SR8", "WJ"), ("4 mm dia.", "1.2", "shielded", "C04S12", "WJM"), ("5.4 mm dia.", "1", "shielded", "C05S01", "W"),
+        ("6.5 mm dia.", "2", "shielded", "C06S02", "WJM"), ("M4", "0.8", "shielded", "S04SR8", "WJ"), ("M5", "1.2", "shielded", "S05S12", "WJM"),
+        ("3 mm dia.", "2", "unshielded", "C03N02", "WJ"), ("4 mm dia.", "3", "unshielded", "C04N03", "WJM"), ("6.5 mm dia.", "4", "unshielded", "C06N04", "WJM"),
+        ("M4", "2", "unshielded", "S04N02", "WJ"), ("M5", "3", "unshielded", "S05N03", "WJM"))
+    for c, w, s in (("Pre-wired, 2 m", "WC", " 2M"), ("Pre-wired, 5 m", "WC", " 5M"), ("M8 pre-wired connector, 0.3 m", "CJ", " 0.3M"), ("M8 connector", "MC", ""))
+    if {"WC": "W", "CJ": "J", "MC": "M"}[w] in conns
+    for o, p in (("PNP", "B"), ("NPN", "C")) for k, n in (("NO", 1), ("NC", 2))}, "E2E-S05S12-WC-B1 2M")
+_add("omron-e2em-extended-range-proximity-sensor", ["Size and sensing distance", "Output", "Connection", "Contact"], {
+    (t, o, c, k): f"E2EM-X{x}{p}{n}{s}"
+    for t, x, two, three in (("M8, 2 mm, shielded", "2", 0, 1), ("M12, 4 mm, shielded", "4", 1, 1), ("M18, 8 mm, shielded", "8", 1, 1), ("M30, 15 mm, shielded", "15", 1, 1),
+                             ("M18, 16 mm, unshielded", "16M", 1, 0), ("M30, 30 mm, unshielded", "30M", 1, 0))
+    for o, p, c, s, ok in (("PNP, 3-wire", "B", "Pre-wired", "", three), ("PNP, 3-wire", "B", "Connector", "-M1", three), ("NPN, 3-wire", "C", "Pre-wired", "", three),
+                           ("NPN, 3-wire", "C", "Connector", "-M1", three), ("DC 2-wire", "X", "Pre-wired", "", two)) if ok
+    for k, n in (("NO", 1), ("NC", 2))}, "E2EM-X4B1")
+_add("omron-e3fc-stainless-steel-photoelectric-sensor", ["Type", "Output", "Connection"], {
+    (t, o, c): f"E3FC-{x}{p}{n}{y}{s}" for t, x, y in (("Through-beam, 20 m", "T", 1), ("Retro-reflective, 0.1 to 4 m", "R", 1),
+        ("Diffuse-reflective, 300 mm, red light", "D", 2), ("Diffuse-reflective, 1 m, red light", "D", 3), ("Diffuse-reflective, 300 mm, infrared", "D", 5),
+        ("Diffuse-reflective, 1 m, infrared", "D", 6), ("Background suppression, 100 mm", "L", 1), ("Background suppression, 200 mm", "L", 2),
+        ("Transparent objects, 100 to 500 mm", "B", 1))
+    for o, p in (("PNP", "P"), ("NPN", "N")) for c, n, s in (("Pre-wired, 2 m", 1, " 2M"), ("M12 connector", 2, ""))}, "E3FC-DP12 2M")
+_add("omron-e3t-ultracompact-photoelectric-sensor", ["Type", "Output", "Operation"], {
+    (t, o, k): f"E3T-{x}{n + i}{s} 2M" for t, x, s, modes in (
+        *((f"Through-beam {d}, {'side view' if b == 'S' else 'flat'}, {light}{', M3 mounting' if m else ''}", f"{b}T{r}", m + f, "LD")
+          for b, m, ds in (("S", "", (("2 m", 3), ("1 m", 1), ("300 mm", 2))), ("F", "", (("500 mm", 1), ("300 mm", 2))), ("S", "M", (("1 m", 1), ("300 mm", 2))))
+          for f, light in (("", "red light"), ("F", "infrared")) for d, r in ds),
+        ("Retro-reflective, 200 mm with E39-R4", "SR4", "", "LD"),
+        *((f"{t}, M3 mounting" if m else t, x, m, "LD") for m in ("", "M") for t, x in (("Diffuse-reflective, 5 to 30 mm", "FD1"),
+          ("Limited-reflective, 5 to 15 mm", "SL1"), ("Limited-reflective, 5 to 30 mm", "SL2"))),
+        ("Background suppression, 1 to 15 mm", "FL1", "", "LD"), ("Background suppression, 1 to 30 mm", "FL2", "", "LD"),
+        ("Cylindrical, through-beam, 1 m", "CT1", "", "D"), ("Cylindrical, through-beam, 500 mm", "CT2", "S", "D"), ("Cylindrical, diffuse, 3 to 50 mm", "CD1", "", "L"))
+    for o, n in (("PNP", 3), ("NPN", 1)) for i, k in enumerate(("Light-ON", "Dark-ON")) if k[0] in modes}, "E3T-ST13 2M")
 _add("omron-e2fm-stainless-steel-proximity-sensor", ["Size", "Output", "Connection"], {
     (m, o, c): f"E2FM-X{x}{s}" for m, x in (("M8, 1.5 mm", "1R5"), ("M12, 2 mm", "2"), ("M18, 5 mm", "5"), ("M30, 10 mm", "10"))
     for o, c, s in (("PNP, NO", "Pre-wired, 2 m", "B1 2M"), ("PNP, NO", "M12 connector", "B1-M1"), ("NPN, NO", "Pre-wired, 2 m", "C1 2M"),
