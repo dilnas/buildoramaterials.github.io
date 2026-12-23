@@ -629,17 +629,6 @@ PRODUCTS = [
         "sizes": ["Size: 25 x 3 mm, 25 x 4 mm, 40 x 4 mm", "Material: high conductivity annealed copper, bare", "Coil length: 25 m or 50 m (25 x 3 mm), 50 m (25 x 4 mm), 30 m (40 x 4 mm)", "Supply: full coils only"],
     },
     {
-        "slug": "furse-air-terminals",
-        "wa_name": "Furse Air Terminals",
-        "category": "earthing", "image": "furse-air-rod-with-base.webp",
-        "name": "Furse Air Terminals",
-        "detail": "Copper and aluminium air rods, bases and fixings",
-        "price": 1000,
-        "brands": ["Furse"],
-        "description": "Furse air rods, bases and fixings that form the strike-interception point of a lightning protection system. The rods are high conductivity hard drawn copper or aluminium with rolled threads, supplied with a locknut.",
-        "sizes": ["Rod length: 500, 1,000, 1,500, 2,000 and 3,000 mm (15 mm rod); 500 and 1,000 mm (10 mm rod)", "Material: copper or aluminium", "Diameter: 15 mm (M16 thread) or 10 mm (M10 thread)", "Free-standing air rods: 0.5 m to 10 m height, with concrete bases"],
-    },
-    {
         "slug": "protection-accessories",
         "wa_name": "Protection Accessories",
         "category": "earthing", "image": "prod-prot-acc.webp",

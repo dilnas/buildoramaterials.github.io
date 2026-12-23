@@ -98,6 +98,7 @@ PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/pro
 # there (one paint brush is "Box"), so those pages show "Quantity" without a unit and the customer can set it in the quote list.
 UNIT = {"Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Length": "length", "Set": "set", "Bundle": "bundle", "Dozen": "dozen"}
 UNIT_BY_SLUG = {"furse-copper-tape": "coil",      # each part number is one coil length
+                "furse-pvc-covered-copper-tape": "coil", "furse-flexible-copper-braid": "m", "himel-nylon-cable-ties": "pack",
                 "hotace-conduit-hd-25mm": "length",
                 "decoduct-pliable-corrugated-conduit-light-gauge": "", "kedbrooke-kfc-25-pvc-coated-flexible-conduit": ""}
 
