@@ -277,3 +277,12 @@ _add("gewiss-brn-cable-tray", ["Type", "Height", "Width", "Finish"], {(t, f"{h} 
     for w, wl in ((65, "C"), (95, "D"), (155, "F"), (215, "H"), (305, "L"), (395, "P"), (515, "U"), (605, "X")) if h == 50 or w > 65
     for f, d in (("Z275", "013"), ("HDG", "023"))}, "MVH0013GH")
 _add("weidmuller-zap-tw-zdu-zpe-2-5n-end-plate", ["Type"], {("For 2.5N blocks, dark beige, pack of 20",): "1933790000", ("For 2.5N/4AN blocks, orange, pack of 50",): "1349290000"}, "1933790000")
+
+# Batch uaesmall
+_add("cmp-brass-earth-tags", ["Thread", "Size"], {**{("Metric", f"M{n}"): f"{n}ET" for n in (16, 20, 25, 32, 40, 50, 63, 75, 90, 100)},
+    **{("NPT", s + " inch"): f"{c}NPTET" for s, c in (("1/2", "050"), ("3/4", "075"), ("1", "100"), ("1 1/4", "125"), ("1 1/2", "150"), ("2", "200"), ("2 1/2", "250"), ("3", "300"), ("3 1/2", "350"), ("4", "400"))}}, "20ET")
+_add("schneider-s3d-wall-mounted-steel-enclosure", ["Size (H x W x D)"], {("400 x 300 x 200 mm, IP66",): "NSYS3D4320", ("1400 x 1000 x 300 mm, double door, IP55",): "NSYS3D141030D"}, "NSYS3D4320")
+_add("littelfuse-217-series-5x20-glass-fuse", ["Current rating"], {(a + " A",): "0217" + c for a, c in (x.split(":") for x in (
+    "0.032:.032 0.04:.040 0.05:.050 0.063:.063 0.08:.080 0.1:.100 0.125:.125 0.16:.160 0.2:.200 0.25:.250 0.315:.315 0.4:.400 0.5:.500 0.63:.630 0.8:.800 1:001 1.25:1.25 1.6:01.6 "
+    "2:002 2.5:02.5 3.15:3.15 4:004 5:005 6.3:06.3 8:008 10:010 15:015").split())}, "0217.500")
+_add("energizer-rechargeable-battery-aa-9v", ["Size"], {("AA, 2300 mAh",): "NH15-2300", ("9V, 175 mAh",): "NH22-175"}, "NH15-2300")
