@@ -398,21 +398,22 @@
 .pd-pick input:checked+span{border-color:var(--green);background:var(--green);color:#fff;font-weight:600}
 .pd-pick input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
 .pd-options select,.pd-options input[type=number]{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
-.pd-options input[type=number]{width:84px;appearance:textfield;-moz-appearance:textfield}
+.pd-options input[type=number]{width:84px;text-align:right;appearance:textfield;-moz-appearance:textfield}
 .pd-options input[type=number]::-webkit-inner-spin-button,.pd-options input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
 .pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
+.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
-.pd-options[data-only-qty] .pd-options-grid{display:block}
-.pd-options[data-only-qty] .pd-field{flex-direction:row;align-items:center;gap:10px}
+.pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
+@media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Elsewedy CF-160 Coaxial Cable" data-unit="m" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide">Quantity (m)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Elsewedy CF-160 Coaxial Cable" data-unit="m" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (m)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
