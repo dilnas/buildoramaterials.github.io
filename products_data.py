@@ -499,11 +499,12 @@ PRODUCTS = [
         "wa_name": "Fenomastic Paint",
         "category": "painting", "image": "prod-fenomastic.webp",
         "name": "Fenomastic Paint",
-        "detail": "Jotun Fenomastic pure colours interior and exterior range",
+        "detail": "Jotun Fenomastic Pure Colours interior paint, matt emulsion and matt enamel",
         "price": 400,
-        "brands": ["Jotun"],
-        "description": "Jotun's Fenomastic Pure Colours range delivers premium, richly-pigmented interior and exterior emulsions with a smooth, durable finish and a wide designer colour palette. A popular choice for villas and commercial interiors seeking a premium paint specification.",
-        "sizes": ["Pack size: 1L, 4L, 18L", "Coverage: approx. 13–15 sq.m/L per coat", "Finish: matt, silk", "Range: interior and exterior formulations"],
+        "brands": ["Jotun"], "spec_table": True,
+        # Source: Jotun TDS 5422 (06.06.2023) and 5401 (17.03.2022). Both sheets are matt and interior only.
+        "description": "Jotun Fenomastic Pure Colours paint for interior walls and ceilings, in two matt types. Emulsion Matt is an acrylic emulsion thinned with water, with a washable finish and very low VOC. Enamel Matt is an alkyd topcoat made to resist yellowing, and it also suits wood and steel. Tell us the type, colour code and pack size for a quotation.",
+        "sizes": ["Pack size: 1 L, 4 L, 18 L", "Use: interior surfaces", "Emulsion Matt coverage: 6.4 to 11.67 m²/L per coat (theoretical)", "Enamel Matt coverage: 12 to 17 m²/L per coat (theoretical)", "VOC: 16 g/L (Emulsion Matt), 382 g/L (Enamel Matt)", "Overcoat after: 6 h (Emulsion Matt), 15 h (Enamel Matt) at 23 °C", "Primer: Fenomastic Emulsion Primer or PVA Primer, 1 coat", "Jotun product code: 5422 (Emulsion Matt), 5401 (Enamel Matt)"],
     },
     {
         "slug": "emulsion-paint",
@@ -697,11 +698,12 @@ PRODUCTS = [
         "wa_name": "Furse Copper Tape",
         "category": "earthing", "image": "furse-copper-tape-25x3.webp",
         "name": "Furse Copper Tape",
-        "detail": "25x3mm and 40x4mm bare copper tape for earthing",
+        "detail": "Bare copper tape for earthing, 25 x 3, 25 x 4 and 40 x 4 mm",
         "price": 500,
-        "brands": ["Furse"],
-        "description": "Bare copper tape used as down-conductors and bonding conductors in lightning protection and earthing installations. Furse copper tape is UV-stable, corrosion-resistant and suited to both surface-fixed and buried applications.",
-        "sizes": ["Size: 25x3mm, 25x4mm, 40x4mm", "Material: high-conductivity bare copper", "Coil length: 25m, 50m rolls", "Fixings: saddles, tape clips at 1m centres"],
+        "brands": ["Furse"], "spec_table": True,
+        # Source: Furse UK catalogue (June 2015), PDF p. 28.
+        "description": "Furse bare copper tape in high conductivity annealed copper, used for down conductors and bonding conductors in lightning protection and earthing installations. Furse sells it in full coils only, so round your quantity up to the coil length for the size you need.",
+        "sizes": ["Size: 25 x 3 mm, 25 x 4 mm, 40 x 4 mm", "Material: high conductivity annealed copper, bare", "Coil length: 25 m or 50 m (25 x 3 mm), 50 m (25 x 4 mm), 30 m (40 x 4 mm)", "Supply: full coils only"],
     },
     {
         "slug": "furse-air-terminals",
@@ -897,9 +899,11 @@ PRODUCTS = [
         "name": "Pipe Insulation (Aerofoam)",
         "detail": "Elastomeric foam insulation tubes and sheets for AC pipes",
         "price": 300,
-        "brands": ["Aerofoam", "GoFlex"],
-        "description": "Elastomeric closed-cell foam insulation tubes and sheets for AC refrigerant and chilled water pipework, preventing condensation and heat gain. Aerofoam and GoFlex products carry class-O fire rating suited to UAE civil defence requirements.",
-        "sizes": ["Tube diameter: 6mm–114mm bore", "Wall thickness: 9mm, 13mm, 19mm, 25mm", "Fire rating: Class O / Class 1", "Length: 2m tube lengths"],
+        "brands": ["Aerofoam", "GoFlex"], "spec_table": True,
+        # Source: Aerofoam NBR Tube 25 mm sheet H40525 (07/2026): bore, length, temperature, lambda, Euroclass.
+        # Wall thicknesses, Class O and Class 1: Aerofoam NBR brochure (2013), p. 3-4. No GoFlex datasheet on file.
+        "description": "Flexible closed-cell elastomeric foam (NBR) insulation for air-conditioning, refrigerant and chilled water pipework, used to control condensation and heat gain. The data below is for Aerofoam NBR tube; the bore range depends on the wall thickness. For GoFlex, ask us for the maker's datasheet with your quotation.",
+        "sizes": ["Tube bore: 6 to 114 mm (25 mm wall)", "Wall thickness: 9, 13, 19 and 25 mm", "Tube length: 2 m (25 mm wall)", "Temperature range: -50 to +110 °C (25 mm wall)", "Thermal conductivity: 0.035 W/(m·K) at 0 °C, EN 12667", "Fire rating: Class O to BS 476 Part 6 and 7; Class 1 to ASTM E84; Euroclass BL-s3,d0 (25 mm wall)"],
     },
     {
         "slug": "sheet-insulation",

@@ -24,6 +24,16 @@ ENRICHMENT = {
             "Bends, tees and reducers are available in both the Caparo and Delta ranges, so a full containment run can come from one system.",
         ],
     },
+    # Source: Furse UK catalogue (June 2015), PDF p. 28.
+    "furse-copper-tape": {
+        "size_table": (["Size (mm)", "Furse part no.", "Coil (m)", "Weight (kg/m)"], [
+            ["25 x 3", "TC030", "25", "0.67"],
+            ["25 x 3", "TC030/50", "50", "0.67"],
+            ["25 x 4", "TC035", "50", "0.89"],
+            ["40 x 4", "TC066", "30", "1.42"],
+        ]),
+        "standards": ["BS EN 13601", "IEC/BS EN 62561-2"],
+    },
 }
 
 # Legrand items with a technical submittal (see submittals_data.py).

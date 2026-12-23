@@ -54,6 +54,16 @@ GUIDES = {
     ],
 }
 
+# Written meta descriptions (120-155 characters) for categories without curated families,
+# where the template has no product names to list. Name only products shown on the page.
+META = {
+    "adhesives": "Adhesives and sealants in Ajman, UAE: silicone sealant, PVC glue, steel adhesive, foam spray and applicator guns. Request a quote from Buildora Materials.",
+    "audio": "PA system equipment in Ajman, UAE: Ahuja amplifier, microphones and stands, ceiling speakers and speaker cable. Request a quote from Buildora Materials.",
+    "drywall": "Gypsum board, GI stud and track, furring channel, wall angle, joint compound and joint tape in Ajman, UAE. Request a quote from Buildora Materials.",
+    "site-equipment": "Site equipment in Ajman, UAE: plate and roller compactors, concrete vibrators, jack hammers, power floats, steel bending machines. Request a quote.",
+    "timber": "Marine plywood 18 mm, plywood 9 mm and white wood 2x2 and 3x3 in 3.8 m lengths. Request a quote from Buildora Materials, Ajman, UAE.",
+}
+
 HUB_CSS = """
     .hub-sec { padding: 40px 0 0; }
     .hub-sec:last-of-type { padding-bottom: 56px; }
@@ -156,7 +166,9 @@ def render(cat_slug):
         ):
             meta_opts.append(tpl.format(t=title_name, f=fam, n=len(items)))
     meta_opts.append(f"{title_name} from Buildora Materials, Ajman: {len(items)} products with sizes and brands. Request a quote for UAE delivery.")
-    meta = next((m for m in meta_opts if 150 <= len(m) <= 155), None) or max((m for m in meta_opts if len(m) <= 155), key=len)
+    meta = (META.get(cat_slug) or next((m for m in meta_opts if 150 <= len(m) <= 155), None)
+            or max((m for m in meta_opts if len(m) <= 155), key=len))
+    assert len(meta) <= 155, f"{cat_slug}: meta description is {len(meta)} characters"
 
     # FAQ: only what the product data says.
     faq = []
