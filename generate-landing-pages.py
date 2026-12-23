@@ -580,7 +580,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", None),
+        ("pex-pipes", "PEX Pipes", "RAKtherm — underfloor heating and plumbing", None),
         ("rak-pex-pipe-16mm-white", "RAK PEX Pipe 16MM White", "16MM plumbing distribution", 230),
         ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
     ])}
@@ -641,7 +641,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "Pex Pipes", "RAKtherm — underfloor heating and plumbing", None),
+        ("pex-pipes", "PEX Pipes", "RAKtherm — underfloor heating and plumbing", None),
     ])}
     <p style="margin-top:16px;"><a href="/pex-pipes-dubai.html" class="btn btn-green-outline">See all PEX pipe brands we supply &rarr;</a></p>
   </div>

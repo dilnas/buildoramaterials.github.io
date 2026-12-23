@@ -213,7 +213,7 @@ def main():
       <span class="sep" aria-hidden="true">/</span>
       <span>Technical Submittals</span>
     </nav>
-    <h1 class="page-h1">Technical submittals: Legrand, MK and Ducab</h1>
+    <h1 class="page-h1">Technical submittals: Legrand, MK, Ducab, Elsewedy and Hotace</h1>
   </div>
 </div>
 {"".join(parts)}

@@ -64,6 +64,16 @@ META = {
     "timber": "Marine plywood 18 mm, plywood 9 mm and white wood 2x2 and 3x3 in 3.8 m lengths. Request a quote from Buildora Materials, Ajman, UAE.",
 }
 
+# How each category reads inside a sentence: "supplies ... from Ajman".
+NOUN = {
+    "adhesives": "adhesives and sealants", "audio": "audio and PA systems", "cable-management": "cable management products",
+    "cables": "cables", "drywall": "drywall and gypsum materials", "earthing": "earthing and lightning protection materials",
+    "electrical": "electrical materials", "formwork": "formwork and scaffolding materials", "hardware": "hardware",
+    "hvac": "HVAC materials", "lighting": "lighting products", "painting": "paints and coatings", "plumbing": "plumbing materials",
+    "pumps": "pumps", "safety": "safety equipment", "sanitary": "sanitary ware", "seals": "seals and O-rings",
+    "site-equipment": "site equipment", "switch": "switches and sockets", "timber": "timber and plywood", "tools": "tools",
+}
+
 HUB_CSS = """
     .hub-sec { padding: 40px 0 0; }
     .hub-sec:last-of-type { padding-bottom: 56px; }
@@ -153,7 +163,7 @@ def render(cat_slug):
     url = f"{SITE_URL}/categories/{cat_slug}.html"
     title = f"{title_name} Supplier in Ajman, UAE | Buildora"
     fam_names = ", ".join(p["name"] for p in families[:5])
-    intro = (f"Buildora Materials supplies {title_name.lower()} products from Ajman to contractors across the UAE. "
+    intro = (f"Buildora Materials supplies {NOUN[cat_slug]} from Ajman to contractors across the UAE. "
              f"This page lists {len(items)} items")
     intro += f", from {fam_names}" if fam_names else ""
     intro += ". Each links to its own page with sizes and a quotation request."
@@ -175,10 +185,10 @@ def render(cat_slug):
     for p in families[:3]:
         lines = [s for s in p["sizes"] if not s.startswith("Brand")]
         if lines:
-            faq.append((f"What do you list for {p['name'].lower()}?",
+            faq.append((f"What do you list for {p['name']}?",
                         "; ".join(lines) + f". Details are on the {p['name']} page."))
     faq.append(("How do I get a quotation?",
-                f"Open the product page and use the quotation button, or send the item list through the contact page. Buildora Materials supplies {title_name.lower()} to Ajman, Sharjah, Dubai, Abu Dhabi and the wider UAE."))
+                f"Open the product page and use the quotation button, or send the item list through the contact page. Buildora Materials supplies {NOUN[cat_slug]} to Ajman, Sharjah, Dubai, Abu Dhabi and the wider UAE."))
 
     guides = GUIDES.get(cat_slug, [])
 
