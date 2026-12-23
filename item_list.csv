@@ -1535,3 +1535,17 @@ ABB S800PV-SP Solar DC Circuit Breaker,electrical,abb-s800pv-sp-solar-dc-circuit
 ABB S800PV-SD Solar DC Switch Disconnector,electrical,abb-s800pv-sd-solar-dc-switch-disconnector,abb-s800pv-sd-solar-dc-switch-disconnector-technical-submittal.pdf
 Schneider Altivar ATH200 HVAC Variable Speed Drive,electrical,schneider-altivar-ath200-hvac-variable-speed-drive,schneider-altivar-ath200-hvac-variable-speed-drive-technical-submittal.pdf
 Schneider Altivar ATH600 HVAC Variable Speed Drive,electrical,schneider-altivar-ath600-hvac-variable-speed-drive,schneider-altivar-ath600-hvac-variable-speed-drive-technical-submittal.pdf
+"Hager MCB, 6 kA and 10 kA, 0.5 to 125 A",electrical,hager-mcb-6ka-10ka-miniature-circuit-breaker,hager-mcb-6ka-10ka-miniature-circuit-breaker-technical-submittal.pdf
+"Hager RCBO, 1 Module, Type AC, 6 to 40 A",electrical,hager-rcbo-1-module-type-ac,hager-rcbo-1-module-type-ac-technical-submittal.pdf
+"Hager RCCB, 2 and 4-Pole, 16 to 125 A",electrical,hager-rccb-2-pole-4-pole,hager-rccb-2-pole-4-pole-technical-submittal.pdf
+"Hager h3 MCCB, 16 to 1600 A",electrical,hager-h3-mccb-16a-1600a,hager-h3-mccb-16a-1600a-technical-submittal.pdf
+"Hager h3 Trip-Free Switch, 125 to 1600 A",electrical,hager-h3-switch-disconnector-125a-1600a,hager-h3-switch-disconnector-125a-1600a-technical-submittal.pdf
+"Hager SBN Modular Switch, 16 to 125 A",electrical,hager-sbn-modular-switch-disconnector,hager-sbn-modular-switch-disconnector-technical-submittal.pdf
+"Hager ESC Modular Contactor, 25 to 63 A",electrical,hager-esc-modular-contactor-25a-40a-63a,hager-esc-modular-contactor-25a-40a-63a-technical-submittal.pdf
+"Hager HRC Fuse Carriers L31, L38 and L51",electrical,hager-hrc-fuse-carrier-l31-l38-l51,hager-hrc-fuse-carrier-l31-l38-l51-technical-submittal.pdf
+"Hager invicta TPN Distribution Board, 125 and 250 A",electrical,hager-invicta-tpn-distribution-board-125a-250a,hager-invicta-tpn-distribution-board-125a-250a-technical-submittal.pdf
+"Hager Weatherproof Switches, IP66 and IP55",switch,hager-weatherproof-switch-ip66-ip55,hager-weatherproof-switch-ip66-ip55-technical-submittal.pdf
+"Hager Weatherproof Sockets, IP66 and IP55",switch,hager-weatherproof-socket-ip66-ip55,hager-weatherproof-socket-ip66-ip55-technical-submittal.pdf
+Hager EE Motion and Presence Detectors,lighting,hager-motion-presence-detector-ee,hager-motion-presence-detector-ee-technical-submittal.pdf
+Hager EMN Staircase Time Lag Switch,electrical,hager-emn-staircase-time-lag-switch,hager-emn-staircase-time-lag-switch-technical-submittal.pdf
+"Hager EHN Analogue Time Switch, 24 Hour and 7 Day",electrical,hager-ehn-analogue-time-switch,hager-ehn-analogue-time-switch-technical-submittal.pdf
