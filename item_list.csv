@@ -1,11 +1,11 @@
 name,category,page,submittal
 63A 3-Pole (3P) Industrial Circuit Breaker,electrical,,
-"ABB 1SVR405601R3000 CR-P230VAC2 8A 230VAC, 2C/O Relay 8 Pinplus Socket",electrical,,abb-cr-p230ac2-plug-in-interface-relay-technical-submittal.pdf
+"ABB 1SVR405601R3000 CR-P230VAC2 8A 230VAC, 2C/O Relay 8 Pinplus Socket",electrical,abb-cr-p230ac2-plug-in-interface-relay,abb-cr-p230ac2-plug-in-interface-relay-technical-submittal.pdf
 "ABB 20A Single Pole (1P) MCB, Type C Curve",electrical,,
 ABB Isolator 40A 3P Metal Body,electrical,,
 ABB Isolator Weatherproof 20A SP,electrical,,
 ABB Isolator Weatherproof 32A,electrical,,
-ABB MCB 16A 2P 6kA S202 C16,electrical,,abb-s202-c16-mcb-2p-16a-technical-submittal.pdf
+ABB MCB 16A 2P 6kA S202 C16,electrical,abb-s202-c16-mcb-2p-16a,abb-s202-c16-mcb-2p-16a-technical-submittal.pdf
 ABB MCB 16A SP,electrical,,
 ABB MCB 6A 2P 6kA SH202,electrical,,
 ABB MCCB 100A 3P 25kA,electrical,,
@@ -23,22 +23,22 @@ Electrical Lubricant 20 L,electrical,,
 Fuse Carrier,electrical,,
 Fuse Carrier 10x38,electrical,,
 Gewiss 4 Module ELCB Box GW40001,electrical,gewiss-4-module-elcb-box-gw40001,gewiss-gw40001-4-module-enclosure-ip55-technical-submittal.pdf
-Gewiss Surface Enclosure 4 Modules IP65 GW40101,electrical,,gewiss-gw40101-4-module-enclosure-ip65-technical-submittal.pdf
+Gewiss Surface Enclosure 4 Modules IP65 GW40101,electrical,gewiss-gw40101-4-module-enclosure-ip65,gewiss-gw40101-4-module-enclosure-ip65-technical-submittal.pdf
 Glass Fuse 0.5A 5x20,electrical,,
 Glass Fuse 2A 6x30,electrical,,
 "Hager 40A 4-Pole (4P) RCCB, 100mA Sensitivity",electrical,,
 Hager MCCB 200A 3P 40kA,electrical,,
 Havells MCB 10A 2P,electrical,,
-Himel Control Transformer 50VA 230V/24V HBK00050E9,electrical,,himel-hbk00050e9-control-transformer-50va-technical-submittal.pdf
-KSE340TPN,electrical,,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-technical-submittal.pdf
-KSE363TPN,electrical,,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-technical-submittal.pdf
+Himel Control Transformer 50VA 230V/24V HBK00050E9,electrical,himel-hbk00050e9-control-transformer-50va,himel-hbk00050e9-control-transformer-50va-technical-submittal.pdf
+KSE340TPN,electrical,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-technical-submittal.pdf
+KSE363TPN,electrical,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-technical-submittal.pdf
 Neutral Link 13 Way,electrical,,
 NTC DB Box 1400x1000x300,electrical,,
 Rechargeable Battery 9V,electrical,,
 Rechargeable Battery AA,electrical,,
 RJ45 Lan Tester,tools,,
 RR Floating Switch RR PC 8-10M,electrical,,
-Schneider Interface Plug-In Relay Harmony RXG - 2 C/O Standard- 24V AC - 5A - with LTB,electrical,,schneider-rxg21b7-interface-relay-technical-submittal.pdf
+Schneider Interface Plug-In Relay Harmony RXG - 2 C/O Standard- 24V AC - 5A - with LTB,electrical,schneider-rxg21b7-interface-relay,schneider-rxg21b7-interface-relay-technical-submittal.pdf
 Schneider Isolator 40A 4P,electrical,,
 Schneider Isolator 63A 4P,electrical,,
 Schneider MCB 10A,electrical,,
@@ -48,11 +48,11 @@ Schneider MCB 32A,electrical,,
 Schneider MCB 6A,electrical,,
 Schneider MCB 6A 2P 6KA EZ9F56206,electrical,schneider-mcb-6a-2p-6ka-ez9f56206,schneider-easy9-ez9f56206-mcb-2p-6a-technical-submittal.pdf
 Schneider MCB 6A SP 6KA EZ9F56106,electrical,schneider-mcb-6a-sp-6ka-ez9f56106,schneider-easy9-ez9f56106-mcb-1p-6a-technical-submittal.pdf
-Schneider Relay 14-Pin 24V AC RXM4AB1B7,electrical,,schneider-harmony-rxm4ab1b7-miniature-relay-technical-submittal.pdf
-Schneider Relay Base 14-Pin RXZE2M114M,electrical,,schneider-rxze2m114m-relay-socket-technical-submittal.pdf
-Schneider Socket RGZ - Separate Contact -5 A- 250 V - Screw Connector,electrical,,schneider-rgze1s48m-relay-socket-technical-submittal.pdf
-"Siemens Auxiliary Contact F. Retrofitting 2NO, for 5SX2-5 N-Type M.C.B.S 5SX9101",electrical,,siemens-5sx9101-auxiliary-switch-2no-technical-submittal.pdf
-"Siemens Circuit Breaker T55 Curr. Sens 2-Pole, C, 16A DC 440V 10kA, AC 400V 4,5kA 5SX5216-7",electrical,,siemens-5sx5216-7-ac-dc-mcb-2p-16a-technical-submittal.pdf
+Schneider Relay 14-Pin 24V AC RXM4AB1B7,electrical,schneider-harmony-rxm4ab1b7-miniature-relay,schneider-harmony-rxm4ab1b7-miniature-relay-technical-submittal.pdf
+Schneider Relay Base 14-Pin RXZE2M114M,electrical,schneider-rxze2m114m-relay-socket,schneider-rxze2m114m-relay-socket-technical-submittal.pdf
+Schneider Socket RGZ - Separate Contact -5 A- 250 V - Screw Connector,electrical,schneider-rgze1s48m-relay-socket,schneider-rgze1s48m-relay-socket-technical-submittal.pdf
+"Siemens Auxiliary Contact F. Retrofitting 2NO, for 5SX2-5 N-Type M.C.B.S 5SX9101",electrical,siemens-5sx9101-auxiliary-switch-2no,siemens-5sx9101-auxiliary-switch-2no-technical-submittal.pdf
+"Siemens Circuit Breaker T55 Curr. Sens 2-Pole, C, 16A DC 440V 10kA, AC 400V 4,5kA 5SX5216-7",electrical,siemens-5sx5216-7-ac-dc-mcb-2p-16a,siemens-5sx5216-7-ac-dc-mcb-2p-16a-technical-submittal.pdf
 Siren LK 120 Manual,electrical,,
 Squvo Current Transformer 40A,electrical,,
 Squvo Current Transformer 60A,electrical,,
@@ -62,13 +62,13 @@ Transformer 220V,electrical,,
 Walkie Talkie Pair,site-equipment,,
 Barton Copex Pipe 25mm 30m,cable-management,,
 Barton Dome Cover 25mm,cable-management,,
-Barton GI Bend 20mm,cable-management,,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
-Barton GI Bend 25mm,cable-management,,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
-Barton GI Conduit 20mm,cable-management,,barton-galvanised-steel-conduit-class-4-technical-submittal.pdf
-Barton GI Conduit 25mm,cable-management,,barton-galvanised-steel-conduit-class-4-technical-submittal.pdf
+Barton GI Bend 20mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
+Barton GI Bend 25mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
+Barton GI Conduit 20mm,cable-management,barton-galvanised-steel-conduit-class-4,barton-galvanised-steel-conduit-class-4-technical-submittal.pdf
+Barton GI Conduit 25mm,cable-management,barton-galvanised-steel-conduit-class-4,barton-galvanised-steel-conduit-class-4-technical-submittal.pdf
 Barton GI Copex Gland 20mm,cable-management,,
-Barton GI Coupler 20mm,cable-management,,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
-Barton GI Coupler 25mm,cable-management,,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
+Barton GI Coupler 20mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
+Barton GI Coupler 25mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
 Barton GI Saddle 20mm,cable-management,,
 Barton GI Saddle 25mm,cable-management,,
 Barton GI Short Male Bush 20mm,cable-management,,
@@ -89,10 +89,10 @@ Bending Spring 20mm,cable-management,,
 Bending Spring 25MM,cable-management,bending-spring-25mm,
 BICC Brass Cable Gland A2 50,cable-management,,
 BICC Brass Cable Gland BW 75,cable-management,,
-BICC Cable Lugs Straight Entry 150-12,cable-management,,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
-BICC Cable Lugs Straight Entry 300-12,cable-management,,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
-BICC Cable Lugs Straight Entry 630-16,cable-management,,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
-BICC Cable Lugs Straight Entry 95-12,cable-management,,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
+BICC Cable Lugs Straight Entry 150-12,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
+BICC Cable Lugs Straight Entry 300-12,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
+BICC Cable Lugs Straight Entry 630-16,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
+BICC Cable Lugs Straight Entry 95-12,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
 Boot Lug 1mm E1008,cable-management,,
 Boot Lug 4mm E4009,cable-management,,
 Boot Lug Double 2.5mm,cable-management,,
@@ -138,93 +138,93 @@ Cable Tray with Cover HDG 600mm 100x1.50mm,cable-management,,
 Cable Tray with Cover HDG 900mm 100x1.5mm,cable-management,,
 Copex Gland 25mm,cable-management,,
 "Copper Ferrule, 300 mm²",cable-management,,
-DD 1-Way PVC Junction Box 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD 2-Way PVC Junction Box Angle 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD 2-Way PVC Junction Box Through 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD 1-Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD 2-Way PVC Junction Box Angle 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD 2-Way PVC Junction Box Through 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD 3-Way PVC Junction Box 25mm,cable-management,,
 DD 4-Way PVC Junction Box 25mm,cable-management,,
 DD Adaptor 20mm,cable-management,,
 DD Adaptor 25mm,cable-management,,
 DD Bend 50mm,cable-management,,
-DD Circular Box Cover Plate,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Circular Box Cover Plate,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD Conduit 20mm 1.2mm,cable-management,,
 DD Conduit 20mm 1.6mm,cable-management,,
-DD Conduit 20mm 1.6mm Medium Duty,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD Conduit 20mm 1.6mm Medium Duty,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
 DD Conduit 25MM,cable-management,dd-conduit-25mm,
 DD Conduit 50mm 2.5mm,cable-management,,
 DD Coupler 20mm,cable-management,,
 DD Coupler 25MM,cable-management,dd-coupler-25mm,
 DD Coupler 50mm,cable-management,,
-DD H Way PVC Junction Box 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD H Way PVC Junction Box 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD H Way PVC Junction Box 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD H Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD HD Conduit 25MM,cable-management,dd-hd-conduit-25mm,decoduct-heavy-grade-conduit-technical-submittal.pdf
-DD Heavy Type Bend 50mm,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD Heavy Type Bend 50mm,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
 DD Junction Box 20mm 2-Way,cable-management,,
 DD Junction Box 20mm 3-Way,cable-management,,
 DD Junction Box 20mm 4-Way,cable-management,,
-DD Junction Box 20mm U-Way,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD Loopin Box 20mm DLI2,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD Loopin Box 25mm DLI3,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Junction Box 20mm U-Way,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Loopin Box 20mm DLI2,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Loopin Box 25mm DLI3,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD PVC Adaptor 20mm,cable-management,,
 DD PVC Adaptor 25mm,cable-management,,
 DD PVC Adaptor 32mm,cable-management,,
 DD PVC Adaptor 38mm,cable-management,,
 DD PVC Adaptor 50mm,cable-management,,
-DD PVC Bend Heavy Duty 20mm DHB2,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Bend Heavy Duty 25mm DHB3,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Bend Heavy Duty 20mm DHB2,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Bend Heavy Duty 25mm DHB3,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
 DD PVC Bend Heavy Duty 32mm DHB4,cable-management,,
-DD PVC Bend Heavy Duty 38mm,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Bend Heavy Duty 38mm,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
 DD PVC Conduit Pipe Heavy 20mm 1.8 DCV2,cable-management,,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD PVC Conduit Pipe Heavy 25mm 1.9 DCV3,cable-management,,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD PVC Conduit Pipe Heavy 32mm 2.5 DCV4,cable-management,,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD PVC Conduit Pipe Heavy 38mm 2.5mm DCV5,cable-management,,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD PVC Conduit Pipe Heavy 50mm 3.2 DCV6,cable-management,,decoduct-heavy-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Light Duty 20mm 1.2 DCL2,cable-management,,decoduct-light-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Light Duty 25mm 1.4 DCL3,cable-management,,decoduct-light-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Light Duty 32mm 1.5 DCL4,cable-management,,decoduct-light-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Light Duty 38mm 1.5 DCL5,cable-management,,decoduct-light-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Light Duty 50mm 1.9 DCL6,cable-management,,decoduct-light-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Medium 20mm 1.6 DCH2,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Medium 25mm 1.8 DCH3,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Medium 32mm 2.1 DCH4,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Medium 38mm 2.2 DCH5,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
-DD PVC Conduit Pipe Medium 50mm 2.5 DCH6,cable-management,,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Light Duty 20mm 1.2 DCL2,cable-management,decoduct-light-grade-conduit,decoduct-light-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Light Duty 25mm 1.4 DCL3,cable-management,decoduct-light-grade-conduit,decoduct-light-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Light Duty 32mm 1.5 DCL4,cable-management,decoduct-light-grade-conduit,decoduct-light-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Light Duty 38mm 1.5 DCL5,cable-management,decoduct-light-grade-conduit,decoduct-light-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Light Duty 50mm 1.9 DCL6,cable-management,decoduct-light-grade-conduit,decoduct-light-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Medium 20mm 1.6 DCH2,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Medium 25mm 1.8 DCH3,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Medium 32mm 2.1 DCH4,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Medium 38mm 2.2 DCH5,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
+DD PVC Conduit Pipe Medium 50mm 2.5 DCH6,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
 DD PVC Coupler 20mm,cable-management,,
 DD PVC Coupler 25mm,cable-management,,
 DD PVC Coupler 32mm,cable-management,,
 DD PVC Coupler 38mm,cable-management,,
 DD PVC Coupler 50mm,cable-management,,
-DD PVC Flex Pipe Black 20mm DPL2,cable-management,,decoduct-pliable-corrugated-conduit-light-gauge-technical-submittal.pdf
-DD PVC Flexible Pipe Black 25mm DPL3,cable-management,,decoduct-pliable-corrugated-conduit-light-gauge-technical-submittal.pdf
+DD PVC Flex Pipe Black 20mm DPL2,cable-management,decoduct-pliable-corrugated-conduit-light-gauge,decoduct-pliable-corrugated-conduit-light-gauge-technical-submittal.pdf
+DD PVC Flexible Pipe Black 25mm DPL3,cable-management,decoduct-pliable-corrugated-conduit-light-gauge,decoduct-pliable-corrugated-conduit-light-gauge-technical-submittal.pdf
 DD PVC Flexible Pipe Black 32mm DPL4,cable-management,,
 DD PVC Flexible Pipe Black 38mm,cable-management,,
 DD PVC Flexible Pipe Black 50mm DPL6,cable-management,,
-DD PVC Junction Box 1 Way 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD PVC Junction Box 2-Way Angle 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD PVC Junction Box 2-Way Straight 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD PVC Junction Box 2-Way U 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD PVC Junction Box 1 Way 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD PVC Junction Box 2-Way Angle 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD PVC Junction Box 2-Way Straight 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD PVC Junction Box 2-Way U 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD PVC Junction Box 3-Way 20mm,cable-management,,
 DD PVC Junction Box 4-Way 20mm,cable-management,,
-DD PVC Round Cover Black/White,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD PVC Slip Type Bend 20mm DLB2,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Slip Type Bend 25mm DLB3,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Slip Type Bend 32mm DLB4,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Slip Type Bend 38mm,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Slip Type Bend 50mm,cable-management,,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD PVC Spacer Bar Saddle 20mm,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD PVC Spacer Bar Saddle 25mm,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD PVC Spacer Bar Saddle 32mm,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD PVC Spacer Bar Saddle 38mm,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD PVC Spacer Bar Saddle 50mm,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD Round Clip 20mm DRC2,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
-DD Round Clip 25mm DRC3,cable-management,,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD PVC Round Cover Black/White,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD PVC Slip Type Bend 20mm DLB2,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Slip Type Bend 25mm DLB3,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Slip Type Bend 32mm DLB4,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Slip Type Bend 38mm,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Slip Type Bend 50mm,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
+DD PVC Spacer Bar Saddle 20mm,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD PVC Spacer Bar Saddle 25mm,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD PVC Spacer Bar Saddle 32mm,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD PVC Spacer Bar Saddle 38mm,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD PVC Spacer Bar Saddle 50mm,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD Round Clip 20mm DRC2,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
+DD Round Clip 25mm DRC3,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
 DD Saddle Clip 20mm,cable-management,,
 DD Saddle Clip 25MM,cable-management,dd-saddle-clip-25mm,
-DD U-Way Junction Box 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD U-Way Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD White Lid Cover 3x3,cable-management,,
 DD White Lid Cover 3x6,cable-management,,
-DD Y Way PVC Junction Box 20mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD Y Way PVC Junction Box 25mm,cable-management,,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Y Way PVC Junction Box 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
+DD Y Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DIN Rail 2 m,cable-management,,
 Dymo Label Cartridge 12mm,cable-management,,
 Dymo Label Cartridge 9mm,cable-management,,
@@ -365,7 +365,7 @@ Joint Clamp,cable-management,,
 "Junction Box Screw 2BA x 1/2""",cable-management,,
 Kedbrooke 20mm Spacer Bar Saddle HDG,cable-management,,
 Kedbrooke Brass Adaptors 25mm,cable-management,,
-Kedbrooke PVC Coated GI Flexible Conduit 25mm - 18m,cable-management,,kedbrooke-kfc-25-pvc-coated-flexible-conduit-technical-submittal.pdf
+Kedbrooke PVC Coated GI Flexible Conduit 25mm - 18m,cable-management,kedbrooke-kfc-25-pvc-coated-flexible-conduit,kedbrooke-kfc-25-pvc-coated-flexible-conduit-technical-submittal.pdf
 Lug 4mm,cable-management,,
 Mt-b-t Light-duty baseplate 2-hole Baseplate Mt-b-t #2272090,cable-management,mt-b-t-light-duty-baseplate-2-hole-baseplate-mt-b-t-2272090,hilti-mt-b-t-baseplate-2-hole-2272090-technical-submittal.pdf
 MT-C-LL1 Angle Connector #2272047,cable-management,mt-c-ll1-angle-connector-angle-connector-mt-c-ll1-2272047,hilti-mt-c-ll1-angle-connector-2272047-technical-submittal.pdf
@@ -431,15 +431,15 @@ Volt Cable Tie 250 x 3.6 Black,cable-management,,
 Volt Cable Tie 300 x 3.6 Black / Yuvix/Gowel,cable-management,,
 Wire Connector 10mm,cable-management,,
 Wire Connector 16MM,cable-management,wire-connecter-16mm,
-WISKA Locknut Stainless Steel M25 10064191,cable-management,,wiska-esmu-25-stainless-steel-locknut-m25-technical-submittal.pdf
-WISKA Locknut Stainless Steel M63 10064195,cable-management,,wiska-esmu-63-stainless-steel-locknut-m63-technical-submittal.pdf
-WISKA Sprint Cable Gland Stainless Steel M25 10069003,cable-management,,wiska-esskv-25-stainless-steel-cable-gland-m25-technical-submittal.pdf
-WISKA Stainless Steel Cable Gland M63 10069007,cable-management,,wiska-esskv-63-stainless-steel-cable-gland-m63-technical-submittal.pdf
+WISKA Locknut Stainless Steel M25 10064191,cable-management,wiska-esmu-25-stainless-steel-locknut-m25,wiska-esmu-25-stainless-steel-locknut-m25-technical-submittal.pdf
+WISKA Locknut Stainless Steel M63 10064195,cable-management,wiska-esmu-63-stainless-steel-locknut-m63,wiska-esmu-63-stainless-steel-locknut-m63-technical-submittal.pdf
+WISKA Sprint Cable Gland Stainless Steel M25 10069003,cable-management,wiska-esskv-25-stainless-steel-cable-gland-m25,wiska-esskv-25-stainless-steel-cable-gland-m25-technical-submittal.pdf
+WISKA Stainless Steel Cable Gland M63 10069007,cable-management,wiska-esskv-63-stainless-steel-cable-gland-m63,wiska-esskv-63-stainless-steel-cable-gland-m63-technical-submittal.pdf
 Aricol Flexible Cable 2.5MMX3C,cables,aricol-flexible-cable-2-5mmx3c,
 Belcab BMS Cable B14302FE,cables,belcab-bms-cable-b14302fe,belcab-b14302fe-4-core-18awg-screened-lszh-cable-technical-submittal.pdf
 Belcab Multimedia Control Cable B11502SB,cables,,
 Belden 4C 22AWG Multi Cable Audio Control Shielded Cable 305 m,cables,,
-Belden CAT6 4P 23AWG UTP Cable 7965E,cables,,belden-7965e-cat6-u-utp-pvc-cable-technical-submittal.pdf
+Belden CAT6 4P 23AWG UTP Cable 7965E,cables,belden-7965e-cat6-u-utp-pvc-cable,belden-7965e-cat6-u-utp-pvc-cable-technical-submittal.pdf
 Ducab 1C x 10 mm²,cables,,
 Ducab 1C x 35 mm²,cables,,
 Ducab Armoured Cable 1C x 16 mm²,cables,,
@@ -696,11 +696,11 @@ HDPE Pipe 50mm SDR11 PN-16 PE100 x 6m,plumbing,,
 HDPE Pipe 63mm,plumbing,,
 HDPE Pipe 63mm SDR11 PN16 PE100 x 6m,plumbing,,
 HDPE Pipe 90mm SDR11 PN16 PE100 x 6m,plumbing,,
-"Herz DRV DZR PN20 120C 2"" FxF -EU #1401706",plumbing,,herz-stromax-4017m-dn50-commissioning-valve-technical-submittal.pdf
+"Herz DRV DZR PN20 120C 2"" FxF -EU #1401706",plumbing,herz-stromax-4017m-dn50-commissioning-valve,herz-stromax-4017m-dn50-commissioning-valve-technical-submittal.pdf
 "HP Pipe 2"" 6MTR",plumbing,hp-pipe-2-6mtr,
 "Pegler Brass Gate Valve 1-1/2""",plumbing,,
 "Pegler Brass Gate Valve 2""",plumbing,,
-Pegler Brass Pressure Reducing Valve 2 IMP 5A2036,plumbing,,pegler-prv4pt-pressure-reducing-valve-dn50-technical-submittal.pdf
+Pegler Brass Pressure Reducing Valve 2 IMP 5A2036,plumbing,pegler-prv4pt-pressure-reducing-valve-dn50,pegler-prv4pt-pressure-reducing-valve-dn50-technical-submittal.pdf
 Pegler DI Butterfly Valve DN 150 PN16 IMP-8 Hole,plumbing,,
 Pegler DZR Double Regulating Valve 2,plumbing,,
 PP Backing Ring 110mm PN16 Drilling,plumbing,,
@@ -713,7 +713,7 @@ RAK PEX Pipe 16MM White,plumbing,rak-pex-pipe-16mm-white,
 RAK PPR Elbow 20mm,plumbing,,
 RAK PPR F Elbow 20x1/2,plumbing,,raktherm-ppr-fittings-technical-submittal.pdf
 RAK PPR Pipe 20mm 4m,plumbing,,
-RAK PPR Pipe Bracket 20mm,plumbing,,raktherm-pipe-bracket-bt-20-technical-submittal.pdf
+RAK PPR Pipe Bracket 20mm,plumbing,raktherm-pipe-bracket-bt-20,raktherm-pipe-bracket-bt-20-technical-submittal.pdf
 "RAK PPR Socket 11/2""",plumbing,rak-ppr-socket-11-2,
 RAK PPR Socket 20mm,plumbing,,raktherm-ppr-fittings-technical-submittal.pdf
 RAK PPR Tee 20mm,plumbing,,raktherm-ppr-fittings-technical-submittal.pdf
@@ -756,7 +756,7 @@ UPVC Pipe 160mm 6m Class C Black,plumbing,,
 "UPVC Pipe 6""",plumbing,,
 "UPVC Pipe 6"" 3 m",plumbing,,
 BG Metal Clad 13A 1G Switched Socket,switch,bg-metal-clad-13a-1g-switched-socket,
-Crabtree 10A 1G 2W Switch 4170,switch,,crabtree-4170-1-gang-2-way-switch-10ax-technical-submittal.pdf
+Crabtree 10A 1G 2W Switch 4170,switch,crabtree-4170-1-gang-2-way-switch-10ax,crabtree-4170-1-gang-2-way-switch-10ax-technical-submittal.pdf
 Gewiss Weatherproof 16A 3-Pin 220V Connector GW62026H,switch,,
 Gewiss Weatherproof 16A 3-Pin 220V Plug GW60026H,switch,,
 HB 10A 1G 1W Switch White G301,switch,hb-10a-1g-1w-switch-white-g301,
@@ -770,7 +770,7 @@ Legrand 1G 1W 20AX DP Switch Red Indicator 281061CH,switch,legrand-mallia-senses
 Legrand 1G 1W 45A DP Switched with Indicator 281071CH,switch,legrand-mallia-senses-45a-double-pole-switch-281071ch,
 Legrand 1G 2W 16AX Switch 281001CH,switch,legrand-mallia-senses-1-gang-2-way-switch-281001ch,
 Legrand 1G Bs 13A SP Switched Socket 281111CH,switch,legrand-mallia-senses-1-gang-13a-switched-socket-281111ch,
-Legrand 1G Multistandard SP Switched Socket USB 281125ACH,switch,,legrand-281125ach-multistandard-socket-usb-c-technical-submittal.pdf
+Legrand 1G Multistandard SP Switched Socket USB 281125ACH,switch,legrand-281125ach-multistandard-socket-usb-c,legrand-281125ach-multistandard-socket-usb-c-technical-submittal.pdf
 Legrand 20A Cable Outlet 281147CH,switch,legrand-mallia-senses-20a-cable-outlet-281147ch,
 Legrand 2G 2W 16AX Switch 281003CH,switch,legrand-mallia-senses-2-gang-2-way-switch-281003ch,
 Legrand 2G Bs 13A SP Switched Socket W2E 281113CH,switch,legrand-mallia-senses-2-gang-13a-switched-socket-281113ch,
@@ -808,11 +808,11 @@ Jotun Yellow Paint Water Base,painting,,
 "Masking Tape 2""",painting,masking-tape-2,
 National PVA Primer 18LTR,painting,national-pva-primer-18ltr,
 National Red Oxide Primer 4LTR,painting,national-redoxide-primer-4ltr,national-paints-red-oxide-primer-technical-submittal.pdf
-National Rust Remover,painting,,national-paints-rust-remover-converter-technical-submittal.pdf
+National Rust Remover,painting,national-paints-rust-remover-converter,national-paints-rust-remover-converter-technical-submittal.pdf
 National Water Paint White,painting,,
 Oil Paint Yellow,painting,,
 "Paint Brush 2""",painting,paint-brush-2,
-Penguard Express Red 20 L,painting,,jotun-penguard-express-red-20-litre-technical-submittal.pdf
+Penguard Express Red 20 L,painting,jotun-penguard-express-red-20-litre,jotun-penguard-express-red-20-litre-technical-submittal.pdf
 Plastic Emulsion WHITE-800-18LTR,painting,plastic-emulsion-white-800-18ltr,
 Poly Drop Sheet 4X5,painting,poly-drop-sheet-4x5,
 Prat Paint Yellow,painting,,
@@ -831,14 +831,14 @@ Zip Temper White,painting,,
 Aluminium A Type Ladder,tools,,
 Bit 6x110mm,tools,,
 Bosch Air Blower,tools,,
-"Bosch Angle Grinder 4.5"" GWS700",tools,,bosch-gws-700-angle-grinder-115-mm-technical-submittal.pdf
-"Bosch Angle Grinder 9"" Pro GWS24230",tools,,bosch-gws-24-230-angle-grinder-230-mm-technical-submittal.pdf
+"Bosch Angle Grinder 4.5"" GWS700",tools,bosch-gws-700-angle-grinder-115-mm,bosch-gws-700-angle-grinder-115-mm-technical-submittal.pdf
+"Bosch Angle Grinder 9"" Pro GWS24230",tools,bosch-gws-24-230-angle-grinder-230-mm,bosch-gws-24-230-angle-grinder-230-mm-technical-submittal.pdf
 Bosch Circular Saw,tools,,
-Bosch Drill GSB600,tools,,bosch-gsb-600-impact-drill-technical-submittal.pdf
-Bosch Jack Hammer 11 kg GSH11E,tools,,bosch-gsh-11-e-demolition-hammer-technical-submittal.pdf
-Bosch Jack Hammer 5.7kg Pro GSH500,tools,,bosch-gsh-500-demolition-hammer-technical-submittal.pdf
-Bosch Jigsaw Blade T 118A,tools,,bosch-t-118-a-jigsaw-blade-metal-technical-submittal.pdf
-Bosch Jigsaw GST680,tools,,bosch-gst-680-jigsaw-technical-submittal.pdf
+Bosch Drill GSB600,tools,bosch-gsb-600-impact-drill,bosch-gsb-600-impact-drill-technical-submittal.pdf
+Bosch Jack Hammer 11 kg GSH11E,tools,bosch-gsh-11-e-demolition-hammer,bosch-gsh-11-e-demolition-hammer-technical-submittal.pdf
+Bosch Jack Hammer 5.7kg Pro GSH500,tools,bosch-gsh-500-demolition-hammer,bosch-gsh-500-demolition-hammer-technical-submittal.pdf
+Bosch Jigsaw Blade T 118A,tools,bosch-t-118-a-jigsaw-blade-metal,bosch-t-118-a-jigsaw-blade-metal-technical-submittal.pdf
+Bosch Jigsaw GST680,tools,bosch-gst-680-jigsaw,bosch-gst-680-jigsaw-technical-submittal.pdf
 Boss Cordless Drill,tools,boss-cordless-drill,
 Boss Rotary Hammer 2200W,tools,boss-rotary-hammer-2200w,
 Cable Cutter,tools,,
@@ -846,8 +846,8 @@ Cable Hook,tools,,
 Cable Tester,tools,,
 Chalk Line with Powder,tools,chalk-line-with-powder,
 Chipping Hammer,tools,,
-CIMCO Crimping Tool with 3 Sets of Dies Model 106000,tools,,cimco-106000-crimping-tool-with-3-die-sets-technical-submittal.pdf
-CIMCO Cutting Tool 120108,tools,,cimco-120108-vde-cable-shears-160-mm-technical-submittal.pdf
+CIMCO Crimping Tool with 3 Sets of Dies Model 106000,tools,cimco-106000-crimping-tool-with-3-die-sets,cimco-106000-crimping-tool-with-3-die-sets-technical-submittal.pdf
+CIMCO Cutting Tool 120108,tools,cimco-120108-vde-cable-shears-160-mm,cimco-120108-vde-cable-shears-160-mm-technical-submittal.pdf
 "Circular Saw 7""",tools,circular-saw-7,
 Clarke Angle Grinder 2400W CLAG230B,tools,,
 Clarke Angle Grinder 4.5 Inch 1000W CLAG900,tools,,
@@ -893,9 +893,9 @@ Clarke VDE Tool Set 25 pcs Clarke,tools,,
 Cord Drill,tools,,
 Crimping Tool,tools,crimping-tool,
 Crimping Tool HD,tools,,
-Cutting Attachment CA2460 Victor,tools,,victor-ca2460-cutting-attachment-technical-submittal.pdf
-Cutting Torch 315 FC Victor,tools,,victor-315fc-torch-handle-technical-submittal.pdf
-Dewalt Cordless Hammer Drill 18V 2Ah 13mm DCD776D2T,tools,,dewalt-dcd776-cordless-impact-drill-18v-technical-submittal.pdf
+Cutting Attachment CA2460 Victor,tools,victor-ca2460-cutting-attachment,victor-ca2460-cutting-attachment-technical-submittal.pdf
+Cutting Torch 315 FC Victor,tools,victor-315fc-torch-handle,victor-315fc-torch-handle-technical-submittal.pdf
+Dewalt Cordless Hammer Drill 18V 2Ah 13mm DCD776D2T,tools,dewalt-dcd776-cordless-impact-drill-18v,dewalt-dcd776-cordless-impact-drill-18v-technical-submittal.pdf
 Diamond Tile Cutting Wheel RIM Black ROCK4.5,tools,diamond-tile-cutting-wheel-rim-black-rock4-5,
 Digital Clamp Meter,tools,digital-clamp-meter,
 Drill Chuck with Key 13mm,tools,,
@@ -908,7 +908,7 @@ ESAB OK 48.60L (E7018) 4.0x450mm 18.0kg/ctn,tools,,
 ESAB Rod 3.2mm 7018 20 kg,tools,,
 "Fischer Cutting Disc 4.5""",tools,,
 "Fischer Cutting Disc 9""",tools,,
-Fischer Silicon Gun FIS AM,tools,,fischer-fis-am-cartridge-dispenser-technical-submittal.pdf
+Fischer Silicon Gun FIS AM,tools,fischer-fis-am-cartridge-dispenser,fischer-fis-am-cartridge-dispenser-technical-submittal.pdf
 Gettop Digital Multi Meter Battery 9V,tools,,
 Gir Bit Auger 25x600mm,tools,,
 Glue Mixer Small HD,tools,glue-mixer-small-hd,
@@ -941,10 +941,10 @@ Knife Cutter,tools,knife-cutter,
 "Knipex Cutter 8""",tools,,
 Makita Cordless Drill Driver 18V x 1.5Ah,tools,,
 Makita Cordless Tighter 18V DF488D002,tools,,
-Makita Demolition Hammer 10kg HM1203C,tools,,makita-hm1203c-demolition-hammer-technical-submittal.pdf
-Makita Demolition Hammer 5.6 kg 1100W HM0871C,tools,,makita-hm0871c-demolition-hammer-technical-submittal.pdf
-Makita Demolition Hammer HM0810T,tools,,makita-hm0810t-demolition-hammer-technical-submittal.pdf
-Makita HG6530V Heat Gun 2000W,tools,,makita-hg6530v-heat-gun-technical-submittal.pdf
+Makita Demolition Hammer 10kg HM1203C,tools,makita-hm1203c-demolition-hammer,makita-hm1203c-demolition-hammer-technical-submittal.pdf
+Makita Demolition Hammer 5.6 kg 1100W HM0871C,tools,makita-hm0871c-demolition-hammer,makita-hm0871c-demolition-hammer-technical-submittal.pdf
+Makita Demolition Hammer HM0810T,tools,makita-hm0810t-demolition-hammer,makita-hm0810t-demolition-hammer-technical-submittal.pdf
+Makita HG6530V Heat Gun 2000W,tools,makita-hg6530v-heat-gun,makita-hg6530v-heat-gun-technical-submittal.pdf
 Makita HSS Drill Bit 10mm,tools,,
 Makita HSS Drill Bit 12mm,tools,,
 Makita HSS Drill Bit 2.5mm,tools,,
@@ -958,7 +958,7 @@ Makita HSS Drill Bit 6mm,tools,,
 Makita HSS Drill Bit 7mm,tools,,
 Makita HSS Drill Bit 8mm,tools,,
 Makita HSS Drill Bit 9mm,tools,,
-Makita Rotary Hammer 800W HR2630T,tools,,makita-hr2630t-rotary-hammer-technical-submittal.pdf
+Makita Rotary Hammer 800W HR2630T,tools,makita-hr2630t-rotary-hammer,makita-hr2630t-rotary-hammer-technical-submittal.pdf
 Master Star Bit PH2100MM MT27305,tools,master-star-bit-ph2100mm-mt27305,
 Measuring Tape 10 m x 25mm Rubber Grip,tools,,
 "Metal Cutting Disc 4""",tools,,
@@ -998,10 +998,10 @@ SDS Plus Drill Bit 25X310MM,tools,sds-plus-drill-bit-25x310mm,
 Shovel Handle,tools,shovel-handle,
 Soft Brush with Stick,tools,soft-brush-with-stick,
 SPIT C620 Nails,tools,,
-SPIT Pulsa 40P+ - Premium Cordless Nailer,tools,,spit-pulsa-40p-plus-cordless-nailer-technical-submittal.pdf
+SPIT Pulsa 40P+ - Premium Cordless Nailer,tools,spit-pulsa-40p-plus-cordless-nailer,spit-pulsa-40p-plus-cordless-nailer-technical-submittal.pdf
 SS Cutting Disc 4.5x1mm,tools,,
 Stanley Cordless Drill 18V 1.5Ah SCD20S2K,tools,,
-Stanley Fatmax 18V Hammer Drill SFMCD711KGBV20,tools,,stanley-fatmax-sfmcd711-cordless-impact-drill-18v-technical-submittal.pdf
+Stanley Fatmax 18V Hammer Drill SFMCD711KGBV20,tools,stanley-fatmax-sfmcd711-cordless-impact-drill-18v,stanley-fatmax-sfmcd711-cordless-impact-drill-18v-technical-submittal.pdf
 Stanley Measuring Tape 5 m,tools,,
 Star Screw Driver Bit,tools,star-screw-driver-bit,
 Starrett Hacksaw Blade,tools,,
@@ -1019,7 +1019,7 @@ Uken Hand Wire Brush,tools,,
 Uken PVC Float,tools,,uken-u120-pvc-float-technical-submittal.pdf
 Uken PVC Gurumala,tools,uken-pvc-gurumala,uken-u120-pvc-float-technical-submittal.pdf
 "Uken Steel Gurumala 12"" Wooden Handle",tools,uken-steel-gurumala-12-wooden-handle,uken-u04311-steel-plastering-trowel-12-inch-technical-submittal.pdf
-"Uken Wire Stripper 5"" U6117",tools,,uken-u6117-wire-stripper-5-inch-technical-submittal.pdf
+"Uken Wire Stripper 5"" U6117",tools,uken-u6117-wire-stripper-5-inch,uken-u6117-wire-stripper-5-inch-technical-submittal.pdf
 "Uken Wrecking Bar 36"" Wisdom S/D",tools,uken-wrecking-bar-36-wisdom-s-d,uken-u7042-wisdom-wrecking-bar-36-inch-technical-submittal.pdf
 "Water Level Hose 3/8"" x 50 Yard",tools,water-level-hose-3-8-x-50-yard,
 "Wrecking Bar 18""",tools,wrecking-bar-18,
@@ -1047,9 +1047,9 @@ Frizone Wash Basin,sanitary,,
 Frizone Wash Basin Mixer,sanitary,,
 Frizone WC Floor Mounted,sanitary,,
 Jaquar Kubix Prime High Neck Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) Matt Black SNR-CHR-35017PMPK,sanitary,,
-Jaquar Laguna Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) SNR-CHR-91019PK,sanitary,,jaquar-laguna-sensor-faucet-snr-chr-91019pk-technical-submittal.pdf
-Jaquar Opal Prime High Neck Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) Chrome SNR-CHR-15017PMPK,sanitary,,jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk-technical-submittal.pdf
-Jaquar Opal Prime Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) SNR-CHR-15019PMPK,sanitary,,jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk-technical-submittal.pdf
+Jaquar Laguna Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) SNR-CHR-91019PK,sanitary,jaquar-laguna-sensor-faucet-snr-chr-91019pk,jaquar-laguna-sensor-faucet-snr-chr-91019pk-technical-submittal.pdf
+Jaquar Opal Prime High Neck Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) Chrome SNR-CHR-15017PMPK,sanitary,jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk,jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk-technical-submittal.pdf
+Jaquar Opal Prime Sensor Faucet for Wash Basin Deck Mounted Complete with Control Box & Pre-Mixed Water Supply Kit (Battery Operated) SNR-CHR-15019PMPK,sanitary,jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk,jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk-technical-submittal.pdf
 Milano Glory Wash Basin Mixer,sanitary,,
 Mirror 40X60,sanitary,mirror-40x60,
 Tile Cross 1.5MM,sanitary,tile-cross-1-5mm,
@@ -1095,7 +1095,7 @@ Warning Tape Color Yellow 150mm x 100mm x 250m,safety,,
 Windsock 100cm,safety,,
 Aluminium Tape,hvac,aluminium-tape,
 Cooling Fan 120x120x25mm,hvac,,
-"Copeland Scroll ZP57K3E-TFD-522, 380/420/50/3 (R-410)",hvac,,copeland-scroll-zp57k3e-tfd-r410a-compressor-technical-submittal.pdf
+"Copeland Scroll ZP57K3E-TFD-522, 380/420/50/3 (R-410)",hvac,copeland-scroll-zp57k3e-tfd-r410a-compressor,copeland-scroll-zp57k3e-tfd-r410a-compressor-technical-submittal.pdf
 Crystal Water Cooler 4 Tap 75 gallon,hvac,,
 "Exhaust Fan 24""",hvac,exhaust-fan-24,
 Freeze R410,hvac,,
@@ -1118,7 +1118,7 @@ Maxflow Copper Coil 5/8,hvac,,
 Muller Copper Coil 3/8,hvac,,
 Muller Copper Coil 5/8,hvac,,
 Refron Freon Gas R134A 13.6kg,hvac,,
-Refron Freon Gas R410A 11.3kg,hvac,,refron-r410a-refrigerant-11-3kg-technical-submittal.pdf
+Refron Freon Gas R410A 11.3kg,hvac,refron-r410a-refrigerant-11-3kg,refron-r410a-refrigerant-11-3kg-technical-submittal.pdf
 "RR Exhaust Fan 24""",hvac,,
 Sigma Thermostat,hvac,,
 Super General Split AC 1.5 Ton,hvac,,
@@ -1264,9 +1264,9 @@ Gypsum Corner Protector,drywall,gypsum-corner-protector,
 Gypsum Joint Compound Handycoat 28KG,drywall,gypsum-joint-compound-handycoat-28kg,terraco-handycoat-gypsum-joint-compound-28kg-technical-submittal.pdf
 High Rib Mesh 4x15 50m,drywall,,
 Joint Tape 90MTR,drywall,joint-tape-90mtr,
-Knauf Aquapanel Cement Board (Indoor) - 12.5mm x 1200 x 2400mm,drywall,,knauf-aquapanel-cement-board-indoor-12-5mm-technical-submittal.pdf
-Knauf CW Stud 92x35x0.5mm 3000mm (8 pcs/pack),drywall,,knauf-cw92-stud-0-5mm-3000mm-technical-submittal.pdf
-Knauf Fire Resistant Gypsum Board (FR) 15 mm 1200x2400mm,drywall,,knauf-fire-resistant-gypsum-board-fr-15mm-technical-submittal.pdf
+Knauf Aquapanel Cement Board (Indoor) - 12.5mm x 1200 x 2400mm,drywall,knauf-aquapanel-cement-board-indoor-12-5mm,knauf-aquapanel-cement-board-indoor-12-5mm-technical-submittal.pdf
+Knauf CW Stud 92x35x0.5mm 3000mm (8 pcs/pack),drywall,knauf-cw92-stud-0-5mm-3000mm,knauf-cw92-stud-0-5mm-3000mm-technical-submittal.pdf
+Knauf Fire Resistant Gypsum Board (FR) 15 mm 1200x2400mm,drywall,knauf-fire-resistant-gypsum-board-fr-15mm,knauf-fire-resistant-gypsum-board-fr-15mm-technical-submittal.pdf
 Knauf Flatfix 65mm Width 2400mm 0.5mm,drywall,,
 Knauf UW Track 94x32x0.5mm 3000mm (8 pcs/pack),drywall,,
 PVC Mesh 50 yd,drywall,,
@@ -1278,7 +1278,7 @@ DD Glue 250ML,adhesives,dd-glue-250ml,decoduct-pvc-solvent-cement-dsg2-technical
 Dispenser Gun for Steel Adhesive,adhesives,dispenser-gun-for-steel-adhesive,
 Fevicol Glue CA777,adhesives,fevicol-glue-ca777,
 Foam Spray 750ML,adhesives,foam-spray-750ml,
-Fosroc Conbextra GP (25kg),adhesives,,fosroc-conbextra-gp-25kg-technical-submittal.pdf
+Fosroc Conbextra GP (25kg),adhesives,fosroc-conbextra-gp-25kg,fosroc-conbextra-gp-25kg-technical-submittal.pdf
 Fosroc Renderoc FC 20kg,adhesives,,
 Glue Oatey 473 ml USA,adhesives,,
 Maxi Tile Grout Off White MG02,adhesives,maxi-tile-grout-off-white-mg02,
@@ -1351,3 +1351,23 @@ White Wood 4x4,timber,,
 White Wood 55x55 4m,timber,,
 White Wood 78x78 4m,timber,,
 Wooden Board 38x225mm 4m,timber,,
+"Omron J7TC Thermal Overload Relay, 0.1 to 13 A",electrical,omron-j7tc-thermal-overload-relay,omron-j7tc-thermal-overload-relay-technical-submittal.pdf
+"Omron E2A Inductive Proximity Sensor, M8 to M30",electrical,omron-e2a-cylindrical-proximity-sensor,omron-e2a-cylindrical-proximity-sensor-technical-submittal.pdf
+"Omron E2E Small-Diameter Proximity Sensor, 3 mm to M5",electrical,omron-e2e-small-diameter-proximity-sensor,omron-e2e-small-diameter-proximity-sensor-technical-submittal.pdf
+"Omron E2Q5 Square Proximity Sensor, 20 mm and 40 mm",electrical,omron-e2q5-square-proximity-sensor,omron-e2q5-square-proximity-sensor-technical-submittal.pdf
+"Omron E2Q6 Rectangular Proximity Sensor, 20 mm and 30 mm",electrical,omron-e2q6-rectangular-proximity-sensor,omron-e2q6-rectangular-proximity-sensor-technical-submittal.pdf
+"Omron G2RV-SL Slim Relay with Socket, 6 mm, 6 A",electrical,omron-g2rv-sl-slim-relay-6mm,omron-g2rv-sl-slim-relay-6mm-technical-submittal.pdf
+"Omron G7SA Safety Relay, Forcibly Guided Contacts, 6 A",electrical,omron-g7sa-safety-relay-forcibly-guided-contacts,omron-g7sa-safety-relay-forcibly-guided-contacts-technical-submittal.pdf
+Omron G9SA Safety Relay Unit,electrical,omron-g9sa-safety-relay-unit,omron-g9sa-safety-relay-unit-technical-submittal.pdf
+"Omron G9SB Slim Safety Relay Unit, 17.5 and 22.5 mm",electrical,omron-g9sb-slim-safety-relay-unit,omron-g9sb-slim-safety-relay-unit-technical-submittal.pdf
+Omron K8AK-PH1 Phase-Sequence and Phase-Loss Relay,electrical,omron-k8ak-ph1-phase-sequence-phase-loss-relay,omron-k8ak-ph1-phase-sequence-phase-loss-relay-technical-submittal.pdf
+Omron K8AK-TH Temperature Monitoring Relay,electrical,omron-k8ak-th-temperature-monitoring-relay,omron-k8ak-th-temperature-monitoring-relay-technical-submittal.pdf
+"Omron K8DS-PA Asymmetry and Phase-Loss Relay, 3-Phase",electrical,omron-k8ds-pa-asymmetry-phase-loss-relay,omron-k8ds-pa-asymmetry-phase-loss-relay-technical-submittal.pdf
+Omron K8DS-PH1 Slim Phase-Sequence and Phase-Loss Relay,electrical,omron-k8ds-ph1-phase-sequence-phase-loss-relay,omron-k8ds-ph1-phase-sequence-phase-loss-relay-technical-submittal.pdf
+"Omron K8DT-AW Current Monitoring Relay, 2 mA to 200 A",electrical,omron-k8dt-aw-current-monitoring-relay,omron-k8dt-aw-current-monitoring-relay-technical-submittal.pdf
+"Omron K8DT-VS Voltage Monitoring Relay, 1 to 600 V",electrical,omron-k8dt-vs-voltage-monitoring-relay,omron-k8dt-vs-voltage-monitoring-relay-technical-submittal.pdf
+Omron Intelligent Force Sensor JR3 67M25A3 for Robots,electrical,omron-intelligent-force-sensor-jr3-67m25a3,omron-intelligent-force-sensor-jr3-67m25a3-technical-submittal.pdf
+"Omron E3AS-HL Laser Photoelectric Sensor, 150 and 500 mm",electrical,omron-e3as-hl-cmos-laser-photoelectric-sensor,omron-e3as-hl-cmos-laser-photoelectric-sensor-technical-submittal.pdf
+"Omron G6D-F4 and G3DZ-F4 Terminal Relay, 4 Outputs",electrical,omron-g6d-f4pu-g3dz-f4pu-terminal-relay,omron-g6d-f4pu-g3dz-f4pu-terminal-relay-technical-submittal.pdf
+"Omron ZEN V2 Programmable Relay, 10 and 20 I/O",electrical,omron-zen-v2-programmable-relay,omron-zen-v2-programmable-relay-technical-submittal.pdf
+"Omron ZX1 Laser Displacement Sensor, 50 to 600 mm",electrical,omron-zx1-laser-displacement-sensor,omron-zx1-laser-displacement-sensor-technical-submittal.pdf

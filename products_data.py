@@ -16578,3 +16578,7 @@ PRODUCTS += elsewedy_products()
 # Ducab wiring, Smokemaster, DuFlex, instrumentation and control cables (see submittals_ducab_more.py).
 from submittals_ducab_more import ducab_more_products  # noqa: E402
 PRODUCTS += ducab_more_products()
+
+# Products with an approved technical submittal from the maker's documents, 23 Dec 2026 (see submittals_pages.py).
+from submittals_pages import page_products  # noqa: E402
+PRODUCTS += page_products()

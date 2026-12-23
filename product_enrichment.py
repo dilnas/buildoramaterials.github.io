@@ -74,3 +74,7 @@ for _slug, _dp in (("mk-essential-13a-1g-switched-socket-mv2757-white", "MV2757D
         "(DoE EWR 2020 cl. 7.1.1: BS 1363 with switch).",
         f"For Dubai and the Northern Emirates use the double-pole version, MK {_dp}, which has its own technical submittal.",
     ]
+
+# Products with an approved technical submittal, 23 Dec 2026 (see submittals_pages.py).
+from submittals_pages import page_enrichment  # noqa: E402
+ENRICHMENT.update(page_enrichment())
