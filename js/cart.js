@@ -13,7 +13,7 @@
   var DETAILS_KEY = 'buildoraQuoteDetails';
   var WA_NUMBER = '971501018048';
   var QUOTE_EMAIL = 'sales@buildoramaterials.com';
-  var UNITS = ['pcs', 'm', 'length', 'roll', 'coil', 'drum', 'box', 'pack', 'set', 'sheet', 'bag', 'kg', 'litre'];
+  var UNITS = ['pcs', 'm', 'length', 'roll', 'coil', 'drum', 'box', 'pack', 'set', 'sheet', 'bag', 'kg', 'litre', 'gallon', 'bundle', 'tin', 'dozen'];
   var EMIRATES = ['Abu Dhabi', 'Ajman', 'Dubai', 'Fujairah', 'Ras Al Khaimah', 'Sharjah', 'Umm Al Quwain'];
   var CART_ICON_SVG =
     '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" ' +
@@ -79,16 +79,17 @@
     renderDrawer();
   }
 
-  window.addToCart = function (name, category, qty) {
+  window.addToCart = function (name, category, qty, unit) {
     qty = qty || 1;
+    unit = UNITS.indexOf(unit) > 0 ? unit : '';   /* '' = pcs */
     name = (name || '').trim();
     if (!name) return;
-    var id = slugify(name);
+    var id = slugify(name + ' ' + unit);
     var existing = cart.filter(function (i) { return i.id === id; })[0];
     if (existing) {
       existing.qty += qty;
     } else {
-      cart.push({ id: id, name: name, category: category || '', qty: qty });
+      cart.push({ id: id, name: name, category: category || '', qty: qty, unit: unit });
     }
     saveAndRender();
     showToast(name + ' added to quote list');

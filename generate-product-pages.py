@@ -14,6 +14,7 @@ Usage:
   python3 generate-product-pages.py
 """
 import csv
+import hashlib
 import html
 import json
 import re
@@ -25,7 +26,7 @@ from PIL import Image
 import approvals
 from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
-from product_options import OPTIONS
+from product_options import OPTIONS, TYPES, product_options, quote_unit
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
@@ -309,34 +310,61 @@ OPTIONS_STYLE = """<style>
 .pd-options .pd-h2{margin-top:0}
 .pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .pd-options label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#1C2321}
-.pd-options label:first-child{grid-column:1/-1}
+.pd-options label:first-child:nth-last-child(odd){grid-column:1/-1}
 .pd-options select,.pd-options input{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options input{appearance:textfield;-moz-appearance:textfield}
+.pd-options input::-webkit-inner-spin-button,.pd-options input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
-.pd-options .btn{width:100%}
+.pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
+.pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-docs{margin-top:28px}
 </style>"""
 
 OPTIONS_SCRIPT = """<script>
+/* Only types the maker lists: each dropdown shows what exists for the choices before it. */
+function fitOptions(box) {
+  var types = JSON.parse(box.getAttribute('data-types') || 'null'), key = '';
+  if (!types) return;
+  [].forEach.call(box.querySelectorAll('select'), function (s) {
+    s.all = s.all || [].map.call(s.options, function (o) { return o.text; });
+    s.first = s.first || s.value;
+    var made = s.all.filter(function (c, i) { return Object.keys(types).some(function (k) { return (k + '.').indexOf(key + i + '.') === 0; }); });
+    var keep = [s.value, s.first, made[0]].filter(function (c) { return made.indexOf(c) > -1; })[0];
+    s.textContent = '';
+    made.forEach(function (c) { s.add(new Option(c, c)); });
+    s.value = keep;
+    key += s.all.indexOf(keep) + '.';
+  });
+  box.querySelector('.pd-options-type b').textContent = types[key.slice(0, -1)];
+}
 function quoteOptions(btn, toList) {
   var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
   var picked = [].map.call(box.querySelectorAll('select'), function (s) { return s.getAttribute('data-option') + ': ' + s.value; });
+  var type = box.querySelector('.pd-options-type');
+  if (type) picked.push(type.textContent);
   var qty = Math.max(1, Math.round(Number(box.querySelector('input').value)) || 1);
-  if (toList) addToCart(name + ' (' + picked.join(', ') + ')', '', qty);
-  else openWA(name + '\\n' + picked.join('\\n') + '\\nQuantity: ' + qty + ' pcs');
+  var unit = box.getAttribute('data-unit');
+  if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
+  else openWA([name].concat(picked, 'Quantity: ' + qty + ' ' + unit).join('\\n'));
 }
 </script>"""
 
 
-def options_html(slug, name):
-    """Choices and quantity for the WhatsApp request and the quote list (product_options.py)."""
+def options_html(name, options, unit, types, brand):
+    """The quote box: choices (product_options.py), quantity, WhatsApp and quote list buttons."""
     fields = "".join(
         f'<label>{esc(label)}<select data-option="{esc(label)}">'
         + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>"
-        for label, choices, first in OPTIONS[slug])
-    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}"><h2 class="pd-h2">Choose Your Options</h2>'
-            f'<div class="pd-options-grid">{fields}<label>Quantity (pcs)<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div>'
+        for label, choices, first in options)
+    codes = {".".join(str(choices.index(c)) for c, (_, choices, _) in zip(combo, options)): code for combo, code in types.items()}
+    data = f' data-types="{esc(json.dumps(codes, separators=(",", ":")))}" onchange="fitOptions(this)"' if codes else ""
+    type_html = f'<p class="pd-options-type" aria-live="polite">{esc(brand)} type: <b>{esc(types[tuple(first for *_, first in options)])}</b></p>' if codes else ""
+    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}" data-unit="{unit}"{data}>'
+            f'<h2 class="pd-h2">{"Choose Your Options" if options else "Request a Quote"}</h2>'
+            f'<div class="pd-options-grid">{fields}<label>Quantity ({unit})<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div>{type_html}'
             f'<div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button>'
-            f'<button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>\n        {OPTIONS_SCRIPT}')
+            f'<button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>\n        {OPTIONS_SCRIPT}'
+            + ("\n        <script>fitOptions(document.querySelector('.pd-options'));</script>" if codes else ""))
 
 
 def render(product):
@@ -480,6 +508,11 @@ def render(product):
             brands_html += '<span class="pd-brand">Other brands on request</span>'
     else:
         brands_html = f'<span class="pd-brand">{esc(BRAND_ON_REQUEST)}</span>'
+    # A new address for every new cart.js: the quote box needs the version it was made with, not a cached old one.
+    quote_box = bool(OPTIONS.get(slug))   # the owner's layout (PRODUCT-PAGE-STANDARD 2.1); in_sitemap(product) here gives it to every page open to Google
+    cart_v = "?v=" + hashlib.sha256((ROOT / "js/cart.js").read_bytes()).hexdigest()[:8] if quote_box else ""
+    if quote_box and len(brands) == 1 and brands[0].lower() not in f"{name} {sizes}".lower():
+        sizes = [f"Brand: {brands[0]}", *sizes]   # this layout has no Available Brands section
     sizes_html = "".join(f"<li>{esc(s)}</li>" for s in sizes)
     # Datasheet-sourced products: every line is "Label: value", so show a spec table.
     spec_html = ('<table class="pd-spec">' + "".join(
@@ -551,9 +584,9 @@ def render(product):
           </div>
         </a>"""
 
-    if slug in OPTIONS:   # the WhatsApp button is in the options box; without .pd-cta, cart.js adds no second quote list button
-        choice_html = options_html(slug, wa_name)
-        cta_html = f'<div class="pd-docs">{submittal_html}\n        </div>'
+    if quote_box:   # the WhatsApp button is in the box; without .pd-cta, cart.js adds no second quote list button
+        choice_html = options_html(wa_name, product_options(slug, sizes, ENRICHMENT.get(slug, {}), brands), quote_unit(product), TYPES.get(slug, {}), brands[0] if brands else "")
+        cta_html = f'<div class="pd-docs">{submittal_html}\n        </div>' if submittal_html else ''
     else:
         choice_html = f'''<h2 class="pd-h2">Available Brands</h2>
         <div class="pd-brands">{brands_html}</div>'''
@@ -857,7 +890,7 @@ def render(product):
 
 }})();
 </script>
-<script src="/js/cart.js"></script>
+<script src="/js/cart.js{cart_v}"></script>
 </body>
 </html>
 """
