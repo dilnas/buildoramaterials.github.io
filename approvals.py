@@ -72,6 +72,8 @@ def found(name):
     elif (name.startswith(("mk-", "crabtree-")) and "data" not in name and "mv428" not in name) or name.startswith(
             ("legrand-2810", "legrand-2811", "legrand-0697")) and not name.startswith(("legrand-281165", "legrand-281162", "legrand-281147", "legrand-281148")):
         out.append(DM + "switches and sockets")
+    if name.startswith(("furse-copperbond", "furse-copper-earth-plate")):
+        out.append(DM + "earthing and lightning protection")
     c = _first(BASEC, name)
     if c and "3-3kv" not in name and "reduced-neutral" not in name:
         out.append(f"BASEC certificate {c[0]}, {c[1]}, {c[2]}, valid to June 2029")
