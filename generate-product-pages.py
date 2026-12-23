@@ -303,17 +303,40 @@ def whole_phrases(name, detail, tails):
     return lead + next((t for t in tails if len(lead + t) <= 155), tails[-1])
 
 
-def options_html(slug):
-    """Choices for the quote list (product_options.py); empty for products without choices."""
-    if slug not in OPTIONS:
-        return ""
+# In the page, not in cart.js or product.css: a cached old file must never leave the box unstyled or without its button.
+OPTIONS_STYLE = """<style>
+.pd-options{margin:26px 0 0;padding:20px;border:1px solid #cfd8d4;border-top:4px solid var(--green);border-radius:8px;background:#f6f8f7}
+.pd-options .pd-h2{margin-top:0}
+.pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pd-options label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#1C2321}
+.pd-options label:first-child{grid-column:1/-1}
+.pd-options select,.pd-options input{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.pd-options .btn{width:100%}
+.pd-docs{margin-top:28px}
+</style>"""
+
+OPTIONS_SCRIPT = """<script>
+function quoteOptions(btn, toList) {
+  var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
+  var picked = [].map.call(box.querySelectorAll('select'), function (s) { return s.getAttribute('data-option') + ': ' + s.value; });
+  var qty = Math.max(1, Math.round(Number(box.querySelector('input').value)) || 1);
+  if (toList) addToCart(name + ' (' + picked.join(', ') + ')', '', qty);
+  else openWA(name + '\\n' + picked.join('\\n') + '\\nQuantity: ' + qty + ' pcs');
+}
+</script>"""
+
+
+def options_html(slug, name):
+    """Choices and quantity for the WhatsApp request and the quote list (product_options.py)."""
     fields = "".join(
-        f'<label>{esc(label)}<select data-option="{esc(label)}"><option value="">Choose</option>'
-        + "".join(f"<option>{esc(c)}</option>" for c in choices) + "</select></label>"
-        for label, choices in OPTIONS[slug])
-    fields += '<label>Quantity (pcs)<input type="number" class="pd-options-qty" min="1" step="1" value="1" inputmode="numeric"></label>'
-    return (f'\n        <div class="pd-options"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid">{fields}</div>'
-            '<p class="pd-options-pick" aria-live="polite"></p></div>')
+        f'<label>{esc(label)}<select data-option="{esc(label)}">'
+        + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>"
+        for label, choices, first in OPTIONS[slug])
+    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}"><h2 class="pd-h2">Choose Your Options</h2>'
+            f'<div class="pd-options-grid">{fields}<label>Quantity (pcs)<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div>'
+            f'<div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button>'
+            f'<button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>\n        {OPTIONS_SCRIPT}')
 
 
 def render(product):
@@ -528,6 +551,16 @@ def render(product):
           </div>
         </a>"""
 
+    if slug in OPTIONS:   # the WhatsApp button is in the options box; without .pd-cta, cart.js adds no second quote list button
+        choice_html = options_html(slug, wa_name)
+        cta_html = f'<div class="pd-docs">{submittal_html}\n        </div>'
+    else:
+        choice_html = f'''<h2 class="pd-h2">Available Brands</h2>
+        <div class="pd-brands">{brands_html}</div>'''
+        cta_html = f'''<div class="pd-cta">
+          <button class="btn btn-orange" onclick="openWA('{wa_js}')">Request a Quote via WhatsApp</button>{submittal_html}
+        </div>'''
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -696,16 +729,13 @@ def render(product):
         <p class="pd-desc">See all products in <a href="../categories/{esc(product['category'])}.html">{esc(cat['title'])}</a>.</p>
         {f'<p class="pd-desc"><a href="{BLOG_GUIDE_BY_SLUG[slug][0]}">Read our guide: {esc(BLOG_GUIDE_BY_SLUG[slug][1])} &rarr;</a></p>' if slug in BLOG_GUIDE_BY_SLUG else ''}
 
-        <h2 class="pd-h2">Available Brands</h2>
-        <div class="pd-brands">{brands_html}</div>{options_html(slug)}
+        {choice_html}
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         {spec_html}
         {enrich_html}
 
-        <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('{wa_js}')">Request a Quote via WhatsApp</button>{submittal_html}
-        </div>
+        {cta_html}
       </div>
 
     </div>

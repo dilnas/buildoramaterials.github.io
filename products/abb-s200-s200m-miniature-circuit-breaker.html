@@ -388,16 +388,33 @@
         <p class="pd-desc">See all products in <a href="../categories/electrical.html">Electrical</a>.</p>
         
 
-        <h2 class="pd-h2">Available Brands</h2>
-        <div class="pd-brands"><span class="pd-brand">ABB</span></div>
-        <div class="pd-options"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><label>Breaking capacity<select data-option="Breaking capacity"><option value="">Choose</option><option>6 kA (S 200)</option><option>10 kA (S 200 M)</option></select></label><label>Poles<select data-option="Poles"><option value="">Choose</option><option>1P</option><option>1P+N</option><option>2P</option><option>3P</option><option>3P+N</option><option>4P</option></select></label><label>Curve<select data-option="Curve"><option value="">Choose</option><option>B (from 6 A)</option><option>C</option><option>D</option><option>K</option><option>Z</option></select></label><label>Rated current<select data-option="Rated current"><option value="">Choose</option><option>0.5 A</option><option>1 A</option><option>1.6 A</option><option>2 A</option><option>3 A</option><option>4 A</option><option>6 A</option><option>8 A</option><option>10 A</option><option>13 A</option><option>16 A</option><option>20 A</option><option>25 A</option><option>32 A</option><option>40 A</option><option>50 A</option><option>63 A</option></select></label><label>Quantity (pcs)<input type="number" class="pd-options-qty" min="1" step="1" value="1" inputmode="numeric"></label></div><p class="pd-options-pick" aria-live="polite"></p></div>
+        <style>
+.pd-options{margin:26px 0 0;padding:20px;border:1px solid #cfd8d4;border-top:4px solid var(--green);border-radius:8px;background:#f6f8f7}
+.pd-options .pd-h2{margin-top:0}
+.pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pd-options label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#1C2321}
+.pd-options label:first-child{grid-column:1/-1}
+.pd-options select,.pd-options input{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.pd-options .btn{width:100%}
+.pd-docs{margin-top:28px}
+</style>
+        <div class="pd-options" data-name="ABB S 200 and S 200 M Miniature Circuit Breaker"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><label>Breaking capacity<select data-option="Breaking capacity"><option selected>6 kA (S 200)</option><option>10 kA (S 200 M)</option></select></label><label>Poles<select data-option="Poles"><option selected>1P</option><option>1P+N</option><option>2P</option><option>3P</option><option>3P+N</option><option>4P</option></select></label><label>Curve<select data-option="Curve"><option>B (from 6 A)</option><option selected>C</option><option>D</option><option>K</option><option>Z</option></select></label><label>Rated current<select data-option="Rated current"><option>0.5 A</option><option>1 A</option><option>1.6 A</option><option>2 A</option><option>3 A</option><option>4 A</option><option>6 A</option><option>8 A</option><option>10 A</option><option>13 A</option><option selected>16 A</option><option>20 A</option><option>25 A</option><option>32 A</option><option>40 A</option><option>50 A</option><option>63 A</option></select></label><label>Quantity (pcs)<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <script>
+function quoteOptions(btn, toList) {
+  var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
+  var picked = [].map.call(box.querySelectorAll('select'), function (s) { return s.getAttribute('data-option') + ': ' + s.value; });
+  var qty = Math.max(1, Math.round(Number(box.querySelector('input').value)) || 1);
+  if (toList) addToCart(name + ' (' + picked.join(', ') + ')', '', qty);
+  else openWA(name + '\n' + picked.join('\n') + '\nQuantity: ' + qty + ' pcs');
+}
+</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Rated current</th><td>0.5 to 63 A</td></tr><tr><th>Curves</th><td>B, C, D, K and Z (B from 6 A)</td></tr><tr><th>Capacity Icn, 60898-1</th><td>S 200: 6 kA; S 200 M: 10 kA</td></tr><tr><th>Capacity Icu, 60947-2</th><td>S 200: 10 kA; S 200 M: 15 kA</td></tr><tr><th>Capacity Ics, 60947-2</th><td>S 200: 7.5 kA; S 200 M: 11.25 kA to 40 A, 7.5 kA for 50 and 63 A</td></tr><tr><th>Voltage, 60898-1</th><td>1P 230/400 V, 1P+N 230 V, multi-pole 400 V AC</td></tr><tr><th>Voltage, 60947-2</th><td>1P and 1P+N 230 V, multi-pole 440 V AC</td></tr><tr><th>DC use</th><td>1P 72 V, 2P 125 V maximum</td></tr><tr><th>Impulse voltage Uimp</th><td>4 kV</td></tr><tr><th>Conductor</th><td>35 mm² solid or stranded, 25 mm² flexible, 2.8 Nm</td></tr><tr><th>Ambient temperature</th><td>-25 to +55 °C</td></tr><tr><th>Protection</th><td>IP20; IP40 in an enclosure with cover</td></tr><tr><th>One pole, H x D x W</th><td>88 x 69 x 17.5 mm, about 115 g</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Final circuits for lighting, sockets and air conditioning in distribution boards.</li><li>Motor and control circuits with K or Z curve.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>IEC/EN 60898-1 and IEC/EN 60947-2</li><li>UL 1077; S 200 M also CSA 22.2 No. 235</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Capacity: final boards need breakers of at least 6 kA (DEWA 2017; Dubai Building Code 2021). Check the fault level at each board.</li><li>Derating: use the maker&#x27;s table for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020), with the grouping factor.</li><li>Supply: the Northern Emirates supply is 240/415 V ±10 % (FEWA 2020). A single-pole breaker has a maximum recovery voltage of 253 V, below the possible 264 V: ask ABB before use there.</li><li>State type, poles, curve and current with the order, for example S 203 M, C32.</li><li>Breakers side by side at high load need a factor: 0.9 for 2 or 3, 0.8 for 4 or 5, and 0.75 from 6 breakers.</li><li>At 50 °C a 16 A breaker (B, C, D) carries 14.1 A, a 32 A breaker 28.2 A and a 63 A breaker 55.6 A, before the grouping factor.</li><li>The photo shows a 1-pole and a 3-pole breaker.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
-        <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('ABB S 200 and S 200 M Miniature Circuit Breaker')">Request a Quote via WhatsApp</button>
+        <div class="pd-docs">
           <a class="btn btn-green-outline" href="../assets/submittals/abb-s200-s200m-miniature-circuit-breaker-technical-submittal.pdf" download style="margin-top:12px">Download Technical Submittal (PDF, 1.4 MB)</a>
         </div>
       </div>
