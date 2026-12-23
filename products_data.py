@@ -149,8 +149,8 @@ PRODUCTS = [
         "name": "Steel Support Systems",
         "detail": "Channel support, unistrut, cable clamps and fixings",
         "price": 500,
-        "brands": ["Hex India", "BICC"],
-        "description": "Channel support (unistrut-type) systems, cable clamps and fixing accessories for supporting cable trays, conduit and mechanical services. Hex India and BICC ranges suit both slotted and plain channel installations with a full range of brackets and fittings.",
+        "brands": ["Hex India"],
+        "description": "Channel support (unistrut-type) systems, cable clamps and fixing accessories for supporting cable trays, conduit and mechanical services. The Hex India range suits both slotted and plain channel installations with a full range of brackets and fittings.",
         "sizes": ["Channel: 41x21mm, 41x41mm, 2m/3m/6m lengths", "Material: pre-galvanized or hot-dip galvanized steel", "Brackets: L-brackets, cantilever arms, base plates", "Cable clamps: single/double, 10mm–150mm cable diameter"],
     },
     {
@@ -708,7 +708,7 @@ PRODUCTS = [
     {
         "slug": "furse-air-terminals",
         "wa_name": "Furse Air Terminals",
-        "category": "earthing", "image": "prod-air-terminal.webp",
+        "category": "earthing", "image": "furse-air-rod-with-base.webp",
         "name": "Furse Air Terminals",
         "detail": "Copper and aluminium air rods, bases and fixings",
         "price": 1000,
