@@ -321,13 +321,18 @@ OPTIONS_STYLE = """<style>
 .pd-pick input:checked+span{border-color:var(--green);background:var(--green);color:#fff;font-weight:600}
 .pd-pick input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
 .pd-options select,.pd-options input[type=number]{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
-.pd-options input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.pd-options input[type=number]{width:84px;appearance:textfield;-moz-appearance:textfield}
 .pd-options input[type=number]::-webkit-inner-spin-button,.pd-options input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
 .pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
+.pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
+.pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-options-grid{display:block}
+.pd-options[data-only-qty] .pd-field{flex-direction:row;align-items:center;gap:10px}
+.pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>"""
 
@@ -361,7 +366,7 @@ function quoteOptions(btn, toList) {
   var picked = [].map.call(box.querySelectorAll('[data-option]'), function (f) { return f.getAttribute('data-option') + ': ' + pickedOption(f); });
   var type = box.querySelector('.pd-options-type');
   if (type) picked.push(type.textContent);
-  var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
+  var qty = Math.min(99999, Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1));
   var unit = box.getAttribute('data-unit');
   if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\\n'));
@@ -407,7 +412,7 @@ def options_html(name, options, unit, types, brand, photos):
             fields.append((f'<label class="pd-field">{esc(label)}<select data-option="{esc(label)}">'
                            + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>",
                            max(map(len, choices)) > 24))
-    fields.append((f'<label class="pd-field">Quantity{f' ({unit})' if unit else ''}<input type="number" min="1" step="1" value="1" inputmode="numeric"></label>', False))
+    fields.append((f'<label class="pd-field">Quantity{f' ({unit})' if unit else ''}<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label>', False))
     grid, alone = "", True                       # a half-width field with no partner beside it gets the full width
     for n, (field, wide) in enumerate(fields):
         if not wide and alone:
@@ -424,7 +429,7 @@ def options_html(name, options, unit, types, brand, photos):
             raise SystemExit(f"PHOTOS: {name}: {label} / {choice}: no such file or choice ({path})")
     photo_json = json.dumps({f"{l}|{c}": f"../{path}" for (l, c), path in photos.items()})
     photo_data = f' data-photos="{esc(photo_json)}"' if photos else ""
-    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}" data-unit="{unit}"{data}{photo_data}>'
+    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}" data-unit="{unit}"{data}{photo_data}{"" if options else " data-only-qty"}>'
             f'<h2 class="pd-h2">{"Choose Your Options" if options else "Request a Quote"}</h2>'
             f'<div class="pd-options-grid">{grid}</div>{type_html}'
             f'<div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button>'

@@ -123,3 +123,11 @@ test('ABB pages: every first type shown matches the choices, and missing combina
   open('abb-protecta-mcb-distribution-board-250a');
   expect(type()).toBe('ABB type: EPB25-312 C');
 });
+
+test('the quantity takes 5 digits at most', () => {
+  const box = document.querySelector('.pd-options input[type=number]');
+  box.value = '1234567'; box.dispatchEvent(new Event('input', { bubbles: true }));
+  expect(box.value).toBe('12345');
+  quantity('250000'); click(WHATSAPP);
+  expect(sent).toMatch(/Quantity: 99999 pcs$/);
+});
