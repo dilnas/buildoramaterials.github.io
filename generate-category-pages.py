@@ -60,6 +60,7 @@ META = {
     "adhesives": "Adhesives and sealants in Ajman, UAE: silicone sealant, PVC glue, steel adhesive, foam spray and applicator guns. Request a quote from Buildora Materials.",
     "audio": "PA system equipment in Ajman, UAE: Ahuja amplifier, microphones and stands, ceiling speakers and speaker cable. Request a quote from Buildora Materials.",
     "drywall": "Gypsum board, GI stud and track, furring channel, wall angle, joint compound and joint tape in Ajman, UAE. Request a quote from Buildora Materials.",
+    "electrical": "Electrical supplier in Ajman, UAE: MCB, MCCB, relays, sensors, terminal blocks and explosion-protected equipment. Request a quote from Buildora Materials.",
     "site-equipment": "Site equipment in Ajman, UAE: plate and roller compactors, concrete vibrators, jack hammers, power floats, steel bending machines. Request a quote.",
     "timber": "Marine plywood 18 mm, plywood 9 mm and white wood 2x2 and 3x3 in 3.8 m lengths. Request a quote from Buildora Materials, Ajman, UAE.",
 }

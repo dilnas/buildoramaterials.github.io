@@ -27,9 +27,9 @@ GEO_REGION = "AE-AJ"
 # index them again — no other change needed.
 NOINDEX_GENERIC = True
 
-# The first 107 products are the hand-written core catalogue (also in
+# The first 102 products are the hand-written core catalogue (also in
 # zoho_products_import.csv); their brand lists were chosen deliberately.
-CURATED_COUNT = 109
+CURATED_COUNT = 102
 
 UNBRANDED = {"Buildora Materials", "General"}
 
