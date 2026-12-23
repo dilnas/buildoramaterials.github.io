@@ -16,6 +16,7 @@ Usage:
 import csv
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -273,6 +274,33 @@ STYLE = """
 """
 
 
+def whole_phrases(name, detail, tails):
+    """Meta description of up to 155 characters made of whole phrases of the detail line, never cut inside one.
+    Picks the phrases that say the most that the name does not say."""
+    text = re.sub(r"\s*\((?:article|item|order) no\.? [^)]*\)", "", detail, flags=re.I)
+    # split at , ; : but not inside a number list ("2, 3, 4 core") or inside brackets
+    parts = [x.strip() for x in re.split(r"(?<!\d)[,;:]\s+(?![^(]*\))|(?<=[A-Za-z²)]\d)[,;:]\s+(?![^(]*\))|(?<=\d)[;:]\s+(?![^(]*\))|(?<=\d), (?=[A-Z][A-Za-z])(?![^(]*\))", text) if x.strip()]
+    # "M8, M12, M18 and M30" or "AW1 (..), AW2 (..) and AW3 (..)" is one list: keep it whole or leave it out
+    code = re.compile(r"[A-Z][A-Za-z0-9-]*\d")
+    for n in range(len(parts) - 1, 0, -1):
+        if code.match(parts[n]) and code.match(parts[n - 1]) and re.search(r" (?:and|or) [A-Z][A-Za-z0-9-]*\d", parts[n]):
+            parts[n - 1:n + 1] = [f"{parts[n - 1]}, {parts[n]}"]
+    parts = parts[:9]
+    words = lambda t: set(re.findall(r"[a-z0-9./²]+", t.lower()))
+    best = (-1, 0, "")
+    for nm in dict.fromkeys((name, re.sub(r"\s*\([^)]*\)$", "", name))):
+        for pick in range(1, 2 ** len(parts)):
+            chosen = [x for n, x in enumerate(parts) if pick >> n & 1]
+            lead = f"{nm}: {', '.join(chosen)}."
+            if len(lead + tails[-1]) > 155:
+                continue
+            new = words(" ".join(chosen)) - words(nm)
+            score = sum(2 if re.search(r"\d", w) else 1 for w in new) + (nm == name)
+            best = max(best, (score, -len(lead), lead))
+    lead = best[2] or f"{name}."
+    return lead + next((t for t in tails if len(lead + t) <= 155), tails[-1])
+
+
 def render(product):
     cat = CATEGORIES[product["category"]]
     name = product["name"]
@@ -357,9 +385,8 @@ def render(product):
         full_desc = fit[0]
     elif under:
         full_desc = max(under, key=len)
-    else:  # lead alone is too long: cut it at a word boundary
-        tail = tails[-1]
-        full_desc = lead[:155 - len(tail) - 1].rsplit(" ", 1)[0].rstrip(" ,.;:-") + "." + tail
+    else:  # lead alone is too long: keep only whole phrases that fit
+        full_desc = whole_phrases(name, detail, tails)
     meta_desc = esc(full_desc)
     robots = ("index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
               if is_indexed(product) else "noindex, follow")
@@ -782,7 +809,20 @@ def render(product):
 """
 
 
+def check_seo(pages):
+    """Every page open to Google has its own title and description, inside the length limits of SEO-STANDARD.md 2.3."""
+    seen = {}
+    for slug, page in pages:
+        title = html.unescape(re.search(r"<title>(.*?)</title>", page, re.S)[1])
+        desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page)[1])
+        assert len(title) <= 60 and 110 <= len(desc) <= 155, f"{slug}: title {len(title)}, description {len(desc)} characters"
+        for text in (title, desc):
+            assert text not in seen, f"{slug} has the same title or description as {seen[text]}: {text}"
+            seen[text] = slug
+
+
 def main():
+    indexed = []
     for product in PRODUCTS:
         src = IMG_DIR / product["image"]
         for suffix in ("2", "3"):
@@ -792,6 +832,9 @@ def main():
 
         html_out = render(product)
         (OUT_DIR / f"{product['slug']}.html").write_text(html_out, encoding="utf-8")
+        if is_indexed(product):
+            indexed.append((product["slug"], html_out))
+    check_seo(indexed)
 
     print(f"Generated {len(PRODUCTS)} product pages in {OUT_DIR}/")
     print(f"Seeded {len(PRODUCTS) * 2} placeholder gallery images in {EXTRA_DIR}/")
