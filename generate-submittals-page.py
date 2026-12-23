@@ -8,6 +8,7 @@ Usage (after build-submittals.py and generate-product-pages.py):
 import csv
 import importlib.util
 import json
+import re
 from pathlib import Path
 
 import pypdf
@@ -21,6 +22,7 @@ import submittals_ducab_more as dm
 import submittals_hotace as ht
 from products_data import CATEGORIES
 from submittals_library import LIBRARY
+import approvals
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -154,6 +156,8 @@ def main():
         "Buildora Materials supplies Legrand and MK wiring accessories, Ducab and Elsewedy cables and Hotace conduit from Ajman to contractors "
         "across the UAE. Submittals for more brands follow by category. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
         "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
+        '</p><p class="small">The column "UAE listing" shows what public lists and certificates said on 24 December 2026. An empty cell means we found none, or the product has a limit stated in its PDF. A maker on a list is not an approval '
+        "of the product: the goods must come from the listed country or plant, and the project engineer and the authority decide. Ask us for the current ECAS, EQM or Civil Defence certificate before you submit."
         "</p></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab XLPE power cables (copper)</h2>'
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Cable</th><th>Construction</th><th>Sizes</th>'
@@ -183,6 +187,12 @@ def main():
           'or <a href="../contact.html" style="color:#1A5C50;text-decoration:underline">contact Buildora</a> for a project submittal.</p>'
         + "</div></div></section>",
     ]
+
+    # one approval cell per row, before the download cell
+    def approval(m):
+        return f'<td>{"<br>".join(esc(x) + "." for x in approvals.cell(m[2]))}</td>{m[1]}'
+    parts = [re.sub(r'(<td style="white-space:nowrap"><a href="\.\./assets/submittals/([^"]+)")', approval, x)
+             .replace("<th>Download</th>", "<th>UAE listing</th><th>Download</th>") for x in parts]
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},

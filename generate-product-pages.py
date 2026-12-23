@@ -22,6 +22,7 @@ from pathlib import Path
 
 from PIL import Image
 
+import approvals
 from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
 from site_seo import (
@@ -477,6 +478,15 @@ def render(product):
         enrich_html += f'<p class="pd-desc"><a href="{esc(extra["datasheet"])}">Download the datasheet (PDF)</a></p>'
     submittal_html = ""
     if extra.get("submittal"):
+        proof = approvals.cell(Path(extra["submittal"]).name)
+        if proof:
+            text = ("<br>".join(esc(x) + "." for x in proof)
+                    + "<br><small>Checked 24 December 2026. A maker on a list is not an approval of the product: "
+                      "the project engineer and the authority decide.</small>")
+            if spec_html.endswith("</table>"):
+                spec_html = spec_html.removesuffix("</table>") + f"<tr><th>UAE listing</th><td>{text}</td></tr></table>"
+            else:
+                spec_html = spec_html.removesuffix("</ul>") + f"<li>UAE listing: {text}</li></ul>"
         sub_file = ROOT / extra["submittal"].lstrip("/")
         assert sub_file.exists(), f"Missing submittal {sub_file} for {slug}"
         sub_mb = sub_file.stat().st_size / 1e6

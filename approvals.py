@@ -1,0 +1,93 @@
+"""
+UAE approval column of technical-submittals/index.html: what an official public list shows for each submittal PDF.
+Checked 24 December 2026. A maker on a list is not an approval of the single product; never write "approved" for one.
+Sources: Dubai Municipality vendor list for electrical materials (Sewerage and Recycled Water Projects Department, August 2026);
+BASEC certificates of Dubai Cable Company, licences 083/002 and 083/003; Dubai Municipality certified products (factory assessment).
+"""
+DM = "Maker on the Dubai Municipality vendor list, sewerage projects (Aug 2026): "
+B = "ducab-"
+S = B + "smokemaster-"
+# file name start: (certificate, standard, covered sizes); all valid to 18 June 2029
+BASEC = {
+    B + "single-core-xlpe-pvc-unarmoured": ("083/002/092", "BS 7889", "1.5 to 1000 mm²"),
+    B + "single-core-xlpe-awa-pvc": ("083/002/091", "BS 5467", "150 to 1000 mm²"),
+    B + "2-core-xlpe-swa-pvc": ("083/002/091", "BS 5467", "16 to 400 mm²"),
+    B + "3-core-xlpe-swa-pvc": ("083/002/091", "BS 5467", "16 to 400 mm²"),
+    B + "4-core-xlpe-swa-pvc": ("083/002/091", "BS 5467", "16 to 400 mm²"),
+    B + "multicore-xlpe-pvc-unarmoured": ("083/002/095", "IEC 60502-1", "16 to 400 mm²"),
+    B + "6491x": ("083/002/082", "BS EN 50525-2-31", "1.5 to 1000 mm²"),
+    S + "lszh-single-core-wiring": ("083/002/083", "BS EN 50525-3-41", "1.5 to 630 mm²"),
+    S + "lszh-single-core-xlpe-awa": ("083/002/093", "BS 6724", "150 to 1000 mm²"),
+    S + "lszh-2-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
+    S + "lszh-3-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
+    S + "lszh-4-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
+    B + "duflex-h07v2-k": ("083/003/124", "BS EN 50525-2-31", "1.5 to 35 mm²"),
+    B + "duflex-h03vv-f": ("083/003/122", "BS EN 50525-2-11", "0.5 to 0.75 mm²"),
+    B + "duflex-h05vv-f": ("083/003/122", "BS EN 50525-2-11", "0.75 to 4 mm²"),
+    B + "duflex-h03v2v2-f": ("083/003/123", "BS EN 50525-2-11", "0.5 to 0.75 mm²"),
+    B + "duflex-h05v2v2-f": ("083/003/123", "BS EN 50525-2-11", "0.75 to 4 mm²"),
+}
+DN = "Dubai and the Northern Emirates"
+# file name start: restriction already stated in the submittal or found by tools/check_compliance.py
+LIMITS = {
+    "abb-kse340tpn": "in Abu Dhabi as isolator for motors, water heaters or air conditioning",
+    "asmaco-": "in Dubai for structural facade glazing", "barton-": f"in {DN} under floor tiles",
+    "belden-7965e": "in Dubai for fixed telecom cabling", "copeland-": "in the Northern Emirates without starting equipment",
+    "decoduct-light-grade": f"in {DN}", "decoduct-medium-grade": f"in {DN}", "decoduct-pliable": f"in {DN} as the conduit system",
+    "gewiss-gw40001": "outdoors on Dubai construction sites", "hattersley-": "in Dubai as isolation valve at sanitary fittings",
+    "herz-": "in Dubai as balancing valve on hot water return", "hilti-": "for cable tray supports in Dubai villas",
+    "himel-": "as safety isolating transformer", "jaquar-": "in Dubai for hand washbasins at the standard flow rate",
+    "kedbrooke-": "in Dubai as the full conduit system",
+    "legrand-0697": "as a general socket", "legrand-281125": "in any emirate as a general socket",
+    "legrand-281123": "in any emirate as a general socket", "legrand-281111": f"in {DN} (single pole)",
+    "legrand-281113": f"in {DN} (single pole)", "mk-essentials-13a-single-pole": f"in {DN}",
+    "mpi-atlas-": "for hot water", "omron-k8ak-pm": "", "omron-k8ak-pw": "", "omron-k8dt-pz": "", "omron-k8dt-vs": "", "omron-k8dt-vw": "",
+    "raktherm-pex-female": "in Dubai until WRAS or WRc approval is shown", "raktherm-ppr": "in Dubai until WRAS or WRc approval is shown",
+    "siemens-5sx5216": "in Dubai for AC final circuits", "wiska-esskv": "in Abu Dhabi for armoured cable without an earth tag",
+}
+LIMITS = {k: v or f"in {DN} as the only under-voltage relay of AC units" for k, v in LIMITS.items()}
+LIMITS["legrand-069711"] = ""   # weatherproof switch: the socket limit does not apply
+PAINT = {"jotun-": ("CL17020457", "10 May 2027"), "national-": ("CL16020390", "31 August 2027"), "terraco-": ("CL17020519", "12 November 2027")}
+
+
+def _first(table, name):
+    hits = [k for k in table if name.startswith(k)]
+    return table[max(hits, key=len)] if hits else None
+
+
+def found(name):
+    """What the public lists show for this PDF; empty when nothing was found."""
+    out = []
+    cable = name.startswith(("ducab-", "elsewedy-"))
+    if name.startswith("ducab-"):
+        kind = ("instrumentation cables" if "bs-5308" in name else "control cables" if "control" in name or "auxiliary" in name
+                else "3.3 kV cables" if "3-3kv" in name else "wires" if "duflex" in name or "wiring" in name else "LV cables")
+        out.append(DM + kind)
+    elif cable and "solar" not in name and "h1z2z2" not in name:
+        out.append(DM + ("wires" if "wire" in name else "LV cables"))
+    elif name.startswith("decoduct-") and "cement" not in name:
+        out.append(DM + "PVC pipes and fittings")
+    elif name.startswith("barton-"):
+        out.append(DM + "galvanised steel conduits")
+    elif (name.startswith(("mk-", "crabtree-")) and "data" not in name and "mv428" not in name) or name.startswith(
+            ("legrand-2810", "legrand-2811", "legrand-0697")) and not name.startswith(("legrand-281165", "legrand-281162", "legrand-281147", "legrand-281148")):
+        out.append(DM + "switches and sockets")
+    c = _first(BASEC, name)
+    if c and "3-3kv" not in name and "reduced-neutral" not in name:
+        out.append(f"BASEC certificate {c[0]}, {c[1]}, {c[2]}, valid to June 2029")
+    p = _first(PAINT, name)
+    if p:
+        out.append(f"Maker holds Dubai Municipality certificate {p[0]} (low-emitting paints and adhesives), valid to {p[1]}; this product is not named on the list")
+    return out
+
+
+def limit(name):
+    x = _first(LIMITS, name)
+    return f"Not accepted {x}" if x else ""
+
+
+def cell(name):
+    """Plain text lines for the website; empty without proof, and empty for a product with a "not accepted" limit (owner's rules)."""
+    if limit(name):    # a vendor list line alone would mislead here; the limit itself stays in the submittal PDF
+        return []
+    return [x for x in found(name) if "not named on the list" not in x]    # a company certificate alone is no proof for the product
