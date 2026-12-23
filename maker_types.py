@@ -198,3 +198,82 @@ _add("obo-bettermann-dug-350-v-movable-mounting-lid", ["Type"], {("For cassettes
 _add("bosch-t-118-a-jigsaw-blade-metal", ["Pack"], {(f"Pack of {n}",): c for n, c in ((3, "2 608 631 507"), (5, "2 608 631 013"), (25, "2 608 638 470"), (100, "2 608 631 964"))}, "2 608 631 013")
 _add("barton-galvanised-conduit-bends-and-couplings", ["Type", "Size"], {
     (t, s): f"{c}, {s}" for t, c in (("Normal bend", "R141"), ("Solid coupling", "R101")) for s in ("20 mm", "25 mm")}, "R141, 20 mm")
+
+# Batch 043B: Gewiss, Legrand, Weidmüller
+_add("gewiss-70-rt-hp-rotary-isolator", ["Version", "Rated current", "Poles"], {(v, a, x.split(":")[0]): x.split(":")[1] for v, a, c in (
+    ('Plastic box, black knob', '16 A', '2P:GW70401P 3P:GW70402P 3P+N:GW70402NP 4P:GW70403P 6P:GW70601P 8P:GW70621P'),
+    ('Plastic box, black knob', '25 A', '2P:GW70416P 3P:GW70417P 3P+N:GW70417NP 4P:GW70418P 6P:GW70602P 8P:GW70622P'),
+    ('Plastic box, black knob', '32 A', '2P:GW70404P 3P:GW70405P 3P+N:GW70405NP 4P:GW70406P 6P:GW70603P 8P:GW70623P'),
+    ('Plastic box, black knob', '40 A', '2P:GW70413P 3P:GW70414P 3P+N:GW70414NP 4P:GW70415P 6P:GW70604P 8P:GW70624P'),
+    ('Plastic box, black knob', '63 A', '3P:GW70407P 3P+N:GW70407NP 4P:GW70408P 6P:GW70605P 8P:GW70625P'),
+    ('Plastic box, black knob', '80 A', '3P:GW70419P 3P+N:GW70419NP 4P:GW70420P'),
+    ('Plastic box, black knob', '100 A', '3P:GW70421P 3P+N:GW70421NP 4P:GW70422P 6P:GW70607P 8P:GW70627P'),
+    ('Plastic box, black knob', '125 A', '3P:GW70423P 3P+N:GW70423NP 4P:GW70424P'),
+    ('Plastic box, black knob', '160 A', '3P:GW70425P 3P+N:GW70425NP 4P:GW70426P'),
+    ('Plastic box, red emergency knob', '16 A', '2P:GW70431P 3P:GW70432P 3P+N:GW70432NP 4P:GW70433P 6P:GW70641P 8P:GW70661P'),
+    ('Plastic box, red emergency knob', '25 A', '2P:GW70486P 3P:GW70487P 3P+N:GW70487NP 4P:GW70488P 6P:GW70642P 8P:GW70662P'),
+    ('Plastic box, red emergency knob', '32 A', '2P:GW70434P 3P:GW70435P 3P+N:GW70435NP 4P:GW70436P 6P:GW70643P 8P:GW70663P'),
+    ('Plastic box, red emergency knob', '40 A', '2P:GW70441P 3P:GW70442P 3P+N:GW70442NP 4P:GW70443P 6P:GW70644P 8P:GW70664P'),
+    ('Plastic box, red emergency knob', '63 A', '3P:GW70437P 3P+N:GW70437NP 4P:GW70438P 6P:GW70645P 8P:GW70665P'),
+    ('Plastic box, red emergency knob', '80 A', '3P:GW70489P 3P+N:GW70489NP 4P:GW70490P'),
+    ('Plastic box, red emergency knob', '100 A', '3P:GW70491P 3P+N:GW70491NP 4P:GW70492P 6P:GW70647P 8P:GW70667P'),
+    ('Plastic box, red emergency knob', '125 A', '3P:GW70493P 3P+N:GW70493NP 4P:GW70494P'),
+    ('Plastic box, red emergency knob', '160 A', '3P:GW70495P 3P+N:GW70495NP 4P:GW70496P'),
+    ('Aluminium box, black knob', '16 A', '2P:GW70301M 3P:GW70302M 3P+N:GW70302NM 4P:GW70303M 6P:GW70801M 8P:GW70821M'),
+    ('Aluminium box, black knob', '25 A', '2P:GW70316M 3P:GW70317M 3P+N:GW70317NM 4P:GW70318M 6P:GW70802M 8P:GW70822M'),
+    ('Aluminium box, black knob', '32 A', '2P:GW70304M 3P:GW70305M 3P+N:GW70305NM 4P:GW70306M 6P:GW70803M 8P:GW70823M'),
+    ('Aluminium box, black knob', '40 A', '2P:GW70313M 3P:GW70314M 3P+N:GW70314NM 4P:GW70315M 6P:GW70804M 8P:GW70824M'),
+    ('Aluminium box, black knob', '40 A, large box', '2P:GW70901M 3P:GW70902M 3P+N:GW70902NM 4P:GW70903M'),
+    ('Aluminium box, black knob', '63 A', '3P:GW70307M 3P+N:GW70307NM 4P:GW70308M 6P:GW70805M 8P:GW70825M'),
+    ('Aluminium box, black knob', '80 A', '3P:GW70319M 3P+N:GW70319NM 4P:GW70320M'),
+    ('Aluminium box, black knob', '100 A', '3P:GW70321M 3P+N:GW70321NM 4P:GW70322M 6P:GW70807M 8P:GW70827M'),
+    ('Aluminium box, black knob', '125 A', '3P:GW70323M 3P+N:GW70323NM 4P:GW70324M'),
+    ('Aluminium box, black knob', '160 A', '3P:GW70325M 3P+N:GW70325NM 4P:GW70326M'),
+    ('Aluminium box, red emergency knob', '16 A', '2P:GW70331M 3P:GW70332M 3P+N:GW70332NM 4P:GW70333M 6P:GW70841M 8P:GW70861M'),
+    ('Aluminium box, red emergency knob', '25 A', '2P:GW70386M 3P:GW70387M 3P+N:GW70387NM 4P:GW70388M 6P:GW70842M 8P:GW70862M'),
+    ('Aluminium box, red emergency knob', '32 A', '2P:GW70334M 3P:GW70335M 3P+N:GW70335NM 4P:GW70336M 6P:GW70843M 8P:GW70863M'),
+    ('Aluminium box, red emergency knob', '40 A', '2P:GW70341M 3P:GW70342M 3P+N:GW70342NM 4P:GW70343M 6P:GW70844M 8P:GW70864M'),
+    ('Aluminium box, red emergency knob', '40 A, large box', '2P:GW70931M 3P:GW70932M 3P+N:GW70932NM 4P:GW70933M'),
+    ('Aluminium box, red emergency knob', '63 A', '3P:GW70337M 3P+N:GW70337NM 4P:GW70338M 6P:GW70845M 8P:GW70865M'),
+    ('Aluminium box, red emergency knob', '80 A', '3P:GW70389M 3P+N:GW70389NM 4P:GW70390M'),
+    ('Aluminium box, red emergency knob', '100 A', '3P:GW70391M 3P+N:GW70391NM 4P:GW70392M 6P:GW70847M 8P:GW70867M'),
+    ('Aluminium box, red emergency knob', '125 A', '3P:GW70393M 3P+N:GW70393NM 4P:GW70394M'),
+    ('Aluminium box, red emergency knob', '160 A', '3P:GW70395M 3P+N:GW70395NM 4P:GW70396M'),
+    ('For boards, door knob and shaft', '16 A', '2P:GW70001 3P:GW70002 4P:GW70003'),
+    ('For boards, door knob and shaft', '25 A', '3P:GW70052 4P:GW70053'),
+    ('For boards, door knob and shaft', '32 A', '2P:GW70004 3P:GW70005 4P:GW70006'),
+    ('For boards, door knob and shaft', '40 A', '3P:GW70055 4P:GW70056'),
+    ('For boards, door knob and shaft', '63 A', '3P:GW70007 4P:GW70008'),
+    ('For boards, door knob and shaft', '80 A', '3P:GW70058 4P:GW70059'),
+    ('For boards, door knob and shaft', '100 A', '3P:GW70061 4P:GW70062'),
+    ('For boards, door knob and shaft', '125 A', '3P:GW70064 4P:GW70065'),
+    ('For boards, door knob and shaft', '160 A', '3P:GW70067 4P:GW70068'),
+    ('For boards, door knob and shaft', '200 A', '3P:GW70070 4P:GW70071'),
+    ('For boards, door knob and shaft', '250 A', '3P:GW70073 4P:GW70074'),
+    ('For boards, door knob and shaft', '315 A', '3P:GW70076 4P:GW70077'),
+    ('For boards, door knob and shaft', '400 A', '3P:GW70079 4P:GW70080'),
+    ('For boards, door knob and shaft', '630 A', '3P:GW70085 4P:GW70086'),
+    ('For boards, door knob and shaft', '800 A', '3P:GW70088 4P:GW70089'),
+    ('For boards, door knob and shaft', '1000 A', '3P:GW70091 4P:GW70092'),
+    ('DIN rail, black knob', '16 A', '2P:GW70201 3P:GW70202 4P:GW70203'),
+    ('DIN rail, black knob', '32 A', '2P:GW70204 3P:GW70205 4P:GW70206'),
+    ('DIN rail, black knob', '63 A', '3P:GW70207 4P:GW70208'),
+    ('DC 1500 V, plastic box', '16 A', '4P:GW70253'), ('DC 1500 V, plastic box', '25 A', '4P:GW70256'), ('DC 1500 V, plastic box', '32 A', '4P:GW70259'),
+    ) for x in c.split()}, "GW70405P")
+_add("gewiss-90-idp-type-b-rccb", ["Poles", "Rated current", "Sensitivity"], {
+    (p, f"{a} A", s): f"GWD{b + d + o}" for p, b in (("2P", 4502), ("4P", 4527)) for a, d in ((25, 0), (40, 5), (63, 10)) for s, o in (("30 mA", 0), ("300 mA", 2))}, "GWD4532")
+_add("gewiss-smt-motor-protection-circuit-breaker", ["Setting range"], {(r + " A",): f"GWD{6501 + n}" for n, r in enumerate((
+    "0.1 to 0.16", "0.16 to 0.25", "0.25 to 0.4", "0.4 to 0.63", "0.63 to 1", "1 to 1.6", "1.6 to 2.5", "2.5 to 4", "4 to 6.3", "6.3 to 10", "9 to 14", "13 to 18", "17 to 23", "23 to 27", "25 to 32"))}, "GWD6510")
+_add("legrand-keor-dk-single-phase-ups", ["Type", "Power"], {(t, f"{k} kVA"): f"3113{n + j}" for t, n, ks in (
+    ("British plug, with batteries", 34, (1, 2, 3)), ("British plug, 8 A charger, no battery", 37, (1, 2, 3)), ("Hard-wired, with batteries", 48, (5, 6)),
+    ("Hard-wired, no battery", 50, (5, 6, 10)), ("Rack, hard-wired, no battery", 53, (10, 15, 20))) for j, k in enumerate(ks)}, "311334")
+_add("legrand-keor-mp-three-phase-ups", ["Power"], {(f"{k} kVA",): f"LGR {n}" for k, n in ((60, 311235), (80, 311237), (100, 311239), (120, 311240), (160, 311241), (200, 311242))}, "LGR 311235")
+_add("gewiss-bfr-wire-mesh-cable-tray", ["Height", "Width", "Finish"], {(f"{h} mm", f"{w} mm", f): f"MV50{d}{m}{n}"
+    for h, m, ws in ((30, 2, {50: 0, 100: 1, 150: 2, 200: 3, 300: 5, 400: 6, 500: 7}), (60, 3, {50: 0, 100: 1, 150: 2, 200: 3, 250: 4, 300: 5, 400: 6, 500: 7, 600: 8}),
+                     (110, 4, {150: 2, 200: 3, 300: 5, 400: 6, 500: 7, 600: 8}))
+    for w, n in ws.items() for f, d in (("Z100", 5), ("EZ", 4), ("HDG", 2), ("HP", 7), ("Stainless 304L", 6), ("Stainless 316L", 8))}, "MV50533")
+_add("gewiss-brn-cable-tray", ["Type", "Height", "Width", "Finish"], {(t, f"{h} mm", f"{w} mm", f): f"MV{c}0{d}{hl}{wl}"
+    for t, c in (("BRN HL, perforated", "H"), ("BRN NP, closed base", "G")) for h, hl in ((50, "G"), (80, "L"), (95, "N"))
+    for w, wl in ((65, "C"), (95, "D"), (155, "F"), (215, "H"), (305, "L"), (395, "P"), (515, "U"), (605, "X")) if h == 50 or w > 65
+    for f, d in (("Z275", "013"), ("HDG", "023"))}, "MVH0013GH")
+_add("weidmuller-zap-tw-zdu-zpe-2-5n-end-plate", ["Type"], {("For 2.5N blocks, dark beige, pack of 20",): "1933790000", ("For 2.5N/4AN blocks, orange, pack of 50",): "1349290000"}, "1933790000")
