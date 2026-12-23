@@ -25,12 +25,18 @@ TYPES = {
     },
 }
 
+# slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
+# Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
+PHOTOS = {}
+
 # How the product is counted: the unit in the product data, as the quote list writes it.
 UNIT = {"Box": "box", "Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Litre": "litre", "Length": "length", "Drum": "drum",
         "Set": "set", "Gallon": "gallon", "Bundle": "bundle", "Tin": "tin", "Dozen": "dozen"}
 
 
 def quote_unit(product):
+    if product["slug"] == "furse-copper-tape":   # sold by the coil: each part number is one coil length
+        return "coil"
     return UNIT.get(product.get("unit"), "m" if product["category"] == "cables" and not product.get("unit") else "pcs")
 
 
@@ -62,6 +68,8 @@ def _from_table(head, rows, note):
         text = _mm2(r[size], note) if "mm²" in head[size] else f"{r[size]} mm"
         if cores is not None:
             text = f"{WORDS.get(r[cores], r[cores])} x {text}"
+        if "Coil (m)" in head:
+            text += f", {r[head.index('Coil (m)')]} m coil"
         choices.append(text + (f" ({r[code]})" if code is not None else ""))
     return [("Cores x size" if cores is not None else "Size", list(dict.fromkeys(choices)))]
 

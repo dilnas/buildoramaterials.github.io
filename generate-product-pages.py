@@ -26,7 +26,7 @@ from PIL import Image
 import approvals
 from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
-from product_options import OPTIONS, TYPES, product_options, quote_unit
+from product_options import OPTIONS, PHOTOS, TYPES, product_options, quote_unit
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
@@ -309,40 +309,59 @@ OPTIONS_STYLE = """<style>
 .pd-options{margin:26px 0 0;padding:20px;border:1px solid #cfd8d4;border-top:4px solid var(--green);border-radius:8px;background:#f6f8f7}
 .pd-options .pd-h2{margin-top:0}
 .pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.pd-options label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#1C2321}
-.pd-options label:first-child:nth-last-child(odd){grid-column:1/-1}
-.pd-options select,.pd-options input{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
-.pd-options input{appearance:textfield;-moz-appearance:textfield}
-.pd-options input::-webkit-inner-spin-button,.pd-options input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.pd-field{display:flex;flex-direction:column;gap:6px;min-width:0;margin:0;padding:0;border:0;font-size:14px;font-weight:600;color:#1C2321}
+.pd-field legend{padding:0;margin-bottom:6px}
+.pd-field.wide{grid-column:1/-1}
+.pd-picks{display:flex;flex-wrap:wrap;gap:8px}
+.pd-pick{position:relative;cursor:pointer}
+.pd-pick[hidden]{display:none}
+.pd-pick input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pd-pick span{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;box-sizing:border-box;justify-content:center;padding:6px 14px;border:1px solid #8a9490;border-radius:4px;background:#fff;font-size:16px;font-weight:400}
+.pd-pick i{width:18px;height:18px;border:1px solid #8a9490;border-radius:50%}
+.pd-pick input:checked+span{border-color:var(--green);background:var(--green);color:#fff;font-weight:600}
+.pd-pick input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.pd-options select,.pd-options input[type=number]{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.pd-options input[type=number]::-webkit-inner-spin-button,.pd-options input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
 .pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
+.pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
+.pd-options-note:empty{display:none}
 .pd-docs{margin-top:28px}
 </style>"""
 
 OPTIONS_SCRIPT = """<script>
+function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
 function fitOptions(box) {
-  var types = JSON.parse(box.getAttribute('data-types') || 'null'), key = '';
+  var types = JSON.parse(box.getAttribute('data-types') || 'null'), key = '', changed = [];
   if (!types) return;
-  [].forEach.call(box.querySelectorAll('select'), function (s) {
-    s.all = s.all || [].map.call(s.options, function (o) { return o.text; });
-    s.first = s.first || s.value;
-    var made = s.all.filter(function (c, i) { return Object.keys(types).some(function (k) { return (k + '.').indexOf(key + i + '.') === 0; }); });
-    var keep = [s.value, s.first, made[0]].filter(function (c) { return made.indexOf(c) > -1; })[0];
-    s.textContent = '';
-    made.forEach(function (c) { s.add(new Option(c, c)); });
-    s.value = keep;
-    key += s.all.indexOf(keep) + '.';
+  [].forEach.call(box.querySelectorAll('[data-option]'), function (f) {
+    var picks = [].slice.call(f.querySelectorAll('input')), now = pickedOption(f);
+    f.all = f.all || (picks.length ? picks : [].slice.call(f.options)).map(function (o) { return o.value; });
+    f.first = f.first || now;
+    var made = f.all.filter(function (c, i) { return Object.keys(types).some(function (k) { return (k + '.').indexOf(key + i + '.') === 0; }); });
+    var keep = [now, f.first, made[0]].filter(function (c) { return made.indexOf(c) > -1; })[0];
+    if (keep !== now) changed.push('Not available: ' + now + ' with these choices. ' + f.getAttribute('data-option') + ' changed to ' + keep + '.');
+    if (picks.length) {
+      picks.forEach(function (o) { o.parentNode.hidden = made.indexOf(o.value) < 0; o.checked = o.value === keep; });
+    } else {
+      f.textContent = '';
+      made.forEach(function (c) { f.add(new Option(c, c)); });
+      f.value = keep;
+    }
+    key += f.all.indexOf(keep) + '.';
   });
   box.querySelector('.pd-options-type b').textContent = types[key.slice(0, -1)];
+  box.querySelector('.pd-options-note').textContent = changed.join(' ');
 }
 function quoteOptions(btn, toList) {
   var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
-  var picked = [].map.call(box.querySelectorAll('select'), function (s) { return s.getAttribute('data-option') + ': ' + s.value; });
+  var picked = [].map.call(box.querySelectorAll('[data-option]'), function (f) { return f.getAttribute('data-option') + ': ' + pickedOption(f); });
   var type = box.querySelector('.pd-options-type');
   if (type) picked.push(type.textContent);
-  var qty = Math.max(1, Math.round(Number(box.querySelector('input').value)) || 1);
+  var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
   var unit = box.getAttribute('data-unit');
   if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
   else openWA([name].concat(picked, 'Quantity: ' + qty + ' ' + unit).join('\\n'));
@@ -350,21 +369,68 @@ function quoteOptions(btn, toList) {
 </script>"""
 
 
-def options_html(name, options, unit, types, brand):
+COLOURS = {"black": "#111", "white": "#fff", "red": "#c62828", "yellow": "#fdd835", "blue": "#1565c0", "green": "#2e7d32", "orange": "#ef6c00",
+           "silver": "#c0c0c0", "grey": "#808080", "green/yellow": "linear-gradient(90deg,#2e7d32 50%,#fdd835 50%)"}
+
+
+PHOTO_SCRIPT = """<script>
+/* The main picture follows the choice; a choice without its own photo shows the first picture again. */
+function showPhoto(box) {
+  var photos = JSON.parse(box.getAttribute('data-photos')), img = document.getElementById('mainImg');
+  box.mainPhoto = box.mainPhoto || img.getAttribute('src');
+  var src = box.mainPhoto;
+  [].forEach.call(box.querySelectorAll('[data-option]'), function (f) {
+    src = photos[f.getAttribute('data-option') + '|' + pickedOption(f)] || src;
+  });
+  img.setAttribute('src', src);
+  [].forEach.call(document.querySelectorAll('.pd-thumb'), function (t) { t.classList.toggle('active', t.getAttribute('src') === src); });
+}
+(function (box) {
+  box.addEventListener('change', function (e) { if (e.target.type !== 'number') showPhoto(box); });
+  showPhoto(box);
+})(document.querySelector('.pd-options'));
+</script>"""
+
+
+def options_html(name, options, unit, types, brand, photos):
     """The quote box: choices (product_options.py), quantity, WhatsApp and quote list buttons."""
-    fields = "".join(
-        f'<label>{esc(label)}<select data-option="{esc(label)}">'
-        + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>"
-        for label, choices, first in options)
+    fields = []      # (html, needs the full width)
+    for n, (label, choices, first) in enumerate(options):
+        if len(choices) <= 5:                    # a few choices: buttons to tap; more: a dropdown
+            picks = "".join(
+                f'<label class="pd-pick"><input type="radio" name="pd-option-{n}" value="{esc(c)}"{" checked" if c == first else ""}><span>'
+                + (f'<i style="background:{COLOURS[c.lower()]}"></i>' if label == "Colour" and c.lower() in COLOURS else "")
+                + f"{esc(c)}</span></label>" for c in choices)
+            fields.append((f'<fieldset class="pd-field" data-option="{esc(label)}"><legend>{esc(label)}</legend><div class="pd-picks">{picks}</div></fieldset>',
+                           sum(len(c) + 5 for c in choices) > 22))
+        else:
+            fields.append((f'<label class="pd-field">{esc(label)}<select data-option="{esc(label)}">'
+                           + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>",
+                           max(map(len, choices)) > 24))
+    fields.append((f'<label class="pd-field">Quantity ({unit})<input type="number" min="1" step="1" value="1" inputmode="numeric"></label>', False))
+    grid, alone = "", True                       # a half-width field with no partner beside it gets the full width
+    for n, (field, wide) in enumerate(fields):
+        if not wide and alone:
+            wide = n + 1 == len(fields) or fields[n + 1][1]
+            alone = wide
+        else:
+            alone = True
+        grid += field.replace('class="pd-field"', 'class="pd-field wide"') if wide else field
     codes = {".".join(str(choices.index(c)) for c, (_, choices, _) in zip(combo, options)): code for combo, code in types.items()}
     data = f' data-types="{esc(json.dumps(codes, separators=(",", ":")))}" onchange="fitOptions(this)"' if codes else ""
-    type_html = f'<p class="pd-options-type" aria-live="polite">{esc(brand)} type: <b>{esc(types[tuple(first for *_, first in options)])}</b></p>' if codes else ""
-    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}" data-unit="{unit}"{data}>'
+    type_html = f'<p class="pd-options-type" aria-live="polite">{esc(brand)} type: <b>{esc(types[tuple(first for *_, first in options)])}</b></p><p class="pd-options-note" role="status"></p>' if codes else ""
+    for (label, choice), path in photos.items():
+        if not (ROOT / path).exists() or not any(label == l and choice in cs for l, cs, _ in options):
+            raise SystemExit(f"PHOTOS: {name}: {label} / {choice}: no such file or choice ({path})")
+    photo_json = json.dumps({f"{l}|{c}": f"../{path}" for (l, c), path in photos.items()})
+    photo_data = f' data-photos="{esc(photo_json)}"' if photos else ""
+    return (f'{OPTIONS_STYLE}\n        <div class="pd-options" data-name="{esc(html.unescape(name))}" data-unit="{unit}"{data}{photo_data}>'
             f'<h2 class="pd-h2">{"Choose Your Options" if options else "Request a Quote"}</h2>'
-            f'<div class="pd-options-grid">{fields}<label>Quantity ({unit})<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div>{type_html}'
+            f'<div class="pd-options-grid">{grid}</div>{type_html}'
             f'<div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button>'
             f'<button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>\n        {OPTIONS_SCRIPT}'
-            + ("\n        <script>fitOptions(document.querySelector('.pd-options'));</script>" if codes else ""))
+            + ("\n        <script>fitOptions(document.querySelector('.pd-options'));</script>" if codes else "")
+            + (f"\n        {PHOTO_SCRIPT}" if photos else ""))
 
 
 def render(product):
@@ -585,7 +651,7 @@ def render(product):
         </a>"""
 
     if quote_box:   # the WhatsApp button is in the box; without .pd-cta, cart.js adds no second quote list button
-        choice_html = options_html(wa_name, product_options(slug, sizes, ENRICHMENT.get(slug, {}), brands), quote_unit(product), TYPES.get(slug, {}), brands[0] if brands else "")
+        choice_html = options_html(wa_name, product_options(slug, sizes, ENRICHMENT.get(slug, {}), brands), quote_unit(product), TYPES.get(slug, {}), brands[0] if brands else "", PHOTOS.get(slug, {}))
         cta_html = f'<div class="pd-docs">{submittal_html}\n        </div>' if submittal_html else ''
     else:
         choice_html = f'''<h2 class="pd-h2">Available Brands</h2>

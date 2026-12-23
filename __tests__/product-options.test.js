@@ -10,19 +10,23 @@ function open(slug) {
   jest.resetModules();
   localStorage.clear();
   document.body.innerHTML = page.match(/<div class="pd-options"[\s\S]*?<\/button><\/div><\/div>/)[0];
-  window.eval(page.match(/function fitOptions[\s\S]*?\n}\nfunction quoteOptions[\s\S]*?\n}\n/)[0]);
+  window.eval(page.match(/function pickedOption[\s\S]*?\n}\nfunction quoteOptions[\s\S]*?\n}\n/)[0]);
   window.fitOptions(document.querySelector('.pd-options'));
   window.openWA = (text) => { sent = text; };
   require('../js/cart');
 }
 beforeEach(() => open('abb-s200-s200m-miniature-circuit-breaker'));
 const field = (label) => document.querySelector(`[data-option="${label}"]`);
-const offered = (label) => [...field(label).options].map((o) => o.text);
+const inputs = (label) => [...field(label).querySelectorAll('input')];
+const offered = (label) => (inputs(label).length ? inputs(label).filter((i) => !i.parentNode.hidden).map((i) => i.value) : [...field(label).options].map((o) => o.text));
+const chosen = (label) => field(label).value || inputs(label).find((i) => i.checked).value;
 const choose = (label, value) => {
+  const button = inputs(label).find((i) => i.value === value);
+  if (button) { button.click(); return; }
   field(label).value = value;
   field(label).dispatchEvent(new Event('change', { bubbles: true }));
 };
-const quantity = (n) => { document.querySelector('.pd-options input').value = n; };
+const quantity = (n) => { document.querySelector('.pd-options input[type=number]').value = n; };
 const [WHATSAPP, LIST] = [0, 1];
 const click = (n) => document.querySelectorAll('.pd-options button')[n].click();
 const cart = () => JSON.parse(localStorage.getItem('buildoraCart') || '[]').map((i) => [i.name.replace(/^.*?\(/, '('), i.qty]);
@@ -45,11 +49,33 @@ test('each choice is its own line in the quote list with its quantity; a wrong q
 test('only types ABB lists are offered', () => {
   choose('Rated current', '2 A'); choose('Curve', 'B');
   expect(offered('Rated current')).toEqual(['6 A', '10 A', '13 A', '16 A', '20 A', '25 A', '32 A', '40 A', '50 A', '63 A']);
-  expect(field('Rated current').value).toBe('16 A');          // 2 A does not exist in curve B: back to the common size
+  expect(chosen('Rated current')).toBe('16 A');          // 2 A does not exist in curve B: back to the common size
+  expect(document.querySelector('.pd-options-note').textContent).toBe('Not available: 2 A with these choices. Rated current changed to 16 A.');
   choose('Curve', 'Z');
+  expect(document.querySelector('.pd-options-note').textContent).toBe('');
   expect(offered('Rated current')).not.toContain('13 A');
   choose('Curve', 'C'); choose('Poles', '3P');
   expect(offered('Rated current')).not.toContain('0.5 A');
   choose('Breaking capacity', '10 kA (S 200 M)'); choose('Poles', '3P+N'); choose('Rated current', '50 A');
   expect(document.querySelector('.pd-options-type').textContent).toBe('ABB type: S203M-C50NA');
+});
+
+test('up to 5 choices are buttons, more are a dropdown', () => {
+  expect(field('Curve').tagName).toBe('FIELDSET');
+  expect(field('Rated current').tagName).toBe('SELECT');
+});
+
+test('the main picture follows the choice and goes back when there is no photo', () => {
+  document.body.insertAdjacentHTML('afterbegin', read('abb-s200-s200m-miniature-circuit-breaker').match(/<img class="pd-main-img"[^>]*>/)[0]);
+  const box = document.querySelector('.pd-options');
+  const picture = () => document.getElementById('mainImg').getAttribute('src');
+  const main = picture();
+  box.setAttribute('data-photos', JSON.stringify({ 'Curve|D': '../stand-in.webp' }));
+  const source = fs.readFileSync(path.join(__dirname, '../generate-product-pages.py'), 'utf8');
+  window.eval(source.match(/PHOTO_SCRIPT = """<script>\n([\s\S]*?)<\/script>/)[1]);
+  expect(picture()).toBe(main);
+  choose('Curve', 'D');
+  expect(picture()).toBe('../stand-in.webp');
+  choose('Curve', 'K');
+  expect(picture()).toBe(main);
 });
