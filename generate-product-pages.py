@@ -364,7 +364,7 @@ function quoteOptions(btn, toList) {
   var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
   var unit = box.getAttribute('data-unit');
   if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
-  else openWA([name].concat(picked, 'Quantity: ' + qty + ' ' + unit).join('\\n'));
+  else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\\n'));
 }
 </script>"""
 
@@ -407,7 +407,7 @@ def options_html(name, options, unit, types, brand, photos):
             fields.append((f'<label class="pd-field">{esc(label)}<select data-option="{esc(label)}">'
                            + "".join(f'<option{" selected" if c == first else ""}>{esc(c)}</option>' for c in choices) + "</select></label>",
                            max(map(len, choices)) > 24))
-    fields.append((f'<label class="pd-field">Quantity ({unit})<input type="number" min="1" step="1" value="1" inputmode="numeric"></label>', False))
+    fields.append((f'<label class="pd-field">Quantity{f' ({unit})' if unit else ''}<input type="number" min="1" step="1" value="1" inputmode="numeric"></label>', False))
     grid, alone = "", True                       # a half-width field with no partner beside it gets the full width
     for n, (field, wide) in enumerate(fields):
         if not wide and alone:
@@ -575,10 +575,11 @@ def render(product):
     else:
         brands_html = f'<span class="pd-brand">{esc(BRAND_ON_REQUEST)}</span>'
     # A new address for every new cart.js: the quote box needs the version it was made with, not a cached old one.
-    quote_box = bool(OPTIONS.get(slug))   # the owner's layout (PRODUCT-PAGE-STANDARD 2.1); in_sitemap(product) here gives it to every page open to Google
+    quote_box = in_sitemap(product)   # every page open to Google has the owner's layout (PRODUCT-PAGE-STANDARD 2.1)
     cart_v = "?v=" + hashlib.sha256((ROOT / "js/cart.js").read_bytes()).hexdigest()[:8] if quote_box else ""
-    if quote_box and len(brands) == 1 and brands[0].lower() not in f"{name} {sizes}".lower():
-        sizes = [f"Brand: {brands[0]}", *sizes]   # this layout has no Available Brands section
+    brands = [b for b in brands if b != "General"] if quote_box else brands
+    if quote_box and brands and any(b.lower() not in f"{name} {sizes}".lower() for b in brands):   # this layout has no Available Brands section
+        sizes = [f"Brand{'s' if len(brands) > 1 else ''}: {', '.join(brands)}", *sizes]
     sizes_html = "".join(f"<li>{esc(s)}</li>" for s in sizes)
     # Datasheet-sourced products: every line is "Label: value", so show a spec table.
     spec_html = ('<table class="pd-spec">' + "".join(
@@ -651,7 +652,7 @@ def render(product):
         </a>"""
 
     if quote_box:   # the WhatsApp button is in the box; without .pd-cta, cart.js adds no second quote list button
-        choice_html = options_html(wa_name, product_options(slug, sizes, ENRICHMENT.get(slug, {}), brands), quote_unit(product), TYPES.get(slug, {}), brands[0] if brands else "", PHOTOS.get(slug, {}))
+        choice_html = options_html(wa_name, product_options(slug, sizes, ENRICHMENT.get(slug, {})), quote_unit(product, slug in ENRICHMENT), TYPES.get(slug, {}), brands[0] if brands else "", PHOTOS.get(slug, {}))
         cta_html = f'<div class="pd-docs">{submittal_html}\n        </div>' if submittal_html else ''
     else:
         choice_html = f'''<h2 class="pd-h2">Available Brands</h2>

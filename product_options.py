@@ -4,6 +4,8 @@ import re
 
 OPTIONS = {
     "allen-marking-tape-dewa-red-150mm": [],
+    "hotace-conduit-hd-20mm": [("Colour", ["White", "Black"], "White")],   # white first: the main picture is the white one
+    "hotace-conduit-hd-25mm": [("Colour", ["White", "Black"], "White")],
     "abb-s200-s200m-miniature-circuit-breaker": [
         ("Breaking capacity", ["6 kA (S 200)", "10 kA (S 200 M)"], "6 kA (S 200)"),
         ("Poles", ["1P", "1P+N", "2P", "3P", "3P+N", "4P"], "1P"),
@@ -27,21 +29,25 @@ TYPES = {
 
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
-PHOTOS = {}
+PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
 
-# How the product is counted: the unit in the product data, as the quote list writes it.
-UNIT = {"Box": "box", "Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Litre": "litre", "Length": "length", "Drum": "drum",
-        "Set": "set", "Gallon": "gallon", "Bundle": "bundle", "Tin": "tin", "Dozen": "dozen"}
-
-
-def quote_unit(product):
-    if product["slug"] == "furse-copper-tape":   # sold by the coil: each part number is one coil length
-        return "coil"
-    return UNIT.get(product.get("unit"), "m" if product["category"] == "cables" and not product.get("unit") else "pcs")
+# How the product is counted, only where the unit in the product data is certain. Units such as Box or Tin are often wrong
+# there (one paint brush is "Box"), so those pages show "Quantity" without a unit and the customer can set it in the quote list.
+UNIT = {"Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Length": "length", "Set": "set", "Bundle": "bundle", "Dozen": "dozen"}
+UNIT_BY_SLUG = {"furse-copper-tape": "coil",      # each part number is one coil length
+                "hotace-conduit-hd-25mm": "length",
+                "decoduct-pliable-corrugated-conduit-light-gauge": "", "kedbrooke-kfc-25-pvc-coated-flexible-conduit": ""}
 
 
-# Spec rows that name something the customer chooses, when the row prints a plain list ("1 L, 4 L, 18 L").
-CHOICE_LABELS = ("Type", "Size", "Sizes", "Pack size", "Colour", "Colours", "Finish", "Material", "Mounting", "Poles", "Cores", "Armour")
+def quote_unit(product, one_product):
+    """one_product: the page is about one maker's product, not a range."""
+    if product["slug"] in UNIT_BY_SLUG:
+        return UNIT_BY_SLUG[product["slug"]]
+    if product.get("unit"):
+        return UNIT.get(product["unit"], "")
+    return "" if not one_product else "m" if product["category"] == "cables" else "pcs"
+
+
 WORDS = {"Two": "2", "Three": "3", "Four": "4"}
 STAR = {"solid": (" (solid)", " (stranded)")}   # what * means in the table note: (starred, not starred)
 
@@ -74,26 +80,20 @@ def _from_table(head, rows, note):
     return [("Cores x size" if cores is not None else "Size", list(dict.fromkeys(choices)))]
 
 
-def _from_rows(rows, labels):
-    found = []
+def _colours(rows):
+    """A row that prints a plain list of colour names ("Colours: Black, White")."""
     for label, _, value in (r.partition(": ") for r in rows):
-        items = [x.strip() for x in re.split(r",\s(?![^(]*\))", value)]
-        plain = all(0 < len(x) <= 34 and not re.search(r"^(and|or|with|for)\b|\bor\b|\band\b|\bto\b|[–;·]", x) for x in items)
-        if label in labels and len(items) > 1 and plain:
-            found.append((label.replace("Colours", "Colour").replace("Sizes", "Size"), [x[0].upper() + x[1:] for x in items]))
-    return found
+        names = [x.strip().capitalize() for x in value.split(",")]
+        if label in ("Colour", "Colours") and all(re.fullmatch(r"[A-Z][a-z/]+", x) for x in names):
+            return [("Colour", names)]
+    return []
 
 
-def product_options(slug, rows, extra, brands):
-    """The dropdowns of one product: written by hand in OPTIONS ([] = none), else read from its size table and spec rows."""
-    if slug in OPTIONS:
-        return OPTIONS[slug]
+def product_options(slug, rows, extra):
+    """The choices of one product: written by hand in OPTIONS ([] = none), else its size table and colours.
+    A page without maker data (extra) covers several makers, so no list proves which combinations exist: no choices."""
+    if slug in OPTIONS or not extra:
+        return OPTIONS.get(slug, [])
     table = extra.get("size_table")
-    found = _from_table(*table, extra.get("size_table_note", "")) if table else []
-    if extra:      # one maker's product: its rows describe it; only a list of plain colour names is a choice
-        found += [(k, c) for k, c in _from_rows(rows, ("Colour", "Colours")) if all(re.fullmatch(r"[A-Z][a-z/]+", x) for x in c)]
-    else:          # a range page
-        found += _from_rows(rows, CHOICE_LABELS)
-    if len(brands) > 1:
-        found.append(("Brand", ["Any available brand", *brands]))
+    found = (_from_table(*table, extra.get("size_table_note", "")) if table else []) + _colours(rows)
     return [(label, choices, choices[0]) for label, choices in found if len(choices) > 1]

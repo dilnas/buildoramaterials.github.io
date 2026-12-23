@@ -447,7 +447,7 @@ function quoteOptions(btn, toList) {
   var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
   var unit = box.getAttribute('data-unit');
   if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
-  else openWA([name].concat(picked, 'Quantity: ' + qty + ' ' + unit).join('\n'));
+  else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
         <script>fitOptions(document.querySelector('.pd-options'));</script>

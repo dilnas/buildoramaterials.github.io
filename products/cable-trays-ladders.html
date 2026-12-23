@@ -382,16 +382,74 @@
         <p class="pd-desc">See all products in <a href="../categories/cable-management.html">Cable Management</a>.</p>
         <p class="pd-desc"><a href="/blog/cable-trays-ladders.html">Read our guide: Cable Trays &amp; Ladders: Sizing, Finish and Selection Guide &rarr;</a></p>
 
-        <h2 class="pd-h2">Available Brands</h2>
-        <div class="pd-brands"><span class="pd-brand">Caparo</span><span class="pd-brand">Delta</span></div>
+        <style>
+.pd-options{margin:26px 0 0;padding:20px;border:1px solid #cfd8d4;border-top:4px solid var(--green);border-radius:8px;background:#f6f8f7}
+.pd-options .pd-h2{margin-top:0}
+.pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pd-field{display:flex;flex-direction:column;gap:6px;min-width:0;margin:0;padding:0;border:0;font-size:14px;font-weight:600;color:#1C2321}
+.pd-field legend{padding:0;margin-bottom:6px}
+.pd-field.wide{grid-column:1/-1}
+.pd-picks{display:flex;flex-wrap:wrap;gap:8px}
+.pd-pick{position:relative;cursor:pointer}
+.pd-pick[hidden]{display:none}
+.pd-pick input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pd-pick span{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;box-sizing:border-box;justify-content:center;padding:6px 14px;border:1px solid #8a9490;border-radius:4px;background:#fff;font-size:16px;font-weight:400}
+.pd-pick i{width:18px;height:18px;border:1px solid #8a9490;border-radius:50%}
+.pd-pick input:checked+span{border-color:var(--green);background:var(--green);color:#fff;font-weight:600}
+.pd-pick input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.pd-options select,.pd-options input[type=number]{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.pd-options input[type=number]::-webkit-inner-spin-button,.pd-options input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
+.pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
+.pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
+.pd-options-note:empty{display:none}
+.pd-docs{margin-top:28px}
+</style>
+        <div class="pd-options" data-name="Cable Trays &amp; Ladders" data-unit="pcs"><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide">Quantity (pcs)<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <script>
+function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
+/* Only types the maker lists: each dropdown shows what exists for the choices before it. */
+function fitOptions(box) {
+  var types = JSON.parse(box.getAttribute('data-types') || 'null'), key = '', changed = [];
+  if (!types) return;
+  [].forEach.call(box.querySelectorAll('[data-option]'), function (f) {
+    var picks = [].slice.call(f.querySelectorAll('input')), now = pickedOption(f);
+    f.all = f.all || (picks.length ? picks : [].slice.call(f.options)).map(function (o) { return o.value; });
+    f.first = f.first || now;
+    var made = f.all.filter(function (c, i) { return Object.keys(types).some(function (k) { return (k + '.').indexOf(key + i + '.') === 0; }); });
+    var keep = [now, f.first, made[0]].filter(function (c) { return made.indexOf(c) > -1; })[0];
+    if (keep !== now) changed.push('Not available: ' + now + ' with these choices. ' + f.getAttribute('data-option') + ' changed to ' + keep + '.');
+    if (picks.length) {
+      picks.forEach(function (o) { o.parentNode.hidden = made.indexOf(o.value) < 0; o.checked = o.value === keep; });
+    } else {
+      f.textContent = '';
+      made.forEach(function (c) { f.add(new Option(c, c)); });
+      f.value = keep;
+    }
+    key += f.all.indexOf(keep) + '.';
+  });
+  box.querySelector('.pd-options-type b').textContent = types[key.slice(0, -1)];
+  box.querySelector('.pd-options-note').textContent = changed.join(' ');
+}
+function quoteOptions(btn, toList) {
+  var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
+  var picked = [].map.call(box.querySelectorAll('[data-option]'), function (f) { return f.getAttribute('data-option') + ': ' + pickedOption(f); });
+  var type = box.querySelector('.pd-options-type');
+  if (type) picked.push(type.textContent);
+  var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
+  var unit = box.getAttribute('data-unit');
+  if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
+  else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
+}
+</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <ul class="pd-sizes"><li>Width: 50mm–900mm</li><li>Depth: 25mm–150mm</li><li>Finish: pre-galvanized, hot-dip galvanized, powder-coated</li><li>Type: perforated tray, ladder tray, solid bottom tray</li></ul>
+        <ul class="pd-sizes"><li>Brands: Caparo, Delta</li><li>Width: 50mm–900mm</li><li>Depth: 25mm–150mm</li><li>Finish: pre-galvanized, hot-dip galvanized, powder-coated</li><li>Type: perforated tray, ladder tray, solid bottom tray</li></ul>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Perforated tray: general power and control cabling where ventilation and cable visibility matter.</li><li>Ladder tray: heavier cable loads and longer support spans, such as industrial plants and basement service risers.</li><li>Solid bottom tray: cables that need screening from dust, drips or falling debris, such as car parks, kitchens and exposed external routes.</li><li>Bends, tees and reducers are available in both the Caparo and Delta ranges, so a full containment run can come from one system.</li></ul>
 
-        <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('Cable Trays &amp; Ladders')">Request a Quote via WhatsApp</button>
-        </div>
+        
       </div>
 
     </div>
@@ -545,6 +603,6 @@
 
 })();
 </script>
-<script src="/js/cart.js"></script>
+<script src="/js/cart.js?v=ad180d47"></script>
 </body>
 </html>

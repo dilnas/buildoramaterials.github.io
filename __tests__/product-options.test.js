@@ -79,3 +79,32 @@ test('the main picture follows the choice and goes back when there is no photo',
   choose('Curve', 'K');
   expect(picture()).toBe(main);
 });
+
+test('a cable is counted in metres, its sizes are a dropdown', () => {
+  open('ducab-4-core-xlpe-swa-pvc-armoured-copper-cable');
+  choose('Size', '25 mm²'); quantity('300'); click(WHATSAPP);
+  expect(sent).toMatch(/\nSize: 25 mm²\nQuantity: 300 m$/);
+});
+
+test('a product without variants, and a range page without a known unit', () => {
+  open('omron-g3na-solid-state-relay');
+  quantity('5'); click(LIST); click(WHATSAPP);
+  expect(sent).toMatch(/^[^\n]*\nQuantity: 5 pcs$/);
+  expect(cart()[0][1]).toBe(5);
+  open('screws');
+  click(WHATSAPP);
+  expect(sent).toMatch(/^[^\n]*\nQuantity: 1$/);
+});
+
+test('the Hotace conduit picture follows the colour', () => {
+  const page = read('hotace-conduit-hd-20mm');
+  open('hotace-conduit-hd-20mm');
+  document.body.insertAdjacentHTML('afterbegin', page.match(/<img class="pd-main-img"[^>]*>/)[0]);
+  window.eval(page.match(/<script>\n(\/\* The main picture[\s\S]*?)<\/script>/)[1]);
+  const picture = () => document.getElementById('mainImg').getAttribute('src');
+  expect(picture()).toMatch(/products\/hotace-conduit-hd-20mm\.webp$/);
+  choose('Colour', 'Black');
+  expect(picture()).toMatch(/extra\/hotace-conduit-hd-20mm-3\.webp$/);
+  choose('Colour', 'White');
+  expect(picture()).toMatch(/products\/hotace-conduit-hd-20mm\.webp$/);
+});

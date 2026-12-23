@@ -463,7 +463,7 @@ for ins_name, std_arm, ins_spec in (("XLPE", "BS 5467", "XLPE, 90 °C"), ("PVC",
          f"Ducab 0.6/1kV Multicore Auxiliary Cable Cu/{ins_name}/SWA/PVC ({std_arm})",
          f"Ducab Auxiliary Cable {ins_name}/SWA/PVC {std_arm}", f"0.6/1kV 7 to 48 core {ins_name}/SWA/PVC auxiliary cable",
          "7, 12, 19, 27, 37, 48", "1.5, 2.5 and 4 mm²", True, True, aux_rows,
-         ["Size mm²", "Cores", "Dia. under armour mm", "Armour wire mm", "Overall dia. mm", "Approx. weight kg/km"], 8, "aux"),
+         ["Cores", "Size mm²", "Dia. under armour mm", "Armour wire mm", "Overall dia. mm", "Approx. weight kg/km"], 8, "aux"),
         (f"CTL-{ins_name}-UN", f"ducab-control-cable-cu-{ins_name.lower()}-pvc-unarmoured-iec-60502-1",
          f"Ducab 0.6/1kV 2, 3 and 4 Core Control Cable Cu/{ins_name}/PVC Unarmoured (IEC 60502-1)",
          f"Ducab Control Cable {ins_name}/PVC Unarmoured", f"0.6/1kV 2, 3 and 4 core {ins_name}/PVC unarmoured control cable",
@@ -474,7 +474,7 @@ for ins_name, std_arm, ins_spec in (("XLPE", "BS 5467", "XLPE, 90 °C"), ("PVC",
          f"Ducab 0.6/1kV Multicore Auxiliary Cable Cu/{ins_name}/PVC Unarmoured (IEC 60502-1)",
          f"Ducab Auxiliary Cable {ins_name}/PVC Unarmoured", f"0.6/1kV 5 to 48 core {ins_name}/PVC unarmoured auxiliary cable",
          "5, 7, 12, 19, 27, 37, 48", "1.5, 2.5 and 4 mm²", False, True, auxu_rows,
-         ["Size mm²", "Cores", "Overall dia. mm", "Approx. weight kg/km"], 9, "aux-un"),
+         ["Cores", "Size mm²", "Overall dia. mm", "Approx. weight kg/km"], 9, "aux-un"),
     ]:
         std = std_arm if armd else "IEC 60502-1"
         constr = f"Cu/{ins_name}/PVC/SWA/PVC" if armd else f"Cu/{ins_name}/PVC"

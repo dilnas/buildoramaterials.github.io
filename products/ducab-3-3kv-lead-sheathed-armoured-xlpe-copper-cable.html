@@ -388,15 +388,74 @@
         <p class="pd-desc">See all products in <a href="../categories/cables.html">Cables</a>.</p>
         
 
-        <h2 class="pd-h2">Available Brands</h2>
-        <div class="pd-brands"><span class="pd-brand">Ducab</span></div>
+        <style>
+.pd-options{margin:26px 0 0;padding:20px;border:1px solid #cfd8d4;border-top:4px solid var(--green);border-radius:8px;background:#f6f8f7}
+.pd-options .pd-h2{margin-top:0}
+.pd-options-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pd-field{display:flex;flex-direction:column;gap:6px;min-width:0;margin:0;padding:0;border:0;font-size:14px;font-weight:600;color:#1C2321}
+.pd-field legend{padding:0;margin-bottom:6px}
+.pd-field.wide{grid-column:1/-1}
+.pd-picks{display:flex;flex-wrap:wrap;gap:8px}
+.pd-pick{position:relative;cursor:pointer}
+.pd-pick[hidden]{display:none}
+.pd-pick input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pd-pick span{display:flex;align-items:center;gap:8px;min-height:44px;min-width:44px;box-sizing:border-box;justify-content:center;padding:6px 14px;border:1px solid #8a9490;border-radius:4px;background:#fff;font-size:16px;font-weight:400}
+.pd-pick i{width:18px;height:18px;border:1px solid #8a9490;border-radius:50%}
+.pd-pick input:checked+span{border-color:var(--green);background:var(--green);color:#fff;font-weight:600}
+.pd-pick input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.pd-options select,.pd-options input[type=number]{box-sizing:border-box;width:100%;height:46px;padding:0 10px;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400}
+.pd-options input[type=number]{appearance:textfield;-moz-appearance:textfield}
+.pd-options input[type=number]::-webkit-inner-spin-button,.pd-options input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.pd-options-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.pd-options .btn{width:100%;padding-left:8px;padding-right:8px;white-space:normal}
+.pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
+.pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
+.pd-options-note:empty{display:none}
+.pd-docs{margin-top:28px}
+</style>
+        <div class="pd-options" data-name="Ducab 1.9/3.3kV 3 Core Lead Sheathed Armoured XLPE Copper Cable (BS 5467, EEMUA 133)" data-unit="m"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><label class="pd-field">Cores x size<select data-option="Cores x size"><option selected>3 x 16 mm²</option><option>3 x 25 mm²</option><option>3 x 35 mm²</option><option>3 x 50 mm²</option><option>3 x 70 mm²</option><option>3 x 95 mm²</option><option>3 x 120 mm²</option><option>3 x 150 mm²</option><option>3 x 185 mm²</option><option>3 x 240 mm²</option><option>3 x 300 mm²</option></select></label><label class="pd-field">Quantity (m)<input type="number" min="1" step="1" value="1" inputmode="numeric"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <script>
+function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
+/* Only types the maker lists: each dropdown shows what exists for the choices before it. */
+function fitOptions(box) {
+  var types = JSON.parse(box.getAttribute('data-types') || 'null'), key = '', changed = [];
+  if (!types) return;
+  [].forEach.call(box.querySelectorAll('[data-option]'), function (f) {
+    var picks = [].slice.call(f.querySelectorAll('input')), now = pickedOption(f);
+    f.all = f.all || (picks.length ? picks : [].slice.call(f.options)).map(function (o) { return o.value; });
+    f.first = f.first || now;
+    var made = f.all.filter(function (c, i) { return Object.keys(types).some(function (k) { return (k + '.').indexOf(key + i + '.') === 0; }); });
+    var keep = [now, f.first, made[0]].filter(function (c) { return made.indexOf(c) > -1; })[0];
+    if (keep !== now) changed.push('Not available: ' + now + ' with these choices. ' + f.getAttribute('data-option') + ' changed to ' + keep + '.');
+    if (picks.length) {
+      picks.forEach(function (o) { o.parentNode.hidden = made.indexOf(o.value) < 0; o.checked = o.value === keep; });
+    } else {
+      f.textContent = '';
+      made.forEach(function (c) { f.add(new Option(c, c)); });
+      f.value = keep;
+    }
+    key += f.all.indexOf(keep) + '.';
+  });
+  box.querySelector('.pd-options-type b').textContent = types[key.slice(0, -1)];
+  box.querySelector('.pd-options-note').textContent = changed.join(' ');
+}
+function quoteOptions(btn, toList) {
+  var box = btn.closest('.pd-options'), name = box.getAttribute('data-name');
+  var picked = [].map.call(box.querySelectorAll('[data-option]'), function (f) { return f.getAttribute('data-option') + ': ' + pickedOption(f); });
+  var type = box.querySelector('.pd-options-type');
+  if (type) picked.push(type.textContent);
+  var qty = Math.max(1, Math.round(Number(box.querySelector('input[type=number]').value)) || 1);
+  var unit = box.getAttribute('data-unit');
+  if (toList) addToCart(name + (picked.length ? ' (' + picked.join(', ') + ')' : ''), '', qty, unit);
+  else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
+}
+</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Rated voltage</th><td>1900/3300 V</td></tr><tr><th>Cores</th><td>3</td></tr><tr><th>Sizes</th><td>16 to 300 mm²</td></tr><tr><th>Conductor</th><td>Plain stranded compacted copper to IEC 60228</td></tr><tr><th>Insulation</th><td>XLPE type GP8 to BS 7655-1.3, coloured with UV-resistant masterbatch</td></tr><tr><th>Conductor temperature</th><td>90 °C continuous; 250 °C maximum under short circuit</td></tr><tr><th>Lead sheath</th><td>Extruded lead sheath; thickness per EEMUA 133 (see size table)</td></tr><tr><th>Armour</th><td>Galvanised steel wire; to be earthed, with a separate ECC per circuit</td></tr><tr><th>Oversheath</th><td>To order: PVC type 9 standard; MDPE or LSZH on request</td></tr><tr><th>Core colours</th><td>Red, yellow, blue</td></tr><tr><th>Minimum bending radius</th><td>12 x D (lead sheathed cables)</td></tr><tr><th>UAE listing</th><td>Maker on the Dubai Municipality vendor list, sewerage projects (Aug 2026): 3.3 kV cables.<br><small>Checked 24 December 2026. A maker on a list is not an approval of the product: the project engineer and the authority decide.</small></td></tr></table>
         <h2 class="pd-h2">Sizes and Ratings</h2><div class="pd-table-wrap"><table class="pd-size"><thead><tr><th>Cores</th><th>Size mm²</th><th>Lead sheath mm</th><th>Dia. over lead mm</th><th>Armour wire mm</th><th>Overall dia. mm</th><th>Weight kg/km</th></tr></thead><tbody><tr><td>3</td><td>16</td><td>1.3</td><td>22.9</td><td>1.6</td><td>31.8</td><td>2750</td></tr><tr><td>3</td><td>25</td><td>1.4</td><td>26.1</td><td>1.6</td><td>34.9</td><td>3412</td></tr><tr><td>3</td><td>35</td><td>1.5</td><td>28.6</td><td>1.6</td><td>37.6</td><td>4045</td></tr><tr><td>3</td><td>50</td><td>1.5</td><td>29.8</td><td>2.0</td><td>40.2</td><td>4822</td></tr><tr><td>3</td><td>70</td><td>1.5</td><td>31.1</td><td>2.0</td><td>41.7</td><td>5560</td></tr><tr><td>3</td><td>95</td><td>1.6</td><td>32.7</td><td>2.0</td><td>43.5</td><td>6582</td></tr><tr><td>3</td><td>120</td><td>1.7</td><td>38.0</td><td>2.5</td><td>50.4</td><td>8440</td></tr><tr><td>3</td><td>150</td><td>1.8</td><td>39.8</td><td>2.5</td><td>52.7</td><td>9540</td></tr><tr><td>3</td><td>185</td><td>1.9</td><td>43.8</td><td>2.5</td><td>56.6</td><td>11272</td></tr><tr><td>3</td><td>240</td><td>2.0</td><td>48.9</td><td>2.5</td><td>62.3</td><td>13819</td></tr><tr><td>3</td><td>300</td><td>2.2</td><td>53.3</td><td>2.5</td><td>66.9</td><td>16456</td></tr></tbody></table></div><p class="pd-desc">Copper conductors. Values from the Ducab XLPE catalogue; ratings for one circuit under the stated rating conditions. Weights and diameters are approximate.</p><h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>3.3 kV underground feeders in oil, gas and petrochemical sites (the EEMUA 133 purpose).</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS 5467</li><li>EEMUA 133</li><li>IEC 60228 (conductors)</li><li>BS 7655 (insulation and sheath compounds)</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Cable sizes 50 mm² and above have sector-shaped conductors (Ducab catalogue).</li><li>The catalogue gives dimensions and lead sheath and armour resistance for these cables, not current ratings. Ask Buildora for Ducab&#x27;s rating data for the selected size.</li></ul><p class="pd-desc"><a href="/ducab-cables-uae.html">All Ducab cables and technical submittals</a></p><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the Ducab catalogue pages for this cable. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
-        <div class="pd-cta">
-          <button class="btn btn-orange" onclick="openWA('Ducab 1.9/3.3kV 3 Core Lead Sheathed Armoured XLPE Copper Cable (BS 5467, EEMUA 133)')">Request a Quote via WhatsApp</button>
+        <div class="pd-docs">
           <a class="btn btn-green-outline" href="../assets/submittals/ducab-3-3kv-lead-sheathed-armoured-xlpe-copper-cable-technical-submittal.pdf" download style="margin-top:12px">Download Technical Submittal (PDF, 0.7 MB)</a>
         </div>
       </div>
@@ -552,6 +611,6 @@
 
 })();
 </script>
-<script src="/js/cart.js"></script>
+<script src="/js/cart.js?v=ad180d47"></script>
 </body>
 </html>
