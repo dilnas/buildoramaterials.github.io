@@ -770,11 +770,6 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'name': 'NBB2-V3-E2-2M-PVC inductive sensor, 2 mm flush, PNP NO',
   'sizes': 'NBB2-V3-E2-2M-PVC (item no. 915902)',
   'standards': 'EN IEC 60947-5-2'},
- {'file': 'pepperl-fuchs-we77-ex-1-115v-switch-amplifier-technical-submittal.pdf',
-  'brand': 'Pepperl+Fuchs',
-  'name': 'WE77/Ex-1 115V switch amplifier',
-  'sizes': 'WE77/Ex-1 115V (item no. 129199)',
-  'standards': 'EN 60079-0, EN 60079-11, EN 61326-1'},
  {'file': 'pepperl-fuchs-kfd0-sd2-ex1-10100-solenoid-driver-technical-submittal.pdf',
   'brand': 'Pepperl+Fuchs',
   'name': 'KFD0-SD2-Ex1.10100 solenoid driver',
@@ -874,9 +869,4 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Weidmüller',
   'name': 'ZAP/TW ZDU/ZPE 2.5N end and partition plate',
   'sizes': 'Order no. 1933790000, pack of 20',
-  'standards': 'UL 94 V-0 (material)'},
- {'file': 'vertiv-liebert-gxt5-ups-120-v-technical-submittal.pdf',
-  'brand': 'Vertiv',
-  'name': 'Liebert GXT5 online UPS, 500 to 3000 VA, 120 V models',
-  'sizes': 'GXT5-500, 750, 1000, 1500, 2000 and 3000 LVRT2UXL',
-  'standards': 'UL 1778, CSA 22.2 No. 107.1'}]
+  'standards': 'UL 94 V-0 (material)'}]
