@@ -79,15 +79,16 @@
     renderDrawer();
   }
 
-  window.addToCart = function (name, category) {
+  window.addToCart = function (name, category, qty) {
+    qty = qty || 1;
     name = (name || '').trim();
     if (!name) return;
     var id = slugify(name);
     var existing = cart.filter(function (i) { return i.id === id; })[0];
     if (existing) {
-      existing.qty += 1;
+      existing.qty += qty;
     } else {
-      cart.push({ id: id, name: name, category: category || '', qty: 1 });
+      cart.push({ id: id, name: name, category: category || '', qty: qty });
     }
     saveAndRender();
     showToast(name + ' added to quote list');
@@ -267,6 +268,11 @@
       '.item-cart-btn:hover{background:var(--orange,#F5A020);color:#1C2321;transform:scale(1.08);}' +
       '.item-cart-btn.added{background:var(--green,#1A5C50);color:#fff;}' +
       '.pd-cart-btn{margin-left:10px;}' +
+      '.pd-options{margin-top:26px;padding:2px 18px 18px;border:2px solid var(--green,#1A5C50);border-radius:8px;background:#f6f8f7;}' +
+      '.pd-options-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}' +
+      '.pd-options label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:600;color:#1C2321;}' +
+      '.pd-options select,.pd-options input{box-sizing:border-box;width:100%;border:1px solid #8a9490;border-radius:4px;background:#fff;color:#1C2321;font:inherit;font-size:16px;font-weight:400;padding:10px 8px;}' +
+      '.pd-options-pick{min-height:21px;margin:12px 0;font-size:14px;line-height:1.5;color:#1C2321;}' +
       '.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.45);opacity:0;visibility:hidden;' +
       'transition:opacity .25s;z-index:100000;}' +
       '.cart-overlay.open{opacity:1;visibility:visible;}' +
@@ -389,8 +395,49 @@
     btn.type = 'button';
     btn.className = 'btn btn-green-outline pd-cart-btn';
     btn.textContent = '+ Add to Quote List';
-    btn.addEventListener('click', function () { window.addToCart(name); });
+    btn.addEventListener('click', function () { if (optionsReady()) window.addToCart(withOptions(name), '', chosenQty()); });
     pdCta.appendChild(btn);
+    initOptions(name);
+  }
+
+  /* Product options (pole, current, colour...): the choice goes into the quote list and the WhatsApp request. */
+  function chosenOptions() {
+    return [].filter.call(document.querySelectorAll('.pd-options select'), function (s) { return s.value; })
+      .map(function (s) { return s.getAttribute('data-option') + ': ' + s.value; }).join(', ');
+  }
+
+  function withOptions(name) {
+    var picked = chosenOptions();
+    return picked ? name + ' (' + picked + ')' : name;
+  }
+
+  function chosenQty() {
+    var field = document.querySelector('.pd-options-qty');
+    return Math.max(1, Math.round(field && Number(field.value)) || 1);
+  }
+
+  /* true when every option is chosen; otherwise points the customer to the first missing one */
+  function optionsReady() {
+    var missing = [].filter.call(document.querySelectorAll('.pd-options select'), function (s) { return !s.value; })[0];
+    if (!missing) return true;
+    showToast('Please choose: ' + missing.getAttribute('data-option'));
+    missing.focus();
+    return false;
+  }
+
+  function initOptions(name) {
+    var box = document.querySelector('.pd-options');
+    if (!box) return;
+    var pick = box.querySelector('.pd-options-pick');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-orange';
+    btn.textContent = '+ Add to Quote List';
+    btn.addEventListener('click', function () { if (optionsReady()) window.addToCart(withOptions(name), '', chosenQty()); });
+    box.appendChild(btn);
+    box.addEventListener('change', function () { pick.textContent = chosenOptions() ? 'Your choice: ' + chosenOptions() : ''; });
+    var openWA = window.openWA;
+    if (openWA) window.openWA = function (n) { openWA(withOptions(n) + ', Qty: ' + chosenQty() + ' pcs'); };
   }
 
   function injectDrawer() {

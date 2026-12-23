@@ -25,6 +25,7 @@ from PIL import Image
 import approvals
 from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
+from product_options import OPTIONS
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
@@ -300,6 +301,19 @@ def whole_phrases(name, detail, tails):
             best = max(best, (score, -len(lead), lead))
     lead = best[2] or f"{name}."
     return lead + next((t for t in tails if len(lead + t) <= 155), tails[-1])
+
+
+def options_html(slug):
+    """Choices for the quote list (product_options.py); empty for products without choices."""
+    if slug not in OPTIONS:
+        return ""
+    fields = "".join(
+        f'<label>{esc(label)}<select data-option="{esc(label)}"><option value="">Choose</option>'
+        + "".join(f"<option>{esc(c)}</option>" for c in choices) + "</select></label>"
+        for label, choices in OPTIONS[slug])
+    fields += '<label>Quantity (pcs)<input type="number" class="pd-options-qty" min="1" step="1" value="1" inputmode="numeric"></label>'
+    return (f'\n        <div class="pd-options"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid">{fields}</div>'
+            '<p class="pd-options-pick" aria-live="polite"></p></div>')
 
 
 def render(product):
@@ -683,7 +697,7 @@ def render(product):
         {f'<p class="pd-desc"><a href="{BLOG_GUIDE_BY_SLUG[slug][0]}">Read our guide: {esc(BLOG_GUIDE_BY_SLUG[slug][1])} &rarr;</a></p>' if slug in BLOG_GUIDE_BY_SLUG else ''}
 
         <h2 class="pd-h2">Available Brands</h2>
-        <div class="pd-brands">{brands_html}</div>
+        <div class="pd-brands">{brands_html}</div>{options_html(slug)}
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         {spec_html}
