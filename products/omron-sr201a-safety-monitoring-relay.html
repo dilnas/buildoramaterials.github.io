@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron SR201A Single-Channel Safety Monitoring Relay" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron SR201A Single-Channel Safety Monitoring Relay" data-unit="pcs" data-types="{&quot;0&quot;:&quot;SR201A01&quot;,&quot;1&quot;:&quot;SR201A02&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Supply"><legend>Supply</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="24 VAC/DC" checked><span>24 VAC/DC</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="110 VAC"><span>110 VAC</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>SR201A01</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>SR201A01</th><td>24 VAC/DC ±10 %, &lt;2.5 VA, 160 g</td></tr><tr><th>SR201A02</th><td>110 VAC ±10 %, &lt;7 VA, 210 g</td></tr><tr><th>Safety input</th><td>1NC single channel, not monitored</td></tr><tr><th>Outputs</th><td>3NO, plus 1NC auxiliary solid state</td></tr><tr><th>AC-15</th><td>1800 VA inrush, 180 VA maintained</td></tr><tr><th>DC-13</th><td>2 A at 24 V</td></tr><tr><th>Max. drop-out time</th><td>100 ms</td></tr><tr><th>Output fuse</th><td>4 A slow-acting or 6 A quick-acting, max.</td></tr><tr><th>Reset</th><td>Automatic or manual, selectable</td></tr><tr><th>Wire size</th><td>0.2 to 1.5 mm²</td></tr><tr><th>Protection</th><td>Terminals IP20, housing IP40</td></tr><tr><th>Operating temperature</th><td>-10 to 55 °C</td></tr><tr><th>Safety data</th><td>Cat. 4, PLe, PFHd 3.45E-09</td></tr></table>

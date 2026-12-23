@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Decoduct Pliable Corrugated Conduit, Light Gauge, 20 and 25 mm" data-unit="" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Decoduct Pliable Corrugated Conduit, Light Gauge, 20 and 25 mm" data-unit="" data-types="{&quot;0.0&quot;:&quot;DPL 2, white&quot;,&quot;0.1&quot;:&quot;DPL 2, black&quot;,&quot;0.2&quot;:&quot;DPL 2, grey&quot;,&quot;1.0&quot;:&quot;DPL 3, white&quot;,&quot;1.1&quot;:&quot;DPL 3, black&quot;,&quot;1.2&quot;:&quot;DPL 3, grey&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Size"><legend>Size</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="20 mm" checked><span>20 mm</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="25 mm"><span>25 mm</span></label></div></fieldset><fieldset class="pd-field wide" data-option="Colour"><legend>Colour</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-1" value="White" checked><span><i style="background:#fff"></i>White</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="Black"><span><i style="background:#111"></i>Black</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="Grey"><span><i style="background:#808080"></i>Grey</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Decoduct type: <b>DPL 2, white</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Type</th><td>Pliable corrugated conduit, light gauge</td></tr><tr><th>DPL 2</th><td>20 mm outside diameter · min. inside diameter 15.6 mm · 50 m roll</td></tr><tr><th>DPL 3</th><td>25 mm outside diameter · min. inside diameter 20.6 mm · 50 m roll</td></tr><tr><th>Colours</th><td>Black, white or grey</td></tr><tr><th>Standard length</th><td>50 m</td></tr><tr><th>Bulk pack</th><td>8 rolls</td></tr></table>

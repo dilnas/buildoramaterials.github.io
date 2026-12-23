@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron K8AK-PM Three-Phase Voltage and Phase Relay" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron K8AK-PM Three-Phase Voltage and Phase Relay" data-unit="pcs" data-types="{&quot;0&quot;:&quot;K8AK-PM1&quot;,&quot;1&quot;:&quot;K8AK-PM2&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Rated input"><legend>Rated input</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="200 to 240 VAC 3-wire, 115 to 138 VAC 4-wire"><span>200 to 240 VAC 3-wire, 115 to 138 VAC 4-wire</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="380 to 480 VAC 3-wire, 220 to 277 VAC 4-wire" checked><span>380 to 480 VAC 3-wire, 220 to 277 VAC 4-wire</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>K8AK-PM2</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>K8AK-PM1</th><td>3-wire 200, 220, 230, 240 VAC · 4-wire 115, 127, 133, 138 VAC</td></tr><tr><th>K8AK-PM2</th><td>3-wire 380, 400, 415, 480 VAC · 4-wire 220, 230, 240, 277 VAC</td></tr><tr><th>Over-voltage setting</th><td>-30 to 25 % of rated voltage</td></tr><tr><th>Under-voltage setting</th><td>-30 to 25 % of rated voltage</td></tr><tr><th>Operating time, voltage</th><td>0.1 to 30 s</td></tr><tr><th>Operating time, phase</th><td>Sequence 0.1 s ±0.05 s · loss 0.1 s max.</td></tr><tr><th>Reset</th><td>Automatic, 5 % fixed</td></tr><tr><th>Power ON lock</th><td>1 s or 5 s</td></tr><tr><th>Output</th><td>Two SPDT relays, 5 A at 250 VAC or 30 VDC, resistive</td></tr><tr><th>Protection</th><td>Terminals IP20</td></tr><tr><th>Operating temperature</th><td>-20 to 60 °C</td></tr><tr><th>Humidity</th><td>25 to 85 %</td></tr><tr><th>Size W x H x D</th><td>22.5 x 90 x 100 mm</td></tr></table>

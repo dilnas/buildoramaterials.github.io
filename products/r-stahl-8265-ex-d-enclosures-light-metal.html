@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="R. STAHL 8265 Ex d Enclosures, Light Metal, 6 Sizes" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="R. STAHL 8265 Ex d Enclosures, Light Metal, 6 Sizes" data-unit="pcs" data-types="{&quot;0&quot;:&quot;8265/01&quot;,&quot;1&quot;:&quot;8265/02&quot;,&quot;2&quot;:&quot;8265/03&quot;,&quot;3&quot;:&quot;8265/04&quot;,&quot;4&quot;:&quot;8265/05&quot;,&quot;5&quot;:&quot;8265/06&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><label class="pd-field">Size (L x W x H)<select data-option="Size (L x W x H)"><option selected>125 x 125 x 132 mm</option><option>155 x 155 x 132 mm</option><option>195 x 195 x 172 mm</option><option>236 x 236 x 227 mm</option><option>285 x 285 x 230 mm</option><option>335 x 335 x 281 mm</option></select></label><label class="pd-field pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">R. STAHL type: <b>8265/01</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Sizes 1 to 3 (L x W x H)</th><td>125 x 125 x 132 · 155 x 155 x 132 · 195 x 195 x 172 mm</td></tr><tr><th>Sizes 4 to 6 (L x W x H)</th><td>236 x 236 x 227 · 285 x 285 x 230 · 335 x 335 x 281 mm</td></tr><tr><th>Weight without window</th><td>2.75 · 3.85 · 6.58 · 10.64 · 18.3 · 27.8 kg</td></tr><tr><th>Rated voltage</th><td>1000 V standard</td></tr><tr><th>Current</th><td>Sizes 1 to 4 max. 160 A, sizes 5 and 6 max. 250 A</td></tr><tr><th>Power loss, T6 at 60 °C</th><td>13 · 18 · 23 · 38 · 49 · 58 W, not painted</td></tr><tr><th>Protection</th><td>IP66 with silicone O-ring, IP54 without O-ring</td></tr><tr><th>Material</th><td>Aluminium, copper-free</td></tr><tr><th>Zones</th><td>1, 2, 21, 22</td></tr><tr><th>Certificates (8265/0)</th><td>IECEx PTB 07.0027 U; PTB 06 ATEX 1023 U</td></tr><tr><th>Ambient temperature</th><td>-60 to +60 °C, by power loss and temperature class</td></tr></table>

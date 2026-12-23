@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="BICC Components BCT-SE Tinned Copper Lugs, 95 to 630 mm²" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="BICC Components BCT-SE Tinned Copper Lugs, 95 to 630 mm²" data-unit="pcs" data-types="{&quot;0&quot;:&quot;BCT-SE-95-12&quot;,&quot;1&quot;:&quot;BCT-SE-150-12&quot;,&quot;2&quot;:&quot;BCT-SE-300-12&quot;,&quot;3&quot;:&quot;BCT-SE-630-16&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Conductor size"><legend>Conductor size</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="95 mm²" checked><span>95 mm²</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="150 mm²"><span>150 mm²</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="300 mm²"><span>300 mm²</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="630 mm²"><span>630 mm²</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">BICC Components type: <b>BCT-SE-95-12</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Material</th><td>Seamless copper tube</td></tr><tr><th>Finish</th><td>Electro tin-plated</td></tr><tr><th>Inspection hole</th><td>Yes, at the conductor stop</td></tr><tr><th>Use</th><td>Low and medium voltage cables</td></tr><tr><th>BCT-SE-95-12</th><td>95 mm² · stud hole 13.00 · barrel inside 13.50 · palm width 24.40 · length 50.00 · thickness 3.20 mm</td></tr><tr><th>BCT-SE-150-12</th><td>150 mm² · stud hole 13.00 · barrel inside 16.50 · palm width 30.20 · length 61.00 · thickness 4.50 mm</td></tr><tr><th>BCT-SE-300-12</th><td>300 mm² · stud hole 13.00 · barrel inside 24.30 · palm width 44.00 · length 97.00 · thickness 5.00 mm</td></tr><tr><th>BCT-SE-630-16</th><td>630 mm² · stud hole 17.00 · barrel inside 34.00 · palm width 63.30 · length 131.00 · thickness 10.00 mm</td></tr></table>

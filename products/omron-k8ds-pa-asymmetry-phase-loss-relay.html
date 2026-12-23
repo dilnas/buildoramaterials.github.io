@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron K8DS-PA Asymmetry and Phase-Loss Relay, 3-Phase" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron K8DS-PA Asymmetry and Phase-Loss Relay, 3-Phase" data-unit="pcs" data-types="{&quot;0&quot;:&quot;K8DS-PA1&quot;,&quot;1&quot;:&quot;K8DS-PA2&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Rated input"><legend>Rated input</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="200 to 240 VAC, 3-wire"><span>200 to 240 VAC, 3-wire</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="380 to 480 VAC, 3-wire" checked><span>380 to 480 VAC, 3-wire</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>K8DS-PA2</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>K8DS-PA1</th><td>3-phase, 3-wire: 200, 220, 230 or 240 VAC</td></tr><tr><th>K8DS-PA2</th><td>3-phase, 3-wire: 380, 400, 415 or 480 VAC</td></tr><tr><th>Asymmetry setting</th><td>2 to 22 %</td></tr><tr><th>Operating time</th><td>Asymmetry 0.1 to 30 s · phase sequence 0.1 s ±0.05 s · phase loss 0.1 s max.</td></tr><tr><th>Output</th><td>One SPDT relay, 5 A at 250 VAC or 30 VDC, resistive</td></tr><tr><th>Reset</th><td>Automatic</td></tr><tr><th>Overload capacity</th><td>Continuous 500 V</td></tr><tr><th>Protection</th><td>Terminals IP20</td></tr><tr><th>Operating temperature</th><td>-20 to 60 °C</td></tr><tr><th>Humidity</th><td>25 to 85 %</td></tr><tr><th>Size W x D x H</th><td>17.5 x 80 x 74 mm</td></tr><tr><th>Weight</th><td>Approx. 65 g</td></tr></table>

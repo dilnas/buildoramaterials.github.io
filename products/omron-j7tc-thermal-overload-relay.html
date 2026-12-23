@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron J7TC Thermal Overload Relay, 0.1 to 13 A" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron J7TC Thermal Overload Relay, 0.1 to 13 A" data-unit="pcs" data-types="{&quot;0&quot;:&quot;J7TC-01-E15&quot;,&quot;1&quot;:&quot;J7TC-01-E20&quot;,&quot;2&quot;:&quot;J7TC-01-E27&quot;,&quot;3&quot;:&quot;J7TC-01-E36&quot;,&quot;4&quot;:&quot;J7TC-01-E52&quot;,&quot;5&quot;:&quot;J7TC-01-E72&quot;,&quot;6&quot;:&quot;J7TC-01-E96&quot;,&quot;7&quot;:&quot;J7TC-01-1E2&quot;,&quot;8&quot;:&quot;J7TC-01-1E4&quot;,&quot;9&quot;:&quot;J7TC-01-1E6&quot;,&quot;10&quot;:&quot;J7TC-01-2E1&quot;,&quot;11&quot;:&quot;J7TC-01-2E6&quot;,&quot;12&quot;:&quot;J7TC-01-3E4&quot;,&quot;13&quot;:&quot;J7TC-01-4E2&quot;,&quot;14&quot;:&quot;J7TC-01-6&quot;,&quot;15&quot;:&quot;J7TC-01-7E5&quot;,&quot;16&quot;:&quot;J7TC-01-9&quot;,&quot;17&quot;:&quot;J7TC-01-10&quot;,&quot;18&quot;:&quot;J7TC-01-13&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><label class="pd-field">Setting range<select data-option="Setting range"><option>0.1-0.15 A</option><option>0.13-0.2 A</option><option>0.18-0.27 A</option><option>0.24-0.36 A</option><option>0.34-0.52 A</option><option>0.48-0.72 A</option><option>0.64-0.96 A</option><option>0.8-1.2 A</option><option>0.95-1.45 A</option><option>1.1-1.65 A</option><option>1.4-2.1 A</option><option>1.7-2.6 A</option><option>2.2-3.4 A</option><option>2.8-4.2 A</option><option selected>4-6 A</option><option>5-7.5 A</option><option>6-9 A</option><option>7-10.5 A</option><option>9-13 A</option></select></label><label class="pd-field pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>J7TC-01-6</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Setting ranges</th><td>19, from 0.1-0.15 A (E15) to 9-13 A (13)</td></tr><tr><th>Trip class</th><td>10 A</td></tr><tr><th>Motor size with J7KC</th><td>Up to 2.2 kW (240 VAC) and 5.5 kW (440 VAC)</td></tr><tr><th>Auxiliary contacts</th><td>1NO + 1NC</td></tr><tr><th>AC-15, NC contact</th><td>2.5 A at 100-120 V · 2.0 A at 200-240 V · 1.0 A at 380-440 V (0.5 A with auto reset)</td></tr><tr><th>Reset</th><td>Manual or automatic, selectable</td></tr><tr><th>Rated insulation voltage</th><td>690 VAC</td></tr><tr><th>Impulse strength</th><td>6 kV</td></tr><tr><th>Terminals</th><td>Push-In Plus</td></tr><tr><th>Degree of protection</th><td>IP20 (IEC 60529)</td></tr><tr><th>Operating temperature</th><td>-10 to +55 °C, daily average not above 35 °C</td></tr><tr><th>Relative humidity</th><td>45 to 85 %</td></tr><tr><th>Weight</th><td>110 g</td></tr></table>

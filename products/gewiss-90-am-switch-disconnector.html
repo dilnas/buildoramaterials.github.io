@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Gewiss 90 AM Switch Disconnector, 40 to 80 A" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Gewiss 90 AM Switch Disconnector, 40 to 80 A" data-unit="pcs" data-types="{&quot;0.0&quot;:&quot;GW96182&quot;,&quot;0.1&quot;:&quot;GW96183&quot;,&quot;1.0&quot;:&quot;GW96192&quot;,&quot;1.1&quot;:&quot;GW96193&quot;,&quot;1.2&quot;:&quot;GW96194&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Poles"><legend>Poles</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="2P"><span>2P</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="4P" checked><span>4P</span></label></div></fieldset><fieldset class="pd-field wide" data-option="Rated current"><legend>Rated current</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-1" value="40 A"><span>40 A</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="63 A" checked><span>63 A</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="80 A"><span>80 A</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Gewiss type: <b>GW96193</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>2-pole, 2 modules</th><td>GW96182 40 A, GW96183 63 A</td></tr><tr><th>4-pole, 4 modules</th><td>GW96192 40 A, GW96193 63 A, GW96194 80 A</td></tr><tr><th>Rated voltage Ue</th><td>415 V AC</td></tr><tr><th>Insulation voltage Ui</th><td>500 V AC</td></tr><tr><th>Impulse voltage Uimp</th><td>4 kV</td></tr><tr><th>Short-time current Icw</th><td>20 In up to 63 A, 15 In at 80 A</td></tr><tr><th>Utilisation category</th><td>AC-23A up to 63 A, AC-22A at 80 A</td></tr><tr><th>Cable</th><td>1x35, 2x16 or 1x16 + 2x10 mm² maximum</td></tr><tr><th>Tightening torque</th><td>3 Nm</td></tr><tr><th>Endurance (63 A)</th><td>5,000 electrical, 20,000 mechanical operations</td></tr><tr><th>Operating temperature</th><td>-25 to +60 °C, derated above 40 °C</td></tr><tr><th>Auxiliary contact</th><td>GWD6002, maximum 2</td></tr><tr><th>Shunt trip</th><td>GWD6013 12-48 V AC/DC, GWD6015 110-415 V AC</td></tr><tr><th>Undervoltage release</th><td>GWD6019 230 V, GWD6020 24 V, GWD6021 48 V</td></tr></table>

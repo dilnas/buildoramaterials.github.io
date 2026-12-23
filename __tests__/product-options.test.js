@@ -87,7 +87,7 @@ test('a cable is counted in metres, its sizes are a dropdown', () => {
 });
 
 test('a product without variants, and a range page without a known unit', () => {
-  open('omron-g3na-solid-state-relay');
+  open('omron-k8ak-ph1-phase-sequence-phase-loss-relay');
   quantity('5'); click(LIST); click(WHATSAPP);
   expect(sent).toMatch(/^[^\n]*\nQuantity: 5 pcs$/);
   expect(cart()[0][1]).toBe(5);
@@ -130,4 +130,12 @@ test('the quantity takes 5 digits at most', () => {
   expect(box.value).toBe('12345');
   quantity('250000'); click(WHATSAPP);
   expect(sent).toMatch(/Quantity: 99999 pcs$/);
+});
+
+test('types from maker_types.py: only listed combinations, with the type code', () => {
+  open('omron-g3na-solid-state-relay');
+  expect(document.querySelector('.pd-options-type b').textContent).toBe('G3NA-240B-UTU DC5-24');
+  choose('Load voltage', '5 to 200 VDC');
+  expect(document.querySelector('.pd-options-type b').textContent).toBe('G3NA-D210B-UTU DC5-24');
+  expect(document.querySelector('.pd-options-note').textContent).toMatch(/^Not available/);
 });

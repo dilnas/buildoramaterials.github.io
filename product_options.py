@@ -2,6 +2,8 @@
 slug: [(label, [choices], the choice selected at first)]. Only choices printed in the maker's document. Shown by generate-product-pages.py."""
 import re
 
+from maker_types import MAKER_TYPES
+
 OPTIONS = {
     "allen-marking-tape-dewa-red-150mm": [],
     "abb-s200mt-uc-dc-ac-miniature-circuit-breaker": [
@@ -21,6 +23,8 @@ OPTIONS = {
         ("Version", ["Standard", "With isolator kit"], "Standard"), ("Ways", ["4", "6", "8", "12", "16", "20", "24"], "12")],
     "hotace-conduit-hd-20mm": [("Colour", ["White", "Black"], "White")],   # white first: the main picture is the white one
     "hotace-conduit-hd-25mm": [("Colour", ["White", "Black"], "White")],
+    "barton-galvanised-steel-conduit-class-4": [("Outside diameter", ["20 mm", "25 mm"], "20 mm")],
+    **{f"elsewedy-{c}-coaxial-cable": [("Jacket", ["PVC", "LSZH"], "PVC")] for c in ("rg-58", "rg-59", "rg-6", "rg-8", "rg-11", "rg-213", "c-80", "cf-160")},
     "abb-s200-s200m-miniature-circuit-breaker": [
         ("Breaking capacity", ["6 kA (S 200)", "10 kA (S 200 M)"], "6 kA (S 200)"),
         ("Poles", ["1P", "1P+N", "2P", "3P", "3P+N", "4P"], "1P"),
@@ -75,6 +79,16 @@ TYPES = {
         for version, code in (("Standard", "C"), ("With isolator kit", "CM2")) for ways in ("4", "6", "8", "12", "16", "20", "24")
     },
 }
+
+def _amps(choice):                               # "13 A" goes between 10 A and 16 A; other choices keep the maker's order
+    m = re.fullmatch(r"([\d.]+) A", choice)
+    return float(m[1]) if m else 0
+
+
+for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
+    _start = next(combo for combo, code in _types.items() if code == _first)
+    TYPES[_slug] = _types
+    OPTIONS[_slug] = [(label, sorted({c[i] for c in _types}, key=lambda x, i=i: (_amps(x), [c[i] for c in _types].index(x))), _start[i]) for i, label in enumerate(_labels)]
 
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.

@@ -1,0 +1,158 @@
+"""Types of more makers, copied from the ordering lists in their documents (the submittal PDF of each product).
+slug: (labels, {(one choice per label): type code}, the type selected at first). Read by product_options.py."""
+
+MAKER_TYPES = {}
+
+
+def _add(slug, labels, types, first):
+    MAKER_TYPES[slug] = (labels, types, first)
+
+
+def _coil(v):                                    # "24 VAC" is printed AC24 in some type codes
+    return v[-2:] + v.split()[0]
+
+
+# --- Omron -------------------------------------------------------------------------------------------------
+_add("omron-j7tc-thermal-overload-relay", ["Setting range"], {(f"{r} A",): f"J7TC-01-{c}" for r, c in (
+    ("0.1-0.15", "E15"), ("0.13-0.2", "E20"), ("0.18-0.27", "E27"), ("0.24-0.36", "E36"), ("0.34-0.52", "E52"), ("0.48-0.72", "E72"),
+    ("0.64-0.96", "E96"), ("0.8-1.2", "1E2"), ("0.95-1.45", "1E4"), ("1.1-1.65", "1E6"), ("1.4-2.1", "2E1"), ("1.7-2.6", "2E6"),
+    ("2.2-3.4", "3E4"), ("2.8-4.2", "4E2"), ("4-6", "6"), ("5-7.5", "7E5"), ("6-9", "9"), ("7-10.5", "10"), ("9-13", "13"))}, "J7TC-01-6")
+_add("omron-g3na-solid-state-relay", ["Load voltage", "Load current", "Input"], {
+    (load, f"{a} A", i): f"G3NA-{p}{a:02d}B-UTU{'-2' if a in two else ''} {c}"
+    for load, p, amps, two in (("24 to 240 VAC", "2", (5, 10, 20, 25, 40, 50, 75, 90), (75, 90)),
+                               ("200 to 480 VAC", "4", (10, 20, 25, 40, 50, 75, 90), (25, 40, 50, 75, 90)), ("5 to 200 VDC", "D2", (10,), ()))
+    for a in amps for i, c in (("5 to 24 VDC", "DC5-24"), ("100 to 240 VAC", "AC100-240"))}, "G3NA-240B-UTU DC5-24")
+_add("omron-g7z-power-relay-40a", ["Contacts", "Auxiliary contacts", "Coil"], {
+    (k, x, v): f"G7Z-{c}{y} {v}" for k, c in (("4NO", "4A"), ("3NO + 1NC", "3A1B"), ("2NO + 2NC", "2A2B"))
+    for x, y in (("None", ""), ("2NO", "-20Z-R"), ("1NO + 1NC", "-11Z-R"), ("2NC", "-02Z-R")) for v in ("12 VDC", "24 VDC")}, "G7Z-4A 24 VDC")
+_add("omron-g7sa-safety-relay-forcibly-guided-contacts", ["Contacts", "Coil"], {
+    (k, f"{v} VDC"): f"G7SA-{c} {v} VDC" for k, c in (("3NO + 1NC", "3A1B"), ("2NO + 2NC", "2A2B"), ("5NO + 1NC", "5A1B"), ("4NO + 2NC", "4A2B"), ("3NO + 3NC", "3A3B"))
+    for v in (12, 18, 21, 24, 48, 110)}, "G7SA-3A1B 24 VDC")
+_add("omron-g9sa-safety-relay-unit", ["Unit", "Supply"], {
+    **{(u, v): f"G9SA-{c} {v}" for u, c in (("Emergency stop, 3NO", "301"), ("Emergency stop, 5NO", "501"), ("OFF-delay up to 7.5 s", "321-T075"),
+        ("OFF-delay up to 15 s", "321-T15"), ("OFF-delay up to 30 s", "321-T30"), ("Two-hand controller", "TH301")) for v in ("24 VAC/VDC", "100 to 240 VAC")},
+    **{(u, "Expansion unit: no choice"): f"G9SA-{c}" for u, c in (("Expansion unit, 3NO", "EX301"), ("Expansion unit, OFF-delay up to 7.5 s", "EX031-T075"),
+        ("Expansion unit, OFF-delay up to 15 s", "EX031-T15"), ("Expansion unit, OFF-delay up to 30 s", "EX031-T30"))}}, "G9SA-301 24 VAC/VDC")
+_add("omron-g9sb-slim-safety-relay-unit", ["Type"], {(t,): f"G9SB-{c}" for t, c in (
+    ("2NO, auto-reset, 2 channels, inverse input", "2002-A"), ("2NO, auto-reset, 1 or 2 channels, + common input", "200-B"),
+    ("2NO, manual-reset, 2 channels, inverse input", "2002-C"), ("2NO, manual-reset, 1 or 2 channels, + common input", "200-D"),
+    ("3NO, 24 VDC, direct breaking", "3010"),
+    ("3NO + 1NC, auto-reset, 2 channels, inverse input", "3012-A"), ("3NO + 1NC, auto-reset, 1 or 2 channels, + common input", "301-B"),
+    ("3NO + 1NC, manual-reset, 2 channels, inverse input", "3012-C"), ("3NO + 1NC, manual-reset, 1 or 2 channels, + common input", "301-D"))}, "G9SB-2002-A")
+_add("omron-g2r-s-plug-in-relay", ["Poles", "Version", "Coil"], {
+    (p, t, v): f"G2R-{n}-S{c} {v} (S)" for p, n in (("1 pole, 10 A", 1), ("2 poles, 5 A", 2))
+    for t, c, ac in (("General-purpose", "", 1), ("LED indicator", "N", 1), ("LED indicator, test button", "NI", 1),
+                     ("Diode", "D", 0), ("LED indicator, diode", "ND", 0), ("LED indicator, diode, test button", "NDI", 0))
+    for v in [f"{x} VAC" for x in (24, 48, 110, 120, 230, 240)] * ac + [f"{x} VDC" for x in (6, 12, 24, 48)]}, "G2R-1-SN 24 VDC (S)")
+_add("omron-j7kca-contactor-relay", ["Contacts", "Coil"], {
+    (k, v): f"J7KCA-{c} {_coil(v)}" for k, c in (("4NO", 40), ("3NO + 1NC", 31), ("2NO + 2NC", 22))
+    for v in [f"{x} VAC" for x in (24, 48, 100, 110, 120, 200, 220, 230, 240, 380, 400, 440, 500)]
+    + [f"{x} VDC" for x in (12, 24, 48, 60, 100, 110, 120, 200, 210, 220)]}, "J7KCA-22 AC230")
+_add("omron-g2rv-sl-slim-relay-6mm", ["Terminals", "Type", "Input voltage"], {
+    (t, k, v): f"G2RV-SL{n + d}{s} {v}" for t, n in (("Screw", 700), ("Push-in", 500))
+    for k, d, s, volts in (("Standard", 0, "", None), ("Standard, test switch", 1, "", ("24 VDC", "24 VAC/DC")), ("Input type", 0, "-AP", None))
+    for v in volts or ("12 VDC", "24 VDC", "24 VAC/DC", "48 VAC/DC", "110 VAC", "230 VAC")}, "G2RV-SL700 24 VDC")
+_add("omron-g6d-f4pu-g3dz-f4pu-terminal-relay", ["Output", "Terminals", "Coil / input"], {
+    (o, t, v): f"{c}-F4{s} {v}" for o, c in (("Mechanical relay", "G6D"), ("Power MOS FET relay", "G3DZ"))
+    for t, s in (("Push-In Plus", "PU"), ("Screw", "B")) for v in ("12 VDC", "24 VDC")}, "G6D-F4PU 24 VDC")
+_add("omron-g70v-io-relay-terminal-16-points", ["Function", "Connector side", "Common"], {
+    (f, k, t): f"G70V-{c}16P{p}{s if t != 'Not connected' else ''}"
+    for f, c, s, joined, commons in (("Input", "SID", "-C16", "16 points connected", ("NPN (- common)", "PNP (+ common)")),
+                                     ("Output", "SOC", "-C4", "Every 4 points connected", ("NPN (+ common)", "PNP (- common)")))
+    for k, p in zip(commons, ("", "-1")) for t in ("Not connected", joined)}, "G70V-SOC16P")
+_add("omron-zen-v2-programmable-relay", ["Type", "I/O points", "Supply and output"], {
+    (t, f"{io} I/O", o): f"ZEN-{size}C{n}{c}-V2"
+    for t, n, sizes, tr in (("Standard, LCD", 1, ((10, 10), (20, 20)), 1), ("LED type, no display", 2, ((10, 10), (20, 20)), 1),
+                            ("Economy, no expansion", 3, ((10, 10), (20, 20)), 0), ("Communications type", 4, ((9, 10),), 0))
+    for io, size in sizes for o, c in (("100 to 240 VAC, relay", "AR-A"), ("12 to 24 VDC, relay", "DR-D"), ("12 to 24 VDC, transistor", "DT-D"))[:2 + tr]}, "ZEN-10C1AR-A-V2")
+_add("omron-e2q5-square-proximity-sensor", ["Sensing distance", "Output", "Contact"], {
+    (d, o, k): f"E2Q5-N{c}{p}{n}-M1" for d, c in (("20 mm, shielded", "20"), ("40 mm, non-shielded", "40M"))
+    for o, p in (("PNP", "F"), ("NPN", "E")) for k, n in (("NO", 1), ("NO + NC", 3))}, "E2Q5-N20F1-M1")
+_add("omron-e2q6-rectangular-proximity-sensor", ["Sensing distance", "Output"], {
+    (d, o): f"E2Q6-N{c}{p}3-H" for d, c in (("20 mm, shielded", "20"), ("30 mm, unshielded", "30M")) for o, p in (("PNP", "F"), ("NPN", "E"))}, "E2Q6-N20F3-H")
+_add("omron-e2s-super-compact-square-proximity-sensor", ["Sensing surface", "Sensing distance", "Output", "Contact"], {
+    (f, d, o, k): f"E2S-{a}{b}{n + i} 1M" for f, a in (("Top", "W"), ("Front", "Q")) for d, b in (("1.6 mm", 1), ("2.5 mm", 2))
+    for o, n in (("PNP, 3-wire", 5), ("NPN, 3-wire", 3), ("DC 2-wire", 1)) for i, k in enumerate(("NO", "NC"))}, "E2S-W15 1M")
+_add("omron-e2v-all-metal-proximity-sensor", ["Size and sensing distance", "Connection", "Output", "Contact"], {
+    (f"{m}, {x} mm", c, o, k): f"E2V-X{x}{p}{n}{s}"
+    for m, x, far in (("M12", 2, 0), ("M12", 4, 1), ("M18", 5, 0), ("M18", 8, 1), ("M30", 10, 0), ("M30", 15, 1))
+    for c, s, only_no in (("Pre-wired, 2 m", " 2M", 0), ("M12 connector", "-M1", 0), ("M12 pre-wired connector, 0.3 m", "-M1TJ 0.3M", 1))[:3 if far else 1]
+    for o, p in (("PNP", "B"), ("NPN", "C")) for k, n in (("NO", 1), ("NC", 2))[:1 if only_no else 2]}, "E2V-X2B1 2M")
+_add("omron-e2fm-stainless-steel-proximity-sensor", ["Size", "Output", "Connection"], {
+    (m, o, c): f"E2FM-X{x}{s}" for m, x in (("M8, 1.5 mm", "1R5"), ("M12, 2 mm", "2"), ("M18, 5 mm", "5"), ("M30, 10 mm", "10"))
+    for o, c, s in (("PNP, NO", "Pre-wired, 2 m", "B1 2M"), ("PNP, NO", "M12 connector", "B1-M1"), ("NPN, NO", "Pre-wired, 2 m", "C1 2M"),
+                    ("NPN, NO", "M12 connector", "C1-M1"), ("DC 2-wire, NO", "Pre-wired, 2 m", "D1 2M"), ("DC 2-wire, NO", "M12 pre-wired connector, 0.3 m", "D1-M1TGJ 0.3M"),
+                    ("DC 2-wire, NO, no polarity", "M12 pre-wired connector, 0.3 m", "D1-M1TGJ-T 0.3M"))
+    if not (x == "1R5" and s.endswith("-T 0.3M"))}, "E2FM-X2B1 2M")
+_add("omron-e3as-hl-cmos-laser-photoelectric-sensor", ["Setting range", "Beam", "Output", "Connection"], {
+    (d, b, o, c): f"E3AS-HL{r}{l}M{p}{s}" for d, r in (("35 to 150 mm", 150), ("35 to 500 mm", 500)) for b, l in (("Spot", ""), ("Line", "L"))
+    for o, p in (("PNP, IO-Link", "T"), ("NPN", "N"))
+    for c, s in (("Pre-wired, 2 m", " 2M"), ("Pre-wired, 5 m", " 5M"), ("M8 connector", " M3"), ("M8 pre-wired connector, 0.3 m", "-M3J 0.3M"),
+                 ("M12 pre-wired connector, 0.3 m", "-M1TJ 0.3M"))}, "E3AS-HL500MT 2M")
+_add("omron-zx1-laser-displacement-sensor", ["Measurement range", "Output", "Connection"], {
+    (f"{r} ±{t} mm", o, c): f"ZX1-LD{r}A{p}{s}" for r, t in ((50, 10), (100, 35), (300, 150), (600, 400)) for o, p in (("PNP", 8), ("NPN", 6))
+    for c, s in (("Pre-wired, 2 m", "1 2M"), ("Pre-wired, 5 m", "1 5M"), ("Pre-wired connector, 0.5 m", "6 0.5M"))}, "ZX1-LD100A81 2M")
+_add("omron-sr201a-safety-monitoring-relay", ["Supply"], {("24 VAC/DC",): "SR201A01", ("110 VAC",): "SR201A02"}, "SR201A01")
+_add("omron-e3k-long-range-ac-dc-photoelectric-sensor", ["Type"], {("Retroreflective, 10 m",): "E3K-R10K4", ("Diffuse reflective, 2 m",): "E3K-D2K4"}, "E3K-R10K4")
+_AK = (("24 VAC/DC", "24VAC/DC"), ("100 to 240 VAC", "100-240VAC"))
+_add("omron-k8ak-th-temperature-monitoring-relay", ["Input", "Supply"], {(t, v): f"K8AK-TH{c} {w}" for t, c in (
+    ("Thermocouple or platinum, 1° steps", "11S"), ("Thermocouple, 10° steps", "12S")) for v, w in _AK}, "K8AK-TH11S 100-240VAC")
+_add("omron-k8ak-as-single-phase-current-relay", ["Setting range", "Supply"], {(t, v): f"K8AK-AS{n} {w}" for n, t in enumerate(
+    ("2 to 500 mA AC/DC", "0.1 to 8 A AC/DC", "10 to 200 A AC, with CT"), 1) for v, w in _AK}, "K8AK-AS2 100-240VAC")
+for _s, _first in (("omron-k8dt-as-current-monitoring-relay", "K8DT-AS2CA"), ("omron-k8dt-aw-current-monitoring-relay", "K8DT-AW2CA"),
+                   ("omron-k8dt-vs-voltage-monitoring-relay", "K8DT-VS3CA"), ("omron-k8dt-vw-over-under-voltage-relay", "K8DT-VW3CA")):
+    _ranges = {2: "1 to 150 V AC/DC", 3: "20 to 600 V AC/DC"} if "-V" in _first else {1: "2 to 500 mA AC/DC", 2: "0.1 to 5 A AC/DC", 3: "10 to 200 A AC, with CT"}
+    _add(_s, ["Setting range", "Supply", "Output"], {(t, v, o): f"{_first[:7]}{n}{x}{y}" for n, t in _ranges.items()
+         for v, y in (("24 VAC/DC", "D"), ("100 to 240 VAC", "A")) for o, x in (("Relay, SPDT", "C"), ("Transistor, NPN", "T"))}, _first)
+_V3 = {1: "200 to 240 VAC, 3-wire", 2: "380 to 480 VAC, 3-wire"}
+_add("omron-k8dt-pz-three-phase-voltage-asymmetry-relay", ["Rated input", "Output"], {
+    (v, o): f"K8DT-PZ{n}{c}N" for n, v in _V3.items() for o, c in (("Relay, SPDT", "C"), ("Transistor, NPN", "T"))}, "K8DT-PZ2CN")
+_add("omron-k8ds-pa-asymmetry-phase-loss-relay", ["Rated input"], {(v,): f"K8DS-PA{n}" for n, v in _V3.items()}, "K8DS-PA2")
+for _s, _c in (("omron-k8ak-pm-three-phase-voltage-phase-relay", "K8AK-PM"), ("omron-k8ak-pw-three-phase-voltage-relay", "K8AK-PW")):
+    _add(_s, ["Rated input"], {("200 to 240 VAC 3-wire, 115 to 138 VAC 4-wire",): _c + "1", ("380 to 480 VAC 3-wire, 220 to 277 VAC 4-wire",): _c + "2"}, _c + "2")
+
+# --- Gewiss ------------------------------------------------------------------------------------------------
+_add("gewiss-44-ce-apta-junction-box", ["Size", "Colour"], {
+    (s, c): f"GW{n}{x}" for s, n, k in (("88 x 57 x 51 mm", 44902, "K"), ("88 x 88 x 51 mm", 44903, "K"), ("108 x 108 x 58 mm", 44904, "N"))
+    for c, x in (("Grey", k + "K"), ("Black", k + "BK"), ("White", k + "WK"))}, "GW44903KK")
+_add("gewiss-90-am-switch-disconnector", ["Poles", "Rated current"], {
+    ("2P", "40 A"): "GW96182", ("2P", "63 A"): "GW96183", ("4P", "40 A"): "GW96192", ("4P", "63 A"): "GW96193", ("4P", "80 A"): "GW96194"}, "GW96193")
+_add("gewiss-90-rcd-type-f", ["Type", "Rated current"], {
+    **{(t, f"{a} A"): f"GWD{n + 4 * i}" for t, n in (("RCCB, 2P", 4261), ("RCCB, 4P", 4281)) for i, a in enumerate((25, 40, 63))},
+    **{(t, f"{a} A"): f"GW{n + i}" for t, n in (("RCBO 2P, 6 kA, curve B", 95975), ("RCBO 2P, 6 kA, curve C", 95935),
+       ("RCBO 2P, 10 kA, curve B", 95965), ("RCBO 2P, 10 kA, curve C", 95955)) for i, a in enumerate((6, 10, 16, 20, 25, 32, 13))}}, "GWD4265")
+
+# --- Decoduct ----------------------------------------------------------------------------------------------
+_MM = {2: "20 mm", 3: "25 mm", 4: "32 mm", 5: "38 mm", 6: "50 mm"}
+_WB = ("White", "Black")
+for _s, _c in (("decoduct-medium-grade-conduit", "DCH"), ("decoduct-light-grade-conduit", "DCL")):
+    _add(_s, ["Size", "Colour"], {(d, c): f"{_c} {n}, {c.lower()}" for n, d in _MM.items() for c in _WB}, _c + " 2, white")
+_add("decoduct-pliable-corrugated-conduit-light-gauge", ["Size", "Colour"], {(_MM[n], c): f"DPL {n}, {c.lower()}" for n in (2, 3) for c in _WB + ("Grey",)}, "DPL 2, white")
+_add("decoduct-conduit-normal-bends", ["Type", "Size", "Colour"], {
+    (t, _MM[n], c): f"{k} {n}, {c.lower()}" for t, k, ns in (("Slip type", "DLB", (2, 3, 4, 5, 6)), ("Heavy gauge", "DHB", (2, 3, 4, 5, 6))) for n in ns for c in _WB}, "DLB 2, white")
+_add("decoduct-circular-junction-boxes", ["Type", "Size", "Colour"], {
+    **{(t, _MM[n], c): f"{k} {n}, {c.lower()}" for t, k in (("Terminal, one way", "DJO"), ("Through, two way", "DJT"), ("Angle, two way", "DJA"), ("U, two way", "DJU"),
+       ("Y, three way", "DJY"), ("H, four way", "DJH"), ("Loop-in box", "DLI")) for n in (2, 3) for c in _WB},
+    **{("Lid", "66 mm", c): f"DLC 1, {c.lower()}" for c in _WB}}, "DJT 2, white")
+_add("decoduct-spacer-bar-saddles-and-spring-clips", ["Type", "Size", "Colour"], {
+    (t, _MM[n], c): f"{k}{n}, {c.lower()}" for t, k, ns in (("Spacer bar saddle", "DSB ", (2, 3, 4, 5, 6)), ("Round spring clip", "DRC", (2, 3))) for n in ns for c in _WB}, "DSB 2, white")
+
+# --- Furse -------------------------------------------------------------------------------------------------
+_add("furse-copperbond-earth-rod", ["Rod, threaded"], {(f"{d} inch, {n} mm",): c for d, rods in (
+    ("1/2", "RB105 1200 RB110 1500 RB115 1800 RB125 2400"), ("5/8", "RB205-FU 1200 RB210 1500 RB215 1800 RB220-FU 2100 RB225 2400 RB235 3000"),
+    ("3/4", "RB305 1200 RB310 1500 RB315 1800 RB320-FU 2100 RB325 2400 RB335 3000")) for c, n in zip(rods.split()[::2], rods.split()[1::2])}, "RB210")
+_add("furse-copper-earth-plate-and-lattice-mat", ["Type"], {(t,): c for t, c in (
+    ("Plate, 600 x 600 x 1.5 mm", "PE005"), ("Plate, 600 x 600 x 3 mm", "PE010"), ("Plate, 900 x 900 x 1.5 mm", "PE015"), ("Plate, 900 x 900 x 3 mm", "PE020"),
+    ("Lattice mat, 600 x 600 x 3 mm", "PE110"), ("Lattice mat, 900 x 900 x 3 mm", "PE120"))}, "PE010")
+_add("furse-esp-240t1l-surge-protection-device", ["Impulse current", "Earthing system"], {
+    (f"{k} kA", e): f"ESP 240T1L/{k}/{e}" for k in ("12.5", "7") for e in ("TNS", "TNC", "TT")}, "ESP 240T1L/12.5/TNS")
+
+# --- Other makers ------------------------------------------------------------------------------------------
+_add("bicc-components-bct-se-copper-lugs", ["Conductor size"], {("95 mm²",): "BCT-SE-95-12", ("150 mm²",): "BCT-SE-150-12", ("300 mm²",): "BCT-SE-300-12", ("630 mm²",): "BCT-SE-630-16"}, "BCT-SE-95-12")
+_add("r-stahl-8265-ex-d-enclosures-light-metal", ["Size (L x W x H)"], {(f"{d} mm",): f"8265/0{n}" for n, d in enumerate(
+    ("125 x 125 x 132", "155 x 155 x 132", "195 x 195 x 172", "236 x 236 x 227", "285 x 285 x 230", "335 x 335 x 281"), 1)}, "8265/01")
+_add("legrand-keor-mod-plus-modular-ups", ["Power"], {("420 kW",): "311412", ("600 kW",): "311413"}, "311412")
+_add("obo-bettermann-dug-350-v-movable-mounting-lid", ["Type"], {("For cassettes of size 4",): "DUG 350 V4, 7400506", ("For cassettes of size 9",): "DUG 350 V9, 7400514"}, "DUG 350 V4, 7400506")
+_add("bosch-t-118-a-jigsaw-blade-metal", ["Pack"], {(f"Pack of {n}",): c for n, c in ((3, "2 608 631 507"), (5, "2 608 631 013"), (25, "2 608 638 470"), (100, "2 608 631 964"))}, "2 608 631 013")
+_add("barton-galvanised-conduit-bends-and-couplings", ["Type", "Size"], {
+    (t, s): f"{c}, {s}" for t, c in (("Normal bend", "R141"), ("Solid coupling", "R101")) for s in ("20 mm", "25 mm")}, "R141, 20 mm")

@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Furse ESP 240T1L Surge Protection Device, 240 V" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Furse ESP 240T1L Surge Protection Device, 240 V" data-unit="pcs" data-types="{&quot;0.0&quot;:&quot;ESP 240T1L/12.5/TNS&quot;,&quot;0.1&quot;:&quot;ESP 240T1L/12.5/TNC&quot;,&quot;0.2&quot;:&quot;ESP 240T1L/12.5/TT&quot;,&quot;1.0&quot;:&quot;ESP 240T1L/7/TNS&quot;,&quot;1.1&quot;:&quot;ESP 240T1L/7/TNC&quot;,&quot;1.2&quot;:&quot;ESP 240T1L/7/TT&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Impulse current"><legend>Impulse current</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="12.5 kA" checked><span>12.5 kA</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="7 kA"><span>7 kA</span></label></div></fieldset><fieldset class="pd-field wide" data-option="Earthing system"><legend>Earthing system</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-1" value="TNS" checked><span>TNS</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="TNC"><span>TNC</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="TT"><span>TT</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Furse type: <b>ESP 240T1L/12.5/TNS</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Versions</th><td>ESP 240T1L/12.5 and /7, each as TNS, TNC or TT</td></tr><tr><th>Nominal voltage</th><td>240 V phase to neutral, 47 to 63 Hz</td></tr><tr><th>Maximum voltage Uc</th><td>300 V RMS</td></tr><tr><th>Impulse current Iimp 10/350 µs</th><td>12.5 kA or 7 kA</td></tr><tr><th>Nominal current In 8/20 µs</th><td>20 kA per mode (Type 2, 12.5/TT: 25 kA L-N)</td></tr><tr><th>Maximum current Imax 8/20 µs</th><td>40 kA (12.5 versions), 50 kA (7 versions), L-N</td></tr><tr><th>Let-through voltage at In</th><td>1.5 kV or less</td></tr><tr><th>Short circuit withstand</th><td>50 kA RMS, 50 Hz</td></tr><tr><th>Back-up fuse</th><td>160 A or less</td></tr><tr><th>Conductor</th><td>35 mm² solid or stranded, 25 mm² flexible, 4.5 Nm</td></tr><tr><th>Signal contact</th><td>Volt-free, 250 V, 1 A</td></tr><tr><th>Temperature / protection</th><td>-40 to +80 °C, IP20</td></tr><tr><th>Width, height, depth</th><td>TNS and TT 36.5 mm, TNC 18 mm; 90.2 x 70 mm</td></tr></table>

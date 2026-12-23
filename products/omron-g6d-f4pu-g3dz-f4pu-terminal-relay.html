@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron G6D-F4 and G3DZ-F4 Terminal Relay, 4 Outputs" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron G6D-F4 and G3DZ-F4 Terminal Relay, 4 Outputs" data-unit="pcs" data-types="{&quot;0.0.0&quot;:&quot;G6D-F4PU 12 VDC&quot;,&quot;0.0.1&quot;:&quot;G6D-F4PU 24 VDC&quot;,&quot;0.1.0&quot;:&quot;G6D-F4B 12 VDC&quot;,&quot;0.1.1&quot;:&quot;G6D-F4B 24 VDC&quot;,&quot;1.0.0&quot;:&quot;G3DZ-F4PU 12 VDC&quot;,&quot;1.0.1&quot;:&quot;G3DZ-F4PU 24 VDC&quot;,&quot;1.1.0&quot;:&quot;G3DZ-F4B 12 VDC&quot;,&quot;1.1.1&quot;:&quot;G3DZ-F4B 24 VDC&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Output"><legend>Output</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="Mechanical relay" checked><span>Mechanical relay</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Power MOS FET relay"><span>Power MOS FET relay</span></label></div></fieldset><fieldset class="pd-field wide" data-option="Terminals"><legend>Terminals</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-1" value="Push-In Plus" checked><span>Push-In Plus</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="Screw"><span>Screw</span></label></div></fieldset><fieldset class="pd-field" data-option="Coil / input"><legend>Coil / input</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-2" value="12 VDC"><span>12 VDC</span></label><label class="pd-pick"><input type="radio" name="pd-option-2" value="24 VDC" checked><span>24 VDC</span></label></div></fieldset><label class="pd-field pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>G6D-F4PU 24 VDC</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Contact form</th><td>4 x SPST-NO</td></tr><tr><th>Coil / input voltage</th><td>12 VDC or 24 VDC</td></tr><tr><th>G6D-F4PU</th><td>5 A at 250 VAC or 30 VDC, resistive</td></tr><tr><th>G6D-F4B</th><td>3 A at 250 VAC or 30 VDC, resistive</td></tr><tr><th>G3DZ-F4PU, G3DZ-F4B</th><td>0.3 A, 5 to 240 VAC or 5 to 100 VDC</td></tr><tr><th>Operate / release, G6D</th><td>10 ms / 10 ms max.</td></tr><tr><th>Operate / release, G3DZ</th><td>10 ms / 15 ms max.</td></tr><tr><th>Endurance, G6D-F4PU</th><td>70,000 operations min. at 5 A</td></tr><tr><th>Endurance, G6D-F4B</th><td>200,000 operations min. at 3 A</td></tr><tr><th>Protection</th><td>IP20 (Push-In Plus models)</td></tr><tr><th>Operating temperature</th><td>-25 to 55 °C</td></tr><tr><th>Humidity</th><td>45 to 85 %</td></tr><tr><th>Weight</th><td>Approx. 95 g (F4PU) · 65 g (F4B)</td></tr></table>

@@ -411,15 +411,15 @@
 .pd-options-type{margin:14px 0 0;font-size:15px;color:#1C2321}
 .pd-options-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid var(--orange);background:#fff3dc;font-size:15px;line-height:1.45;color:#1C2321}
 .pd-options-note:empty{display:none}
-.pd-qty{flex-flow:row wrap;align-items:center;justify-content:flex-end;align-self:end;gap:6px 10px}
 .pd-options[data-only-qty]{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px}
 .pd-options[data-only-qty] .pd-h2{margin:0}
+.pd-options[data-only-qty] .pd-qty{flex-direction:row;align-items:center;gap:10px}
 .pd-options[data-only-qty] .pd-options-grid{display:block;margin-left:auto}
 @media(max-width:480px){.pd-options-grid{grid-template-columns:minmax(0,1fr)}}
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Omron K8AK-TH Temperature Monitoring Relay" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Omron K8AK-TH Temperature Monitoring Relay" data-unit="pcs" data-types="{&quot;0.0&quot;:&quot;K8AK-TH11S 24VAC/DC&quot;,&quot;0.1&quot;:&quot;K8AK-TH11S 100-240VAC&quot;,&quot;1.0&quot;:&quot;K8AK-TH12S 24VAC/DC&quot;,&quot;1.1&quot;:&quot;K8AK-TH12S 100-240VAC&quot;}" onchange="fitOptions(this)"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Input"><legend>Input</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="Thermocouple or platinum, 1° steps" checked><span>Thermocouple or platinum, 1° steps</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Thermocouple, 10° steps"><span>Thermocouple, 10° steps</span></label></div></fieldset><fieldset class="pd-field wide" data-option="Supply"><legend>Supply</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-1" value="24 VAC/DC"><span>24 VAC/DC</span></label><label class="pd-pick"><input type="radio" name="pd-option-1" value="100 to 240 VAC" checked><span>100 to 240 VAC</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><p class="pd-options-type" aria-live="polite">Omron type: <b>K8AK-TH11S 100-240VAC</b></p><p class="pd-options-note" role="status"></p><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -456,6 +456,7 @@ function quoteOptions(btn, toList) {
   else openWA([name].concat(picked, 'Quantity: ' + qty + (unit ? ' ' + unit : '')).join('\n'));
 }
 </script>
+        <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <table class="pd-spec"><tr><th>Supply</th><td>100 to 240 VAC, 50/60 Hz, or 24 VAC/VDC</td></tr><tr><th>Input, TH11S</th><td>Thermocouple K, J, T, E; Pt100, Pt1000</td></tr><tr><th>Input, TH12S</th><td>Thermocouple K, J, T, E, B, R, S, PLII</td></tr><tr><th>Setting</th><td>Three rotary switches, 1 °C steps (TH11S) or 10 °C (TH12S)</td></tr><tr><th>Output</th><td>One SPDT relay, 5 A at 250 VAC or 30 VDC, resistive</td></tr><tr><th>Accuracy, TH11S</th><td>±1 % of the setting range or ±4 °C, the larger</td></tr><tr><th>Accuracy, TH12S</th><td>±1 % of the setting range</td></tr><tr><th>Hysteresis</th><td>2 °C</td></tr><tr><th>Functions</th><td>Upper or lower alarm, fail-safe selection, output latch</td></tr><tr><th>Protection</th><td>IP20</td></tr><tr><th>Operating temperature</th><td>-20 to 55 °C</td></tr><tr><th>Humidity</th><td>25 to 85 %</td></tr><tr><th>Size W x D x H</th><td>22.5 x 100 x 90 mm</td></tr></table>
