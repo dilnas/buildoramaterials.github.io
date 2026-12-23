@@ -13,6 +13,7 @@ from pathlib import Path
 
 from products_data import CATEGORIES, PRODUCTS
 from site_seo import SITE_URL
+from submittals_library import LIBRARY
 
 ROOT = Path(__file__).parent
 URL = f"{SITE_URL}/all-products.html"
@@ -30,6 +31,8 @@ def items():
     ids = [item_id(r["name"]) for r in rows]
     assert len(ids) == len(set(ids)), "two items share an anchor: " + str({i for i in ids if ids.count(i) > 1})
     assert all(r["category"] in CATEGORIES and (not r["page"] or r["page"] in slugs) for r in rows), "bad category or page"
+    pdfs = {x["file"] for x in LIBRARY}
+    assert {r["submittal"] for r in rows} - {""} == pdfs, "item_list.csv and submittals_library.py list different submittals"
     return rows
 
 
@@ -61,6 +64,8 @@ def main():
     def li(r):
         name = esc(r["name"])
         label = f'<a href="/products/{r["page"]}.html">{name}</a>' if r["page"] else f"<span>{name}</span>"
+        if r["submittal"]:
+            label = f'<span>{label} · <a href="/assets/submittals/{r["submittal"]}" download aria-label="Technical submittal PDF: {name}">Submittal PDF</a></span>'
         return (f'<li id="{item_id(r["name"])}">{label}<button type="button" data-item="{name}" '
                 f'aria-label="Add {name} to quote list">Add to quote</button></li>')
 

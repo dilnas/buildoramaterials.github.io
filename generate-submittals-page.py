@@ -5,6 +5,7 @@ technical submittals made by build-submittals.py.
 Usage (after build-submittals.py and generate-product-pages.py):
   python3 generate-submittals-page.py
 """
+import csv
 import importlib.util
 import json
 from pathlib import Path
@@ -18,6 +19,8 @@ import submittals_mk as mk
 import submittals_elsewedy as ew
 import submittals_ducab_more as dm
 import submittals_hotace as ht
+from products_data import CATEGORIES
+from submittals_library import LIBRARY
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "technical-submittals" / "index.html"
@@ -43,7 +46,7 @@ FAQ = [
     ("Are the manufacturer documents changed?",
      "No. Legrand documents are reproduced unchanged except for a Buildora page stamp in the top and bottom margins. "
      "Ducab catalogue pages keep all their data; page stamps are added, and the footer bar and former partner marks are removed. MK brochure pages are reproduced unchanged, one brochure page per "
-     "sheet, with the brochure's own page number trimmed."),
+     "sheet, with the brochure's own page number trimmed. For the other brands, page 3 of each submittal lists what was added or trimmed."),
 ]
 
 
@@ -127,10 +130,29 @@ def main():
             f'<td>Dimensions not stated by the maker</td><td>Black, White</td><td>BS 4607, BS EN 61386-21</td>'
             f'<td style="white-space:nowrap"><a href="../{ht.fittings_path()}" download>PDF · {n} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
 
+    with open(ROOT / "item_list.csv", encoding="utf-8", newline="") as f:
+        listed_items = [r for r in csv.DictReader(f) if r["submittal"]]
+    lib = {}
+    for it in LIBRARY:
+        f = ROOT / "assets" / "submittals" / it["file"]
+        assert f.exists(), f"{f} missing"
+        uses = [r for r in listed_items if r["submittal"] == it["file"]]
+        pages = {r["page"] for r in uses}
+        name = esc(it["name"][0].upper() + it["name"][1:])
+        if len(pages) == 1 and pages != {""}:
+            name = f'<a href="../products/{pages.pop()}.html">{name}</a>'
+        lib.setdefault(uses[0]["category"], []).append(
+            f'<tr><td>{name}</td><td>{esc(it["brand"])}</td><td>{esc(it["sizes"])}</td><td>{esc(it["standards"])}</td>'
+            f'<td style="white-space:nowrap"><a href="../assets/submittals/{it["file"]}" download>PDF · {len(pypdf.PdfReader(f).pages)} pp · {f.stat().st_size / 1e6:.1f} MB</a></td></tr>')
+    lib_html = ['<section class="hub-sec"><div class="container">'
+                f'<h2 class="pd-h2">Other brands: {esc(CATEGORIES[c]["title"])}</h2><div class="hub-table-wrap"><table class="hub-table"><thead><tr>'
+                '<th>Product</th><th>Brand</th><th>Type / sizes</th><th>Standards</th><th>Download</th></tr></thead><tbody>'
+                + "".join(lib[c]) + "</tbody></table></div></div></section>" for c in CATEGORIES if c in lib]
+
     parts = [
         '<section class="hub-sec"><div class="container"><p class="hub-lead">'
         "Buildora Materials supplies Legrand and MK wiring accessories, Ducab and Elsewedy cables and Hotace conduit from Ajman to contractors "
-        "across the UAE. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
+        "across the UAE. Submittals for more brands follow by category. Each product below has a ready-to-submit technical submittal: fill in the project details, add it "
         "to your material submittal and send it for consultant approval. Every file includes the manufacturer's own pages."
         "</p></div></section>",
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Ducab XLPE power cables (copper)</h2>'
@@ -152,6 +174,7 @@ def main():
         '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Conduit</th><th>Dimensions</th><th>Colours</th>'
         '<th>Standards</th><th>Download</th></tr></thead><tbody>' + "".join(ht_rows) + "</tbody></table></div>"
         '<p class="small">The two conduit sizes share one submittal file; the four fittings share another.</p></div></section>',
+        *lib_html,
         '<section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq">'
         + "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in FAQ)
         + '<p>See all <a href="../categories/switch.html" style="color:#1A5C50;text-decoration:underline">switch sockets</a>, '

@@ -13,6 +13,7 @@ are downloaded by download-extra-product-images.py (Phase B).
 Usage:
   python3 generate-product-pages.py
 """
+import csv
 import html
 import json
 import shutil
@@ -32,6 +33,8 @@ ROOT = Path(__file__).parent
 OUT_DIR = ROOT / "products"
 IMG_DIR = ROOT / "assets" / "images" / "products"
 EXTRA_DIR = IMG_DIR / "extra"
+with open(ROOT / "item_list.csv", encoding="utf-8", newline="") as _f:   # product page slug -> submittal PDF
+    LIBRARY_PDF = {r["page"]: r["submittal"] for r in csv.DictReader(_f) if r["page"] and r["submittal"]}
 WA_NUMBER = "971501018048"
 BRAND_ON_REQUEST = "Multiple brands — confirmed on your quotation"
 
@@ -418,6 +421,8 @@ def render(product):
         f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in (x.split(": ", 1) for x in sizes)) + "</table>"
         if product.get("ref") or product.get("spec_table") else f'<ul class="pd-sizes">{sizes_html}</ul>')
     extra = ENRICHMENT.get(slug, {})
+    if slug in LIBRARY_PDF and not extra.get("submittal"):
+        extra = {**extra, "submittal": f"/assets/submittals/{LIBRARY_PDF[slug]}", "submittal_docs": "the manufacturer's own pages"}
     enrich_html = ""
     if extra.get("size_table"):
         head, rows = extra["size_table"]
