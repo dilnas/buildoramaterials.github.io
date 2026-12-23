@@ -108,3 +108,18 @@ test('the Hotace conduit picture follows the colour', () => {
   choose('Colour', 'White');
   expect(picture()).toMatch(/products\/hotace-conduit-hd-20mm\.webp$/);
 });
+
+test('ABB pages: every first type shown matches the choices, and missing combinations are hidden', () => {
+  const type = () => document.querySelector('.pd-options-type').textContent;
+  open('abb-sace-tmax-xt-50c-rated-mccb');
+  expect(type()).toBe('ABB type: XT1N, 1SDA070106R1');
+  choose('Poles', '4P'); choose('Breaker', 'XT3C, 25 kA');           // XT3C exists only as 3-pole
+  expect(offered('Poles')).toEqual(['3P']);
+  expect(document.querySelector('.pd-options-note').textContent).toContain('Not available: 4P');
+  open('abb-ncg-m-multi-hole-nylon-cable-gland');
+  expect(offered('Number of cables')).toEqual(['2', '3']);
+  choose('Colour', 'Light grey');
+  expect(type()).toBe('ABB type: NCG-050LG-2x6');
+  open('abb-protecta-mcb-distribution-board-250a');
+  expect(type()).toBe('ABB type: EPB25-312 C');
+});

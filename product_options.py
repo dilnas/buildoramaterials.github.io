@@ -4,6 +4,21 @@ import re
 
 OPTIONS = {
     "allen-marking-tape-dewa-red-150mm": [],
+    "abb-s200mt-uc-dc-ac-miniature-circuit-breaker": [
+        ("Poles", ["1P", "2P", "3P", "4P"], "2P"), ("Curve", ["B", "C", "K", "Z"], "C"),
+        ("Rated current", [f"{a} A" for a in "0.2 0.3 0.5 0.75 1 1.6 2 3 4 5 6 8 10 13 15 16 20 25 30 32 35 40 50 60 63".split()], "16 A")],
+    "abb-sace-tmax-xt-50c-rated-mccb": [
+        ("Breaker", ["XT1C, 25 kA", "XT1N, 36 kA", "XT2N, 36 kA", "XT2S, 50 kA", "XT3C, 25 kA", "XT3N, 36 kA", "XT3S, 50 kA"], "XT1N, 36 kA"),
+        ("Poles", ["3P", "4P"], "3P"),
+        ("Rated current", [f"{a} A" for a in (16, 20, 25, 32, 40, 50, 63, 80, 100, 125, 150, 160, 200, 250)], "100 A")],
+    "abb-tmax-xt1d-xt3d-xt4d-switch-disconnector": [
+        ("Type", ["XT1D, 160 A", "XT3D, 250 A", "XT4D, 250 A"], "XT1D, 160 A"), ("Poles", ["3P", "4P"], "3P")],
+    "abb-ncg-m-multi-hole-nylon-cable-gland": [
+        ("Thread", ["1/2 NPT, cables 4 to 6 mm", "3/4 NPT, cables 4.6 to 6.6 mm"], "1/2 NPT, cables 4 to 6 mm"),
+        ("Number of cables", ["2", "3", "4"], "2"), ("Colour", ["Black", "Grey", "Light grey"], "Black")],
+    "abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors": [("Type", ["KSE340TPN, 40 A", "KSE363TPN, 63 A"], "KSE340TPN, 40 A")],
+    "abb-protecta-mcb-distribution-board-250a": [
+        ("Version", ["Standard", "With isolator kit"], "Standard"), ("Ways", ["4", "6", "8", "12", "16", "20", "24"], "12")],
     "hotace-conduit-hd-20mm": [("Colour", ["White", "Black"], "White")],   # white first: the main picture is the white one
     "hotace-conduit-hd-25mm": [("Colour", ["White", "Black"], "White")],
     "abb-s200-s200m-miniature-circuit-breaker": [
@@ -24,6 +39,40 @@ TYPES = {
         for poles in ("1P", "1P+N", "2P", "3P", "3P+N", "4P") for curve in "BCDKZ" for a in _AMPS
         if not (curve == "B" and (float(a) < 6 or a == "8")) and not (curve == "Z" and a == "13")
         and (m, poles, curve, a) != ("", "3P", "C", "0.5")
+    },
+    # ABB data sheet S 200 MT UC (2CDC002175D0201), ordering data: 292 types
+    "abb-s200mt-uc-dc-ac-miniature-circuit-breaker": {
+        (poles, curve, f"{a} A"): f"S20{poles[0]}MT-{curve}{a}UC"
+        for poles in ("1P", "2P", "3P", "4P") for curve, amps in {
+            "B": "6 10 13 16 20 25 32 40 50 63", "C": "0.5 1 1.6 2 3 4 6 8 10 13 16 20 25 32 40 50 63",
+            "K": "0.2 0.3 0.5 0.75 1 1.6 2 3 4 5 6 8 10 13 15 16 20 25 30 32 35 40 50 60 63",
+            "Z": "0.5 1 1.6 2 3 4 5 6 8 10 15 16 20 25 30 32 35 40 50 60 63"}.items() for a in amps.split()
+    },
+    # ABB catalogue Tmax XT 50 °C (1SDC210064D0201), pages 6 and 7: (breaker, first code 3P, first code 4P, currents), codes run on by one
+    "abb-sace-tmax-xt-50c-rated-mccb": {
+        (breaker, poles, f"{a} A"): f"{breaker[:4]}, 1SDA{first + i:06d}R1"
+        for breaker, p3, p4, amps in (
+            ("XT1C, 25 kA", 70083, 70092, "25 32 40 50 63 80 100 125 150"), ("XT1N, 36 kA", 70101, 70109, "32 40 50 63 80 100 125 150"),
+            ("XT2N, 36 kA", 70117, 70127, "16 20 25 32 40 50 63 80 100 125"), ("XT2S, 50 kA", 70137, 70147, "16 20 25 32 40 50 63 80 100 125"),
+            ("XT3C, 25 kA", 81814, None, "100 125 160 200 250"), ("XT3N, 36 kA", 70157, 70164, "63 80 100 125 160 200 250"),
+            ("XT3S, 50 kA", 70171, 70178, "63 80 100 125 160 200 250"))
+        for poles, first in (("3P", p3), ("4P", p4)) if first for i, a in enumerate(amps.split())
+    },
+    # Same catalogue, page 8: fixed, front terminals
+    "abb-tmax-xt1d-xt3d-xt4d-switch-disconnector": {
+        (t, poles): f"{t[:4]}, 1SDA{code + i:06d}R1"
+        for t, code in (("XT1D, 160 A", 68208), ("XT3D, 250 A", 68210), ("XT4D, 250 A", 68212)) for i, poles in enumerate(("3P", "4P"))
+    },
+    # ABB data sheet NCG-M (TDS000029), product selection
+    "abb-ncg-m-multi-hole-nylon-cable-gland": {
+        (thread, n, colour): f"NCG-{size}{letter}-{n}x{dia}"
+        for thread, size, dia, counts in (("1/2 NPT, cables 4 to 6 mm", "050", "6", "23"), ("3/4 NPT, cables 4.6 to 6.6 mm", "075", "6.6", "234"))
+        for n in counts for colour, letter in (("Black", "B"), ("Grey", "G"), ("Light grey", "LG"))
+    },
+    # ABB catalogue Protecta (SKC802015C0205), page 7
+    "abb-protecta-mcb-distribution-board-250a": {
+        (version, ways): f"EPB25-3{int(ways):02d} {code}"
+        for version, code in (("Standard", "C"), ("With isolator kit", "CM2")) for ways in ("4", "6", "8", "12", "16", "20", "24")
     },
 }
 

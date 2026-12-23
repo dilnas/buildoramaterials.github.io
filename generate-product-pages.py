@@ -370,7 +370,7 @@ function quoteOptions(btn, toList) {
 
 
 COLOURS = {"black": "#111", "white": "#fff", "red": "#c62828", "yellow": "#fdd835", "blue": "#1565c0", "green": "#2e7d32", "orange": "#ef6c00",
-           "silver": "#c0c0c0", "grey": "#808080", "green/yellow": "linear-gradient(90deg,#2e7d32 50%,#fdd835 50%)"}
+           "silver": "#c0c0c0", "grey": "#808080", "light grey": "#d3d3d3", "green/yellow": "linear-gradient(90deg,#2e7d32 50%,#fdd835 50%)"}
 
 
 PHOTO_SCRIPT = """<script>
