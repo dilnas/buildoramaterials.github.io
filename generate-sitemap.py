@@ -41,6 +41,7 @@ def lastmod_for(loc):
 PAGES = [
     ("/", "weekly", "1.0"),
     ("/products.html", "weekly", "0.9"),
+    ("/all-products.html", "weekly", "0.7"),
     ("/about.html", "monthly", "0.8"),
     ("/contact.html", "monthly", "0.8"),
     ("/brands.html", "monthly", "0.7"),

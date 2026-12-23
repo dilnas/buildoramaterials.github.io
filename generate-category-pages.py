@@ -139,6 +139,12 @@ def write_search_index():
             continue
         rows.append([p["name"], f"products/{p['slug']}.html", CATEGORIES[p["category"]]["title"],
                      ", ".join(display_brands(p)), card_img(p)])
+    # Items without their own page (item_list.csv) open at their line in the full list; the logo stands in for a photo.
+    spec = importlib.util.spec_from_file_location("gap", ROOT / "generate-all-products.py")
+    gap = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gap)
+    rows += [[r["name"], f"all-products.html#{gap.item_id(r['name'])}", CATEGORIES[r["category"]]["title"], "",
+              "assets/images/buildora-logo.svg"] for r in gap.items() if not r["page"]]
     out = ROOT / "assets" / "data" / "search-index.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
