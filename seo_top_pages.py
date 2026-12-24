@@ -64,7 +64,7 @@ SEO_TOP_PAGES = {
     "steel-nail-1": ('Steel Nails 1 Inch, Sold by the Box UAE | Buildora', 'Steel nails, 1 inch, priced per box, for site, fit-out and maintenance work. Send the number of boxes you need to Buildora Materials, Ajman, UAE.'),
     "gi-thread-bar-10mm": ("GI Thread Bar 10mm (Threaded Rod) UAE | Buildora", "GI thread bar, 10 mm, the threaded rod used to hang services and fix supports on site. Priced per piece. Get a quote from Buildora Materials, Ajman."),
     "gi-washer-10mm": ("GI Washer 10mm, Sold by the kg UAE | Buildora", "GI washer, 10 mm, priced per kg, for use with 10 mm bolts and thread bar in construction work. Send your quantity to Buildora Materials, Ajman, UAE."),
-    "aluminium-patti-6-mtr": ("Aluminium Patti 6m Length Supplier UAE | Buildora", "Aluminium patti in 6 m lengths for construction, fit-out and maintenance work. Supplied to UAE contractors. Get a quote from Buildora, Ajman."),
+    "aluminium-patti-6-mtr": ("Aluminium Patti 3m and 6m Lengths Supplier UAE | Buildora", "Aluminium patti (strip) in 3 m and 6 m lengths for construction, fit-out and maintenance work. Choose your length and get a quote from Buildora, Ajman."),
     # Painting
     "fenomastic-paint": ("Jotun Fenomastic Interior Paint, Matt UAE | Buildora", "Jotun Fenomastic Pure Colours interior paint in Emulsion Matt and Enamel Matt, 1, 4 and 18 L packs, with coverage data. Get a quote from Buildora, Ajman."),
     "texture-paint": ("Texture Paint for Interior & Exterior Walls UAE | Buildora", "Texture paint in fine, medium and coarse sand finish, 20 and 25 kg buckets, for interior walls and facades. Jotun, National. Quote from Buildora, Ajman."),

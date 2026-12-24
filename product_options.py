@@ -5,6 +5,7 @@ import re
 from maker_types import MAKER_TYPES
 
 OPTIONS = {
+    "aluminium-patti-6-mtr": [("Length", ["3 m", "6 m"], "6 m")],
     "allen-marking-tape-dewa-red-150mm": [],
     "abb-s200mt-uc-dc-ac-miniature-circuit-breaker": [
         ("Poles", ["1P", "2P", "3P", "4P"], "2P"), ("Curve", ["B", "C", "K", "Z"], "C"),
