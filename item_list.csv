@@ -797,8 +797,7 @@ Wall Mount Socket 32A,switch,,
 "Aceko Masking Tape 2"" 25 Yard",painting,,
 Allen Marking Tape DEWA - Color Red 150mm x 2mm x 50m Per Roll,safety,,
 "Asmaco Masking Tape 2""",painting,,
-Berger Royale Matt Emulsion Base W 18LTR RAL9010,painting,berger-royale-matt-emulsion-base-w-18ltr-rai9010,
-Berger Royale Matt Emulsion Base W 4LTR RAL9010,painting,berger-royale-matt-emulsion-base-w-4ltr-rai9010,
+Berger Royale Matt Emulsion Base W 4LTR RAL9010,painting,berger-royale-matt-emulsion-base-w-18ltr-rai9010,berger-royale-matt-emulsion-base-w-18ltr-rai9010-technical-submittal.pdf
 Bitumen Neocoat RBE 3510 200L,painting,,
 Bitumen Paint,painting,,
 Canvas Cloth,painting,canvas-cloth,
@@ -806,7 +805,6 @@ Foster Euro Coat 30-36,painting,foster-euro-coat-30-36,
 Jotun Deeco RAL 7032,painting,,
 Jotun Yellow Paint Water Base,painting,,
 "Masking Tape 2""",painting,masking-tape-2,
-National PVA Primer 18LTR,painting,national-pva-primer-18ltr,
 National Red Oxide Primer 4LTR,painting,national-redoxide-primer-4ltr,national-paints-red-oxide-primer-technical-submittal.pdf
 National Rust Remover,painting,national-paints-rust-remover-converter,national-paints-rust-remover-converter-technical-submittal.pdf
 National Water Paint White,painting,,
@@ -1613,3 +1611,35 @@ TMI Plaster Beads and Stop Beads,drywall,tmi-plaster-beads-and-stops,tmi-plaster
 "TMI Expanded Metal Lath: Sheet, Strip, Coil and Corner",drywall,tmi-expanded-metal-lath,tmi-expanded-metal-lath-technical-submittal.pdf
 ELE Slump Test Set 34-0192,site-equipment,ele-slump-test-set-34-0192,ele-slump-test-set-34-0192-technical-submittal.pdf
 ELE Cast Iron Concrete Cube Moulds,site-equipment,ele-cast-iron-concrete-cube-moulds,ele-cast-iron-concrete-cube-moulds-technical-submittal.pdf
+Asian Paints Apcolite Premium Emulsion,painting,asian-paints-apcolite-premium-emulsion,asian-paints-apcolite-premium-emulsion-technical-submittal.pdf
+Berger Tuff Exterior Emulsion Silk,painting,berger-tuff-exterior-emulsion-silk,berger-tuff-exterior-emulsion-silk-technical-submittal.pdf
+Berger Supreme Acrylic Emulsion,painting,berger-supreme-acrylic-emulsion,berger-supreme-acrylic-emulsion-technical-submittal.pdf
+Berger Weathercoat Ultra Elastomeric Coating,painting,berger-weathercoat-ultra-elastomeric-coating,berger-weathercoat-ultra-elastomeric-coating-technical-submittal.pdf
+Berger Royale Luxury Matt Emulsion,painting,berger-royale-matt-emulsion-base-w-18ltr-rai9010,berger-royale-matt-emulsion-base-w-18ltr-rai9010-technical-submittal.pdf
+National Paints Matt Emulsion,painting,national-paints-matt-emulsion,national-paints-matt-emulsion-technical-submittal.pdf
+"National Paints PVA Primer, Clear Sealer and White",painting,national-pva-primer-18ltr,national-pva-primer-18ltr-technical-submittal.pdf
+Terraco Handycoat Interior Stucco Putty,painting,terraco-handycoat-interior-stucco-putty,terraco-handycoat-interior-stucco-putty-technical-submittal.pdf
+Jotun Jota QD Topcoat,painting,jotun-jota-qd-topcoat,jotun-jota-qd-topcoat-technical-submittal.pdf
+Foster Sealfas 30-36 Insulation Coating,painting,foster-sealfas-30-36-insulation-coating,foster-sealfas-30-36-insulation-coating-technical-submittal.pdf
+Sika Sikaflex-11 FC+ Sealant and Adhesive,adhesives,sika-sikaflex-11-fc-plus,sika-sikaflex-11-fc-plus-technical-submittal.pdf
+Sika Sikalastic-152 AE Flexible Waterproofing,adhesives,sika-sikalastic-152-ae,sika-sikalastic-152-ae-technical-submittal.pdf
+Sika MonoTop-109 WaterProofing AE,adhesives,sika-monotop-109-waterproofing-ae,sika-monotop-109-waterproofing-ae-technical-submittal.pdf
+Sika SikaTop-107 Seal AE Waterproofing Slurry,adhesives,sika-sikatop-107-seal-ae,sika-sikatop-107-seal-ae-technical-submittal.pdf
+Mapei Keraflex Maxi S1 Tile Adhesive,adhesives,mapei-keraflex-maxi-s1,mapei-keraflex-maxi-s1-technical-submittal.pdf
+Henkel Polybit Bitustick Membrane,adhesives,henkel-polybit-bitustick-membrane,henkel-polybit-bitustick-membrane-technical-submittal.pdf
+Henkel Polybit Polyflex S Waterproofing,adhesives,henkel-polybit-polyflex-s-waterproofing,henkel-polybit-polyflex-s-waterproofing-technical-submittal.pdf
+Henkel Polybit Polyprime WB Bitumen Primer,adhesives,henkel-polybit-polyprime-wb-primer,henkel-polybit-polyprime-wb-primer-technical-submittal.pdf
+Henkel Polybit Polyproof Ultra HDPE Membrane,adhesives,henkel-polybit-polyproof-ultra-membrane,henkel-polybit-polyproof-ultra-membrane-technical-submittal.pdf
+Henkel Polybit Polythane P Liquid Waterproofing,adhesives,henkel-polybit-polythane-p-coating,henkel-polybit-polythane-p-coating-technical-submittal.pdf
+Henkel Polybit Polyboard Joint Filler,adhesives,henkel-polybit-polyboard-joint-filler,henkel-polybit-polyboard-joint-filler-technical-submittal.pdf
+Henkel Polybit Polycoat Bitumen Coating,adhesives,henkel-polybit-polycoat-bitumen-coating,henkel-polybit-polycoat-bitumen-coating-technical-submittal.pdf
+Hilti CP 606 Firestop Sealant,adhesives,hilti-cp-606-firestop-sealant,hilti-cp-606-firestop-sealant-technical-submittal.pdf
+Hilti HIT-RE 500 V4 Injection Mortar,adhesives,hilti-hit-re-500-v4-injection-mortar,hilti-hit-re-500-v4-injection-mortar-technical-submittal.pdf
+Asmaco 777 Rubber Adhesive,adhesives,asmaco-777-rubber-adhesive,asmaco-777-rubber-adhesive-technical-submittal.pdf
+Asmaco Asmacoat WP 900 Waterproofing,adhesives,asmaco-asmacoat-wp-900-waterproofing,asmaco-asmacoat-wp-900-waterproofing-technical-submittal.pdf
+Asmaco Weldfix uPVC and CPVC Solvent Cement,adhesives,asmaco-weldfix-pvc-cpvc-solvent-cement,asmaco-weldfix-pvc-cpvc-solvent-cement-technical-submittal.pdf
+"Asmaco Masking Tape, General Purpose and Yellow",adhesives,asmaco-masking-tape-general-purpose-yellow,asmaco-masking-tape-general-purpose-yellow-technical-submittal.pdf
+AMI 200 Aluminium Foil Tape,hvac,ami-200-aluminium-foil-tape,ami-200-aluminium-foil-tape-technical-submittal.pdf
+Dolphin 500 Neutraseal Silicone Sealant,adhesives,dolphin-500-neutraseal-silicone-sealant,dolphin-500-neutraseal-silicone-sealant-technical-submittal.pdf
+Dolphin Power Bond MDF Kit,adhesives,dolphin-power-bond-mdf-kit,dolphin-power-bond-mdf-kit-technical-submittal.pdf
+Hira FlexiCell XLPE Insulation,hvac,hira-flexicell-xlpe-insulation,hira-flexicell-xlpe-insulation-technical-submittal.pdf
