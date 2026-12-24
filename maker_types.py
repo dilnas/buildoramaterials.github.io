@@ -10626,3 +10626,44 @@ _TAPE = {('12.5 x 1.5 mm', '100 m'): 'TC005', ('12.5 x 3 mm', '100 m'): 'TC010',
          ('50 x 5 mm', '20 m'): 'TC078', ('50 x 6 mm', '20 m'): 'TC080', ('50 x 6.3 mm', '20 m'): 'TC082', ('50 x 7 mm', '320 m'): 'TC090', ('50 x 8 mm', '20 m'): 'TC092', ('50 x 10 mm', '10 m'): 'TC094',
          ('60 x 10 mm', '10 m'): 'TC096', ('80 x 6 mm', '10 m'): 'TC098', ('100 x 6 mm', '10 m'): 'TC099'}
 _add('furse-copper-tape', ['Tape size', 'Coil length'], _TAPE, 'TC030')
+
+# Batch plumb1225
+# Batch plumb1225: RAK uPVC pages take their codes from the three RAKtherm ranges above; Cosmoplast PP-R catalogue p. 27 to 31 and PE-X p. 11, ERA catalogue printed p. 148 and 167.
+import re
+
+
+def _rak(slug, item, sizes, push=False, length=""):
+    """One page = one fitting; the colour and joint is the choice, because the trade name does not say it."""
+    out = {}
+    for colour, src in (("White", "raktherm-white-reinforced-upvc-dwv-pipes-fittings"), ("Grey", "raktherm-grey-upvc-soil-waste-pipes-fittings"), ("Orange", "raktherm-orange-upvc-underground-drainage-pipes-fittings")):
+        for key, code in MAKER_TYPES[src][1].items():
+            joint = "Solvent" if colour == "White" else key[0]
+            name = key[-2].replace("Swept bend", "Bend").replace("Swept tee", "Tee")
+            wall = re.fullmatch(r"Pipe, wall ([\d.]+ mm), " + length, name) if length else None
+            if key[-1] not in sizes or (push and joint != "Push-fit") or not (wall if length else name == item):
+                continue
+            k = (f"{colour}, {joint.lower()}",) + ((key[-1],) if len(sizes) > 1 else ()) + ((wall[1],) if length else ())
+            out[k] = code
+    grey = [(k, c) for k, c in out.items() if k[0].startswith("Grey")]
+    # preselect the wall that BS EN 1329-1 asks for: 3.0 mm or more
+    first = next(c for k, c in grey if k[1:-1] in ((), (sizes[-1],)) and float(k[-1].split()[0]) >= 3) if length else grey[0][1]
+    _add(slug, ["Colour and joint"] + ["Size"] * (len(sizes) > 1) + ["Wall"] * bool(length), out, first)
+
+
+for _s, _i, _z, _p in (
+        ("rak-upvc-elbow-50mm-x-90", "Bend 87.5°", ["50 mm"], 0), ("rak-upvc-elbow-3-x-90", "Bend 87.5°", ["75 mm", "82 mm"], 0), ("rak-upvc-elbow-4-x-90", "Bend 87.5°", ["110 mm"], 0), ("rak-upvc-elbow-6-x-90", "Bend 87.5°", ["160 mm"], 0),
+        ("rak-upvc-elbow-50mm-x-45", "Bend 45°", ["50 mm"], 0), ("rak-upvc-elbow-3-x-45", "Bend 45°", ["75 mm", "82 mm"], 0), ("rak-upvc-elbow-4-x-45", "Bend 45°", ["110 mm"], 0), ("rak-upvc-elbow-6-x-45-push", "Bend 45°", ["160 mm"], 1),
+        ("rak-upvc-tee-3", "Tee 87.5°", ["75 mm", "82 mm"], 0), ("rak-upvc-tee-6-push", "Tee 87.5°", ["160 mm"], 1), ("rak-upvc-socket-50mm", "Socket", ["50 mm"], 0), ("rak-upvc-socket-3", "Socket", ["75 mm", "82 mm"], 0),
+        ("rak-upvc-y-branch-6-push", "Y branch 45°", ["160 mm"], 1), ("rak-upvc-r-bush-4-x-3", "Reducer bush", ["110 x 82 mm"], 0), ("rak-upvc-floor-trap-110-x-75-x-50", "Floor trap, multi branch", ["110 x 75 x 50 mm"], 0)):
+    _rak(_s, _i, _z, bool(_p))
+for _s, _z, _l in (("rak-upvc-pipe-50-mm-x-4-mtr", ["50 mm"], "4 m"), ("rak-upvc-pipe-3-x-6-mtr", ["75 mm", "82 mm"], "6 m"), ("rak-upvc-pipe-4-x-6-mtr", ["110 mm"], "6 m"), ("rak-upvc-pipe-6-x-6mtr", ["160 mm"], "6 m")):
+    _rak(_s, None, _z, length=_l)      # no white pipe here: its length is not printed
+_add("rak-upvc-access-cap-4-push", ["Colour"], {("Grey",): "IS2-PV3-110", ("Orange",): "IS2-PV3-110"}, "IS2-PV3-110")
+
+for _d in (32, 40, 75):
+    _add(f"cosmo-ppr-elbow-{_d}mm", ["Angle"], {("90°",): f"P-E90-{_d}", ("45°",): f"P-E45-{_d}"}, f"P-E90-{_d}")
+for _d, _f in ((40, "PF 20 - 40"), (50, "PF 20 - 50"), (75, "PF 75 - 10.4")):
+    _add(f"cosmo-ppr-pipe-{_d}mmx4mtr", ["Pipe type"], {("PN 10, plain",): f"PP 10 / {_d}", ("PN 16, plain",): f"PP 16 / {_d}", ("PN 20, plain",): f"PP 20 / {_d}", ("PN 20, glass fibre layer",): _f,
+         ("PN 25, aluminium layer",): f"PS 25 / {_d}"} | ({("PN 25, aluminium layer, black UV cover",): f"PSU 25 / {_d}"} if _d < 75 else {}), f"PP 20 / {_d}")
+_add("cosmoplast-pex-pipe-16mm-white", ["Wall"], {("2.2 mm",): "PX-P-16-2.2", ("1.8 mm (special order)",): "PX-P-16-1.8"}, "PX-P-16-2.2")
+_add("era-upvc-r-tee-110-mm-x-50-mm", ["Type"], {("BS 1329, downstream tee",): "UDT002", ("ISO 3633, male and female ends",): "UDLT01"}, "UDT002")

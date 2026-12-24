@@ -121,3 +121,12 @@ for _slug, _dp in (("mk-essential-13a-1g-switched-socket-mv2757-white", "MV2757D
 # Products with an approved technical submittal, 23 Dec 2026 (see submittals_pages.py).
 from submittals_pages import page_enrichment  # noqa: E402
 ENRICHMENT.update(page_enrichment())
+# Range pages: the PDF covers one of the makers on the page.
+ENRICHMENT["hdpe-pipes-fittings"] = {"submittal": "/assets/submittals/cosmoplast-hdpe-water-pipes-fittings-technical-submittal.pdf",
+    "submittal_docs": "the maker's catalogue pages. This PDF covers the Cosmoplast range"}
+ENRICHMENT["upvc-pipes-fittings"] = {"submittal": "/assets/submittals/cosmoplast-upvc-pressure-pipes-fittings-technical-submittal.pdf",
+    "submittal_docs": "the maker's catalogue pages. This PDF covers the Cosmoplast range"}
+ENRICHMENT["ppr-pipes-fittings"] = {"submittal": "/assets/submittals/raktherm-ppr-pipes-fittings-technical-submittal.pdf",
+    "submittal_docs": "the maker's catalogue pages. This PDF covers the RAKtherm range"}
+ENRICHMENT["drainage-pipes-systems"] = {"submittal": "/assets/submittals/wavin-hepworth-soil-waste-pipes-fittings-technical-submittal.pdf",
+    "submittal_docs": "the maker's catalogue pages. This PDF covers the Wavin Hepworth range"}

@@ -150,6 +150,32 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# RAKtherm catalogue photos of each colour
+_RAK = {'rak-upvc-elbow-50mm-x-90': 'elbow',
+        'rak-upvc-elbow-3-x-90': 'elbow',
+        'rak-upvc-elbow-4-x-90': 'elbow',
+        'rak-upvc-elbow-6-x-90': 'elbow',
+        'rak-upvc-elbow-50mm-x-45': 'elbow45',
+        'rak-upvc-elbow-3-x-45': 'elbow45',
+        'rak-upvc-elbow-4-x-45': 'elbow45',
+        'rak-upvc-elbow-6-x-45-push': 'elbow45',
+        'rak-upvc-tee-3': 'tee',
+        'rak-upvc-tee-6-push': 'tee',
+        'rak-upvc-socket-50mm': 'socket',
+        'rak-upvc-socket-3': 'socket',
+        'rak-upvc-y-branch-6-push': 'y',
+        'rak-upvc-r-bush-4-x-3': 'bush',
+        'rak-upvc-floor-trap-110-x-75-x-50': 'trap',
+        'rak-upvc-access-cap-4-push': 'access',
+        'rak-upvc-pipe-50-mm-x-4-mtr': 'pipe',
+        'rak-upvc-pipe-3-x-6-mtr': 'pipe',
+        'rak-upvc-pipe-4-x-6-mtr': 'pipe',
+        'rak-upvc-pipe-6-x-6mtr': 'pipe'}
+for _slug, _k in _RAK.items():
+    for _choice in dict.fromkeys(k[0] for k in MAKER_TYPES[_slug][1]):
+        _c = _choice.split(",")[0].lower()
+        if _c != "grey":                          # the main picture is the grey one
+            PHOTOS.setdefault(_slug, {})[("Colour" if _k == "access" else "Colour and joint", _choice)] = f"assets/images/products/extra/raktherm-upvc-{_k}-{_c}.webp"
 
 # How the product is counted, only where the unit in the product data is certain. Units such as Box or Tin are often wrong
 # there (one paint brush is "Box"), so those pages show "Quantity" without a unit and the customer can set it in the quote list.
