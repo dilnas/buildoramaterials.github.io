@@ -29,7 +29,7 @@ NOINDEX_GENERIC = True
 
 # The first 101 products are the hand-written core catalogue (also in
 # zoho_products_import.csv); their brand lists were chosen deliberately.
-CURATED_COUNT = 101
+CURATED_COUNT = 98
 
 UNBRANDED = {"Buildora Materials", "General"}
 

@@ -10610,3 +10610,9 @@ _add('d-link-cat6-utp-cable-and-patch-cords', ['Product', 'Sheath', 'Colour', 'L
  ('Patch cord', 'PVC', 'Grey', '3 m'): 'NCB-C6UGRYR1-3',
  ('Patch cord', 'PVC', 'Grey', '5 m'): 'NCB-C6UGRYR1-5'},
      'NCB-C6UGRYR-305-LS')
+
+# Batch web1225
+_add('pex-pipes', ['Pipe type', 'Size and wall'],
+     {(t, f'{d} mm x {w} mm'): f'{p}-{d}{c}' for t, p in (('Monolayer', 'PX'), ('Aluminium composite', 'PML1'), ('EVOH multilayer', 'PXO'))
+      for d, w, c in ((16, '2.0', '20'), (16, '2.2', '22'), (20, '2.0', '20'), (20, '2.25', '22'), (25, '2.5', '25'), (32, '3', '30'))},
+     'PX-1620')
