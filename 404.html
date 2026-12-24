@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page Not Found | Buildora Materials Trading</title>
 <meta name="robots" content="noindex">
-<style>
+<link rel="stylesheet" href="/assets/css/site-search.css"/>
+  <style>
     /* skip-to-content */
     .skip-to-content { position: absolute; top: -100%; left: 0; z-index: 99999;
       padding: 12px 24px; background: #1A5C50; color: #fff; font-family: 'Barlow Condensed', sans-serif;
       font-size: 15px; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; }
     .skip-to-content:focus { top: 0; }
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#080F0E;color:#F2F5F4;font-family:'DM Sans',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem}
+body{background:#080F0E;color:#F2F5F4;font-family:'DM Sans',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2rem;text-align:center;padding:2rem}
+.site-search{width:100%;max-width:640px;padding:12px;text-align:left}
 h1{font-family:serif;font-size:6rem;color:#E8961E;line-height:1}
 p{color:#8AA39E;margin:1rem 0 2rem;font-size:1.1rem}
 a{background:#E8961E;color:#080F0E;padding:.8rem 2rem;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:inline-block;transition:background .3s}
@@ -35,6 +37,14 @@ a:hover{background:#F5B042}
 
 <body>
   <a class="skip-to-content" href="#main">Skip to main content</a>
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main">
 <div>
   <h1>404</h1>

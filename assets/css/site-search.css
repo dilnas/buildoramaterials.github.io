@@ -1,0 +1,19 @@
+.site-search { background: #fff; border-bottom: 1px solid #e0e0e0; padding: 12px 0; }
+.site-search form { display: flex; position: relative; }
+.site-search ul { position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 90; list-style: none; background: #fff; border: 1px solid #d5dcda; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.14); overflow: hidden; }
+.site-search ul[hidden] { display: none; }
+.site-search li a { display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 7px 14px; color: #222; text-decoration: none; }
+.site-search li a:hover, .site-search li[aria-selected] a { background: #eaf1ef; }
+.site-search li img { width: 56px; height: 38px; object-fit: contain; flex: none; }
+.site-search li b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+.site-search li small { font-size: 13px; color: #595959; }
+.site-search li .ss-all { justify-content: center; border-top: 1px solid #e3e8e6; font-size: 14.5px; font-weight: 700; color: #1A5C50; }
+.site-search input { flex: 1; min-width: 0; min-height: 48px; padding: 10px 16px; font: inherit; font-size: 16px; color: #333; background: #fff; border: 1.5px solid #1A5C50; border-right: 0; border-radius: 4px 0 0 4px; }
+.site-search input:focus { outline: 2px solid #1A5C50; outline-offset: 1px; }
+.site-search button { min-height: 48px; padding: 0 28px; font: inherit; font-weight: 700; color: #fff; background: #1A5C50; border: 0; border-radius: 0 4px 4px 0; cursor: pointer; }
+.site-search button:hover { background: #134840; }
+.site-search a { text-transform: none; letter-spacing: 0; font-weight: 400; }
+@media (max-width: 860px) {
+  .site-search button { padding: 0 18px; }
+}
+.site-search .container { padding-top: 0; padding-bottom: 0; }

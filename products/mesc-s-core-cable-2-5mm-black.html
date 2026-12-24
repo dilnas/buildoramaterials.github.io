@@ -37,8 +37,7 @@
   "name": "Mesc S.CORE Cable 2.5MM Black",
   "description": "Mesc S.CORE Cable 2.5MM Black from MESC \u2014 an electrical cable or wire supplied by Buildora Materials. Specification: 2.5 mm\u00b2. Used for power distribution, final circuit wiring and equipment connections in residential, commercial and industrial installations. Supplied to UAE electrical contractors for new-build and renovation projects.",
   "image": [
-    "https://buildoramaterials.com/assets/images/products/mesc-s-core-cable-2-5mm-black.webp",
-    "https://buildoramaterials.com/assets/images/products/extra/mesc-s-core-cable-2-5mm-black-2.webp"
+    "https://buildoramaterials.com/assets/images/products/mesc-s-core-cable-2-5mm-black.webp"
   ],
   "category": "Cables",
   "url": "https://buildoramaterials.com/products/mesc-s-core-cable-2-5mm-black.html",
@@ -91,6 +90,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -351,6 +351,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -378,10 +386,7 @@
         <div class="pd-main-img-wrap">
           <img class="pd-main-img" id="mainImg" src="../assets/images/products/mesc-s-core-cable-2-5mm-black.webp" alt="Mesc S.CORE Cable 2.5MM Black" width="800" height="800">
         </div>
-        <div class="pd-thumbs">
-          <button type="button" class="pd-thumb-btn" aria-label="Show photo 1 of 2" onclick="var i=this.firstElementChild;document.getElementById('mainImg').src=i.src;document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.toggle('active',t===i));"><img class="pd-thumb active" src="../assets/images/products/mesc-s-core-cable-2-5mm-black.webp" alt="" width="800" height="800" loading="lazy"></button>
-          <button type="button" class="pd-thumb-btn" aria-label="Show photo 2 of 2" onclick="var i=this.firstElementChild;document.getElementById('mainImg').src=i.src;document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.toggle('active',t===i));"><img class="pd-thumb" src="../assets/images/products/extra/mesc-s-core-cable-2-5mm-black-2.webp" alt="" width="623" height="350" loading="lazy"></button>
-        </div>
+        
       </div>
 
       <div class="pd-info">

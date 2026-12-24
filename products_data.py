@@ -178,7 +178,7 @@ PRODUCTS = [
     {
         "slug": "fire-performance-cables",
         "wa_name": "Fire Performance Cables",
-        "category": "cables", "image": "prod-fire-cable.webp",
+        "category": "cables", "image": "fire-performance-cables.webp",
         "name": "Fire Performance Cables",
         "detail": "Fire resistant, LSZH, Enhanced Fire cables to BS standards",
         "price": 2000,
@@ -200,7 +200,7 @@ PRODUCTS = [
     {
         "slug": "rubber-welding-cables",
         "wa_name": "Rubber &amp; Welding Cables",
-        "category": "cables", "image": "prod-welding-cable.webp",
+        "category": "cables", "image": "rubber-welding-cables.webp",
         "name": "Rubber & Welding Cables",
         "detail": "Flexible rubber cables, welding cables, EPR insulated",
         "price": 1000,
@@ -222,7 +222,7 @@ PRODUCTS = [
     {
         "slug": "data-fibre-optic-instrumentation-cables",
         "wa_name": "Data Fibre-optic &amp; Instrumentation Cables",
-        "category": "cables", "image": "prod-fiber-optic.webp",
+        "category": "cables", "image": "data-fibre-optic-instrumentation-cables.webp",
         "name": "Data, Fibre-optic & Instrumentation Cables",
         "detail": "Cat6, Cat6A, OS2 fibre, PLTC instrumentation cables",
         "price": 3000,
@@ -1693,7 +1693,7 @@ PRODUCTS = [
     {
         "slug": 'aricol-flexible-cable-2-5mmx3c',
         "wa_name": 'Aricol Flexible Cable 2.5MMX3C',
-        "category": 'cables', "image": 'prod-multicore.webp',
+        "category": 'cables', "image": 'aricol-flexible-cable-2-5mmx3c.webp',
         "name": 'Aricol Flexible Cable 2.5MMX3C',
         "detail": '2.5 mm², 3 core electrical cable or wire',
         "price": 184,
@@ -1861,7 +1861,7 @@ PRODUCTS = [
     {
         "slug": 'flexible-cable-2-5mmx3c',
         "wa_name": 'Flexible Cable 2.5MMX3C',
-        "category": 'cables', "image": 'prod-multicore.webp',
+        "category": 'cables', "image": 'flexible-cable-2-5mmx3c.webp',
         "name": 'Flexible Cable 2.5MMX3C',
         "detail": '2.5 mm², 3 core electrical cable or wire',
         "price": 0,
@@ -2477,7 +2477,7 @@ PRODUCTS = [
     {
         "slug": 'opterna-patch-cable-blue-3mtr',
         "wa_name": 'Opterna Patch Cable Blue 3MTR',
-        "category": 'cables', "image": 'prod-fiber-optic.webp',
+        "category": 'cables', "image": 'opterna-patch-cable-blue-3mtr.webp',
         "name": 'Opterna Patch Cable Blue 3MTR',
         "detail": '3MTR electrical cable or wire',
         "price": 18,
@@ -3255,7 +3255,7 @@ PRODUCTS = [
     {
         "slug": 'nic-armourd-cable-10mmx2c',
         "wa_name": 'NIC Armoured Cable 10MMX2C',
-        "category": 'cables', "image": 'prod-xlpe-cable.webp',
+        "category": 'cables', "image": 'nic-armourd-cable-10mmx2c.webp',
         "name": 'NIC Armoured Cable 10MMX2C',
         "detail": '10 mm², 2 core electrical cable or wire',
         "price": 27,
@@ -3831,7 +3831,7 @@ PRODUCTS = [
     {
         "slug": 'belcab-bms-cable-b14302fe',
         "wa_name": 'Belcab BMS Cable B14302FE',
-        "category": 'cables', "image": 'prod-fire-cable.webp',
+        "category": 'cables', "image": 'belcab-bms-cable-b14302fe.webp',
         "name": 'Belcab BMS Cable B14302FE',
         "detail": 'Electrical cable or wire',
         "price": 1420,
@@ -4211,7 +4211,7 @@ PRODUCTS = [
     {
         "slug": 'rr-cable-reel-4g-25mtr',
         "wa_name": 'RR Cable Reel 4G 25MTR',
-        "category": 'cables', "image": 'prod-multicore.webp',
+        "category": 'cables', "image": 'rr-cable-reel-4g-25mtr.webp',
         "name": 'RR Cable Reel 4G 25MTR',
         "detail": '25MTR electrical cable or wire',
         "price": 155,
@@ -16350,3 +16350,7 @@ PRODUCTS += ducab_more_products()
 # Products with an approved technical submittal from the maker's documents, 23 Dec 2026 (see submittals_pages.py).
 from submittals_pages import page_products  # noqa: E402
 PRODUCTS += page_products()
+
+# Products still without a picture of their own show a drawing of the item, never a general stock photo.
+from product_drawings import use_drawings  # noqa: E402
+use_drawings(PRODUCTS)

@@ -28,6 +28,7 @@ from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
 from seo_top_pages import SEO_TOP_PAGES
 from product_options import OPTIONS, PHOTOS, TYPES, product_options, quote_unit
+import site_search
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
@@ -463,6 +464,10 @@ def render(product):
         f'{esc(credit.get("note", ""))}</p>'
         if credit else ""
     )
+    drawn = product["image"].startswith("draw-")
+    if drawn:
+        credit_html = ('\n        <p class="pd-img-credit" style="font-size:12px;color:#666;margin:8px 0 0;line-height:1.4">'
+                       'Drawing of the product type, not a photo. Ask us for a photo or datasheet.</p>')
     og_img_w, og_img_h = img_size(main_img)
     # A branded 1200x630 share card, when one exists, replaces the product photo in og/twitter tags.
     og_card = f"assets/images/og/{slug}.jpg"
@@ -474,7 +479,7 @@ def render(product):
     extra2 = f"assets/images/products/extra/{slug}-3.webp"
     # Only photos that differ: main() seeds missing extra photos as copies of the main one.
     gallery = []
-    for g in (main_img, extra1, extra2):
+    for g in (main_img,) if drawn else (main_img, extra1, extra2):
         if (ROOT / g).exists() and all((ROOT / g).read_bytes() != (ROOT / k).read_bytes() for k in gallery):
             gallery.append(g)
     thumbs_html = ""
@@ -598,6 +603,11 @@ def render(product):
     extra = ENRICHMENT.get(slug, {})
     if slug in LIBRARY_PDF and not extra.get("submittal"):
         extra = {**extra, "submittal": f"/assets/submittals/{LIBRARY_PDF[slug]}", "submittal_docs": "the manufacturer's own pages"}
+    cert = approvals.certificate(slug)
+    if cert:                                      # the owner's place for proof: the Specifications section
+        cert = f"{esc(cert)}. Other types and sizes are not covered."
+        spec_html = (spec_html.removesuffix("</table>") + f"<tr><th>Certificate</th><td>{cert}</td></tr></table>" if spec_html.endswith("</table>")
+                     else spec_html.removesuffix("</ul>") + f"<li>Certificate: {cert}</li></ul>")
     enrich_html = ""
     if extra.get("size_table"):
         head, rows = extra["size_table"]
@@ -989,13 +999,13 @@ def main():
     indexed = []
     for product in PRODUCTS:
         src = IMG_DIR / product["image"]
-        for suffix in ("2", "3"):
+        for suffix in () if product["image"].startswith("draw-") else ("2", "3"):
             dst = EXTRA_DIR / f"{product['slug']}-{suffix}.webp"
             if not dst.exists():
                 shutil.copy(src, dst)
 
         html_out = render(product)
-        (OUT_DIR / f"{product['slug']}.html").write_text(html_out, encoding="utf-8")
+        (OUT_DIR / f"{product['slug']}.html").write_text(site_search.add(html_out), encoding="utf-8")
         if is_indexed(product):
             indexed.append((product["slug"], html_out))
     check_seo(indexed)

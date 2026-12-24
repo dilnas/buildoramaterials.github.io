@@ -13,6 +13,8 @@ import html
 import json
 from pathlib import Path
 
+import site_search
+
 ROOT = Path(__file__).parent
 SITE_URL = "https://buildoramaterials.com"
 
@@ -892,7 +894,7 @@ PAGES.append({
 def main():
     for cfg in PAGES:
         out = render_page(cfg)
-        (ROOT / f"{cfg['slug']}.html").write_text(out, encoding="utf-8")
+        (ROOT / f"{cfg['slug']}.html").write_text(site_search.add(out), encoding="utf-8")
         print(f"wrote {cfg['slug']}.html")
 
 

@@ -92,6 +92,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -352,6 +353,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -480,7 +489,7 @@ function quoteOptions(btn, toList) {
     <h2 class="pd-h2">Related Products</h2>
     <div class="related-grid">
         <a class="item-card" href="safety-gloves.html">
-          <img class="item-img" src="../assets/images/products/prod-gloves.webp" alt="Safety Gloves" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-gloves.webp" alt="Safety Gloves" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Safety Gloves</div>
             <div class="item-detail">Cut resistant, chemical resistant and general purpose gloves</div>
@@ -488,7 +497,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="coveralls-hi-vis-vests.html">
-          <img class="item-img" src="../assets/images/products/prod-hi-vis.webp" alt="Coveralls &amp; Hi-Vis Vests" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-vest.webp" alt="Coveralls &amp; Hi-Vis Vests" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Coveralls &amp; Hi-Vis Vests</div>
             <div class="item-detail">Disposable and reusable coveralls, high visibility safety vests</div>
@@ -496,7 +505,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="warning-tape-2.html">
-          <img class="item-img" src="../assets/images/products/prod-hi-vis.webp" alt="Warning Tape 2&quot;" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-tape.webp" alt="Warning Tape 2&quot;" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Warning Tape 2&quot;</div>
             <div class="item-detail">2&quot; warning tape</div>
@@ -504,7 +513,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="warning-tape-4.html">
-          <img class="item-img" src="../assets/images/products/prod-hi-vis.webp" alt="Warning Tape 4&quot;" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-tape.webp" alt="Warning Tape 4&quot;" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Warning Tape 4&quot;</div>
             <div class="item-detail">4&quot; warning tape</div>

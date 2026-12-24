@@ -90,6 +90,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -350,6 +351,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -476,7 +485,7 @@ function quoteOptions(btn, toList) {
     <h2 class="pd-h2">Related Products</h2>
     <div class="related-grid">
         <a class="item-card" href="novex-dimmer-1g-500w-v0351.html">
-          <img class="item-img" src="../assets/images/products/prod-smart-switch.webp" alt="Novex Dimmer 1G 500W V0351" loading="lazy" width="379" height="350">
+          <img class="item-img" src="../assets/images/products/draw-dimmer.webp" alt="Novex Dimmer 1G 500W V0351" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Novex Dimmer 1G 500W V0351</div>
             <div class="item-detail">500W electrical wiring device</div>
@@ -484,7 +493,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="novex-dimmer-2g-500w-v0352.html">
-          <img class="item-img" src="../assets/images/products/prod-smart-switch.webp" alt="Novex Dimmer 2G 500W V0352" loading="lazy" width="379" height="350">
+          <img class="item-img" src="../assets/images/products/draw-dimmer.webp" alt="Novex Dimmer 2G 500W V0352" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Novex Dimmer 2G 500W V0352</div>
             <div class="item-detail">500W electrical wiring device</div>
@@ -492,7 +501,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="hb-10a-1g-1w-switch-white-g301.html">
-          <img class="item-img" src="../assets/images/products/prod-switch-wp.webp" alt="HB 10A 1G 1W Switch White G301" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-wall-switch.webp" alt="HB 10A 1G 1W Switch White G301" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">HB 10A 1G 1W Switch White G301</div>
             <div class="item-detail">10A, 1W electrical wiring device</div>
@@ -500,7 +509,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="hb-13a-1g-socket-g405.html">
-          <img class="item-img" src="../assets/images/products/prod-socket.webp" alt="HB 13A 1G Socket G405" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cat-switch.webp" alt="HB 13A 1G Socket G405" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">HB 13A 1G Socket G405</div>
             <div class="item-detail">13A electrical wiring device</div>

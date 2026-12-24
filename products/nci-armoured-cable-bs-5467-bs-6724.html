@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -458,7 +467,7 @@ function quoteOptions(btn, toList) {
 </script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>600/1000 V</td></tr><tr><th>Conductor and insulation</th><td>Copper, class 2; XLPE, 90 °C</td></tr><tr><th>Sheath</th><td>PVC to BS 5467, or LSF type LTS8 to BS 6724, black</td></tr><tr><th>Armour</th><td>Aluminium wire for 1 core, galvanised steel wire for 2 to 5 core</td></tr><tr><th>Core colours, standard</th><td>2 core red, black; 3 core red, yellow, blue; 4 core with black</td></tr><tr><th>Core colours, 5 core</th><td>Red, yellow, blue, black, green and yellow</td></tr><tr><th>4 core 10 mm²</th><td>21 mm, 1000 kg/km (both types)</td></tr><tr><th>4 core 50 mm²</th><td>33 mm, 3015 kg/km (both types)</td></tr><tr><th>4 core 240 mm²</th><td>63 mm; BS 5467 12750, BS 6724 12725 kg/km</td></tr><tr><th>Drum length</th><td>1000, 500 or 250 m by size</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>600/1000 V</td></tr><tr><th>Conductor and insulation</th><td>Copper, class 2; XLPE, 90 °C</td></tr><tr><th>Sheath</th><td>PVC to BS 5467, or LSF type LTS8 to BS 6724, black</td></tr><tr><th>Armour</th><td>Aluminium wire for 1 core, galvanised steel wire for 2 to 5 core</td></tr><tr><th>Core colours, standard</th><td>2 core red, black; 3 core red, yellow, blue; 4 core with black</td></tr><tr><th>Core colours, 5 core</th><td>Red, yellow, blue, black, green and yellow</td></tr><tr><th>4 core 10 mm²</th><td>21 mm, 1000 kg/km (both types)</td></tr><tr><th>4 core 50 mm²</th><td>33 mm, 3015 kg/km (both types)</td></tr><tr><th>4 core 240 mm²</th><td>63 mm; BS 5467 12750, BS 6724 12725 kg/km</td></tr><tr><th>Drum length</th><td>1000, 500 or 250 m by size</td></tr><tr><th>Certificate</th><td>BASEC certificate 172/001/026 (BS 5467) and 172/001/025 (BS 6724), 1 core 50 to 1000 mm², 2 to 4 core 1.5 to 400 mm², valid to 4 January 2028. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Main and submain supplies in buildings and industrial plants.</li><li>Runs in the ground, in ducts, on trays and in free air.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS 5467: PVC sheathed types</li><li>BS 6724: LSF sheathed types</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Low smoke areas: order the BS 6724 type with LSF sheath. For Dubai ask for the class Cca-s1b,d2,a2 test report (Dubai Building Code).</li><li>Colours for fixed wiring: red, yellow and blue phases, black neutral, green and yellow earth (DEWA 2017; DoE EWR 2020; FEWA 2020). The maker&#x27;s standard colours follow this.</li><li>Armour: single core cable on AC needs aluminium armour, not steel (DEWA 2017; FEWA 2020). The single core type here has aluminium wire.</li><li>Earthing: the armour must be earthed, but it must not be the only earth. Run a separate earth conductor (DEWA 2017; FEWA 2020).</li><li>Temperature: derate the cable for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>The maker prints no order code: state the type, size, colour and length with the order. Name the sheath too: PVC or LSF.</li><li>One table prints the 3 core colours as black, yellow, blue; the other pages print red, yellow, blue: confirm this on the order.</li><li>The brochure prints no current ratings for these cables: ask the maker for them.</li><li>The photo shows a steel wire armoured cable.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">

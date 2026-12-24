@@ -184,6 +184,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -375,6 +376,66 @@
     .hub-grid img { display: block; width: 100%; height: auto; aspect-ratio: 514 / 350; object-fit: contain; background: #fff; }
     .hub-grid span { display: block; padding: 10px 12px; }
     .hub-faq p { font-size: 15.5px; line-height: 1.7; color: #444; max-width: 820px; }
+
+    .hub-types { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 12px; list-style: none; margin-top: 16px; }
+    .hub-types a { display: block; text-align: center; color: #222; text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+    .hub-types span { display: block; width: 104px; height: 104px; margin: 0 auto 8px; border: 1px solid #e3e8e6; border-radius: 50%; overflow: hidden; background: #fff; }
+    .hub-types a:hover span { border-color: #1A5C50; }
+    .hub-types img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hub-types img[src$=".svg"] { object-fit: contain; padding: 14px; }
+    .hub-types small, .hub-sub { color: #595959; font-weight: 400; font-size: 13px; }
+    .hub-cols { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .hub-filter { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; border: 1px solid #e3e8e6; border-radius: 6px; padding: 14px 16px; background: #fff; }
+    .hub-filter[hidden], .hub-type[hidden], .hub-grid li[hidden], .hub-more[hidden] { display: none; }
+    .hub-filter summary { font-size: 17px; font-weight: 700; cursor: pointer; }
+    .hub-filter p { font-size: 14px; color: #444; margin: 8px 0; }
+    .hub-filter fieldset { border: 0; border-top: 1px solid #e3e8e6; padding: 12px 0 4px; margin: 10px 0 0; }
+    .hub-filter legend { float: left; width: 100%; font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .hub-filter fieldset div { clear: both; max-height: 230px; overflow-y: auto; }
+    .hub-filter label { display: flex; align-items: center; gap: 9px; min-height: 30px; font-size: 14.5px; cursor: pointer; }
+    .hub-filter input { width: 17px; height: 17px; accent-color: #1A5C50; }
+    .hub-filter small { color: #595959; }
+    .hub-filter button, .hub-more { min-height: 44px; padding: 8px 16px; font: inherit; font-weight: 600; color: #1A5C50; background: #fff; border: 1px solid #1A5C50; border-radius: 4px; cursor: pointer; }
+    .hub-list { position: relative; }
+    .hub-filter[hidden] + .hub-list { grid-column: 1 / -1; }
+    .hub-list > :nth-child(1 of .hub-type:not([hidden])) { padding-top: 0; }
+    .hub-sort { position: absolute; top: -8px; right: 0; z-index: 20; width: 340px; font-size: 14.5px; }
+    .hub-sort[hidden] { display: none; }
+    .hub-sort summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; list-style: none; cursor: pointer; background: #fff; border: 1px solid #8a9693; border-radius: 4px; }
+    .hub-sort summary::-webkit-details-marker { display: none; }
+    .hub-sort summary::after { content: ""; width: 8px; height: 8px; margin: -4px 2px 0 auto; border: solid #1A5C50; border-width: 0 2px 2px 0; transform: rotate(45deg); flex: none; }
+    .hub-sort[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
+    .hub-sort summary b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hub-sort div { position: absolute; top: calc(100% + 4px); left: 0; right: 0; padding: 6px 0; background: #fff; border: 1px solid #d5dcda; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.14); }
+    .hub-sort label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 14px; cursor: pointer; }
+    .hub-sort label:hover, .hub-sort label:has(:checked) { background: #eaf1ef; }
+    .hub-sort label:has(:checked) { font-weight: 600; }
+    .hub-sort label:has(:disabled) { color: #6b6b6b; background: none; cursor: default; }
+    .hub-sort input { width: 17px; height: 17px; flex: none; accent-color: #1A5C50; }
+    .hub-sort small { margin-left: auto; font-size: 13px; font-weight: 400; color: #595959; }
+    .hub-list > .hub-sort + .hub-type .hub-tiles { margin-top: 18px; }
+    .hub-type { padding-top: 36px; scroll-margin-top: 0; }
+    .hub-type .pd-h2 { margin-bottom: 0; }
+    .hub-more { margin-top: 14px; }
+    .hub-grid.hub-tiles { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    .hub-tiles li { border: 1px solid #e3e8e6; border-radius: 6px; background: #fff; overflow: hidden; }
+    .hub-tiles a { border: 0; border-radius: 0; height: auto; }
+    .hub-tiles .hub-sub { padding: 0 12px 10px; }
+    .hub-tiles a span + .hub-sub { margin-top: -4px; }
+    .hub-tiles a .hub-mark { display: inline-block; margin: 0 0 10px 12px; padding: 3px 9px; border-radius: 3px; background: #1A5C50; color: #fff; font-size: 12.5px; }
+    .hub-tiles details { border-top: 1px solid #e3e8e6; font-size: 14px; }
+    .hub-tiles summary { padding: 12px; cursor: pointer; font-weight: 600; color: #333; }
+    .hub-tiles details a { padding: 8px 12px; font-size: 14px; font-weight: 400; text-decoration: underline; }
+    @media (max-width: 860px) {
+      .hub-cols { grid-template-columns: minmax(0, 1fr); }
+      .hub-filter { position: static; max-height: none; }
+      .hub-filter label { min-height: 44px; }
+    }
+    @media (max-width: 640px) {
+      .hub-sort { position: relative; top: 0; width: auto; margin-bottom: 18px; }
+      .hub-types { grid-template-columns: repeat(3, 1fr); }
+      .hub-grid.hub-tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+    }
 </style>
 
   <script type="text/javascript">
@@ -465,6 +526,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <div class="page-header">
   <div class="container">
@@ -478,7 +547,59 @@
     <h1 class="page-h1">Sanitary supplier in Ajman, UAE</h1>
   </div>
 </div>
-<section class="hub-sec"><div class="container"><p class="hub-lead">Buildora Materials supplies sanitary ware from Ajman to contractors across the UAE. This page lists 13 items, from Sanitary Fittings &amp; Ware, Water Heaters, Sensor Taps, Mixer Taps &amp; Shower Sets, Ceramics &amp; Tiles. Each links to its own page with sizes and a quotation request.</p></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">All sanitary products</h2><ul class="hub-grid"><li><a href="../products/sanitary-fittings-ware.html"><img src="../assets/images/products/prod-sanitary.webp" alt="Sanitary Fittings &amp; Ware" loading="lazy" decoding="async" width="524" height="350"><span>Sanitary Fittings &amp; Ware</span></a></li><li><a href="../products/water-heaters.html"><img src="../assets/images/products/prod-water-heater.webp" alt="Water Heaters" loading="lazy" decoding="async" width="525" height="350"><span>Water Heaters</span></a></li><li><a href="../products/sensor-taps.html"><img src="../assets/images/products/prod-sensor-tap.webp" alt="Sensor Taps" loading="lazy" decoding="async" width="525" height="350"><span>Sensor Taps</span></a></li><li><a href="../products/mixer-taps-shower-sets.html"><img src="../assets/images/products/prod-shower.webp" alt="Mixer Taps &amp; Shower Sets" loading="lazy" decoding="async" width="467" height="350"><span>Mixer Taps &amp; Shower Sets</span></a></li><li><a href="../products/ceramics-tiles.html"><img src="../assets/images/products/prod-tiles.webp" alt="Ceramics &amp; Tiles" loading="lazy" decoding="async" width="525" height="350"><span>Ceramics &amp; Tiles</span></a></li><li><a href="../products/tile-cross-1-5mm.html"><img src="../assets/images/products/prod-tiles.webp" alt="Tile Cross 1.5MM" loading="lazy" decoding="async" width="525" height="350"><span>Tile Cross 1.5MM</span></a></li><li><a href="../products/mirror-40x60.html"><img src="../assets/images/products/prod-sanitary.webp" alt="Mirror 40X60" loading="lazy" decoding="async" width="524" height="350"><span>Mirror 40X60</span></a></li><li><a href="../products/tile-leveling-system.html"><img src="../assets/images/products/prod-tiles.webp" alt="Tile Leveling System" loading="lazy" decoding="async" width="525" height="350"><span>Tile Leveling System</span></a></li><li><a href="../products/ariston-water-heater-v-100ltr-italy.html"><img src="../assets/images/products/prod-water-heater.webp" alt="Ariston Water Heater V 100LTR Italy" loading="lazy" decoding="async" width="525" height="350"><span>Ariston Water Heater V 100LTR Italy</span></a></li><li><a href="../products/jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk.html"><img src="../assets/images/products/jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk.webp" alt="Jaquar Opal Prime High Neck Sensor Faucet, SNR-CHR-15017PMPK" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Opal Prime High Neck Sensor Faucet, SNR-CHR-15017PMPK</span></a></li><li><a href="../products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.html"><img src="../assets/images/products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.webp" alt="Jaquar Opal Prime Sensor Faucet, SNR-CHR-15019PMPK" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Opal Prime Sensor Faucet, SNR-CHR-15019PMPK</span></a></li><li><a href="../products/jaquar-laguna-sensor-faucet-snr-chr-91019pk.html"><img src="../assets/images/products/jaquar-laguna-sensor-faucet-snr-chr-91019pk.webp" alt="Jaquar Laguna Sensor Faucet, SNR-CHR-91019PK" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Laguna Sensor Faucet, SNR-CHR-91019PK</span></a></li><li><a href="../products/jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk.html"><img src="../assets/images/products/jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk.webp" alt="Jaquar Kubix Prime High Neck Sensor Faucet" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Kubix Prime High Neck Sensor Faucet</span></a></li></ul></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Brands on these products</h2><div class="hub-brands"><span class="pd-brand">RAK Ceramics</span><span class="pd-brand">Pegler</span><span class="pd-brand">Ariston</span><span class="pd-brand">Everhot</span><span class="pd-brand">GROHE</span><span class="pd-brand">SANWA</span><span class="pd-brand">Milano</span><span class="pd-brand">Jaquar</span></div></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Product types and specifications</h2><div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Brands</th><th>Specifications</th></tr></thead><tbody><tr><td><a href="../products/sanitary-fittings-ware.html">Sanitary Fittings &amp; Ware</a></td><td>RAK Ceramics, Pegler</td><td>WC: close-coupled, wall-hung, floor-mounted<br>Cistern: dual-flush 3L/6L water-saving<br>Basin: countertop, wall-hung, pedestal<br>Colour: white, and designer finishes on select ranges</td></tr><tr><td><a href="../products/water-heaters.html">Water Heaters</a></td><td>Ariston, Everhot</td><td>Capacity: 10L, 15L, 30L, 50L, 80L, 100L<br>Type: storage (electric), instant, solar-assisted<br>Power: 1.5kW–3kW (electric storage)<br>Pressure rating: up to 8 bar</td></tr><tr><td><a href="../products/sensor-taps.html">Sensor Taps</a></td><td>GROHE, SANWA</td><td>Power: battery (4xAA/6V) or mains-powered<br>Sensor range: adjustable 5cm–15cm<br>Finish: chrome, matt black<br>Application: basin, kitchen, urinal flush</td></tr><tr><td><a href="../products/mixer-taps-shower-sets.html">Mixer Taps &amp; Shower Sets</a></td><td>GROHE, Milano</td><td>Basin/bath mixer: single lever, deck or wall mounted<br>Shower set: overhead 200mm–300mm, handheld options<br>Thermostatic: anti-scald temperature limiter<br>Finish: chrome, brushed nickel, matt black</td></tr><tr><td><a href="../products/ceramics-tiles.html">Ceramics &amp; Tiles</a></td><td>RAK Ceramics</td><td>Size: 300x300mm, 300x600mm, 600x600mm, 600x1200mm<br>Finish: matt, polished, textured/anti-slip<br>Thickness: 8mm–10mm (wall/floor)<br>Application: floor, wall, facade</td></tr></tbody></table></div></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Individual items and sizes</h2><div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Item</th><th>Brand</th></tr></thead><tbody><tr><td><a href="../products/tile-cross-1-5mm.html">Tile Cross 1.5MM</a></td><td>—</td></tr><tr><td><a href="../products/mirror-40x60.html">Mirror 40X60</a></td><td>—</td></tr><tr><td><a href="../products/tile-leveling-system.html">Tile Leveling System</a></td><td>—</td></tr><tr><td><a href="../products/ariston-water-heater-v-100ltr-italy.html">Ariston Water Heater V 100LTR Italy</a></td><td>Ariston</td></tr><tr><td><a href="../products/jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk.html">Jaquar Opal Prime High Neck Sensor Faucet, SNR-CHR-15017PMPK</a></td><td>Jaquar</td></tr><tr><td><a href="../products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.html">Jaquar Opal Prime Sensor Faucet, SNR-CHR-15019PMPK</a></td><td>Jaquar</td></tr><tr><td><a href="../products/jaquar-laguna-sensor-faucet-snr-chr-91019pk.html">Jaquar Laguna Sensor Faucet, SNR-CHR-91019PK</a></td><td>Jaquar</td></tr><tr><td><a href="../products/jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk.html">Jaquar Kubix Prime High Neck Sensor Faucet</a></td><td>Jaquar</td></tr></tbody></table></div></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq"><h3>What do you list for Sanitary Fittings &amp; Ware?</h3><p>WC: close-coupled, wall-hung, floor-mounted; Cistern: dual-flush 3L/6L water-saving; Basin: countertop, wall-hung, pedestal; Colour: white, and designer finishes on select ranges. Details are on the Sanitary Fittings &amp; Ware page.</p><h3>What do you list for Water Heaters?</h3><p>Capacity: 10L, 15L, 30L, 50L, 80L, 100L; Type: storage (electric), instant, solar-assisted; Power: 1.5kW–3kW (electric storage); Pressure rating: up to 8 bar. Details are on the Water Heaters page.</p><h3>What do you list for Sensor Taps?</h3><p>Power: battery (4xAA/6V) or mains-powered; Sensor range: adjustable 5cm–15cm; Finish: chrome, matt black; Application: basin, kitchen, urinal flush. Details are on the Sensor Taps page.</p><h3>How do I get a quotation?</h3><p>Open the product page and use the quotation button, or send the item list through the contact page. Buildora Materials supplies sanitary ware to Ajman, Sharjah, Dubai, Abu Dhabi and the wider UAE.</p></div></div></section>
+<section class="hub-sec"><div class="container"><p class="hub-lead">Buildora Materials supplies sanitary ware from Ajman to contractors across the UAE. Choose a type, or filter by brand. Each product page has the sizes and a quotation request.</p></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Choose a type</h2><ul class="hub-types"><li><a href="#taps-and-mixers"><span><img src="../assets/images/products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.webp" alt="" width="104" height="104"></span>Taps and mixers<br><small>6 products</small></a></li><li><a href="#tiles-and-tiling"><span><img src="../assets/images/products/draw-tile-cross.webp" alt="" width="104" height="104"></span>Tiles and tiling<br><small>3 products</small></a></li><li><a href="#sanitary-ware-and-mirrors"><span><img src="../assets/images/products/draw-cat-sanitary.webp" alt="" width="104" height="104"></span>Sanitary ware and mirrors<br><small>2 products</small></a></li><li><a href="#water-heaters"><span><img src="../assets/images/products/draw-water-heater.webp" alt="" width="104" height="104"></span>Water heaters<br><small>2 products</small></a></li></ul></div></section><section class="hub-sec"><div class="container hub-cols"><details class="hub-filter" hidden><summary>Filter</summary><p role="status"></p><button type="button">Clear</button><fieldset><legend>Brand</legend><div><label><input type="checkbox" name="brand" value="ariston"><span>Ariston <small>(2)</small></span></label><label><input type="checkbox" name="brand" value="everhot"><span>Everhot <small>(1)</small></span></label><label><input type="checkbox" name="brand" value="grohe"><span>GROHE <small>(2)</small></span></label><label><input type="checkbox" name="brand" value="jaquar"><span>Jaquar <small>(4)</small></span></label><label><input type="checkbox" name="brand" value="milano"><span>Milano <small>(1)</small></span></label><label><input type="checkbox" name="brand" value="pegler"><span>Pegler <small>(1)</small></span></label><label><input type="checkbox" name="brand" value="rak ceramics"><span>RAK Ceramics <small>(2)</small></span></label><label><input type="checkbox" name="brand" value="sanwa"><span>SANWA <small>(1)</small></span></label></div></fieldset></details><div class="hub-list"><details class="hub-sort" hidden><summary>Sort by: <b>Recommended</b></summary><div role="radiogroup" aria-label="Sort by"><label><input type="radio" name="sort" value="" checked><span>Recommended</span></label></div></details><div class="hub-type" id="taps-and-mixers"><h2 class="pd-h2">Taps and mixers</h2><ul class="hub-grid hub-tiles"><li data-marks="" data-brand="grohe|sanwa" data-mm=""><a href="../products/sensor-taps.html"><img src="../assets/images/products/draw-mixer-tap.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Sensor Taps</span><span class="hub-sub">GROHE, SANWA</span></a></li><li data-marks="" data-brand="grohe|milano" data-mm=""><a href="../products/mixer-taps-shower-sets.html"><img src="../assets/images/products/draw-shower.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Mixer Taps &amp; Shower Sets</span><span class="hub-sub">GROHE, Milano</span></a></li><li data-marks="" data-brand="jaquar" data-mm=""><a href="../products/jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk.html"><img src="../assets/images/products/jaquar-opal-prime-high-neck-sensor-faucet-snr-chr-15017pmpk.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Opal Prime High Neck Sensor Faucet, SNR-CHR-15017PMPK</span><span class="hub-sub">Jaquar</span></a></li><li data-marks="" data-brand="jaquar" data-mm=""><a href="../products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.html"><img src="../assets/images/products/jaquar-opal-prime-sensor-faucet-snr-chr-15019pmpk.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Opal Prime Sensor Faucet, SNR-CHR-15019PMPK</span><span class="hub-sub">Jaquar</span></a></li><li data-marks="" data-brand="jaquar" data-mm=""><a href="../products/jaquar-laguna-sensor-faucet-snr-chr-91019pk.html"><img src="../assets/images/products/jaquar-laguna-sensor-faucet-snr-chr-91019pk.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Laguna Sensor Faucet, SNR-CHR-91019PK</span><span class="hub-sub">Jaquar</span></a></li><li data-marks="" data-brand="jaquar" data-mm=""><a href="../products/jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk.html"><img src="../assets/images/products/jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Jaquar Kubix Prime High Neck Sensor Faucet</span><span class="hub-sub">Jaquar</span></a></li></ul><button type="button" class="hub-more" hidden>Show all 6 products</button></div><div class="hub-type" id="tiles-and-tiling"><h2 class="pd-h2">Tiles and tiling</h2><ul class="hub-grid hub-tiles"><li data-marks="" data-brand="rak ceramics" data-mm=""><a href="../products/ceramics-tiles.html"><img src="../assets/images/products/draw-tiles.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Ceramics &amp; Tiles</span><span class="hub-sub">RAK Ceramics</span></a></li><li data-marks="" data-brand="" data-mm=""><a href="../products/tile-cross-1-5mm.html"><img src="../assets/images/products/draw-tile-cross.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Tile Cross 1.5MM</span><span class="hub-sub"></span></a></li><li data-marks="" data-brand="" data-mm=""><a href="../products/tile-leveling-system.html"><img src="../assets/images/products/draw-tiles.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Tile Leveling System</span><span class="hub-sub"></span></a></li></ul><button type="button" class="hub-more" hidden>Show all 3 products</button></div><div class="hub-type" id="sanitary-ware-and-mirrors"><h2 class="pd-h2">Sanitary ware and mirrors</h2><ul class="hub-grid hub-tiles"><li data-marks="" data-brand="rak ceramics|pegler" data-mm=""><a href="../products/sanitary-fittings-ware.html"><img src="../assets/images/products/draw-cat-sanitary.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Sanitary Fittings &amp; Ware</span><span class="hub-sub">RAK Ceramics, Pegler</span></a></li><li data-marks="" data-brand="" data-mm=""><a href="../products/mirror-40x60.html"><img src="../assets/images/products/draw-mirror.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Mirror 40X60</span><span class="hub-sub"></span></a></li></ul><button type="button" class="hub-more" hidden>Show all 2 products</button></div><div class="hub-type" id="water-heaters"><h2 class="pd-h2">Water heaters</h2><ul class="hub-grid hub-tiles"><li data-marks="" data-brand="ariston|everhot" data-mm=""><a href="../products/water-heaters.html"><img src="../assets/images/products/draw-water-heater.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Water Heaters</span><span class="hub-sub">Ariston, Everhot</span></a></li><li data-marks="" data-brand="ariston" data-mm=""><a href="../products/ariston-water-heater-v-100ltr-italy.html"><img src="../assets/images/products/draw-water-heater.webp" alt="" loading="lazy" decoding="async" width="800" height="800"><span>Ariston Water Heater V 100LTR Italy</span><span class="hub-sub">Ariston</span></a></li></ul><button type="button" class="hub-more" hidden>Show all 2 products</button></div></div></div></section><script>
+(function () {
+  var box = document.querySelector('.hub-filter'), out = box.querySelector('p');
+  function ticked(name) { return [].map.call(box.querySelectorAll('[name=' + name + ']:checked'), function (i) { return i.value; }); }
+  function any(want, has) { return !want.length || want.some(function (v) { return has.indexOf(v) > -1; }); }
+  var types = [].slice.call(document.querySelectorAll('.hub-type')), open = {}, FIRST = 8;
+  function show() {
+    var brand = ticked('brand'), size = ticked('size'), cert = ticked('cert'), on = brand.length || size.length || cert.length, total = 0;
+    types.forEach(function (t) {
+      var n = 0, more = t.querySelector('.hub-more');
+      [].forEach.call(t.querySelectorAll('.hub-grid > li'), function (li) {
+        var ok = any(brand, li.dataset.brand.split('|')) && any(size, li.dataset.mm.split(' ')) && any(cert, li.dataset.marks.split(' '));
+        if (ok) n++;
+        li.hidden = !ok || (!on && !open[t.id] && n > FIRST);
+      });
+      total += n;
+      t.hidden = !n;
+      more.hidden = !!on || open[t.id] || n <= FIRST;
+    });
+    out.textContent = total ? total + (total === 1 ? ' product' : ' products') : 'No product matches. Change the filter.';
+  }
+  box.onchange = show;
+  box.querySelector('button').onclick = function () { [].forEach.call(box.querySelectorAll(':checked'), function (i) { i.checked = false; }); show(); };
+  /* Puts the products with the chosen mark (offer, dewa) first inside each type. */
+  var sort = document.querySelector('.hub-sort'), first = new Map();
+  [].forEach.call(document.querySelectorAll('.hub-type .hub-grid > li'), function (li, i) {
+    first.set(li, i);
+  });
+  sort.onchange = function (e) {
+    var mark = e.target.value;
+    sort.querySelector('b').textContent = e.target.parentNode.querySelector('span').textContent;
+    function rank(li) { return mark && li.dataset.marks.split(' ').indexOf(mark) > -1 ? 0 : 1; }
+    types.forEach(function (t) {
+      var ul = t.querySelector('.hub-grid');
+      ul.append.apply(ul, [].slice.call(ul.children).sort(function (x, y) {
+        return rank(x) - rank(y) || first.get(x) - first.get(y);
+      }));
+    });
+    show();
+  };
+  sort.onclick = function (e) { if (e.detail && e.target.closest('label') && e.target.tagName !== 'INPUT') setTimeout(function () { sort.open = false; }); };
+  document.addEventListener('click', function (e) { if (!sort.contains(e.target)) sort.open = false; });
+  sort.onkeydown = function (e) { if (sort.open && (e.key === 'Escape' || e.key === 'Enter' && e.target.tagName === 'INPUT')) { e.preventDefault(); sort.open = false; sort.querySelector('summary').focus(); } };
+  types.forEach(function (t) {
+    t.querySelector('.hub-more').onclick = function () {
+      open[t.id] = true; show();
+      t.querySelectorAll('.hub-grid > li')[FIRST].querySelector('a').focus();
+    };
+  });
+  box.open = matchMedia('(min-width: 861px)').matches;       // phones start with the filter closed
+  box.hidden = !box.querySelector('input'); sort.hidden = sort.querySelectorAll('input').length < 2; show();
+})();
+</script><section class="hub-sec"><div class="container"><h2 class="pd-h2">Product types and specifications</h2><div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Brands</th><th>Specifications</th></tr></thead><tbody><tr><td><a href="../products/sanitary-fittings-ware.html">Sanitary Fittings &amp; Ware</a></td><td>RAK Ceramics, Pegler</td><td>WC: close-coupled, wall-hung, floor-mounted<br>Cistern: dual-flush 3L/6L water-saving<br>Basin: countertop, wall-hung, pedestal<br>Colour: white, and designer finishes on select ranges</td></tr><tr><td><a href="../products/water-heaters.html">Water Heaters</a></td><td>Ariston, Everhot</td><td>Capacity: 10L, 15L, 30L, 50L, 80L, 100L<br>Type: storage (electric), instant, solar-assisted<br>Power: 1.5kW–3kW (electric storage)<br>Pressure rating: up to 8 bar</td></tr><tr><td><a href="../products/sensor-taps.html">Sensor Taps</a></td><td>GROHE, SANWA</td><td>Power: battery (4xAA/6V) or mains-powered<br>Sensor range: adjustable 5cm–15cm<br>Finish: chrome, matt black<br>Application: basin, kitchen, urinal flush</td></tr><tr><td><a href="../products/mixer-taps-shower-sets.html">Mixer Taps &amp; Shower Sets</a></td><td>GROHE, Milano</td><td>Basin/bath mixer: single lever, deck or wall mounted<br>Shower set: overhead 200mm–300mm, handheld options<br>Thermostatic: anti-scald temperature limiter<br>Finish: chrome, brushed nickel, matt black</td></tr><tr><td><a href="../products/ceramics-tiles.html">Ceramics &amp; Tiles</a></td><td>RAK Ceramics</td><td>Size: 300x300mm, 300x600mm, 600x600mm, 600x1200mm<br>Finish: matt, polished, textured/anti-slip<br>Thickness: 8mm–10mm (wall/floor)<br>Application: floor, wall, facade</td></tr></tbody></table></div></div></section><section class="hub-sec"><div class="container"><h2 class="pd-h2">Questions</h2><div class="hub-faq"><h3>What do you list for Sanitary Fittings &amp; Ware?</h3><p>WC: close-coupled, wall-hung, floor-mounted; Cistern: dual-flush 3L/6L water-saving; Basin: countertop, wall-hung, pedestal; Colour: white, and designer finishes on select ranges. Details are on the Sanitary Fittings &amp; Ware page.</p><h3>What do you list for Water Heaters?</h3><p>Capacity: 10L, 15L, 30L, 50L, 80L, 100L; Type: storage (electric), instant, solar-assisted; Power: 1.5kW–3kW (electric storage); Pressure rating: up to 8 bar. Details are on the Water Heaters page.</p><h3>What do you list for Sensor Taps?</h3><p>Power: battery (4xAA/6V) or mains-powered; Sensor range: adjustable 5cm–15cm; Finish: chrome, matt black; Application: basin, kitchen, urinal flush. Details are on the Sensor Taps page.</p><h3>How do I get a quotation?</h3><p>Open the product page and use the quotation button, or send the item list through the contact page. Buildora Materials supplies sanitary ware to Ajman, Sharjah, Dubai, Abu Dhabi and the wider UAE.</p></div></div></section>
 </main>
 
 <!-- FOOTER -->

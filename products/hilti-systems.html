@@ -85,6 +85,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -345,6 +346,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -472,7 +481,7 @@ function quoteOptions(btn, toList) {
     <h2 class="pd-h2">Related Products</h2>
     <div class="related-grid">
         <a class="item-card" href="spanners-hand-tools.html">
-          <img class="item-img" src="../assets/images/products/prod-spanner.webp" alt="Spanners &amp; Hand Tools" loading="lazy" width="524" height="350">
+          <img class="item-img" src="../assets/images/products/draw-spanner.webp" alt="Spanners &amp; Hand Tools" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Spanners &amp; Hand Tools</div>
             <div class="item-detail">Open end, ring, combination spanners; pipe wrenches</div>
@@ -480,7 +489,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="knife-cutter.html">
-          <img class="item-img" src="../assets/images/products/prod-tool-acc.webp" alt="Knife Cutter" loading="lazy" width="520" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cutter-knife.webp" alt="Knife Cutter" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Knife Cutter</div>
             <div class="item-detail">Hand or power tool</div>
@@ -488,7 +497,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="glue-mixer-small-hd.html">
-          <img class="item-img" src="../assets/images/products/prod-adhesive-sealant.webp" alt="Glue Mixer Small HD" loading="lazy" width="562" height="350">
+          <img class="item-img" src="../assets/images/products/draw-mixing-paddle.webp" alt="Glue Mixer Small HD" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Glue Mixer Small HD</div>
             <div class="item-detail">Hand or power tool</div>
@@ -496,7 +505,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="diamond-tile-cutting-wheel-rim-black-rock4-5.html">
-          <img class="item-img" src="../assets/images/products/prod-tiles.webp" alt="Diamond Tile Cutting Wheel RIM Black ROCK4.5" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cutting-disc.webp" alt="Diamond Tile Cutting Wheel RIM Black ROCK4.5" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Diamond Tile Cutting Wheel RIM Black ROCK4.5</div>
             <div class="item-detail">Hand or power tool</div>

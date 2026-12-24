@@ -2,8 +2,10 @@
 UAE approval column of technical-submittals/index.html: what an official public list shows for each submittal PDF.
 Checked 24 December 2026. A maker on a list is not an approval of the single product; never write "approved" for one.
 Sources: Dubai Municipality vendor list for electrical materials (Sewerage and Recycled Water Projects Department, August 2026);
-BASEC certificates of Dubai Cable Company, licences 083/002 and 083/003; Dubai Municipality certified products (factory assessment).
+BASEC certificates of Dubai Cable Company, licences 083/001, 083/002 and 083/003; Dubai Municipality certified products (factory assessment).
 """
+from datetime import date
+
 DM = "Maker on the Dubai Municipality vendor list, sewerage projects (Aug 2026): "
 B = "ducab-"
 S = B + "smokemaster-"
@@ -21,11 +23,31 @@ BASEC = {
     S + "lszh-2-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
     S + "lszh-3-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
     S + "lszh-4-core": ("083/003/097 and 083/002/093", "BS 6724", "1.5 to 400 mm²"),
+    B + "control-cable-cu-xlpe-swa": ("083/001/077", "BS 5467", "2 to 4 cores, 1.5 to 400 mm²"),
+    B + "auxiliary-multicore-cable-cu-xlpe-swa": ("083/001/077", "BS 5467", "7 to 37 cores, 1.5 to 4 mm²"),
+    S + "lszh-multicore-auxiliary": ("083/001/078", "BS 6724", "7 to 37 cores, 1.5 to 4 mm²"),
     B + "duflex-h07v2-k": ("083/003/124", "BS EN 50525-2-31", "1.5 to 35 mm²"),
     B + "duflex-h03vv-f": ("083/003/122", "BS EN 50525-2-11", "0.5 to 0.75 mm²"),
     B + "duflex-h05vv-f": ("083/003/122", "BS EN 50525-2-11", "0.75 to 4 mm²"),
     B + "duflex-h03v2v2-f": ("083/003/123", "BS EN 50525-2-11", "0.5 to 0.75 mm²"),
     B + "duflex-h05v2v2-f": ("083/003/123", "BS EN 50525-2-11", "0.75 to 4 mm²"),
+}
+# Cables without a submittal: {product slug: (what the certificates cover, last valid day)}. Each PDF was read on 24 December 2026:
+# https://www.basec.org.uk/uploads/certificates/<number with dashes>.pdf (RR Kabel 186/001/026 and 037: the copies on rrkabel.com).
+# Only pages that state the wire type; the single colour pages do not. Elsewedy is left out: its certificates ended on 4 November 2026.
+_OMAN, _NCI, _RR, _RIYADH = "2027-10-22", "2028-01-04", "2029-07-03", "2027-02-19"
+CERTIFIED = {
+    "oman-s-core-cable-2-5mm-red": ("158/001/090, BS EN 50525-2-31, stranded H07V-R 1.5 to 1000 mm² and solid H07V-U 1.5 to 10 mm²", _OMAN),
+    "oman-cables-lszh-single-core-wire-h07z": ("158/002/002, BS EN 50525-3-41, stranded H07Z-R 1.5 to 630 mm² and solid H07Z-U 1.5 to 10 mm²", _OMAN),
+    "oman-armoured-cable-50mmx4c": ("158/001/107, BS 5467, 1 core 50 to 1000 mm², 2 to 4 core 1.5 to 400 mm², 5 core 1.5 to 70 mm²", _OMAN),
+    "nci-s-core-wire-2-5mm-red-100yrd": ("172/001/023, BS EN 50525-2-31, stranded H07V-R 1.5 to 300 mm²", _NCI),
+    "nci-lszh-single-core-wire-h07z": ("172/001/024, BS EN 50525-3-41, stranded H07Z-R 1.5 to 300 mm²", _NCI),
+    "nci-armoured-cable-bs-5467-bs-6724": ("172/001/026 (BS 5467) and 172/001/025 (BS 6724), 1 core 50 to 1000 mm², 2 to 4 core 1.5 to 400 mm²", _NCI),
+    "rr-s-core-2-5mm-red": ("186/001/026, BS EN 50525-2-31, stranded H07V-R 1.5 to 185 mm²", _RR),
+    "rr-kabel-lszh-single-core-wire-6491b": ("186/001/036, BS EN 50525-3-41, stranded H07Z-R and flexible H07Z-K 1.5 to 120 mm², flexible H05Z-K 0.5 to 1 mm²", _RR),
+    "rr-kabel-h05vv-f-flexible-cable": ("186/001/030, BS EN 50525-2-11, 2 to 5 core 0.75 to 4 mm²", _RR),
+    "rr-kabel-armoured-cable-bs-5467": ("186/001/037, BS 5467, 1 core 50 to 400 mm², 2 to 4 core 1.5 to 400 mm²", _RR),
+    "riyadh-lsf-s-core-4mm-red": ("242/001/003, BS EN 50525-3-41, stranded H07Z-R 1.5 to 400 mm²", _RIYADH),
 }
 DN = "Dubai and the Northern Emirates"
 # file name start: restriction already stated in the submittal or found by tools/check_compliance.py
@@ -81,6 +103,14 @@ def found(name):
     if p:
         out.append(f"Maker holds Dubai Municipality certificate {p[0]} (low-emitting paints and adhesives), valid to {p[1]}; this product is not named on the list")
     return out
+
+
+def certificate(slug, today=None):
+    """The BASEC line of a cable without a submittal; empty without proof and after the certificate ends."""
+    text, until = CERTIFIED.get(slug, ("", ""))
+    if (today or date.today()).isoformat() > until:
+        return ""
+    return f"BASEC certificate {text}, valid to {date.fromisoformat(until):%d %B %Y}".replace("valid to 0", "valid to ")
 
 
 def limit(name):

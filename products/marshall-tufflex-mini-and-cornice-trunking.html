@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -493,7 +502,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="cable-glands-lugs-connectors.html">
-          <img class="item-img" src="../assets/images/products/prod-cable-gland.webp" alt="Cable Glands, Lugs &amp; Connectors" loading="lazy" width="467" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cable-gland.webp" alt="Cable Glands, Lugs &amp; Connectors" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Cable Glands, Lugs &amp; Connectors</div>
             <div class="item-detail">Brass, nickel-plated, stainless steel cable glands; compression lugs</div>
@@ -501,7 +510,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="cable-trays-ladders.html">
-          <img class="item-img" src="../assets/images/products/prod-cable-tray.webp" alt="Cable Trays &amp; Ladders" loading="lazy" width="526" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cat-cable-management.webp" alt="Cable Trays &amp; Ladders" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Cable Trays &amp; Ladders</div>
             <div class="item-detail">Hot-dip galvanized, perforated, solid bottom cable trays and ladders</div>

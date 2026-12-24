@@ -37,8 +37,7 @@
   "name": "UPVC Pipes & Fittings",
   "description": "UPVC pressure pipes and fittings \u2014 elbows, tees, sockets, reducers and floor traps \u2014 for drainage and cold water distribution. RAK, Atlas, GF and Cosmoplast ranges are solvent-weld or push-fit jointed, lightweight and corrosion resistant for long service life.",
   "image": [
-    "https://buildoramaterials.com/assets/images/products/prod-upvc-pipe.webp",
-    "https://buildoramaterials.com/assets/images/products/extra/upvc-pipes-fittings-2.webp"
+    "https://buildoramaterials.com/assets/images/products/draw-pipe.webp"
   ],
   "category": "Plumbing",
   "url": "https://buildoramaterials.com/products/upvc-pipes-fittings.html",
@@ -91,6 +90,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -351,6 +351,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -376,12 +384,10 @@
 
       <div class="pd-gallery">
         <div class="pd-main-img-wrap">
-          <img class="pd-main-img" id="mainImg" src="../assets/images/products/prod-upvc-pipe.webp" alt="UPVC Pipes &amp; Fittings" width="1200" height="654">
+          <img class="pd-main-img" id="mainImg" src="../assets/images/products/draw-pipe.webp" alt="UPVC Pipes &amp; Fittings" width="800" height="800">
         </div>
-        <div class="pd-thumbs">
-          <button type="button" class="pd-thumb-btn" aria-label="Show photo 1 of 2" onclick="var i=this.firstElementChild;document.getElementById('mainImg').src=i.src;document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.toggle('active',t===i));"><img class="pd-thumb active" src="../assets/images/products/prod-upvc-pipe.webp" alt="" width="1200" height="654" loading="lazy"></button>
-          <button type="button" class="pd-thumb-btn" aria-label="Show photo 2 of 2" onclick="var i=this.firstElementChild;document.getElementById('mainImg').src=i.src;document.querySelectorAll('.pd-thumb').forEach(t=>t.classList.toggle('active',t===i));"><img class="pd-thumb" src="../assets/images/products/extra/upvc-pipes-fittings-2.webp" alt="" width="467" height="350" loading="lazy"></button>
-        </div>
+        
+        <p class="pd-img-credit" style="font-size:12px;color:#666;margin:8px 0 0;line-height:1.4">Drawing of the product type, not a photo. Ask us for a photo or datasheet.</p>
       </div>
 
       <div class="pd-info">
@@ -478,7 +484,7 @@ function quoteOptions(btn, toList) {
     <h2 class="pd-h2">Related Products</h2>
     <div class="related-grid">
         <a class="item-card" href="hdpe-pipes-fittings.html">
-          <img class="item-img" src="../assets/images/products/prod-hdpe-pipe.webp" alt="HDPE Pipes &amp; Fittings" loading="lazy" width="526" height="350">
+          <img class="item-img" src="../assets/images/products/draw-pipe.webp" alt="HDPE Pipes &amp; Fittings" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">HDPE Pipes &amp; Fittings</div>
             <div class="item-detail">PE100 HDPE pipes for water mains and sewerage</div>
@@ -486,7 +492,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="pex-pipes.html">
-          <img class="item-img" src="../assets/images/products/prod-pex-pipe.webp" alt="PEX Pipes" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-pipe-coil.webp" alt="PEX Pipes" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">PEX Pipes</div>
             <div class="item-detail">Cross-linked polyethylene pipes for underfloor heating and plumbing</div>
@@ -494,7 +500,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="pvc-white-pipes.html">
-          <img class="item-img" src="../assets/images/products/prod-pvc-pipe.webp" alt="PVC White Pipes" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-pipe.webp" alt="PVC White Pipes" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">PVC White Pipes</div>
             <div class="item-detail">PVC pipe systems for general plumbing</div>
@@ -502,7 +508,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="high-pressure-pipes.html">
-          <img class="item-img" src="../assets/images/products/prod-hp-pipe.webp" alt="High Pressure Pipes" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-pipe.webp" alt="High Pressure Pipes" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">High Pressure Pipes</div>
             <div class="item-detail">High pressure water supply systems for industrial applications</div>

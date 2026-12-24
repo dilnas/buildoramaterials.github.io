@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -459,7 +468,7 @@ function quoteOptions(btn, toList) {
         <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>600/1000 V</td></tr><tr><th>Conductor</th><td>Stranded plain copper; 90 °C highest temperature</td></tr><tr><th>Insulation, bedding and sheath</th><td>XLPE, extruded PVC, black PVC</td></tr><tr><th>Armour</th><td>Aluminium wire for 1 core, galvanised steel wire for 2 to 5 core</td></tr><tr><th>Codes, 1 and 2 core</th><td>112600100050 to 112600101000; 112600201105 to 112600200400</td></tr><tr><th>Codes, 3, 4 and 5 core</th><td>112600301105 to 112600300400; 112600401105 to 112600400400; 112600501105 to 112600500070</td></tr><tr><th>Rating, 4 core, clipped</th><td>10 mm² 73 A, 50 mm² 187 A, 240 mm² 520 A</td></tr><tr><th>Rating, 4 core, on tray</th><td>10 mm² 78 A, 50 mm² 197 A, 240 mm² 546 A</td></tr><tr><th>4 core 50 mm²</th><td>32 mm diameter, 3130 kg/km, armour 1.8 Ω/km</td></tr><tr><th>Least bending radius</th><td>15 x cable diameter</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>600/1000 V</td></tr><tr><th>Conductor</th><td>Stranded plain copper; 90 °C highest temperature</td></tr><tr><th>Insulation, bedding and sheath</th><td>XLPE, extruded PVC, black PVC</td></tr><tr><th>Armour</th><td>Aluminium wire for 1 core, galvanised steel wire for 2 to 5 core</td></tr><tr><th>Codes, 1 and 2 core</th><td>112600100050 to 112600101000; 112600201105 to 112600200400</td></tr><tr><th>Codes, 3, 4 and 5 core</th><td>112600301105 to 112600300400; 112600401105 to 112600400400; 112600501105 to 112600500070</td></tr><tr><th>Rating, 4 core, clipped</th><td>10 mm² 73 A, 50 mm² 187 A, 240 mm² 520 A</td></tr><tr><th>Rating, 4 core, on tray</th><td>10 mm² 78 A, 50 mm² 197 A, 240 mm² 546 A</td></tr><tr><th>4 core 50 mm²</th><td>32 mm diameter, 3130 kg/km, armour 1.8 Ω/km</td></tr><tr><th>Least bending radius</th><td>15 x cable diameter</td></tr><tr><th>Certificate</th><td>BASEC certificate 186/001/037, BS 5467, 1 core 50 to 400 mm², 2 to 4 core 1.5 to 400 mm², valid to 3 July 2029. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Main and submain supplies in buildings and industrial plants.</li><li>Runs in the ground, in ducts, on trays and in free air.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS 5467</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Not accepted in any emirate with the standard core colours: the catalogue default is brown, black, grey and blue. Order red, yellow, blue and black cores (DEWA 2017; DoE EWR 2020; FEWA 2020). The maker offers colours to order.</li><li>Armour: single core cable on AC needs aluminium armour, not steel (DEWA 2017; FEWA 2020). The single core type here has aluminium wire.</li><li>Earthing: the armour must be earthed, but it must not be the only earth. Run a separate earth conductor (DEWA 2017; FEWA 2020).</li><li>Temperature: the ratings are for 30 °C air. Derate them for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>Low smoke areas: the PVC bedding and sheath are not low smoke. Use a BS 6724 cable where the project asks for LSF.</li><li>In the catalogue the two core group is labelled &#x27;Single Core Aluminium Wire Armour&#x27; by mistake. The code 1126002xxxxx is the two core cable.</li><li>In the catalogue the conductor (90 °C) and ambient (30 °C) temperatures are printed the wrong way round.</li><li>The maker prints that sizes up to 1 x 300 and 2 to 4 x 400 mm² are BASEC certified.</li><li>The photo shows a steel wire armoured cable.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">

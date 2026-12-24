@@ -176,6 +176,7 @@
   <link rel="preload" as="image" href="assets/images/hero-1.webp" media="(min-width: 641px)" fetchpriority="high"/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     /* skip-to-content */
     .skip-to-content { position: absolute; top: -100%; left: 0; z-index: 99999;
@@ -759,6 +760,18 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
+
+    /* =========================================================
+       BEST SELLERS
+    ========================================================= */
+    #best-sellers { background: var(--white); padding: var(--section-pad) 0; }
+    .best-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .best-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; background: var(--white); border: 1px solid #dfe5e3; border-radius: var(--radius); color: inherit; text-decoration: none; transition: box-shadow 0.25s; }
+    .best-card:hover { box-shadow: var(--shadow-md); }
+    .best-card img { width: 100%; height: 170px; object-fit: contain; }
+    .best-card h3 { font-size: 19px; color: var(--green); }
+    .best-card .cat-link { margin-top: auto; color: #B8530A; }
+    @media (max-width: 900px) { .best-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } .best-card { padding: 12px; } .best-card img { height: 120px; } .best-card h3 { font-size: 17px; } }
 
     /* =========================================================
        CATEGORIES
@@ -1532,6 +1545,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main">
 
 <!-- ============================================================
@@ -1713,6 +1734,62 @@
         <span class="cat-link">Explore <span aria-hidden="true">→</span></span>
       </a>
 
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BEST SELLERS: top items by invoiced value in 2026 (Zoho Books) that have a product page.
+     Real sales only: update this list from the "Sales by Item" report.
+============================================================ -->
+<section id="best-sellers" aria-labelledby="best-title">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Popular Now</span>
+      <h2 class="section-title" id="best-title">Best Sellers</h2>
+      <p class="section-subtitle">Popular products from our own sales this year.</p>
+    </div>
+    <div class="best-grid">
+      <a href="/products/marine-plywood-18mm.html" class="best-card reveal">
+        <img src="assets/images/products/prod-marine-plywood-18mm.webp" alt="Marine Plywood 18MM" width="562" height="350" loading="lazy">
+        <h3>Marine Plywood 18MM</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/allen-marking-tape-dewa-red-150mm.html" class="best-card reveal">
+        <img src="assets/images/products/prod-marking-tape-dewa.webp" alt="Allen Underground Cable Marking Tape – DEWA Red 150mm" width="350" height="350" loading="lazy">
+        <h3>Allen Underground Cable Marking Tape – DEWA Red 150mm</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/white-wood-3x3-3-8mtr.html" class="best-card reveal">
+        <img src="assets/images/products/prod-white-wood-3x3.webp" alt="White Wood 3X3 3.8MTR" width="562" height="350" loading="lazy">
+        <h3>White Wood 3X3 3.8MTR</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/plywood-9mm.html" class="best-card reveal">
+        <img src="assets/images/products/prod-plywood-9mm.webp" alt="Plywood 9MM" width="562" height="350" loading="lazy">
+        <h3>Plywood 9MM</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/ahuja-ceiling-mount-speaker-15w.html" class="best-card reveal">
+        <img src="assets/images/products/prod-ahuja-ceiling-mount-speaker-15w.webp" alt="Ahuja Ceiling Mount Speaker 15W" width="562" height="350" loading="lazy">
+        <h3>Ahuja Ceiling Mount Speaker 15W</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/ducab-flexible-cable-2-5mmx3c.html" class="best-card reveal">
+        <img src="assets/images/products/ducab-duflex-h05vv-f-ordinary-duty-pvc-flexible-cord.webp" alt="Ducab Flexible Cable 2.5MMX3C" width="800" height="800" loading="lazy">
+        <h3>Ducab Flexible Cable 2.5MMX3C</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/gewiss-4-module-elcb-box-gw40001.html" class="best-card reveal">
+        <img src="assets/images/products/gewiss-4-module-elcb-box-gw40001.webp" alt="Gewiss 4 Module ELCB Box GW40001" width="1200" height="1200" loading="lazy">
+        <h3>Gewiss 4 Module ELCB Box GW40001</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
+      <a href="/products/underground-cable-warning-tape-yellow-150mm.html" class="best-card reveal">
+        <img src="assets/images/products/prod-warning-tape-yellow-roll.webp" alt="Underground Cable Warning Tape Yellow 150mm" width="431" height="350" loading="lazy">
+        <h3>Underground Cable Warning Tape Yellow 150mm</h3>
+        <span class="cat-link">View product <span aria-hidden="true">→</span></span>
+      </a>
     </div>
   </div>
 </section>

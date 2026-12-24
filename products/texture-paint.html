@@ -37,7 +37,7 @@
   "name": "Texture Paint",
   "description": "Sand texture, coarse texture and rough-cast finish paints for creating decorative, dimensional wall surfaces both internally and on facades. Jotun and National texture ranges are applied by trowel, roller or spray gun depending on the desired finish.",
   "image": [
-    "https://buildoramaterials.com/assets/images/products/prod-texture-paint.webp"
+    "https://buildoramaterials.com/assets/images/products/draw-paint-can.webp"
   ],
   "category": "Painting",
   "url": "https://buildoramaterials.com/products/texture-paint.html",
@@ -84,6 +84,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -344,6 +345,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -369,9 +378,10 @@
 
       <div class="pd-gallery">
         <div class="pd-main-img-wrap">
-          <img class="pd-main-img" id="mainImg" src="../assets/images/products/prod-texture-paint.webp" alt="Texture Paint" width="525" height="350">
+          <img class="pd-main-img" id="mainImg" src="../assets/images/products/draw-paint-can.webp" alt="Texture Paint" width="800" height="800">
         </div>
         
+        <p class="pd-img-credit" style="font-size:12px;color:#666;margin:8px 0 0;line-height:1.4">Drawing of the product type, not a photo. Ask us for a photo or datasheet.</p>
       </div>
 
       <div class="pd-info">
@@ -468,7 +478,7 @@ function quoteOptions(btn, toList) {
     <h2 class="pd-h2">Related Products</h2>
     <div class="related-grid">
         <a class="item-card" href="enamel-paint.html">
-          <img class="item-img" src="../assets/images/products/prod-enamel-paint.webp" alt="Enamel Paint" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-paint-can.webp" alt="Enamel Paint" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Enamel Paint</div>
             <div class="item-detail">Gloss and semi-gloss enamel for wood, metal and trim</div>
@@ -476,7 +486,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="primers-undercoats.html">
-          <img class="item-img" src="../assets/images/products/prod-primer.webp" alt="Primers &amp; Undercoats" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-paint-can.webp" alt="Primers &amp; Undercoats" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Primers &amp; Undercoats</div>
             <div class="item-detail">Alkali resistant primer, wall filler, sealer and undercoat</div>
@@ -484,7 +494,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="wall-putty.html">
-          <img class="item-img" src="../assets/images/products/prod-wall-putty.webp" alt="Wall Putty" loading="lazy" width="524" height="350">
+          <img class="item-img" src="../assets/images/products/draw-cement-bag.webp" alt="Wall Putty" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Wall Putty</div>
             <div class="item-detail">White cement based wall putty for smooth surface preparation</div>
@@ -492,7 +502,7 @@ function quoteOptions(btn, toList) {
           </div>
         </a>
         <a class="item-card" href="masking-tape.html">
-          <img class="item-img" src="../assets/images/products/prod-masking-tape.webp" alt="Masking Tape" loading="lazy" width="525" height="350">
+          <img class="item-img" src="../assets/images/products/draw-tape.webp" alt="Masking Tape" loading="lazy" width="800" height="800">
           <div class="item-body">
             <div class="item-name">Masking Tape</div>
             <div class="item-detail">General purpose and high temperature masking tape rolls</div>

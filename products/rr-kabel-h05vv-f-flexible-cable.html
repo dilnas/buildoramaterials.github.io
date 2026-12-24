@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -459,7 +468,7 @@ function quoteOptions(btn, toList) {
         <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>300/500 V</td></tr><tr><th>Conductor</th><td>Bare copper, class 5</td></tr><tr><th>Insulation and sheath</th><td>PVC TI2 and PVC TM2; oil resistant TM5 type to order</td></tr><tr><th>Codes</th><td>03030116021z to 03030150021z</td></tr><tr><th>Temperature</th><td>Flexing -5 to +70 °C; fixed -30 to +70 °C</td></tr><tr><th>Rating, single phase</th><td>0.75 mm² 6, 1 mm² 10, 1.5 mm² 16, 2.5 mm² 25, 4 mm² 32 A</td></tr><tr><th>Rating, three phase</th><td>0.75 mm² 6, 1 mm² 10, 1.5 mm² 16, 2.5 mm² 20, 4 mm² 25 A</td></tr><tr><th>Rating factor</th><td>0.82 at 40 °C, 0.71 at 45 °C, 0.58 at 50 °C</td></tr><tr><th>Diameter, 3 core</th><td>0.75 mm² 6.6, 1.5 mm² 8.1, 2.5 mm² 9.7, 4 mm² 11.2 mm</td></tr><tr><th>Least bending radius</th><td>Flexing 7.5 x diameter; fixed 4 x diameter</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>300/500 V</td></tr><tr><th>Conductor</th><td>Bare copper, class 5</td></tr><tr><th>Insulation and sheath</th><td>PVC TI2 and PVC TM2; oil resistant TM5 type to order</td></tr><tr><th>Codes</th><td>03030116021z to 03030150021z</td></tr><tr><th>Temperature</th><td>Flexing -5 to +70 °C; fixed -30 to +70 °C</td></tr><tr><th>Rating, single phase</th><td>0.75 mm² 6, 1 mm² 10, 1.5 mm² 16, 2.5 mm² 25, 4 mm² 32 A</td></tr><tr><th>Rating, three phase</th><td>0.75 mm² 6, 1 mm² 10, 1.5 mm² 16, 2.5 mm² 20, 4 mm² 25 A</td></tr><tr><th>Rating factor</th><td>0.82 at 40 °C, 0.71 at 45 °C, 0.58 at 50 °C</td></tr><tr><th>Diameter, 3 core</th><td>0.75 mm² 6.6, 1.5 mm² 8.1, 2.5 mm² 9.7, 4 mm² 11.2 mm</td></tr><tr><th>Least bending radius</th><td>Flexing 7.5 x diameter; fixed 4 x diameter</td></tr><tr><th>Certificate</th><td>BASEC certificate 186/001/030, BS EN 50525-2-11, 2 to 5 core 0.75 to 4 mm², valid to 3 July 2029. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Connection of appliances, machines and pendant fittings indoors.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 50525-2-11</li><li>Flame retardant to EN 60332-1-2</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Not accepted in Dubai without DEWA agreement: the building code asks for LSF insulated and sheathed flexible cable (Dubai Building Code G.4.7.1). This cable has PVC insulation and a PVC sheath. Order an LSF flexible cable there.</li><li>Standard: BS EN 50525 PVC flexible cable is named for flexible connections (DoE EWR 2020; FEWA 2020).</li><li>Colours for flexible cable: brown live, blue neutral, green and yellow earth (DEWA 2017; DoE EWR 2020; FEWA 2020). The maker follows HD 308: check the colours of 4 and 5 core cable before the order.</li><li>Temperature: at 50 °C the maker&#x27;s rating factor is 0.58. Limits to design for: 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>The last digit of the code is the sheath colour: 1 black, 3 grey, 5 white.</li><li>G means with a green and yellow earth core; x means without it.</li><li>The H03VV-F and flat types on the same pages are not part of this submittal.</li><li>The photo shows a 3 core cable with a grey sheath.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">

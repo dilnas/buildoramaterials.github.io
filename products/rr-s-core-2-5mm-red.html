@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -459,7 +468,7 @@ function quoteOptions(btn, toList) {
         <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V; H05V-K 300/500 V</td></tr><tr><th>Stranded H07V-R</th><td>Plain copper class 2, 01140101xx10 to 01140119xx10</td></tr><tr><th>Flexible H07V-K</th><td>Class 5, bare or tinned, 02020104xx1c to 02020118xx1c</td></tr><tr><th>Flexible H05V-K</th><td>0.5, 0.75 and 1 mm², 02020101xx1c to 02020103xx1c</td></tr><tr><th>Temperature</th><td>H07V-R -15 to 70 °C; H07V-K -30 to +70 °C</td></tr><tr><th>H07V-R rating, conduit</th><td>2.5 mm² 21 A, 4 mm² 28 A, 6 mm² 36 A, 10 mm² 50 A</td></tr><tr><th>Rating conditions</th><td>Method B on a wall, 3 or 4 cables, three phase, 30 °C</td></tr><tr><th>Diameter limits, H07V-R</th><td>2.5 mm² 3.30 to 4.00; 4 mm² 3.80 to 4.60 mm</td></tr><tr><th>Weight, H07V-R</th><td>2.5 mm² 33, 4 mm² 50, 6 mm² 74 kg/km</td></tr><tr><th>Least bending radius, H07V-R</th><td>3 x diameter to 10 mm², 4 x to 25 mm², 5 x above</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V; H05V-K 300/500 V</td></tr><tr><th>Stranded H07V-R</th><td>Plain copper class 2, 01140101xx10 to 01140119xx10</td></tr><tr><th>Flexible H07V-K</th><td>Class 5, bare or tinned, 02020104xx1c to 02020118xx1c</td></tr><tr><th>Flexible H05V-K</th><td>0.5, 0.75 and 1 mm², 02020101xx1c to 02020103xx1c</td></tr><tr><th>Temperature</th><td>H07V-R -15 to 70 °C; H07V-K -30 to +70 °C</td></tr><tr><th>H07V-R rating, conduit</th><td>2.5 mm² 21 A, 4 mm² 28 A, 6 mm² 36 A, 10 mm² 50 A</td></tr><tr><th>Rating conditions</th><td>Method B on a wall, 3 or 4 cables, three phase, 30 °C</td></tr><tr><th>Diameter limits, H07V-R</th><td>2.5 mm² 3.30 to 4.00; 4 mm² 3.80 to 4.60 mm</td></tr><tr><th>Weight, H07V-R</th><td>2.5 mm² 33, 4 mm² 50, 6 mm² 74 kg/km</td></tr><tr><th>Least bending radius, H07V-R</th><td>3 x diameter to 10 mm², 4 x to 25 mm², 5 x above</td></tr><tr><th>Certificate</th><td>BASEC certificate 186/001/026, BS EN 50525-2-31, stranded H07V-R 1.5 to 185 mm², valid to 3 July 2029. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Lighting, socket and power circuits of buildings, in conduit or trunking.</li><li>Internal wiring of switchgear and control panels.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 50525-2-31</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Dubai: the building code asks for LSF or XLPE insulation in fixed wiring. PVC insulated cable is used only with DEWA approval (Dubai Building Code G.4.7.1). Without it, order an LSF type (H07Z-R).</li><li>Colours for fixed wiring: red, yellow and blue phases, black neutral, green and yellow earth (DEWA 2017; DoE EWR 2020; FEWA 2020).</li><li>Temperature: the ratings are for 30 °C. Derate them for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>The code gives the size and the colour. Colour suffix: 02 black, 03 red, 04 blue, 05 yellow, 06 green and yellow.</li><li>In the flexible codes the last digit is 0 for bare and 1 for tinned copper.</li><li>The maker prints that H07V-K is certified to 120 mm² under DIN EN 50525-2-31.</li><li>The photo shows a blue stranded wire.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">

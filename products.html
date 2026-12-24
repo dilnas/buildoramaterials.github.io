@@ -185,7 +185,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
-  <style>
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
+<style>
     /* skip-to-content */
     .skip-to-content { position: absolute; top: -100%; left: 0; z-index: 99999;
       padding: 12px 24px; background: #1A5C50; color: #fff; font-family: 'Barlow Condensed', sans-serif;
@@ -503,80 +504,9 @@
       line-height: 1.65;
     }
 
-    /* =========================================================
-       STICKY SEARCH + FILTER BAR
-    ========================================================= */
-    .search-wrap {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: var(--nav-h);
-      z-index: 100;
-    }
-    .search-row {
-      display: flex;
-      align-items: center;
-      gap: 0;
-      padding: 14px 24px 0;
-      max-width: 1240px;
-      margin: 0 auto;
-    }
-    .search-input-wrap {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      border: 1.5px solid var(--border);
-      border-radius: 4px;
-      background: var(--white);
-      overflow: hidden;
-      transition: border-color 0.2s;
-    }
-    .search-input-wrap:focus-within { border-color: var(--green); }
-    .search-icon {
-      padding: 0 14px;
-      color: var(--grey-text);
-      font-size: 16px;
-      flex-shrink: 0;
-      pointer-events: none;
-    }
-    #searchInput {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-family: 'Inter', sans-serif;
-      font-size: 15px;
-      color: #333;
-      padding: 11px 0;
-      background: transparent;
-    }
-    #searchInput::placeholder { color: #aaa; }
-    #searchClear {
-      display: none;
-      padding: 8px 14px;
-      font-size: 12px;
-      font-family: 'Barlow Condensed', sans-serif;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--grey-text);
-      cursor: pointer;
-      border: none;
-      background: none;
-      transition: color 0.18s;
-      white-space: nowrap;
-    }
-    #searchClear:hover { color: var(--green); }
-    #searchCount {
-      margin-left: 14px;
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--grey-text);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
+    #searchClear { display: none; background: #fff; color: #333; border: solid #1A5C50; border-width: 1.5px 0; border-radius: 0; padding: 0 14px; font-weight: 400; }
+    #searchCount { padding-top: 8px; font-size: 14px; color: #444; }
+    #searchCount:empty { display: none; }
     .filter-row {
       display: flex;
       gap: 6px;
@@ -1113,6 +1043,11 @@
 </div>
 
 <!-- PAGE HEADER -->
+<!-- The bar of site_search.py; here the results appear on the page while you type -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input id="searchInput" type="search" name="q" required placeholder="Search all products" autocomplete="off" aria-label="Search all products"><button id="searchClear" type="button" aria-label="Clear search">Clear</button><button type="submit">Search</button>
+</form><div id="searchCount" aria-live="polite"></div></div></div>
+
 <main id="main">
 
 <div class="page-header">
@@ -1125,17 +1060,6 @@
     <h1 class="page-h1">Building Materials Catalogue</h1>
     <p class="page-sub">Browse our building materials by category. Each category page lists its products with sizes and brands.</p>
     <p style="font-size:14px;color:var(--grey-text);margin-top:4px;">Popular guides: <a href="/pex-pipes-dubai.html" style="color:var(--green);text-decoration:underline;">PEX Pipes in Dubai</a> · <a href="/raktherm-pex-pipes-dubai.html" style="color:var(--green);text-decoration:underline;">RAKtherm PEX Pipes</a> · <a href="/rak-ceramics-products-dubai.html" style="color:var(--green);text-decoration:underline;">RAK Ceramics Products</a> · <a href="/cosmoplast-pipes-uae.html" style="color:var(--green);text-decoration:underline;">Cosmoplast Pipes</a></p>
-  </div>
-</div>
-
-<div class="search-wrap" role="search" aria-label="Product search">
-  <div class="search-row">
-    <div class="search-input-wrap">
-      <span class="search-icon" aria-hidden="true">🔍</span>
-      <input id="searchInput" type="search" placeholder="Search products, brands, or categories… e.g. ABB, XLPE cable, PPR pipe" autocomplete="off" aria-label="Search products"/>
-      <button id="searchClear" type="button" aria-label="Clear search">✕ Clear</button>
-    </div>
-    <div id="searchCount" aria-live="polite"></div>
   </div>
 </div>
 
@@ -1156,127 +1080,127 @@
     </section>
     <div class="cat-index" id="all-categories">
       <div class="cat-index-card" id="electrical">
-        <a href="categories/electrical.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-dist-board.webp" alt="Electrical" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/electrical.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/electrical.svg" alt="Electrical" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/electrical.html">Electrical</a></h2>
         <p class="cat-index-count">203 products</p>
         <p class="cat-index-fam">Omron Relays &amp; Sensors, Pepperl+Fuchs Isolated Barriers, R. STAHL Ex Control Stations</p>
       </div>
       <div class="cat-index-card" id="cable-management">
-        <a href="categories/cable-management.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-cable-gland.webp" alt="Cable Management" loading="lazy" decoding="async" width="467" height="350"></a>
+        <a href="categories/cable-management.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/cable-management.svg" alt="Cable Management" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/cable-management.html">Cable Management</a></h2>
         <p class="cat-index-count">91 products</p>
         <p class="cat-index-fam">Cable Glands, Lugs &amp; Connectors, Cable Trays &amp; Ladders, Steel Support Systems</p>
       </div>
       <div class="cat-index-card" id="cables">
-        <a href="categories/cables.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-solar-cable.webp" alt="Cables" loading="lazy" decoding="async" width="524" height="350"></a>
+        <a href="categories/cables.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/cables.svg" alt="Cables" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/cables.html">Cables</a></h2>
         <p class="cat-index-count">144 products</p>
         <p class="cat-index-fam">Solar Cables, Co-axial Cables, Single Core Wires</p>
       </div>
       <div class="cat-index-card" id="plumbing">
-        <a href="categories/plumbing.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-ppr-pipe.webp" alt="Plumbing" loading="lazy" decoding="async" width="622" height="350"></a>
+        <a href="categories/plumbing.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/plumbing.svg" alt="Plumbing" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/plumbing.html">Plumbing</a></h2>
         <p class="cat-index-count">107 products</p>
         <p class="cat-index-fam">PPR Pipes &amp; Fittings, UPVC Pipes &amp; Fittings, HDPE Pipes &amp; Fittings</p>
       </div>
       <div class="cat-index-card" id="switch">
-        <a href="categories/switch.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-switch-wp.webp" alt="Switch Sockets" loading="lazy" decoding="async" width="525" height="350"></a>
+        <a href="categories/switch.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/switch.svg" alt="Switch Sockets" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/switch.html">Switch Sockets</a></h2>
         <p class="cat-index-count">65 products</p>
         <p class="cat-index-fam">Waterproof Switch Sockets, Pop-up Switches, Switch Sockets (Standard)</p>
       </div>
       <div class="cat-index-card" id="painting">
-        <a href="categories/painting.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-antifungal-paint.webp" alt="Painting" loading="lazy" decoding="async" width="525" height="350"></a>
+        <a href="categories/painting.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/painting.svg" alt="Painting" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/painting.html">Painting</a></h2>
         <p class="cat-index-count">36 products</p>
         <p class="cat-index-fam">Anti-Fungal / Anti-Bacterial Paint, Exterior Emulsion, Interior Emulsion</p>
       </div>
       <div class="cat-index-card" id="tools">
-        <a href="categories/tools.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-impact-wrench.webp" alt="Tools" loading="lazy" decoding="async" width="350" height="350"></a>
+        <a href="categories/tools.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/tools.svg" alt="Tools" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/tools.html">Tools</a></h2>
         <p class="cat-index-count">85 products</p>
         <p class="cat-index-fam">Impact Wrench, Angle Grinders, Power Tools (General)</p>
       </div>
       <div class="cat-index-card" id="earthing">
-        <a href="categories/earthing.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-lightning.webp" alt="Earthing" loading="lazy" decoding="async" width="560" height="350"></a>
+        <a href="categories/earthing.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/earthing.svg" alt="Earthing" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/earthing.html">Earthing</a></h2>
         <p class="cat-index-count">16 products</p>
         <p class="cat-index-fam">Lightning Protection Systems, Earthing Systems, Furse Copper Tape</p>
       </div>
       <div class="cat-index-card" id="sanitary">
-        <a href="categories/sanitary.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-sanitary.webp" alt="Sanitary" loading="lazy" decoding="async" width="524" height="350"></a>
+        <a href="categories/sanitary.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/sanitary.svg" alt="Sanitary" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/sanitary.html">Sanitary</a></h2>
         <p class="cat-index-count">13 products</p>
         <p class="cat-index-fam">Sanitary Fittings &amp; Ware, Water Heaters, Sensor Taps</p>
       </div>
       <div class="cat-index-card" id="safety">
-        <a href="categories/safety.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-safety-shoes.webp" alt="Safety" loading="lazy" decoding="async" width="367" height="350"></a>
+        <a href="categories/safety.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/safety.svg" alt="Safety" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/safety.html">Safety</a></h2>
         <p class="cat-index-count">18 products</p>
         <p class="cat-index-fam">Safety Shoes, Safety Harness, Safety Helmets</p>
       </div>
       <div class="cat-index-card" id="hvac">
-        <a href="categories/hvac.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-copper-coil.webp" alt="HVAC" loading="lazy" decoding="async" width="547" height="350"></a>
+        <a href="categories/hvac.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/hvac.svg" alt="HVAC" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/hvac.html">HVAC</a></h2>
         <p class="cat-index-count">19 products</p>
         <p class="cat-index-fam">Copper Coils &amp; Tubes, Pipe Insulation (Aerofoam), Sheet Insulation</p>
       </div>
       <div class="cat-index-card" id="lighting">
-        <a href="categories/lighting.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-track-light.webp" alt="Lighting" loading="lazy" decoding="async" width="471" height="350"></a>
+        <a href="categories/lighting.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/lighting.svg" alt="Lighting" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/lighting.html">Lighting</a></h2>
         <p class="cat-index-count">40 products</p>
         <p class="cat-index-fam">Track Lights, Panel Lights, Down Lights</p>
       </div>
       <div class="cat-index-card" id="pumps">
-        <a href="categories/pumps.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-centrifugal-pump.webp" alt="Pumps" loading="lazy" decoding="async" width="467" height="350"></a>
+        <a href="categories/pumps.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/pumps.svg" alt="Pumps" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/pumps.html">Pumps</a></h2>
         <p class="cat-index-count">16 products</p>
         <p class="cat-index-fam">Water Pumps (Centrifugal), Pressure Kit / Pressure Sets, Transfer Pumps</p>
       </div>
       <div class="cat-index-card" id="hardware">
-        <a href="categories/hardware.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-nails.webp" alt="Hardware" loading="lazy" decoding="async" width="525" height="350"></a>
+        <a href="categories/hardware.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/hardware.svg" alt="Hardware" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/hardware.html">Hardware</a></h2>
         <p class="cat-index-count">63 products</p>
         <p class="cat-index-fam">Steel Nails, Screws, Nuts &amp; Bolts</p>
       </div>
       <div class="cat-index-card" id="audio">
-        <a href="categories/audio.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-ahuja-amplifier-120w-100v.webp" alt="Audio &amp; PA Systems" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/audio.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/audio.svg" alt="Audio &amp; PA Systems" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/audio.html">Audio &amp; PA Systems</a></h2>
         <p class="cat-index-count">10 products</p>
         <p class="cat-index-fam">Ahuja Amplifier 120W 100V, Ceiling Mount Speaker 60W, Ahuja Headset Microphone</p>
       </div>
       <div class="cat-index-card" id="seals">
-        <a href="categories/seals.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-impeller-o-ring-teflon-ptfe.webp" alt="Seals &amp; O-Rings" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/seals.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/seals.svg" alt="Seals &amp; O-Rings" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/seals.html">Seals &amp; O-Rings</a></h2>
         <p class="cat-index-count">5 products</p>
         <p class="cat-index-fam">Impeller O-Ring Teflon (PTFE), Bearing Housing O-Ring Buna-N (NBR), O-Ring for Thrust Lab. Seal (Stat.) Viton (FKM)</p>
       </div>
       <div class="cat-index-card" id="drywall">
-        <a href="categories/drywall.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-gypsum-board-fire-proof.webp" alt="Drywall &amp; Gypsum" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/drywall.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/drywall.svg" alt="Drywall &amp; Gypsum" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/drywall.html">Drywall &amp; Gypsum</a></h2>
         <p class="cat-index-count">25 products</p>
         <p class="cat-index-fam">Gypsum Board Fire Proof 12MM, GI Track 72MM, GI Stud 70MM</p>
       </div>
       <div class="cat-index-card" id="adhesives">
-        <a href="categories/adhesives.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-fevicol-glue.webp" alt="Adhesives &amp; Sealants" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/adhesives.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/adhesives.svg" alt="Adhesives &amp; Sealants" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/adhesives.html">Adhesives &amp; Sealants</a></h2>
         <p class="cat-index-count">43 products</p>
         <p class="cat-index-fam">Fevicol Glue CA777, Asmaco Silicon GP White, Bison Kit 650ML</p>
       </div>
       <div class="cat-index-card" id="site-equipment">
-        <a href="categories/site-equipment.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-steel-bending-machine.webp" alt="Site Equipment" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/site-equipment.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/site-equipment.svg" alt="Site Equipment" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/site-equipment.html">Site Equipment</a></h2>
         <p class="cat-index-count">13 products</p>
         <p class="cat-index-fam">Steel Bending Machine, Steel Cutting Machine, Concrete Vibrator</p>
       </div>
       <div class="cat-index-card" id="formwork">
-        <a href="categories/formwork.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-metar-wing-8hole.webp" alt="Formwork &amp; Scaffolding" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/formwork.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/formwork.svg" alt="Formwork &amp; Scaffolding" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/formwork.html">Formwork &amp; Scaffolding</a></h2>
         <p class="cat-index-count">6 products</p>
         <p class="cat-index-fam">Metar Wing Connection 8HOLE 206, Metar Wing Connection 3HOLE 205, Metar Double Corner Connection 6HOLE 204</p>
       </div>
       <div class="cat-index-card" id="timber">
-        <a href="categories/timber.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/products/prod-white-wood-2x2.webp" alt="Timber &amp; Plywood" loading="lazy" decoding="async" width="562" height="350"></a>
+        <a href="categories/timber.html" tabindex="-1" aria-hidden="true"><img class="cat-index-img" src="assets/images/categories/timber.svg" alt="Timber &amp; Plywood" loading="lazy" decoding="async" width="600" height="288"></a>
         <h2 class="cat-index-title"><a href="categories/timber.html">Timber &amp; Plywood</a></h2>
         <p class="cat-index-count">5 products</p>
         <p class="cat-index-fam">White Wood 2X2 3.8MTR, Plywood 9MM, White Wood 3X3 3.8MTR</p>
@@ -1292,8 +1216,7 @@
   .cat-index-title a:hover { text-decoration: underline; }
   .cat-index-count { font-size: 14px; font-weight: 600; color: var(--grey-text); margin: 0 0 8px; }
   .cat-index-fam { font-size: 14.5px; line-height: 1.5; color: #444; margin: 0; }
-  .cat-index-img { display: block; width: calc(100% + 40px); height: auto; aspect-ratio: 514 / 350; object-fit: contain; background: #fff; margin: -20px -20px 14px; border-radius: 6px 6px 0 0; }
-  .search-row { padding-bottom: 14px; }
+  .cat-index-img { display: block; width: calc(100% + 40px); max-width: none; height: 130px; object-fit: contain; background: #fff; margin: -20px -20px 14px; border-radius: 6px 6px 0 0; }
   .sr-more { grid-column: 1 / -1; justify-self: center; }
   .trades { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 0 0 32px; padding: 0; list-style: none; }
   .trades li { border-left: 3px solid var(--green); padding: 4px 0 4px 14px; font-size: 14.5px; line-height: 1.9; }

@@ -21,11 +21,16 @@ Usage:
 import html
 import importlib.util
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
+import approvals
+from category_types import FRONT, PHOTOS, TYPES
+from product_enrichment import ENRICHMENT
 from products_data import PRODUCTS, CATEGORIES
+from product_options import OPTIONS
 from site_seo import SITE_URL, brand_status, display_brands, is_indexed, canonical_slug
 
 ROOT = Path(__file__).parent
@@ -75,6 +80,19 @@ NOUN = {
     "site-equipment": "site equipment", "switch": "switches and sockets", "timber": "timber and plywood", "tools": "tools",
 }
 
+# One tile per maker's wire: pages for one size and colour sit under the range page.
+VARIANTS = [
+    (r"rr-s-core-", "rr-s-core-2-5mm-red"), (r"mesc-s-core-", "mesc-s-core-cable-2-5mm-red"), (r"oman-s-core-", "oman-s-core-cable-2-5mm-red"),
+    (r"nci-s-core-", "nci-s-core-wire-2-5mm-red-100yrd"), (r"riyadh-lsf-s-core-", "riyadh-lsf-s-core-4mm-red"),
+    (r"elsewedy-s-core-", "elsewedy-450-750v-single-core-pvc-copper-wire"),
+]
+# Choices of the "Sort by" menu next to Recommended: {product slug: badge on its card}. A choice shows only when it has products.
+# OFFERS: only offers the owner gave, e.g. "Offer: AED 95". DEWA: only with a DEWA approval document for that product; note the document.
+OFFERS = {}
+DEWA = {}
+OTHER = "Other products"
+MM2 = [0.5, 0.75, 1, 1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240, 300, 400, 500, 630, 800, 1000]
+
 HUB_CSS = """
     .hub-sec { padding: 40px 0 0; }
     .hub-sec:last-of-type { padding-bottom: 56px; }
@@ -96,6 +114,69 @@ HUB_CSS = """
     .hub-grid img { display: block; width: 100%; height: auto; aspect-ratio: 514 / 350; object-fit: contain; background: #fff; }
     .hub-grid span { display: block; padding: 10px 12px; }
     .hub-faq p { font-size: 15.5px; line-height: 1.7; color: #444; max-width: 820px; }
+"""
+
+
+TYPE_CSS = """
+    .hub-types { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 12px; list-style: none; margin-top: 16px; }
+    .hub-types a { display: block; text-align: center; color: #222; text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+    .hub-types span { display: block; width: 104px; height: 104px; margin: 0 auto 8px; border: 1px solid #e3e8e6; border-radius: 50%; overflow: hidden; background: #fff; }
+    .hub-types a:hover span { border-color: #1A5C50; }
+    .hub-types img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hub-types img[src$=".svg"] { object-fit: contain; padding: 14px; }
+    .hub-types small, .hub-sub { color: #595959; font-weight: 400; font-size: 13px; }
+    .hub-cols { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .hub-filter { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; border: 1px solid #e3e8e6; border-radius: 6px; padding: 14px 16px; background: #fff; }
+    .hub-filter[hidden], .hub-type[hidden], .hub-grid li[hidden], .hub-more[hidden] { display: none; }
+    .hub-filter summary { font-size: 17px; font-weight: 700; cursor: pointer; }
+    .hub-filter p { font-size: 14px; color: #444; margin: 8px 0; }
+    .hub-filter fieldset { border: 0; border-top: 1px solid #e3e8e6; padding: 12px 0 4px; margin: 10px 0 0; }
+    .hub-filter legend { float: left; width: 100%; font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .hub-filter fieldset div { clear: both; max-height: 230px; overflow-y: auto; }
+    .hub-filter label { display: flex; align-items: center; gap: 9px; min-height: 30px; font-size: 14.5px; cursor: pointer; }
+    .hub-filter input { width: 17px; height: 17px; accent-color: #1A5C50; }
+    .hub-filter small { color: #595959; }
+    .hub-filter button, .hub-more { min-height: 44px; padding: 8px 16px; font: inherit; font-weight: 600; color: #1A5C50; background: #fff; border: 1px solid #1A5C50; border-radius: 4px; cursor: pointer; }
+    .hub-list { position: relative; }
+    .hub-filter[hidden] + .hub-list { grid-column: 1 / -1; }
+    .hub-list > :nth-child(1 of .hub-type:not([hidden])) { padding-top: 0; }
+    .hub-sort { position: absolute; top: -8px; right: 0; z-index: 20; width: 340px; font-size: 14.5px; }
+    .hub-sort[hidden] { display: none; }
+    .hub-sort summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 14px; list-style: none; cursor: pointer; background: #fff; border: 1px solid #8a9693; border-radius: 4px; }
+    .hub-sort summary::-webkit-details-marker { display: none; }
+    .hub-sort summary::after { content: ""; width: 8px; height: 8px; margin: -4px 2px 0 auto; border: solid #1A5C50; border-width: 0 2px 2px 0; transform: rotate(45deg); flex: none; }
+    .hub-sort[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
+    .hub-sort summary b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hub-sort div { position: absolute; top: calc(100% + 4px); left: 0; right: 0; padding: 6px 0; background: #fff; border: 1px solid #d5dcda; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.14); }
+    .hub-sort label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 14px; cursor: pointer; }
+    .hub-sort label:hover, .hub-sort label:has(:checked) { background: #eaf1ef; }
+    .hub-sort label:has(:checked) { font-weight: 600; }
+    .hub-sort label:has(:disabled) { color: #6b6b6b; background: none; cursor: default; }
+    .hub-sort input { width: 17px; height: 17px; flex: none; accent-color: #1A5C50; }
+    .hub-sort small { margin-left: auto; font-size: 13px; font-weight: 400; color: #595959; }
+    .hub-list > .hub-sort + .hub-type .hub-tiles { margin-top: 18px; }
+    .hub-type { padding-top: 36px; scroll-margin-top: 0; }
+    .hub-type .pd-h2 { margin-bottom: 0; }
+    .hub-more { margin-top: 14px; }
+    .hub-grid.hub-tiles { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    .hub-tiles li { border: 1px solid #e3e8e6; border-radius: 6px; background: #fff; overflow: hidden; }
+    .hub-tiles a { border: 0; border-radius: 0; height: auto; }
+    .hub-tiles .hub-sub { padding: 0 12px 10px; }
+    .hub-tiles a span + .hub-sub { margin-top: -4px; }
+    .hub-tiles a .hub-mark { display: inline-block; margin: 0 0 10px 12px; padding: 3px 9px; border-radius: 3px; background: #1A5C50; color: #fff; font-size: 12.5px; }
+    .hub-tiles details { border-top: 1px solid #e3e8e6; font-size: 14px; }
+    .hub-tiles summary { padding: 12px; cursor: pointer; font-weight: 600; color: #333; }
+    .hub-tiles details a { padding: 8px 12px; font-size: 14px; font-weight: 400; text-decoration: underline; }
+    @media (max-width: 860px) {
+      .hub-cols { grid-template-columns: minmax(0, 1fr); }
+      .hub-filter { position: static; max-height: none; }
+      .hub-filter label { min-height: 44px; }
+    }
+    @media (max-width: 640px) {
+      .hub-sort { position: relative; top: 0; width: auto; margin-bottom: 18px; }
+      .hub-types { grid-template-columns: repeat(3, 1fr); }
+      .hub-grid.hub-tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+    }
 """
 
 
@@ -123,12 +204,165 @@ def card_img(p):
     return f"assets/images/products/{p.get('card_image', p['image'])}"
 
 
-def card(p):
-    """Product tile with a lazy photo; width/height stop layout shift."""
+def mm2(p):
+    """Conductor sizes a product covers, from its choices or its size lines. A range (1.5 to 630) counts every standard size in it."""
+    if p["category"] != "cables":
+        return []
+    choices = " ; ".join(c for _, cs, _ in OPTIONS.get(p["slug"], []) for c in cs if "mm²" in c)
+    text = choices or " ; ".join(s for s in p["sizes"] if "mm²" in s and re.match(r"Sizes:|Conductor size:|Specification:|Stranded|Solid|Flexible|Welding cable:|Rubber flexible|Panel wire:|Battery cable:", s))
+    text = re.sub(r"(\d)/[\d.]+", r"\1", text.replace("mm²", ""))
+    num, got = r"(\d+(?:\.\d+)?)", set()
+    for part in re.split(r";", text):
+        spans = re.findall(num + r"\s*(?:to|–)\s*" + num, part)
+        top = re.search(r"up to " + num, part)
+        if top and spans:                              # "1.5 to 4 (control), up to 300 (power)"
+            spans.append((spans[0][0], top[1]))
+        got |= {m for a, b in spans for m in MM2 if float(a) <= m <= float(b)}
+        if not spans:                                  # a list or one size: "1.5, 2.5 and 4", "4 core, 50"
+            got |= {float(n) for n in re.findall(num + r"(?!\s*(?:core|[\d.V]))", part) if float(n) in MM2}
+    return sorted(got)
+
+
+def photo_of(name, ps, items):
+    """The product whose picture stands for a type: the chosen one, else the first with a picture of its own."""
+    chosen = next((p for p in ps if p["slug"] in PHOTOS), None)
+    used = [card_img(p) for p in items]
+    return chosen or next((p for p in ps if used.count(card_img(p)) == 1), ps[0])
+
+
+def groups(cat_slug, items):
+    """[(type, photo product, [(product, its size and colour pages)])] in the order shown."""
+    by_slug = {p["slug"]: p for p in items}
+    under = {}
+    for p in items:
+        main = next((m for pat, m in VARIANTS if re.match(pat, p["slug"])), None)
+        if main in by_slug and main != p["slug"]:
+            under.setdefault(main, []).append(p)
+    held = {p["slug"] for ps in under.values() for p in ps}
+    out = {}
+    for p in items:
+        if p["slug"] in held:
+            continue
+        name = next((n for n, pat in TYPES.get(cat_slug, []) if re.search(pat, p["slug"])), OTHER)
+        if name == OTHER:
+            print(f"  {p['slug']}: no type in category_types.py, shown under {OTHER}")
+        out.setdefault(name, []).append((p, under.get(p["slug"], [])))
+    front = FRONT.get(cat_slug, [])
+    order = sorted(out, key=lambda n: (n == OTHER, front.index(n) if n in front else len(front), -len(out[n])))
+    return [(n, photo_of(n, [p for p, _ in out[n]], items), out[n]) for n in order]
+
+
+def marks_of(p):
+    """{sort choice: badge, or "" for no badge}. BASEC and the vendor list come from approvals.py, which holds the sources."""
+    pdf = ENRICHMENT.get(p["slug"], {}).get("submittal")
+    proof = approvals.cell(Path(pdf).name) if pdf else []
+    out = {k: t[p["slug"]] for k, t in (("offer", OFFERS), ("dewa", DEWA)) if p["slug"] in t}
+    if approvals.certificate(p["slug"]) or any(x.startswith("BASEC certificate") for x in proof):
+        out["basec"] = "BASEC certificate"
+    if any(x.startswith(approvals.DM) for x in proof):
+        out["dm"] = ""                                 # the maker is listed, not the product: no badge
+    return out
+
+
+def tile(p, variants):
     src = card_img(p)
     w, h = gpp.img_size(src)
-    return (f'<li><a href="../products/{p["slug"]}.html"><img src="../{src}" alt="{esc(p["name"])}" '
-            f'loading="lazy" decoding="async" width="{w}" height="{h}"><span>{esc(p["name"])}</span></a></li>')
+    sizes = sorted({m for q in [p, *variants] for m in mm2(q)})
+    brands = list(dict.fromkeys(b for q in [p, *variants] for b in display_brands(q)))
+    span = f"{sizes[0]:g} to {sizes[-1]:g} mm²" if len(sizes) > 1 else f"{sizes[0]:g} mm²" if sizes else ""
+    sub = " · ".join(x for x in (", ".join(display_brands(p)), span) if x)
+    more = (f'<details><summary>{len(variants)} single sizes and colours</summary>'
+            + "".join(f'<a href="../products/{v["slug"]}.html">{esc(v["name"])}</a>' for v in variants) + "</details>") if variants else ""
+    marks = marks_of(p)
+    badges = "".join(f'<span class="hub-mark">{esc(b)}</span>' for b in marks.values() if b)
+    return (f'<li data-marks="{" ".join(marks)}" data-brand="{esc("|".join(brands).lower())}" data-mm="{" ".join(f"{m:g}" for m in sizes)}"><a href="../products/{p["slug"]}.html">'
+            f'<img src="../{src}" alt="" loading="lazy" decoding="async" width="{w}" height="{h}"><span>{esc(p["name"])}</span>'
+            f'<span class="hub-sub">{esc(sub)}</span>{badges}</a>{more}</li>')
+
+
+FILTER_JS = """<script>
+(function () {
+  var box = document.querySelector('.hub-filter'), out = box.querySelector('p');
+  function ticked(name) { return [].map.call(box.querySelectorAll('[name=' + name + ']:checked'), function (i) { return i.value; }); }
+  function any(want, has) { return !want.length || want.some(function (v) { return has.indexOf(v) > -1; }); }
+  var types = [].slice.call(document.querySelectorAll('.hub-type')), open = {}, FIRST = 8;
+  function show() {
+    var brand = ticked('brand'), size = ticked('size'), cert = ticked('cert'), on = brand.length || size.length || cert.length, total = 0;
+    types.forEach(function (t) {
+      var n = 0, more = t.querySelector('.hub-more');
+      [].forEach.call(t.querySelectorAll('.hub-grid > li'), function (li) {
+        var ok = any(brand, li.dataset.brand.split('|')) && any(size, li.dataset.mm.split(' ')) && any(cert, li.dataset.marks.split(' '));
+        if (ok) n++;
+        li.hidden = !ok || (!on && !open[t.id] && n > FIRST);
+      });
+      total += n;
+      t.hidden = !n;
+      more.hidden = !!on || open[t.id] || n <= FIRST;
+    });
+    out.textContent = total ? total + (total === 1 ? ' product' : ' products') : 'No product matches. Change the filter.';
+  }
+  box.onchange = show;
+  box.querySelector('button').onclick = function () { [].forEach.call(box.querySelectorAll(':checked'), function (i) { i.checked = false; }); show(); };
+  /* Puts the products with the chosen mark (offer, dewa) first inside each type. */
+  var sort = document.querySelector('.hub-sort'), first = new Map();
+  [].forEach.call(document.querySelectorAll('.hub-type .hub-grid > li'), function (li, i) {
+    first.set(li, i);
+  });
+  sort.onchange = function (e) {
+    var mark = e.target.value;
+    sort.querySelector('b').textContent = e.target.parentNode.querySelector('span').textContent;
+    function rank(li) { return mark && li.dataset.marks.split(' ').indexOf(mark) > -1 ? 0 : 1; }
+    types.forEach(function (t) {
+      var ul = t.querySelector('.hub-grid');
+      ul.append.apply(ul, [].slice.call(ul.children).sort(function (x, y) {
+        return rank(x) - rank(y) || first.get(x) - first.get(y);
+      }));
+    });
+    show();
+  };
+  sort.onclick = function (e) { if (e.detail && e.target.closest('label') && e.target.tagName !== 'INPUT') setTimeout(function () { sort.open = false; }); };
+  document.addEventListener('click', function (e) { if (!sort.contains(e.target)) sort.open = false; });
+  sort.onkeydown = function (e) { if (sort.open && (e.key === 'Escape' || e.key === 'Enter' && e.target.tagName === 'INPUT')) { e.preventDefault(); sort.open = false; sort.querySelector('summary').focus(); } };
+  types.forEach(function (t) {
+    t.querySelector('.hub-more').onclick = function () {
+      open[t.id] = true; show();
+      t.querySelectorAll('.hub-grid > li')[FIRST].querySelector('a').focus();
+    };
+  });
+  box.open = matchMedia('(min-width: 861px)').matches;       // phones start with the filter closed
+  box.hidden = !box.querySelector('input'); sort.hidden = sort.querySelectorAll('input').length < 2; show();
+})();
+</script>"""
+
+
+def grouped_parts(cat_slug, items, brands):
+    """Type pictures, brand and size filters, then the products under each type."""
+    gs = groups(cat_slug, items)
+    anchor = lambda n: re.sub(r"[^a-z]+", "-", n.lower()).strip("-")
+    types = "".join(f'<li><a href="#{anchor(n)}"><span><img src="../{card_img(p)}" alt="" width="104" height="104"></span>{esc(n)}<br><small>{len(ts)} product{"s"[:len(ts) != 1]}</small></a></li>'
+                    for n, p, ts in gs)
+    tiles = [(set(b.lower() for q in [p, *vs] for b in display_brands(q)), {m for q in [p, *vs] for m in mm2(q)}) for _, _, ts in gs for p, vs in ts]
+    box = lambda name, v, t, n: f'<label><input type="checkbox" name="{name}" value="{esc(v)}"><span>{esc(t)} <small>({n})</small></span></label>'
+    by_brand = "".join(box("brand", b.lower(), b, sum(b.lower() in bs for bs, _ in tiles)) for b in sorted(brands, key=str.lower))
+    by_size = "".join(box("size", f"{m:g}", f"{m:g} mm²", sum(m in ms for _, ms in tiles)) for m in sorted(set().union(*(ms for _, ms in tiles))))
+    tally = [k for _, _, ts in gs for p, _ in ts for k in marks_of(p)]
+    by_cert = "".join(box("cert", v, t, tally.count(v)) for v, t in (("basec", "BASEC"), ("dewa", "DEWA approved")) if v in tally)
+    marks = '<label><input type="radio" name="sort" value="" checked><span>Recommended</span></label>'
+    for value, label in (("offer", "Offers"), ("dewa", "DEWA approved"), ("basec", "BASEC certificate"), ("dm", "Dubai Municipality listed maker")):
+        n = tally.count(value)
+        if n or os.environ.get("SAMPLE") and value in ("offer", "dewa"):          # SAMPLE, local preview only: also shows the choices that have no products yet
+            marks += (f'<label><input type="radio" name="sort" value="{value}"{"" if n else " disabled"}><span>{label}</span><small>{n or "none yet"}</small></label>')
+    parts = [f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">Choose a type</h2><ul class="hub-types">{types}</ul></div></section>',
+             '<section class="hub-sec"><div class="container hub-cols"><details class="hub-filter" hidden><summary>Filter</summary><p role="status"></p><button type="button">Clear</button>'
+             + (f'<fieldset><legend>Certificate</legend><div>{by_cert}</div></fieldset>' if by_cert else "")
+             + f'<fieldset><legend>Brand</legend><div>{by_brand}</div></fieldset>'
+             + (f'<fieldset><legend>Conductor size</legend><div>{by_size}</div></fieldset>' if by_size else "") + '</details><div class="hub-list">'
+             f'<details class="hub-sort" hidden><summary>Sort by: <b>Recommended</b></summary><div role="radiogroup" aria-label="Sort by">{marks}</div></details>']
+    for n, _, ts in gs:
+        parts.append(f'<div class="hub-type" id="{anchor(n)}"><h2 class="pd-h2">{esc(n)}</h2><ul class="hub-grid hub-tiles">'
+                     + "".join(tile(p, vs) for p, vs in ts) + f'</ul><button type="button" class="hub-more" hidden>Show all {len(ts)} products</button></div>')
+    parts.append("</div></div></section>" + FILTER_JS)
+    return parts
 
 
 def write_search_index():
@@ -159,21 +393,19 @@ def render(cat_slug):
     if not items:
         return None
     families = [p for p in items if brand_status(p) == "curated"]
-    singles = [p for p in items if brand_status(p) != "curated"]
 
     brands = []
     for p in items:
         for b in display_brands(p):
-            if b not in brands:
+            if b.lower() not in [x.lower() for x in brands]:
                 brands.append(b)
 
     url = f"{SITE_URL}/categories/{cat_slug}.html"
     title = f"{title_name} Supplier in Ajman, UAE | Buildora"
-    fam_names = ", ".join(p["name"] for p in families[:5])
+    how = "filter by brand and conductor size" if cat_slug == "cables" else "filter by brand"
+    choose = f"Choose a type, or {how}." if brands else "Choose a type."
     intro = (f"Buildora Materials supplies {NOUN[cat_slug]} from Ajman to contractors across the UAE. "
-             f"This page lists {len(items)} items")
-    intro += f", from {fam_names}" if fam_names else ""
-    intro += ". Each links to its own page with sizes and a quotation request."
+             f"{choose} Each product page has the sizes and a quotation request.")
     meta_opts = []
     for k in (4, 3, 2, 1):
         fam = ", ".join(p["name"].lower() for p in families[:k])
@@ -204,27 +436,13 @@ def render(cat_slug):
         return (f'<tr><td><a href="../products/{p["slug"]}.html">{esc(p["name"])}</a></td>'
                 f"<td>{esc(b)}</td><td>{spec_cell(p)}</td></tr>")
 
-    def row_single(p):
-        b = ", ".join(display_brands(p)) or "—"
-        return f'<tr><td><a href="../products/{p["slug"]}.html">{esc(p["name"])}</a></td><td>{esc(b)}</td></tr>'
-
     parts = []
     parts.append(f'<section class="hub-sec"><div class="container"><p class="hub-lead">{esc(intro)}</p></div></section>')
-    parts.append(f'<section class="hub-sec"><div class="container"><h2 class="pd-h2">All {esc(title_name.lower())} products</h2><ul class="hub-grid">'
-                 + "".join(card(p) for p in items)
-                 + "</ul></div></section>")
-    if brands:
-        chips = "".join(f'<span class="pd-brand">{esc(b)}</span>' for b in brands)
-        parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Brands on these products</h2>'
-                     f'<div class="hub-brands">{chips}</div></div></section>')
+    parts += grouped_parts(cat_slug, items, brands)
     if families:
         parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Product types and specifications</h2>'
                      '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Brands</th><th>Specifications</th></tr></thead><tbody>'
                      + "".join(row_family(p) for p in families) + "</tbody></table></div></div></section>")
-    if singles:
-        parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Individual items and sizes</h2>'
-                     '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Item</th><th>Brand</th></tr></thead><tbody>'
-                     + "".join(row_single(p) for p in singles) + "</tbody></table></div></div></section>")
     if guides:
         parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Guides</h2><ul class="hub-guides">'
                      + "".join(f'<li><a href="..{u}">{esc(t)}</a></li>' for u, t in guides) + "</ul></div></section>")
@@ -274,7 +492,7 @@ def render(cat_slug):
 
   {ld}
 
-  {fonts}<style>{STYLE}{HUB_CSS}</style>
+  {fonts}<style>{STYLE}{HUB_CSS}{TYPE_CSS}</style>
 
   {clarity}</head>
 {top}<main id="main-content">

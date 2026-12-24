@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -459,7 +468,7 @@ function quoteOptions(btn, toList) {
         <script>fitOptions(document.querySelector('.pd-options'));</script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V</td></tr><tr><th>Insulation</th><td>Cross-linked LSHF type EI 5</td></tr><tr><th>Stranded H07Z-R</th><td>1.5 to 630 mm²; OC 063104xx to 000631xx22</td></tr><tr><th>Solid H07Z-U</th><td>1.5 to 10 mm²; OC 063004xx to OC 063008xx</td></tr><tr><th>Flexible H07Z-K</th><td>1.5 to 300 mm²; OC 063504xx to 000635xx19</td></tr><tr><th>Colour in the code, xx</th><td>01 green and yellow, 02 blue, 03 black, 05 red, 06 yellow</td></tr><tr><th>Diameter, H07Z-R</th><td>2.5 mm² 3.7, 4 mm² 4.2, 6 mm² 4.8, 10 mm² 6 mm</td></tr><tr><th>Weight, H07Z-R</th><td>2.5 mm² 35, 4 mm² 50, 6 mm² 70, 10 mm² 115 kg/km</td></tr><tr><th>DC resistance, H07Z-R</th><td>2.5 mm² 7.41, 4 mm² 4.61, 6 mm² 3.08 Ω/km</td></tr><tr><th>Packing, H07Z-R</th><td>100 coils to 35 mm²; drums above</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V</td></tr><tr><th>Insulation</th><td>Cross-linked LSHF type EI 5</td></tr><tr><th>Stranded H07Z-R</th><td>1.5 to 630 mm²; OC 063104xx to 000631xx22</td></tr><tr><th>Solid H07Z-U</th><td>1.5 to 10 mm²; OC 063004xx to OC 063008xx</td></tr><tr><th>Flexible H07Z-K</th><td>1.5 to 300 mm²; OC 063504xx to 000635xx19</td></tr><tr><th>Colour in the code, xx</th><td>01 green and yellow, 02 blue, 03 black, 05 red, 06 yellow</td></tr><tr><th>Diameter, H07Z-R</th><td>2.5 mm² 3.7, 4 mm² 4.2, 6 mm² 4.8, 10 mm² 6 mm</td></tr><tr><th>Weight, H07Z-R</th><td>2.5 mm² 35, 4 mm² 50, 6 mm² 70, 10 mm² 115 kg/km</td></tr><tr><th>DC resistance, H07Z-R</th><td>2.5 mm² 7.41, 4 mm² 4.61, 6 mm² 3.08 Ω/km</td></tr><tr><th>Packing, H07Z-R</th><td>100 coils to 35 mm²; drums above</td></tr><tr><th>Certificate</th><td>BASEC certificate 242/001/003, BS EN 50525-3-41, stranded H07Z-R 1.5 to 400 mm², valid to 19 February 2027. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Lighting, socket and power circuits of buildings, in conduit or trunking.</li><li>Internal wiring of switchgear and control panels.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 50525-3-41</li><li>Flame test IEC 60332-1-2</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Not accepted in the Northern Emirates: solid conductor types (H07Z-U). Solid core cables are not permitted there (FEWA 2020). DEWA and the Dubai Building Code also ask for stranded copper in fixed wiring. Order the stranded type.</li><li>Dubai: LSF insulated stranded copper cable suits the rule for fixed wiring (Dubai Building Code G.4.7.1). The code defines LSF as class Cca-s1b,d2,a2 to BS EN 13501-6: the maker&#x27;s pages do not state this class, so ask for the test report.</li><li>Colours for fixed wiring: red, yellow and blue phases, black neutral, green and yellow earth (DEWA 2017; DoE EWR 2020; FEWA 2020).</li><li>Temperature: derate the cable for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>The catalogue prints no current ratings for these wires: ask the maker for them.</li><li>The conductor diameter printed for 2.5 mm² stranded (12.0 mm) is a misprint: it is larger than the whole wire.</li><li>The catalogue prints the coil unit as yards for one type and as metres for the others: confirm the coil length.</li><li>The photo shows black and green and yellow stranded wires.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">

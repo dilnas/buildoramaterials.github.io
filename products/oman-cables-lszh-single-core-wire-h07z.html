@@ -86,6 +86,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&display=swap"/></noscript>
 
+  <link rel="stylesheet" href="/assets/css/site-search.css"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -346,6 +347,14 @@
   </div>
 </div>
 
+<!-- SITE SEARCH -->
+<div class="site-search"><div class="container"><form action="/products.html" role="search">
+  <input type="search" name="q" required placeholder="Search all products" aria-label="Search all products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-search-list"><button type="submit">Search</button>
+  <ul id="site-search-list" role="listbox" aria-label="Suggested products" hidden></ul>
+</form></div></div>
+<script src="/js/search.js" defer></script><script src="/js/site-search.js" defer></script>
+<!-- /SITE SEARCH -->
+
 <main id="main-content">
 <!-- PAGE HEADER -->
 <div class="page-header">
@@ -458,7 +467,7 @@ function quoteOptions(btn, toList) {
 </script>
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
-        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V</td></tr><tr><th>Insulation</th><td>LSZH type EI 5</td></tr><tr><th>Highest operating temperature</th><td>90 °C</td></tr><tr><th>Stranded, class 2</th><td>H07Z-R, 1.5 to 630 mm²</td></tr><tr><th>Solid, class 1</th><td>H07Z-U, 1.5 to 10 mm²</td></tr><tr><th>Flexible, class 5</th><td>H07Z-K, 1.5 to 10 mm²</td></tr><tr><th>Rating, H07Z-R</th><td>2.5 mm² 28 A, 4 mm² 37 A, 6 mm² 48 A, 10 mm² 66 A</td></tr><tr><th>Rating conditions</th><td>30 °C, enclosed in metal conduit, 3 phase AC</td></tr><tr><th>Largest diameter, H07Z-R</th><td>2.5 mm² 4.1, 4 mm² 4.7, 6 mm² 5.4, 10 mm² 7.0 mm</td></tr><tr><th>Packing</th><td>Coils or spools of 100 yard or 500 m; drums of 1,000 m and above</td></tr></table>
+        <table class="pd-spec"><tr><th>Voltage</th><td>450/750 V</td></tr><tr><th>Insulation</th><td>LSZH type EI 5</td></tr><tr><th>Highest operating temperature</th><td>90 °C</td></tr><tr><th>Stranded, class 2</th><td>H07Z-R, 1.5 to 630 mm²</td></tr><tr><th>Solid, class 1</th><td>H07Z-U, 1.5 to 10 mm²</td></tr><tr><th>Flexible, class 5</th><td>H07Z-K, 1.5 to 10 mm²</td></tr><tr><th>Rating, H07Z-R</th><td>2.5 mm² 28 A, 4 mm² 37 A, 6 mm² 48 A, 10 mm² 66 A</td></tr><tr><th>Rating conditions</th><td>30 °C, enclosed in metal conduit, 3 phase AC</td></tr><tr><th>Largest diameter, H07Z-R</th><td>2.5 mm² 4.1, 4 mm² 4.7, 6 mm² 5.4, 10 mm² 7.0 mm</td></tr><tr><th>Packing</th><td>Coils or spools of 100 yard or 500 m; drums of 1,000 m and above</td></tr><tr><th>Certificate</th><td>BASEC certificate 158/002/002, BS EN 50525-3-41, stranded H07Z-R 1.5 to 630 mm² and solid H07Z-U 1.5 to 10 mm², valid to 22 October 2027. Other types and sizes are not covered.</td></tr></table>
         <h2 class="pd-h2">Applications</h2><ul class="pd-sizes"><li>Lighting, socket and power circuits of buildings, in conduit or trunking.</li><li>Internal wiring of switchgear and control panels.</li></ul><h2 class="pd-h2">Standards</h2><ul class="pd-sizes"><li>BS EN 50525-3-41</li></ul><h2 class="pd-h2">Technical Notes</h2><ul class="pd-sizes"><li>Not accepted in the Northern Emirates: solid conductor types (H07Z-U). Solid core cables are not permitted there (FEWA 2020). DEWA and the Dubai Building Code also ask for stranded copper in fixed wiring. Order the stranded type.</li><li>Dubai: LSF insulated stranded copper cable suits the rule for fixed wiring (Dubai Building Code G.4.7.1). The code defines LSF as class Cca-s1b,d2,a2 to BS EN 13501-6: the maker&#x27;s pages do not state this class, so ask for the test report.</li><li>Colours for fixed wiring: red, yellow and blue phases, black neutral, green and yellow earth (DEWA 2017; DoE EWR 2020; FEWA 2020). The maker supplies colours to the project requirement.</li><li>Temperature: the ratings are for 30 °C. Derate them for 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern Emirates (FEWA 2020).</li><li>The maker prints no order code: state the type, size, colour and length with the order.</li><li>The diameters printed for 500 mm² (28.2 mm) and 630 mm² (4.5 mm) are smaller than for 400 mm² (34.3 mm): confirm them with the maker.</li><li>The photo shows a green and yellow stranded wire.</li></ul><h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the manufacturer's own pages. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
         <div class="pd-docs">
