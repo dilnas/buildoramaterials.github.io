@@ -3769,18 +3769,6 @@ PRODUCTS = [
         "sizes": ['Specification: 75MM, 40MM', 'Brand: Cosmo', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
-        "slug": 'unitech-gi-cable-tray-100x50x1mm',
-        "wa_name": 'Unitech GI Cable Tray 100X50X1MM',
-        "category": 'cable-management', "image": 'unitech-gi-cable-tray-100x50.webp',
-        "name": 'Unitech GI Cable Tray 100X50X1MM',
-        "detail": '100 x 50 x 1 mm cable management accessory',
-        "price": 52,
-        "unit": "Nos",
-        "brands": ['Unitech'],
-        "description": 'Unitech GI Cable Tray 100X50X1MM from Unitech — a cable management accessory supplied by Buildora Materials. Specification: 100 x 50 x 1 mm. Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems. Supplied for UAE electrical and ELV installation works.',
-        "sizes": ['Specification: 100 x 50 x 1 mm', 'Brand: Unitech', 'Used to route, protect, terminate and secure electrical cables in conduit, trunking and containment systems.', 'Supplied for UAE electrical and ELV installation works.'],
-    },
-    {
         "slug": 'oman-armoured-cable-50mmx4c',
         "wa_name": 'Oman Armoured Cable 50MMX4C',
         "category": 'cables', "image": 'prod-xlpe-cable.webp',

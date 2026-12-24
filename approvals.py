@@ -58,8 +58,8 @@ def _first(table, name):
 def found(name):
     """What the public lists show for this PDF; empty when nothing was found."""
     out = []
-    cable = name.startswith(("ducab-", "elsewedy-"))
-    if name.startswith("ducab-"):
+    cable = name.startswith(("ducab-", "elsewedy-")) and not name.startswith("ducab-connect-")   # lugs are not on the cable list
+    if cable and name.startswith("ducab-"):
         kind = ("instrumentation cables" if "bs-5308" in name else "control cables" if "control" in name or "auxiliary" in name
                 else "3.3 kV cables" if "3-3kv" in name else "wires" if "duflex" in name or "wiring" in name else "LV cables")
         out.append(DM + kind)

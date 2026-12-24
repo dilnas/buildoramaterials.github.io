@@ -425,7 +425,6 @@ Unifix HDG 10mm,hardware,,
 Unifix HDG 12mm,hardware,,
 Unistruct Channel Plain 41x41x2.5mmx3m,cable-management,,
 Unistruct Channel Slotted 41x41x2.5mmx3m,cable-management,,
-Unitech GI Cable Tray 100X50X1MM,cable-management,unitech-gi-cable-tray-100x50x1mm,
 Velcro Ties 10mm 10m,cable-management,,
 Volt Cable Tie 250 x 3.6 Black,cable-management,,
 Volt Cable Tie 300 x 3.6 Black / Yuvix/Gowel,cable-management,,
@@ -1662,3 +1661,28 @@ Schneider Ultimate Screwless 13 A Double Pole Sockets,switch,schneider-ultimate-
 "Schneider Ultimate Screwless Switches, 16 AX and 20 AX",switch,schneider-ultimate-screwless-switches,schneider-ultimate-screwless-switches-technical-submittal.pdf
 "Gewiss IEC 309 Plug and Connector, 16 A 2P+E",electrical,gewiss-iec-309-16a-plug-and-connector-ip67,gewiss-iec-309-16a-plug-and-connector-ip67-technical-submittal.pdf
 "alfanar SB Steel Enclosure, Single Door, IP66",electrical,alfanar-sb-steel-enclosure-ip66,alfanar-sb-steel-enclosure-ip66-technical-submittal.pdf
+"Unitech C-Channel Strut, 41 x 21 to 41 x 82 mm",cable-management,unitech-c-channel-strut,unitech-c-channel-strut-technical-submittal.pdf
+"Unitech Threaded Rod, M6 to M20",cable-management,unitech-threaded-rod,unitech-threaded-rod-technical-submittal.pdf
+"Unitech Perforated Cable Tray, 50 to 1000 mm",cable-management,unitech-gi-cable-tray-100x50x1mm,unitech-gi-cable-tray-100x50x1mm-technical-submittal.pdf
+"Unitech Steel Cable Ladder, 150 to 900 mm",cable-management,unitech-cable-ladder,unitech-cable-ladder-technical-submittal.pdf
+"Unitech Steel Cable Trunking, 1, 2 and 3 Compartments",cable-management,unitech-cable-trunking,unitech-cable-trunking-technical-submittal.pdf
+"Unitech Underfloor Trunking, Flush and Screed",cable-management,unitech-underfloor-trunking,unitech-underfloor-trunking-technical-submittal.pdf
+"Uniduct Heavy Gauge PVC Conduit, 16 to 50 mm",cable-management,uniduct-heavy-gauge-pvc-conduit,uniduct-heavy-gauge-pvc-conduit-technical-submittal.pdf
+Uniduct PVC Conduit Fittings and Junction Boxes,cable-management,uniduct-pvc-conduit-fittings,uniduct-pvc-conduit-fittings-technical-submittal.pdf
+MPI Atlas uPVC Duct Pipe and Fittings,cable-management,mpi-atlas-upvc-duct-pipe,mpi-atlas-upvc-duct-pipe-technical-submittal.pdf
+"BICC Components Cable Glands BW, CW and E1W",cable-management,bicc-components-armoured-cable-gland-bw-cw-e1w,bicc-components-armoured-cable-gland-bw-cw-e1w-technical-submittal.pdf
+BICC Components A2 Cable Gland for Unarmoured Cable,cable-management,bicc-components-a2-cable-gland-unarmoured,bicc-components-a2-cable-gland-unarmoured-technical-submittal.pdf
+"Ducab Connect Copper Cable Lugs, 1.5 to 1000 mm²",cable-management,ducab-connect-copper-compression-terminal,ducab-connect-copper-compression-terminal-technical-submittal.pdf
+"Bicon Aluminium Cable Cleats, 370 Series",cable-management,bicon-aluminium-cable-cleat-370-series,bicon-aluminium-cable-cleat-370-series-technical-submittal.pdf
+"Cellpack Heat Shrink Tube SR1F, SR2 and SRH2",cable-management,cellpack-heat-shrink-tube-sr1f-sr2-srh2,cellpack-heat-shrink-tube-sr1f-sr2-srh2-technical-submittal.pdf
+"Cellpack SMHA4 Joint for Armoured Cable, 0.6/1 kV",cable-management,cellpack-smha4-heat-shrink-cable-joint-armoured,cellpack-smha4-heat-shrink-cable-joint-armoured-technical-submittal.pdf
+Cellpack No. 128 PVC Insulation Tape,cable-management,cellpack-no-128-pvc-insulation-tape,cellpack-no-128-pvc-insulation-tape-technical-submittal.pdf
+Hager BA7A Slotted Panel Trunking,cable-management,hager-ba7a-slotted-panel-trunking,hager-ba7a-slotted-panel-trunking-technical-submittal.pdf
+Marshall-Tufflex Heavy Gauge PVC-U Conduit,cable-management,marshall-tufflex-heavy-gauge-pvcu-conduit,marshall-tufflex-heavy-gauge-pvcu-conduit-technical-submittal.pdf
+Marshall-Tufflex Mini Trunking and Cornice Trunking,cable-management,marshall-tufflex-mini-and-cornice-trunking,marshall-tufflex-mini-and-cornice-trunking-technical-submittal.pdf
+Barton Flexible Steel Conduit and Fittings,cable-management,barton-flexible-conduit-and-fittings,barton-flexible-conduit-and-fittings-technical-submittal.pdf
+"SHIELD GI Conduit, Heavy Gauge, Class 4",cable-management,shield-gi-conduit-bs-4568-heavy-gauge-class-4,shield-gi-conduit-bs-4568-heavy-gauge-class-4-technical-submittal.pdf
+"Weidmüller Wire End Ferrules, 1 to 4 mm²",switch,weidmuller-h-series-wire-end-ferrules,weidmuller-h-series-wire-end-ferrules-technical-submittal.pdf
+"Weidmüller DIN Rail Terminals WDU, WPE and WSI",switch,weidmuller-w-series-din-rail-terminals,weidmuller-w-series-din-rail-terminals-technical-submittal.pdf
+"Weidmüller TS 35 DIN Rail, End Plate and End Bracket",switch,weidmuller-ts35-din-rail-end-plate-bracket,weidmuller-ts35-din-rail-end-plate-bracket-technical-submittal.pdf
+"Walraven Rubber Support Insert, 25 mm",hvac,walraven-rubber-support-insert-25mm,walraven-rubber-support-insert-25mm-technical-submittal.pdf
