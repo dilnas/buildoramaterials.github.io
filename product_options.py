@@ -150,6 +150,9 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Decoduct catalogue photos of the second type
+PHOTOS["dd-coupler-25mm"] = {("Type", "Expansion coupler"): "assets/images/products/extra/decoduct-expansion-coupler.webp"}
+PHOTOS["dd-saddle-clip-25mm"] = {("Type", "Round spring clip"): "assets/images/products/extra/decoduct-round-spring-clip.webp"}
 # RAKtherm catalogue photos of each colour
 _RAK = {'rak-upvc-elbow-50mm-x-90': 'elbow',
         'rak-upvc-elbow-3-x-90': 'elbow',

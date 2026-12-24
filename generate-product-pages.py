@@ -635,7 +635,8 @@ def render(product):
         enrich_html += f'<p class="pd-desc"><a href="{esc(extra["datasheet"])}">Download the datasheet (PDF)</a></p>'
     submittal_html = ""
     if extra.get("submittal"):
-        proof = approvals.cell(Path(extra["submittal"]).name)
+        # the PDF covers one maker: on a page with several, its listing would seem to cover the others
+        proof = [] if len(product.get("brands") or []) > 1 and "This PDF covers" in extra.get("submittal_docs", "") else approvals.cell(Path(extra["submittal"]).name)
         if proof:
             text = ("<br>".join(esc(x) + "." for x in proof)
                     + "<br><small>Checked 24 December 2026. A maker on a list is not an approval of the product: "

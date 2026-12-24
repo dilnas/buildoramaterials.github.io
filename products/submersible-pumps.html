@@ -426,7 +426,7 @@
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Submersible Pumps" data-unit="" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Submersible Pumps" data-unit="pcs" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity (pcs)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -466,9 +466,11 @@ function quoteOptions(btn, toList) {
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <ul class="pd-sizes"><li>Brands: Grundfos, ESPA</li><li>Flow rate: up to 500 LPM</li><li>Head: up to 150m (borehole), up to 20m (drainage)</li><li>Power: 0.37kW–15kW</li><li>Material: stainless steel housing and impellers</li></ul>
-        
+        <h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the maker's pages. This PDF covers ESPA Acuaria submersible pumps. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
-        
+        <div class="pd-docs">
+          <a class="btn btn-green-outline" href="../assets/submittals/espa-acuaria-submersible-pump-technical-submittal.pdf" download style="margin-top:12px">Download Technical Submittal (PDF, 0.7 MB)</a>
+        </div>
       </div>
 
     </div>

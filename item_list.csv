@@ -150,10 +150,10 @@ DD Circular Box Cover Plate,cable-management,decoduct-circular-junction-boxes,de
 DD Conduit 20mm 1.2mm,cable-management,,
 DD Conduit 20mm 1.6mm,cable-management,,
 DD Conduit 20mm 1.6mm Medium Duty,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
-DD Conduit 25MM,cable-management,dd-conduit-25mm,
+DD Conduit 25MM,cable-management,dd-conduit-25mm,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD Conduit 50mm 2.5mm,cable-management,,
 DD Coupler 20mm,cable-management,,
-DD Coupler 25MM,cable-management,dd-coupler-25mm,
+DD Coupler 25MM,cable-management,dd-coupler-25mm,decoduct-conduit-couplers-technical-submittal.pdf
 DD Coupler 50mm,cable-management,,
 DD H Way PVC Junction Box 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD H Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
@@ -219,7 +219,7 @@ DD PVC Spacer Bar Saddle 50mm,cable-management,decoduct-spacer-bar-saddles-and-s
 DD Round Clip 20mm DRC2,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
 DD Round Clip 25mm DRC3,cable-management,decoduct-spacer-bar-saddles-and-spring-clips,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
 DD Saddle Clip 20mm,cable-management,,
-DD Saddle Clip 25MM,cable-management,dd-saddle-clip-25mm,
+DD Saddle Clip 25MM,cable-management,dd-saddle-clip-25mm,decoduct-spacer-bar-saddles-and-spring-clips-technical-submittal.pdf
 DD U-Way Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD White Lid Cover 3x3,cable-management,,
 DD White Lid Cover 3x6,cable-management,,
@@ -1783,3 +1783,23 @@ HDPE Pipes & Fittings,plumbing,hdpe-pipes-fittings,cosmoplast-hdpe-water-pipes-f
 UPVC Pipes & Fittings,plumbing,upvc-pipes-fittings,cosmoplast-upvc-pressure-pipes-fittings-technical-submittal.pdf
 PPR Pipes & Fittings,plumbing,ppr-pipes-fittings,raktherm-ppr-pipes-fittings-technical-submittal.pdf
 Drainage Pipes & Systems,plumbing,drainage-pipes-systems,wavin-hepworth-soil-waste-pipes-fittings-technical-submittal.pdf
+Angle Grinders,tools,angle-grinders,bosch-gws-700-angle-grinder-115-mm-technical-submittal.pdf
+Jig Saws,tools,jig-saws,bosch-gst-680-jigsaw-technical-submittal.pdf
+Drills & Hammer Drills,tools,drills-hammer-drills,makita-hr2630t-rotary-hammer-technical-submittal.pdf
+Tool Accessories,tools,tool-accessories,bosch-sds-plus-3-hammer-drill-bits-technical-submittal.pdf
+Hilti Systems,tools,hilti-systems,hilti-hst3-expansion-anchor-technical-submittal.pdf
+Valves & Fittings,plumbing,valves-fittings,pegler-1065-1068-brass-gate-valves-technical-submittal.pdf
+Pipe Insulation (Aerofoam),hvac,pipe-insulation-aerofoam,aerofoam-nbr-insulation-tubes-rolls-technical-submittal.pdf
+Refrigerant Gas,hvac,refrigerant-gas,refron-r410a-refrigerant-11-3kg-technical-submittal.pdf
+Submersible Pumps,pumps,submersible-pumps,espa-acuaria-submersible-pump-technical-submittal.pdf
+Earthing Systems,earthing,earthing-systems,furse-copperbond-earth-rod-technical-submittal.pdf
+Lightning Protection Systems,earthing,lightning-protection-systems,furse-air-terminals-technical-submittal.pdf
+Protection Accessories,earthing,protection-accessories,furse-lightning-test-clamp-technical-submittal.pdf
+Interior Emulsion,painting,interior-emulsion,fenomastic-paint-technical-submittal.pdf
+Emulsion Paint,painting,emulsion-paint,national-paints-matt-emulsion-technical-submittal.pdf
+Primers & Undercoats,painting,primers-undercoats,national-pva-primer-18ltr-technical-submittal.pdf
+Panel Lights,lighting,panel-lights,philips-greenperform-direct-panel-rc099v-technical-submittal.pdf
+Down Lights,lighting,down-lights,philips-greenspace-power-led-downlight-dn284b-dn285b-technical-submittal.pdf
+PVC Conduit & Trunking Systems,cable-management,pvc-conduit-trunking-systems,decoduct-heavy-grade-conduit-technical-submittal.pdf
+Cable Jointing Systems,cable-management,cable-jointing-systems,cellpack-smha4-heat-shrink-cable-joint-armoured-technical-submittal.pdf
+"Data, Fibre-optic & Instrumentation Cables",cables,data-fibre-optic-instrumentation-cables,belden-7965e-cat6-u-utp-pvc-cable-technical-submittal.pdf

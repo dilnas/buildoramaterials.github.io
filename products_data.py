@@ -464,7 +464,7 @@ PRODUCTS = [
     {
         "slug": "angle-grinders",
         "wa_name": "Angle Grinders",
-        "category": "tools", "image": "prod-angle-grinder.webp",
+        "category": "tools", "image": "bosch-gws-700-angle-grinder-115-mm.webp",
         "name": "Angle Grinders",
         "detail": "4.5\", 5\" and 9\" angle grinders for cutting and grinding",
         "price": 600,
@@ -497,7 +497,7 @@ PRODUCTS = [
     {
         "slug": "tool-accessories",
         "wa_name": "Tool Accessories",
-        "category": "tools", "image": "prod-tool-acc.webp",
+        "category": "tools", "image": "bosch-sds-plus-3-hammer-drill-bits.webp",
         "name": "Tool Accessories",
         "detail": "Drill bits, grinding discs, cutting discs, saw blades",
         "price": 200,
@@ -508,7 +508,7 @@ PRODUCTS = [
     {
         "slug": "drills-hammer-drills",
         "wa_name": "Drills &amp; Hammer Drills",
-        "category": "tools", "image": "prod-drill.webp",
+        "category": "tools", "image": "makita-hr2630t-rotary-hammer.webp",
         "name": "Drills & Hammer Drills",
         "detail": "Cordless drill drivers, SDS-plus and SDS-max rotary hammers",
         "price": 800,
@@ -541,7 +541,7 @@ PRODUCTS = [
     {
         "slug": "jig-saws",
         "wa_name": "Jig Saws",
-        "category": "tools", "image": "prod-jigsaw.webp",
+        "category": "tools", "image": "bosch-gst-680-jigsaw.webp",
         "name": "Jig Saws",
         "detail": "Orbital and straight cut jig saws for curves and shapes",
         "price": 600,
@@ -563,7 +563,7 @@ PRODUCTS = [
     {
         "slug": "lightning-protection-systems",
         "wa_name": "Lightning Protection Systems",
-        "category": "earthing", "image": "prod-lightning.webp",
+        "category": "earthing", "image": "furse-air-terminals.webp",
         "name": "Lightning Protection Systems",
         "detail": "Early streamer emission air terminals, lightning rods and kits",
         "price": 2000,
@@ -597,7 +597,7 @@ PRODUCTS = [
     {
         "slug": "protection-accessories",
         "wa_name": "Protection Accessories",
-        "category": "earthing", "image": "prod-prot-acc.webp",
+        "category": "earthing", "image": "furse-lightning-test-clamp.webp",
         "name": "Protection Accessories",
         "detail": "Test links, bonds, clamps, surge protection devices",
         "price": 300,
@@ -663,7 +663,7 @@ PRODUCTS = [
     {
         "slug": "valves-fittings",
         "wa_name": "Valves &amp; Fittings",
-        "category": "plumbing", "image": "prod-valve.webp",
+        "category": "plumbing", "image": "pegler-1065-1068-brass-gate-valves.webp",
         "name": "Valves & Fittings",
         "detail": "Ball valves, gate valves, check valves, copper pipe fittings",
         "price": 600,
@@ -773,7 +773,7 @@ PRODUCTS = [
     {
         "slug": "pipe-insulation-aerofoam",
         "wa_name": "Pipe Insulation Aerofoam",
-        "category": "hvac", "image": "prod-insulation.webp",
+        "category": "hvac", "image": "aerofoam-nbr-insulation-tubes-rolls.webp",
         "name": "Pipe Insulation (Aerofoam)",
         "detail": "Elastomeric foam insulation tubes and sheets for AC pipes",
         "price": 300,
@@ -852,7 +852,7 @@ PRODUCTS = [
     {
         "slug": "down-lights",
         "wa_name": "Down Lights",
-        "category": "lighting", "image": "prod-downlight.webp",
+        "category": "lighting", "image": "philips-greenspace-power-led-downlight-dn284b-dn285b.webp",
         "name": "Down Lights",
         "detail": "Recessed LED downlights, dimmable, various colour temperatures",
         "price": 300,
@@ -1671,7 +1671,7 @@ PRODUCTS = [
     {
         "slug": 'dd-conduit-25mm',
         "wa_name": 'DD Conduit 25MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
+        "category": 'cable-management', "image": "dd-conduit-25mm.webp",
         "name": 'DD Conduit 25MM',
         "detail": '25MM cable management accessory',
         "price": 6,
@@ -2503,7 +2503,7 @@ PRODUCTS = [
     {
         "slug": 'dd-coupler-25mm',
         "wa_name": 'DD Coupler 25MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
+        "category": 'cable-management', "image": "dd-coupler-25mm.webp",
         "name": 'DD Coupler 25MM',
         "detail": '25MM cable management accessory',
         "price": 1,
@@ -2515,7 +2515,7 @@ PRODUCTS = [
     {
         "slug": 'dd-saddle-clip-25mm',
         "wa_name": 'DD Saddle Clip 25MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
+        "category": 'cable-management', "image": "dd-saddle-clip-25mm.webp",
         "name": 'DD Saddle Clip 25MM',
         "detail": '25MM cable management accessory',
         "price": 1,
@@ -4165,7 +4165,7 @@ PRODUCTS = [
     {
         "slug": 'dd-hd-conduit-25mm',
         "wa_name": 'DD HD Conduit 25MM',
-        "category": 'cable-management', "image": 'prod-conduit-pvc.webp',
+        "category": 'cable-management', "image": "dd-hd-conduit-25mm.webp",
         "name": 'DD HD Conduit 25MM',
         "detail": '25MM cable management accessory',
         "price": 7,

@@ -130,3 +130,58 @@ ENRICHMENT["ppr-pipes-fittings"] = {"submittal": "/assets/submittals/raktherm-pp
     "submittal_docs": "the maker's catalogue pages. This PDF covers the RAKtherm range"}
 ENRICHMENT["drainage-pipes-systems"] = {"submittal": "/assets/submittals/wavin-hepworth-soil-waste-pipes-fittings-technical-submittal.pdf",
     "submittal_docs": "the maker's catalogue pages. This PDF covers the Wavin Hepworth range"}
+# Batch brand1225: the PDF covers one product of the range on the page.
+ENRICHMENT["angle-grinders"] = {"submittal": "/assets/submittals/bosch-gws-700-angle-grinder-115-mm-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Bosch GWS 700 angle grinder, 115 mm"}
+ENRICHMENT["jig-saws"] = {"submittal": "/assets/submittals/bosch-gst-680-jigsaw-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Bosch GST 680 jigsaw"}
+ENRICHMENT["drills-hammer-drills"] = {"submittal": "/assets/submittals/makita-hr2630t-rotary-hammer-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Makita HR2630T rotary hammer"}
+ENRICHMENT["tool-accessories"] = {"submittal": "/assets/submittals/bosch-sds-plus-3-hammer-drill-bits-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Bosch SDS plus-3 hammer drill bits"}
+ENRICHMENT["hilti-systems"] = {"submittal": "/assets/submittals/hilti-hst3-expansion-anchor-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Hilti HST3 expansion anchor"}
+ENRICHMENT["valves-fittings"] = {"submittal": "/assets/submittals/pegler-1065-1068-brass-gate-valves-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Pegler 1065 and 1068 brass gate valves"}
+ENRICHMENT["pipe-insulation-aerofoam"] = {"submittal": "/assets/submittals/aerofoam-nbr-insulation-tubes-rolls-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Aerofoam NBR insulation tubes and rolls"}
+ENRICHMENT["refrigerant-gas"] = {"submittal": "/assets/submittals/refron-r410a-refrigerant-11-3kg-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Refron R410A, 11.3 kg cylinder"}
+ENRICHMENT["submersible-pumps"] = {"submittal": "/assets/submittals/espa-acuaria-submersible-pump-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers ESPA Acuaria submersible pumps"}
+ENRICHMENT["earthing-systems"] = {"submittal": "/assets/submittals/furse-copperbond-earth-rod-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Furse Copperbond earth rods"}
+ENRICHMENT["lightning-protection-systems"] = {"submittal": "/assets/submittals/furse-air-terminals-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Furse conventional air rods and bases"}
+ENRICHMENT["protection-accessories"] = {"submittal": "/assets/submittals/furse-lightning-test-clamp-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Furse test clamps"}
+ENRICHMENT["interior-emulsion"] = {"submittal": "/assets/submittals/fenomastic-paint-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Jotun Fenomastic Pure Colours"}
+ENRICHMENT["emulsion-paint"] = {"submittal": "/assets/submittals/national-paints-matt-emulsion-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers National Matt Emulsion"}
+ENRICHMENT["primers-undercoats"] = {"submittal": "/assets/submittals/national-pva-primer-18ltr-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers National PVA Primer"}
+ENRICHMENT["panel-lights"] = {"submittal": "/assets/submittals/philips-greenperform-direct-panel-rc099v-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Philips GreenPerform RC099V panel"}
+ENRICHMENT["down-lights"] = {"submittal": "/assets/submittals/philips-greenspace-power-led-downlight-dn284b-dn285b-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Philips GreenSpace Power DN284B and DN285B"}
+ENRICHMENT["pvc-conduit-trunking-systems"] = {"submittal": "/assets/submittals/decoduct-heavy-grade-conduit-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Decoduct heavy grade round conduit"}
+ENRICHMENT["cable-jointing-systems"] = {"submittal": "/assets/submittals/cellpack-smha4-heat-shrink-cable-joint-armoured-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Cellpack SMHA4 heat shrink joint, 0.6/1 kV"}
+ENRICHMENT["data-fibre-optic-instrumentation-cables"] = {"submittal": "/assets/submittals/belden-7965e-cat6-u-utp-pvc-cable-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Belden 7965E Cat6 U/UTP cable"}
+ENRICHMENT["single-core-wires"] = {"submittal": "/assets/submittals/ducab-6491x-single-core-pvc-insulated-wiring-cable-bs-6004-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Ducab 6491X single core PVC wire to BS 6004"}
+ENRICHMENT["xlpe-insulated-cables"] = {"submittal": "/assets/submittals/ducab-4-core-xlpe-swa-pvc-armoured-copper-cable-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Ducab 4 core XLPE/SWA/PVC copper cable, 0.6/1 kV"}
+ENRICHMENT["panel-switchboard-battery-cables"] = {"submittal": "/assets/submittals/ducab-duflex-h07v-k-single-core-flexible-pvc-cable-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Ducab DuFlex H07V-K panel wire"}
+ENRICHMENT["ducab-flexible-cable-2-5mmx3c"] = {"submittal": "/assets/submittals/ducab-duflex-h05vv-f-ordinary-duty-pvc-flexible-cord-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Ducab DuFlex H05VV-F cord"}
+ENRICHMENT["pop-up-switches"] = {"submittal": "/assets/submittals/legrand-054022-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the Legrand 054022 pop-up floor box"}
+ENRICHMENT["switch-sockets-standard"] = {"submittal": "/assets/submittals/mk-mv2747dpwhi-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers the MK MV2747DPWHI double-pole twin socket"}
+ENRICHMENT["dd-conduit-25mm"] = {"submittal": "/assets/submittals/decoduct-heavy-grade-conduit-technical-submittal.pdf",
+    "submittal_docs": "the maker's pages. This PDF covers Decoduct heavy grade conduit, code DCV 3 for 25 mm"}

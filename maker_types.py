@@ -10667,3 +10667,9 @@ for _d, _f in ((40, "PF 20 - 40"), (50, "PF 20 - 50"), (75, "PF 75 - 10.4")):
          ("PN 25, aluminium layer",): f"PS 25 / {_d}"} | ({("PN 25, aluminium layer, black UV cover",): f"PSU 25 / {_d}"} if _d < 75 else {}), f"PP 20 / {_d}")
 _add("cosmoplast-pex-pipe-16mm-white", ["Wall"], {("2.2 mm",): "PX-P-16-2.2", ("1.8 mm (special order)",): "PX-P-16-1.8"}, "PX-P-16-2.2")
 _add("era-upvc-r-tee-110-mm-x-50-mm", ["Type"], {("BS 1329, downstream tee",): "UDT002", ("ISO 3633, male and female ends",): "UDLT01"}, "UDT002")
+
+# Batch brand1225
+# Batch brand1225: DD 25 mm pages, Decoduct catalogue p. 32, 34 and 36.
+_add("dd-coupler-25mm", ["Type", "Colour"], {(t, c): f"{k} 3, {c.lower()}" for t, k in (("Straight coupler", "DNC"), ("Expansion coupler", "DEC")) for c in _WB}, "DNC 3, white")
+_add("dd-saddle-clip-25mm", ["Type", "Colour"], {(t, c): f"{k}3, {c.lower()}" for t, k in (("Spacer bar saddle", "DSB "), ("Round spring clip", "DRC")) for c in _WB}, "DSB 3, white")
+_add("dd-conduit-25mm", ["Colour"], {(c,): f"DCV 3, {c.lower()}" for c in _WB}, "DCV 3, black")

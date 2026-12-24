@@ -2635,4 +2635,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'ERA',
   'name': 'uPVC drainage reducing tee, 110 x 50 mm',
   'sizes': '110 x 50 mm; items UDT002 and UDLT01',
-  'standards': 'BS 1329 / BS 1401 (UDT002), ISO 3633 (UDLT01)'}]
+  'standards': 'BS 1329 / BS 1401 (UDT002), ISO 3633 (UDLT01)'},
+ {'file': 'decoduct-conduit-couplers-technical-submittal.pdf',
+  'brand': 'Decoduct',
+  'name': 'Conduit straight and expansion couplers, 20 to 50 mm',
+  'sizes': 'Straight DNC 2 to DNC 6; expansion DEC 2 to DEC 6',
+  'standards': 'BS EN 61386-21'}]

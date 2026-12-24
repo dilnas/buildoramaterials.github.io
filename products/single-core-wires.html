@@ -422,7 +422,7 @@
 .pd-options[data-only-qty] .pd-options-btns{flex:1 1 100%;margin-top:0}
 .pd-docs{margin-top:28px}
 </style>
-        <div class="pd-options" data-name="Single Core Wires" data-unit="" data-only-qty><h2 class="pd-h2">Request a Quote</h2><div class="pd-options-grid"><label class="pd-field wide pd-qty">Quantity<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
+        <div class="pd-options" data-name="Single Core Wires" data-unit="m"><h2 class="pd-h2">Choose Your Options</h2><div class="pd-options-grid"><fieldset class="pd-field wide" data-option="Colour"><legend>Colour</legend><div class="pd-picks"><label class="pd-pick"><input type="radio" name="pd-option-0" value="Red" checked><span><i style="background:#c62828"></i>Red</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Yellow"><span><i style="background:#fdd835"></i>Yellow</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Blue"><span><i style="background:#1565c0"></i>Blue</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Black"><span><i style="background:#111"></i>Black</span></label><label class="pd-pick"><input type="radio" name="pd-option-0" value="Green/yellow"><span><i style="background:linear-gradient(90deg,#2e7d32 50%,#fdd835 50%)"></i>Green/yellow</span></label></div></fieldset><label class="pd-field wide pd-qty">Quantity (m)<input type="number" min="1" step="1" value="1" max="99999" inputmode="numeric" oninput="this.value=this.value.slice(0,5)"></label></div><div class="pd-options-btns"><button type="button" class="btn btn-orange" onclick="quoteOptions(this)">Request a Quote via WhatsApp</button><button type="button" class="btn btn-green-outline" onclick="quoteOptions(this, true)">+ Add to Quote List</button></div></div>
         <script>
 function pickedOption(f) { return f.value || f.querySelector('input:checked').value; }
 /* Only types the maker lists: each dropdown shows what exists for the choices before it. */
@@ -462,9 +462,11 @@ function quoteOptions(btn, toList) {
 
         <h2 class="pd-h2">Available Sizes / Specifications</h2>
         <ul class="pd-sizes"><li>Brands: Ducab, CopperPlus</li><li>Conductor size: 1.5mm² – 300mm²</li><li>Insulation: PVC (BS 6004) or XLPE (BS 7211)</li><li>Colours: red, yellow, blue, black, green/yellow</li><li>Stranding: solid and stranded conductor options</li></ul>
-        
+        <h2 class="pd-h2">Technical Submittal</h2><p class="pd-desc">Ready-to-submit document for consultant approval: product data, standards, technical notes, approval stamp boxes and the maker's pages. This PDF covers Ducab 6491X single core PVC wire to BS 6004. See all <a href="../technical-submittals/">technical submittals</a>.</p>
 
-        
+        <div class="pd-docs">
+          <a class="btn btn-green-outline" href="../assets/submittals/ducab-6491x-single-core-pvc-insulated-wiring-cable-bs-6004-technical-submittal.pdf" download style="margin-top:12px">Download Technical Submittal (PDF, 2.3 MB)</a>
+        </div>
       </div>
 
     </div>
