@@ -519,7 +519,6 @@ Flexible Cable 3C x 2.5 mm²,cables,,
 MECS Flexible Cable 3C x 2.5 mm²,cables,,
 Mesc S.CORE Cable 2.5MM Black,cables,mesc-s-core-cable-2-5mm-black,
 Mesc S.CORE Cable 2.5MM Blue,cables,mesc-s-core-cable-2-5mm-blue,
-Mesc S.CORE Cable 2.5MM Red,cables,mesc-s-core-cable-2-5mm-red,
 Mesc S.CORE Cable 2.5MM Y/G,cables,mesc-s-core-cable-2-5mm-y-g,
 Mesc S.CORE Cable 2.5MM Yellow,cables,mesc-s-core-cable-2-5mm-yellow,
 Mesc S.CORE Cable 4MM Black,cables,mesc-s-core-cable-4mm-black,
@@ -532,14 +531,12 @@ My Cab Control Cable 4C x 2.5 mm²,cables,,
 NCI Armoured Cable 4C x 35 mm²,cables,,
 NCI Armoured Cable 4C x 70 mm²,cables,,
 NCI S.CORE Wire 10MM Y/G,cables,nci-s-core-wire-10mm-y-g,
-NCI S.CORE Wire 2.5MM Red 100YRD,cables,nci-s-core-wire-2-5mm-red-100yrd,
 NCI S.CORE Wire 2.5MM Yellow 100YRD,cables,nci-s-core-wire-2-5mm-yellow-100yrd,
 NCI S.CORE Wire 4MM Red 100YRD,cables,nci-s-core-wire-4mm-red-100yrd,
 NCI S.CORE WIRE2.5MM Black 100YRD,cables,nci-s-core-wire2-5mm-black-100yrd,
 NCI Single Core Cable 2.5 mm² Yellow/Green,cables,,
 NCI Single Core Wire 6 mm² Yellow/Green,cables,,
 NIC Armoured Cable 10MMX2C,cables,nic-armourd-cable-10mmx2c,
-Oman Armoured Cable 50MMX4C,cables,oman-armoured-cable-50mmx4c,
 Oman LSF Single Core Cable 2.5 mm² Blue,cables,,
 Oman LSF Single Core Cable 2.5 mm² Red,cables,,
 Oman LSF Single Core Cable 2.5 mm² Yellow,cables,,
@@ -555,13 +552,11 @@ Oman S.CORE Cable 10MM Red,cables,oman-s-core-cable-10mm-red,
 Oman S.CORE Cable 10MM Y/G,cables,oman-s-core-cable-10mm-y-g,
 Oman S.CORE Cable 10MM Yellow,cables,oman-s-core-cable-10mm-yellow,
 Oman S.CORE Cable 2.5MM Blue,cables,oman-s-core-cable-2-5mm-blue,
-Oman S.CORE Cable 2.5MM Red,cables,oman-s-core-cable-2-5mm-red,
 Oman S.CORE Cable 2.5MM Yellow,cables,oman-s-core-cable-2-5mm-yellow,
 Oman S.CORE Cable 25MM Y/G,cables,oman-s-core-cable-25mm-y-g,
 Opterna Patch Cable Blue 3MTR,cables,opterna-patch-cable-blue-3mtr,
 Riyadh LSF S.CORE 4MM Black,cables,riyadh-lsf-s-core-4mm-black,
 Riyadh LSF S.CORE 4MM Blue,cables,riyadh-lsf-s-core-4mm-blue,
-Riyadh LSF S.CORE 4MM Red,cables,riyadh-lsf-s-core-4mm-red,
 Riyadh LSF S.CORE 4MM Y/G,cables,riyadh-lsf-s-core-4mm-y-g,
 Riyadh LSF S.CORE 4MM Yellow,cables,riyadh-lsf-s-core-4mm-yellow,
 RR Cable 4C x 6 mm²,cables,,
@@ -588,7 +583,6 @@ RR Panel Wire 1.5 mm² Yellow/Green,cables,,
 RR Panel Wire 10 mm²,cables,,
 RR S.CORE 2.5MM Black,cables,rr-s-core-2-5mm-black,
 RR S.CORE 2.5MM Blue,cables,rr-s-core-2-5mm-blue,
-RR S.CORE 2.5MM Red,cables,rr-s-core-2-5mm-red,
 RR S.CORE 2.5MM Y/G,cables,rr-s-core-2-5mm-y-g,
 RR S.CORE 2.5MM Yellow,cables,rr-s-core-2-5mm-yellow,
 RR S.CORE 4MM Black,cables,rr-s-core-4mm-black,
@@ -1747,3 +1741,24 @@ Unitech Steel Pipe Clamps and Hangers,plumbing,unitech-sfsp-pipe-clamps-hangers,
 Solico GRP Panel Water Tanks,plumbing,solico-grp-panel-water-tanks,solico-grp-panel-water-tanks-technical-submittal.pdf
 Oatey PVC Heavy Duty Clear Cement,adhesives,oatey-pvc-heavy-duty-clear-cement,oatey-pvc-heavy-duty-clear-cement-technical-submittal.pdf
 Jaquar Kubix Prime High Neck Sensor Faucet,sanitary,jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk,jaquar-kubix-prime-high-neck-sensor-faucet-snr-chr-35017pmpk-technical-submittal.pdf
+"Oman Cables PVC Single Core Wire, H07V-R, H07V-U and H07V-K",cables,oman-s-core-cable-2-5mm-red,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+"Oman Cables LSZH Single Core Wire, H07Z-R, H07Z-U and H07Z-K",cables,oman-cables-lszh-single-core-wire-h07z,oman-cables-lszh-single-core-wire-h07z-technical-submittal.pdf
+Oman Cables LSZH Sheathed Cable to BS 7211,cables,oman-cables-lszh-sheathed-cable-bs-7211,oman-cables-lszh-sheathed-cable-bs-7211-technical-submittal.pdf
+"Oman Cables Armoured Cable to BS 5467, 1 to 5 Core",cables,oman-armoured-cable-50mmx4c,oman-armoured-cable-50mmx4c-technical-submittal.pdf
+Oman Cables PRYSUN Solar Cable H1Z2Z2-K,cables,oman-cables-prysun-solar-cable-h1z2z2-k,oman-cables-prysun-solar-cable-h1z2z2-k-technical-submittal.pdf
+"RR Kabel PVC Single Core Wire, H07V-R 6491X and H07V-K",cables,rr-s-core-2-5mm-red,rr-s-core-2-5mm-red-technical-submittal.pdf
+"RR Kabel LSZH Single Core Wire, H07Z-R 6491B and H07Z-K",cables,rr-kabel-lszh-single-core-wire-6491b,rr-kabel-lszh-single-core-wire-6491b-technical-submittal.pdf
+"RR Kabel H05VV-F PVC Flexible Cable, 2 to 5 Core",cables,rr-kabel-h05vv-f-flexible-cable,rr-kabel-h05vv-f-flexible-cable-technical-submittal.pdf
+"RR Kabel Armoured Cable to BS 5467, 1 to 5 Core",cables,rr-kabel-armoured-cable-bs-5467,rr-kabel-armoured-cable-bs-5467-technical-submittal.pdf
+"Riyadh Cables LSHF Single Core Wire, H07Z-R, H07Z-U and H07Z-K",cables,riyadh-lsf-s-core-4mm-red,riyadh-lsf-s-core-4mm-red-technical-submittal.pdf
+Riyadh Cables XLPE/LSHF Power Cable to IEC 60502-1,cables,riyadh-cables-lshf-power-cable-iec-60502-1,riyadh-cables-lshf-power-cable-iec-60502-1-technical-submittal.pdf
+"Riyadh Cables LV Control Cable, 2 to 61 Core",cables,riyadh-cables-lv-control-cable,riyadh-cables-lv-control-cable-technical-submittal.pdf
+"NCI PVC Single Core Wire, H07V-R, H07V-U and H07V-K",cables,nci-s-core-wire-2-5mm-red-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
+"NCI LSZH Single Core Wire, H07Z-R, H07Z-U and H07Z-K",cables,nci-lszh-single-core-wire-h07z,nci-lszh-single-core-wire-h07z-technical-submittal.pdf
+NCI Armoured Cable to BS 5467 and BS 6724,cables,nci-armoured-cable-bs-5467-bs-6724,nci-armoured-cable-bs-5467-bs-6724-technical-submittal.pdf
+"MESC PVC Single Core Wire, H07V-R, H07V-U and H07V-K",cables,mesc-s-core-cable-2-5mm-red,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+"alfanar PVC Single Core Wire, H07V-R, H07V-U and H07V-K",cables,alfanar-pvc-single-core-wire-h07v,alfanar-pvc-single-core-wire-h07v-technical-submittal.pdf
+alfanar Fire Resistant Cable to BS 7846 F2,cables,alfanar-fire-resistant-cable-bs-7846-f2,alfanar-fire-resistant-cable-bs-7846-f2-technical-submittal.pdf
+D-Link Cat 6 UTP Cable and Patch Cords,cables,d-link-cat6-utp-cable-and-patch-cords,d-link-cat6-utp-cable-and-patch-cords-technical-submittal.pdf
+Top Cable Xtrem H07RN-F Rubber Cable,cables,top-cable-xtrem-h07rn-f-rubber-cable,top-cable-xtrem-h07rn-f-rubber-cable-technical-submittal.pdf
+"Schneider Altivar ATV320 Drive, 3 kW, ATV320U30N4B",electrical,schneider-altivar-atv320-3kw-variable-speed-drive,schneider-altivar-atv320-3kw-variable-speed-drive-technical-submittal.pdf
