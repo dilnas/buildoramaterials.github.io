@@ -2640,4 +2640,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Decoduct',
   'name': 'Conduit straight and expansion couplers, 20 to 50 mm',
   'sizes': 'Straight DNC 2 to DNC 6; expansion DEC 2 to DEC 6',
-  'standards': 'BS EN 61386-21'}]
+  'standards': 'BS EN 61386-21'},
+ {'file': 'grundfos-cm-horizontal-multistage-pump-technical-submittal.pdf',
+  'brand': 'Grundfos',
+  'name': 'CM horizontal multistage pumps, 50 Hz',
+  'sizes': 'CM 1, 3, 5, 10, 15 and 25',
+  'standards': 'EN 60034 motor tolerances; EN 50347 motor dimensions'}]

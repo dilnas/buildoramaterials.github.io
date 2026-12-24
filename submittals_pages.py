@@ -13997,7 +13997,39 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'For indoor and buried use only. The maker does not recommend outdoor use above ground.',
             'The maker states no pipe product standard on these pages'],
   'applications': ['Hot and cold water distribution inside buildings, after the WRAS or WRc certificate is received.',
-                   'Underfloor heating and central heating circuits.']}]
+                   'Underfloor heating and central heating circuits.']},
+ {'slug': 'grundfos-cm-horizontal-multistage-pump',
+  'category': 'pumps',
+  'brand': 'Grundfos',
+  'name': 'Grundfos CM Horizontal Multistage Pumps',
+  'seo_title': 'Grundfos CM Horizontal Multistage Pump 50Hz | Buildora',
+  'detail': 'CM 1 to CM 25, 0.3 to 7.5 kW, 230 V or 400 V, IP55, ambient to 55 °C',
+  'description': 'Compact horizontal multistage pumps for water supply, pressure boosting and industrial systems, in cast iron or stainless steel.',
+  'specs': ['Rated flow at 50 Hz: 1, 3, 5, 10, 15 or 25 m³/h by pump size',
+            'Impellers: 1 to 14 by pump size',
+            'Motor power, three-phase: 0.46 to 7.5 kW, 3 x 220-240/380-415 V, 50 Hz',
+            'Motor power, single-phase: 0.30 to 1.7 kW, 1 x 220-240 V, 50 Hz',
+            'Voltage tolerance: ±10 %',
+            'Maximum pressure, cast iron: 10 bar; 6 bar with some shaft seals or hot liquid',
+            'Maximum pressure, stainless steel: 16 bar; 10 or 6 bar with some shaft seals or hot liquid',
+            'Liquid temperature: -20 to +90 °C cast iron; to +120 °C stainless steel, by shaft seal',
+            'Ambient: Maximum 55 °C with liquid to 90 °C',
+            'Motor: IP55, class F, 2-pole; three-phase from 0.75 kW IE3',
+            'Material: CM-A cast iron EN-GJL-200; CM-I 1.4301 (AISI 304); CM-G 1.4401 (AISI 316)'],
+  'standards': ['EN 60034, electrical tolerances of the motor', 'EN 50347, principal dimensions of the motor'],
+  'notes': ['Temperature: the printed limit, 55 °C with liquid to 90 °C, covers 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the '
+            'Northern Emirates (FEWA 2020). Hotter liquid lowers the limit.',
+            'Motor protection: three-phase motors below 3 kW must be connected to a motor-protective circuit breaker, as the maker states. Motors of 3 kW and above have '
+            'thermistors.',
+            'Supply: the printed tolerance is ±10 % on 230 V and 400 V. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020), so the upper end is higher than '
+            'printed. Ask the maker.',
+            "Drinking water: the maker's pages name no WRAS or WRc approval. Water supply pipework and fittings in Dubai need it (Dubai Building Code H.5.11). Ask the "
+            'maker for the certificate.',
+            'The type, for example CM 10-3, gives the rated flow and the number of impellers.',
+            'The full code also needs pump version, pipe connection, material, rubber and shaft seal. Use the type key.',
+            'The shaft seal limits the pressure and the liquid temperature. See the operating conditions page.',
+            'This CM pump is not self-priming. Dry running must always be avoided.'],
+  'applications': ['Water supply and pressure boosting from a storage tank.', 'Washing, cooling, water treatment and industrial systems.']}]
 
 
 def page_products():

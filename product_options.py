@@ -150,6 +150,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Grundfos CM booklet photo of the cast iron version
+PHOTOS["grundfos-cm-horizontal-multistage-pump"] = {("Material", "Cast iron (CM-A)"): "assets/images/products/extra/grundfos-cm-cast-iron.webp"}
 # Decoduct catalogue photos of the second type
 PHOTOS["dd-coupler-25mm"] = {("Type", "Expansion coupler"): "assets/images/products/extra/decoduct-expansion-coupler.webp"}
 PHOTOS["dd-saddle-clip-25mm"] = {("Type", "Round spring clip"): "assets/images/products/extra/decoduct-round-spring-clip.webp"}
