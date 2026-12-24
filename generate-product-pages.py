@@ -26,6 +26,7 @@ from PIL import Image
 import approvals
 from products_data import PRODUCTS, CATEGORIES
 from product_enrichment import ENRICHMENT
+from seo_top_pages import SEO_TOP_PAGES
 from product_options import OPTIONS, PHOTOS, TYPES, product_options, quote_unit
 from site_seo import (
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
@@ -490,7 +491,10 @@ def render(product):
 
     # "<Product> – <Type> Supplier UAE | Buildora", max 60 chars. Falls back to
     # shorter forms; never ends in an ellipsis.
+    # A maker-data title in the product data wins over the hand-written one.
+    top_title, top_desc = SEO_TOP_PAGES.get(slug, ("", "")) if not product.get("seo_title") else ("", "")
     for title_raw in (
+        *([top_title] if top_title else []),
         *([product["seo_title"]] if product.get("seo_title") else []),
         f"{name} – {cat['title']} Supplier UAE | Buildora",
         f"{name} Supplier UAE | Buildora",
@@ -525,7 +529,7 @@ def render(product):
         full_desc = max(under, key=len)
     else:  # lead alone is too long: keep only whole phrases that fit
         full_desc = whole_phrases(name, detail, tails)
-    meta_desc = esc(full_desc)
+    meta_desc = esc(top_desc or full_desc)
     robots = ("index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
               if is_indexed(product) else "noindex, follow")
 
