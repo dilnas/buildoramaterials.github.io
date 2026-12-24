@@ -21,6 +21,8 @@ OPTIONS = {
     "abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors": [("Type", ["KSE340TPN, 40 A", "KSE363TPN, 63 A"], "KSE340TPN, 40 A")],
     "abb-protecta-mcb-distribution-board-250a": [
         ("Version", ["Standard", "With isolator kit"], "Standard"), ("Ways", ["4", "6", "8", "12", "16", "20", "24"], "12")],
+    "gulf-o-flex-nbr-insulation": [("Finish", ["Plain", "Aluglass", "Aluclad"], "Plain")],
+    "mueller-streamline-copper-tube": [("Type", ["K", "L", "M", "DWV, drainage only", "ACR, refrigerant"], "ACR, refrigerant")],
     "3m-g3000-safety-helmet": [("Shell", ["G3000, ventilated", "G3001, not ventilated"], "G3000, ventilated")],
     "asmaco-firestop-silicone-sealant": [("Colour", ["White", "Black", "Grey"], "White")],
     "asmaco-intumescent-acrylic-sealant": [("Colour", ["Red", "Grey"], "Red")],
@@ -102,6 +104,7 @@ PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/pro
 UNIT = {"Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Length": "length", "Set": "set", "Bundle": "bundle", "Dozen": "dozen"}
 UNIT_BY_SLUG = {"furse-copper-tape": "coil",      # each part number is one coil length
                 "furse-pvc-covered-copper-tape": "coil", "furse-flexible-copper-braid": "m", "himel-nylon-cable-ties": "pack",
+                "aerofoam-nbr-insulation-tubes-rolls": "", "armacell-af-armaflex-evo-insulation": "", "gulf-o-flex-nbr-insulation": "", "mueller-streamline-copper-tube": "",
                 "hotace-conduit-hd-25mm": "length",
                 "decoduct-pliable-corrugated-conduit-light-gauge": "", "kedbrooke-kfc-25-pvc-coated-flexible-conduit": ""}
 
