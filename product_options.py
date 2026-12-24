@@ -21,6 +21,9 @@ OPTIONS = {
     "abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors": [("Type", ["KSE340TPN, 40 A", "KSE363TPN, 63 A"], "KSE340TPN, 40 A")],
     "abb-protecta-mcb-distribution-board-250a": [
         ("Version", ["Standard", "With isolator kit"], "Standard"), ("Ways", ["4", "6", "8", "12", "16", "20", "24"], "12")],
+    "3m-g3000-safety-helmet": [("Shell", ["G3000, ventilated", "G3001, not ventilated"], "G3000, ventilated")],
+    "asmaco-firestop-silicone-sealant": [("Colour", ["White", "Black", "Grey"], "White")],
+    "asmaco-intumescent-acrylic-sealant": [("Colour", ["Red", "Grey"], "Red")],
     "hotace-conduit-hd-20mm": [("Colour", ["White", "Black"], "White")],   # white first: the main picture is the white one
     "hotace-conduit-hd-25mm": [("Colour", ["White", "Black"], "White")],
     "barton-galvanised-steel-conduit-class-4": [("Outside diameter", ["20 mm", "25 mm"], "20 mm")],
