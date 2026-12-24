@@ -2645,4 +2645,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Grundfos',
   'name': 'CM horizontal multistage pumps, 50 Hz',
   'sizes': 'CM 1, 3, 5, 10, 15 and 25',
-  'standards': 'EN 60034 motor tolerances; EN 50347 motor dimensions'}]
+  'standards': 'EN 60034 motor tolerances; EN 50347 motor dimensions'},
+ {'file': 'philips-coreline-projector-st151t-track-light-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Projector gen2 ST151T LED track light, 3000 lm',
+  'sizes': '3000 or 4000 K; 25° or 38° beam; white or black',
+  'standards': 'ENEC mark; EN 62778 (photobiological risk)'}]

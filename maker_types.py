@@ -10931,3 +10931,9 @@ _add('grundfos-cm-horizontal-multistage-pump', ['Material', 'Supply', 'Pump size
       ('Stainless steel 316 (CM-G)', '1-phase 220-240 V', 'CM 15', '2 (1.7 kW)'): 'CM 15-2 G, supply voltage C',
       ('Stainless steel 316 (CM-G)', '1-phase 220-240 V', 'CM 25', '1 (1.7 kW)'): 'CM 25-1 G, supply voltage C'},
      'CM 5-4 I, supply voltage F')
+
+# Batch track1225
+# Philips CoreLine Projector gen2 leaflet, 19 March 2026, p. 4.
+_add('philips-coreline-projector-st151t-track-light', ['Colour', 'Light colour', 'Beam'],
+     {('White', '3000 K (30 W)', '25° medium'): 'ST151T LED30S/930 MB WH (911401846782)', ('White', '4000 K (27 W)', '25° medium'): 'ST151T LED30S/940 MB WH (911401846882)', ('White', '3000 K (30 W)', '38° wide'): 'ST151T LED30S/930 WB WH (911401847182)', ('White', '4000 K (27 W)', '38° wide'): 'ST151T LED30S/940 WB WH (911401847282)', ('Black', '3000 K (30 W)', '25° medium'): 'ST151T LED30S/930 MB BK (911401846582)', ('Black', '4000 K (27 W)', '25° medium'): 'ST151T LED30S/940 MB BK (911401846682)', ('Black', '3000 K (30 W)', '38° wide'): 'ST151T LED30S/930 WB BK (911401846982)', ('Black', '4000 K (27 W)', '38° wide'): 'ST151T LED30S/940 WB BK (911401847082)'},
+     'ST151T LED30S/940 WB WH (911401847282)')
