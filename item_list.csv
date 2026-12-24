@@ -755,7 +755,6 @@ UPVC Pipe 160mm 6m C Class,plumbing,,
 UPVC Pipe 160mm 6m Class C Black,plumbing,,
 "UPVC Pipe 6""",plumbing,,
 "UPVC Pipe 6"" 3 m",plumbing,,
-BG Metal Clad 13A 1G Switched Socket,switch,bg-metal-clad-13a-1g-switched-socket,
 Crabtree 10A 1G 2W Switch 4170,switch,crabtree-4170-1-gang-2-way-switch-10ax,crabtree-4170-1-gang-2-way-switch-10ax-technical-submittal.pdf
 Gewiss Weatherproof 16A 3-Pin 220V Connector GW62026H,switch,,
 Gewiss Weatherproof 16A 3-Pin 220V Plug GW60026H,switch,,
@@ -1643,3 +1642,23 @@ AMI 200 Aluminium Foil Tape,hvac,ami-200-aluminium-foil-tape,ami-200-aluminium-f
 Dolphin 500 Neutraseal Silicone Sealant,adhesives,dolphin-500-neutraseal-silicone-sealant,dolphin-500-neutraseal-silicone-sealant-technical-submittal.pdf
 Dolphin Power Bond MDF Kit,adhesives,dolphin-power-bond-mdf-kit,dolphin-power-bond-mdf-kit-technical-submittal.pdf
 Hira FlexiCell XLPE Insulation,hvac,hira-flexicell-xlpe-insulation,hira-flexicell-xlpe-insulation-technical-submittal.pdf
+"alfanar Alf Switches, 10 AX, 20 A and 45 A",switch,alfanar-alf-switches,alfanar-alf-switches-technical-submittal.pdf
+alfanar Alf 13 A Double Pole Sockets,switch,alfanar-alf-13a-double-pole-sockets,alfanar-alf-13a-double-pole-sockets-technical-submittal.pdf
+"alfanar Alf Data, Telephone, TV and Blank Plates",switch,alfanar-alf-data-telephone-tv-outlets,alfanar-alf-data-telephone-tv-outlets-technical-submittal.pdf
+"alfanar Masa Switches, 16 AX, 20 A and 45 A",switch,alfanar-masa-switches,alfanar-masa-switches-technical-submittal.pdf
+"alfanar Masa 13 A Double Pole Sockets, RCD and USB",switch,alfanar-masa-13a-double-pole-sockets,alfanar-masa-13a-double-pole-sockets-technical-submittal.pdf
+"alfanar Mira Switches, 10 AX, 20 A and 45 A",switch,alfanar-mira-switches,alfanar-mira-switches-technical-submittal.pdf
+alfanar Mira 13 A Double Pole Sockets,switch,alfanar-mira-13a-double-pole-sockets,alfanar-mira-13a-double-pole-sockets-technical-submittal.pdf
+"alfanar Banan Switches, 10 A, 20 A and 45 A",switch,alfanar-banan-switches,alfanar-banan-switches-technical-submittal.pdf
+"Hager Dream Switches, 16 AX to 45 A Double Pole",switch,hager-dream-switches,hager-dream-switches-technical-submittal.pdf
+Hager Dream 13 A Double Pole Sockets,switch,hager-dream-13a-double-pole-sockets,hager-dream-13a-double-pole-sockets-technical-submittal.pdf
+"Hager Muse Switches, 16 AX to 45 A Double Pole",switch,hager-muse-switches,hager-muse-switches-technical-submittal.pdf
+Hager Muse 13 A Double Pole Sockets,switch,hager-muse-13a-double-pole-sockets,hager-muse-13a-double-pole-sockets-technical-submittal.pdf
+"Hager Inspire Switches, 16 AX and 20 AX Double Pole",switch,hager-inspire-switches,hager-inspire-switches-technical-submittal.pdf
+BG Metal Clad 13 A Double Pole Sockets,switch,bg-metal-clad-13a-1g-switched-socket,bg-metal-clad-13a-1g-switched-socket-technical-submittal.pdf
+"BG Metal Clad Switches, 16 AX, 20 A and 45 A",switch,bg-metal-clad-switches,bg-metal-clad-switches-technical-submittal.pdf
+BG Nexus Metal Switches in Five Finishes,switch,bg-nexus-metal-switches,bg-nexus-metal-switches-technical-submittal.pdf
+Schneider Ultimate Screwless 13 A Double Pole Sockets,switch,schneider-ultimate-screwless-13a-dp-sockets,schneider-ultimate-screwless-13a-dp-sockets-technical-submittal.pdf
+"Schneider Ultimate Screwless Switches, 16 AX and 20 AX",switch,schneider-ultimate-screwless-switches,schneider-ultimate-screwless-switches-technical-submittal.pdf
+"Gewiss IEC 309 Plug and Connector, 16 A 2P+E",electrical,gewiss-iec-309-16a-plug-and-connector-ip67,gewiss-iec-309-16a-plug-and-connector-ip67-technical-submittal.pdf
+"alfanar SB Steel Enclosure, Single Door, IP66",electrical,alfanar-sb-steel-enclosure-ip66,alfanar-sb-steel-enclosure-ip66-technical-submittal.pdf

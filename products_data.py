@@ -2199,18 +2199,6 @@ PRODUCTS = [
         "sizes": ['Specification: 3"', 'Brand: RAK', 'Used in domestic and commercial water supply, drainage and distribution pipework installations.', 'Supplied to UAE plumbing and MEP contractors for new-build and maintenance work.'],
     },
     {
-        "slug": 'bg-metal-clad-13a-1g-switched-socket',
-        "wa_name": 'BG Metal Clad 13A 1G Switched Socket',
-        "category": 'switch', "image": 'prod-switch-wp.webp',
-        "name": 'BG Metal Clad 13A 1G Switched Socket',
-        "detail": '13A electrical wiring device',
-        "price": 40,
-        "unit": "Pieces",
-        "brands": ['BG'],
-        "description": 'BG Metal Clad 13A 1G Switched Socket from BG — an electrical wiring device supplied by Buildora Materials. Specification: 13A. Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors. Suited to DEWA-approved electrical installations across the UAE.',
-        "sizes": ['Specification: 13A', 'Brand: BG', 'Fitted to final circuits for lighting and power control, or as a socket outlet, in residential and commercial interiors.', 'Suited to DEWA-approved electrical installations across the UAE.'],
-    },
-    {
         "slug": 'rak-upvc-r-bush-4-x-3',
         "wa_name": 'RAK UPVC R/BUSH 4&quot; x 3&quot;',
         "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
