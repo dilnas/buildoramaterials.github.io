@@ -1,5 +1,8 @@
 """
-Buildora Materials — sitemap.xml generator
+Buildora Materials — sitemap generator
+
+sitemap.xml is an index. It points to one file per product category (sitemap-<category>.xml: the category hub and its
+products) and to sitemap-pages.xml (site pages and blog). Commit all of them together: git add sitemap*.xml
 
 Lists the site pages, every blog post in blog/, every category hub in categories/, and every product page that is
 indexed (see site_seo.in_sitemap). Product pages marked noindex stay live on
@@ -13,6 +16,7 @@ Usage:
   python3 generate-sitemap.py            # lastmod from git history
   python3 generate-sitemap.py 2026-10-27 # same lastmod for every URL
 """
+import re
 import subprocess
 import sys
 from datetime import date
@@ -62,22 +66,32 @@ def url(loc, changefreq, priority):
             f"    <changefreq>{changefreq}</changefreq>\n    <priority>{priority}</priority>\n  </url>\n")
 
 
-def main():
-    entries = [url(*p) for p in PAGES]
-    for post in sorted((ROOT / "blog").glob("*.html")):
-        entries.append(url(f"/blog/{post.name}", "monthly", "0.7"))
-    for hub in sorted((ROOT / "categories").glob("*.html")):
-        entries.append(url(f"/categories/{hub.name}", "weekly", "0.8"))
-    products = [p for p in PRODUCTS if in_sitemap(p)]
-    for p in products:
-        entries.append(url(f"/products/{p['slug']}.html", "monthly", "0.6"))
+def write_xml(name, tag, entries):
+    (ROOT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                             f'<{tag} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                             + "".join(entries) + f"</{tag}>\n", encoding="utf-8")
 
-    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + "".join(entries) + "</urlset>\n")
-    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
-    print(f"sitemap.xml: {len(entries)} URLs ({len(products)} products, "
-          f"{len(PRODUCTS) - len(products)} product pages live but not submitted)")
+
+def main():
+    products = [p for p in PRODUCTS if in_sitemap(p)]
+    files = {"pages": [url(*p) for p in PAGES]
+             + [url(f"/blog/{post.name}", "monthly", "0.7") for post in sorted((ROOT / "blog").glob("*.html"))]}
+    for hub in sorted((ROOT / "categories").glob("*.html")):
+        files[hub.stem] = [url(f"/categories/{hub.name}", "weekly", "0.8")]
+    for p in products:
+        files.setdefault(p["category"], []).append(url(f"/products/{p['slug']}.html", "monthly", "0.6"))
+
+    for old in ROOT.glob("sitemap-*.xml"):
+        if old.stem.removeprefix("sitemap-") not in files:
+            old.unlink()
+    index = []
+    for name, entries in files.items():
+        write_xml(f"sitemap-{name}.xml", "urlset", entries)
+        newest = max(re.findall(r"<lastmod>(.*?)</lastmod>", "".join(entries)))
+        index.append(f"  <sitemap>\n    <loc>{SITE_URL}/sitemap-{name}.xml</loc>\n    <lastmod>{newest}</lastmod>\n  </sitemap>\n")
+    write_xml("sitemap.xml", "sitemapindex", index)
+    print(f"sitemap.xml: {len(files)} files, {sum(map(len, files.values()))} URLs ({len(products)} products, "
+          f"{len(PRODUCTS) - len(products)} product pages live but not submitted). Commit with: git add sitemap*.xml")
 
 
 if __name__ == "__main__":

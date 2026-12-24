@@ -34,7 +34,7 @@ Product pages and `sitemap.xml` are generated — edit the sources, not the outp
 
 ```
 python3 generate-product-pages.py   # rebuilds products/*.html from products_data.py
-python3 generate-sitemap.py         # rebuilds sitemap.xml
+python3 generate-sitemap.py         # rebuilds sitemap.xml (index) and one sitemap-<category>.xml each; commit all: git add sitemap*.xml
 ```
 
 `site_seo.py` holds the shared rules:
