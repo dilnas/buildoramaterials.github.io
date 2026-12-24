@@ -1266,7 +1266,6 @@ High Rib Mesh 4x15 50m,drywall,,
 Joint Tape 90MTR,drywall,joint-tape-90mtr,
 Knauf Aquapanel Cement Board (Indoor) - 12.5mm x 1200 x 2400mm,drywall,knauf-aquapanel-cement-board-indoor-12-5mm,knauf-aquapanel-cement-board-indoor-12-5mm-technical-submittal.pdf
 Knauf CW Stud 92x35x0.5mm 3000mm (8 pcs/pack),drywall,knauf-cw92-stud-0-5mm-3000mm,knauf-cw92-stud-0-5mm-3000mm-technical-submittal.pdf
-Knauf Fire Resistant Gypsum Board (FR) 15 mm 1200x2400mm,drywall,knauf-fire-resistant-gypsum-board-fr-15mm,knauf-fire-resistant-gypsum-board-fr-15mm-technical-submittal.pdf
 Knauf Flatfix 65mm Width 2400mm 0.5mm,drywall,,
 Knauf UW Track 94x32x0.5mm 3000mm (8 pcs/pack),drywall,,
 PVC Mesh 50 yd,drywall,,
@@ -1596,3 +1595,21 @@ ESPA Drainex Submersible Waste Water Pumps,pumps,espa-drainex-waste-water-pump,e
 Wilo-Helix EXCEL Variable Speed Pumps,pumps,wilo-helix-excel-variable-speed-pump,wilo-helix-excel-variable-speed-pump-technical-submittal.pdf
 Wilo-Rexa UNI Submersible Sewage Pumps,pumps,wilo-rexa-uni-sewage-pump,wilo-rexa-uni-sewage-pump-technical-submittal.pdf
 Wilo-HiMulti 3 C Water Supply Pumps,pumps,wilo-himulti-3-c-water-supply-pump,wilo-himulti-3-c-water-supply-pump-technical-submittal.pdf
+"Knauf Gypsum Boards: Regular, MR, FR and FR + MR",drywall,knauf-fire-resistant-gypsum-board-fr-15mm,knauf-fire-resistant-gypsum-board-fr-15mm-technical-submittal.pdf
+"Gyproc GypFine Skim Plaster, Board Skim and Multi Skim",drywall,gyproc-gypfine-skim-plaster,gyproc-gypfine-skim-plaster-technical-submittal.pdf
+Promat SUPALUX Fire Protection Board,drywall,promat-supalux-fire-protection-board,promat-supalux-fire-protection-board-technical-submittal.pdf
+USG ME Solidrock Fibreglass Drywall Tape,drywall,usg-me-solidrock-fibreglass-drywall-tape,usg-me-solidrock-fibreglass-drywall-tape-technical-submittal.pdf
+"Besgrade Marine Plywood, WBP Glue",timber,besgrade-marine-plywood-wbp,besgrade-marine-plywood-wbp-technical-submittal.pdf
+Doka Dokaply Birch 220/220 Formwork Sheet,formwork,doka-dokaply-birch-formwork-sheet,doka-dokaply-birch-formwork-sheet-technical-submittal.pdf
+"ESAB OK 48.60 Welding Electrode, E7018",tools,esab-ok-48-60-welding-electrode-e7018,esab-ok-48-60-welding-electrode-e7018-technical-submittal.pdf
+Ancon Tapered Thread Rebar Couplers,formwork,ancon-tapered-thread-rebar-couplers,ancon-tapered-thread-rebar-couplers-technical-submittal.pdf
+"Ancon MBT Rebar Couplers, ET Series",formwork,ancon-mbt-rebar-couplers,ancon-mbt-rebar-couplers-technical-submittal.pdf
+Gulf Extrusions Aluminium Angles,hardware,gulf-extrusions-aluminium-angles,gulf-extrusions-aluminium-angles-technical-submittal.pdf
+Gulf Extrusions Aluminium Tubes,hardware,gulf-extrusions-aluminium-tubes,gulf-extrusions-aluminium-tubes-technical-submittal.pdf
+GTI Drywall Metal Studs and Tracks,drywall,gti-drywall-metal-studs-and-tracks,gti-drywall-metal-studs-and-tracks-technical-submittal.pdf
+"GTI Furring Channel, Main Channel and GI Angle",drywall,gti-furring-and-main-ceiling-channels,gti-furring-and-main-ceiling-channels-technical-submittal.pdf
+GTI T-Grid Ceiling Suspension,drywall,gti-t-grid-ceiling-suspension,gti-t-grid-ceiling-suspension-technical-submittal.pdf
+TMI Plaster Beads and Stop Beads,drywall,tmi-plaster-beads-and-stops,tmi-plaster-beads-and-stops-technical-submittal.pdf
+"TMI Expanded Metal Lath: Sheet, Strip, Coil and Corner",drywall,tmi-expanded-metal-lath,tmi-expanded-metal-lath-technical-submittal.pdf
+ELE Slump Test Set 34-0192,site-equipment,ele-slump-test-set-34-0192,ele-slump-test-set-34-0192-technical-submittal.pdf
+ELE Cast Iron Concrete Cube Moulds,site-equipment,ele-cast-iron-concrete-cube-moulds,ele-cast-iron-concrete-cube-moulds-technical-submittal.pdf

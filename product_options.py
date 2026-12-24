@@ -23,6 +23,11 @@ OPTIONS = {
         ("Version", ["Standard", "With isolator kit"], "Standard"), ("Ways", ["4", "6", "8", "12", "16", "20", "24"], "12")],
     "gulf-o-flex-nbr-insulation": [("Finish", ["Plain", "Aluglass", "Aluclad"], "Plain")],
     "mueller-streamline-copper-tube": [("Type", ["K", "L", "M", "DWV, drainage only", "ACR, refrigerant"], "ACR, refrigerant")],
+    "knauf-fire-resistant-gypsum-board-fr-15mm": [("Board and thickness", ["Regular GW-R, 12.7 mm", "Regular GW-R, 15.9 mm", "Moisture resistant MR, 12.5 mm", "Moisture resistant MR, 15 mm", "Fire resistant FR, 12.5 mm", "Fire resistant FR, 15 mm", "Fire and moisture FM, 12.5 mm", "Fire and moisture FM, 15 mm"], "Fire resistant FR, 15 mm"), ("Length", ["2400 mm", "3000 mm"], "2400 mm")],
+    "gyproc-gypfine-skim-plaster": [("Plaster", ["Board Skim", "Multi Skim"], "Multi Skim")],
+    "promat-supalux-fire-protection-board": [("Thickness", ["9 mm", "12 mm", "15 mm", "20 mm", "25 mm"], "12 mm")],
+    "besgrade-marine-plywood-wbp": [("Thickness", ["9 mm", "12 mm", "15 mm", "18 mm", "25 mm"], "18 mm")],
+    "esab-ok-48-60-welding-electrode-e7018": [("Size", ["2.5 x 350 mm", "3.2 x 350 mm", "3.2 x 450 mm", "4.0 x 350 mm", "4.0 x 450 mm", "5.0 x 450 mm"], "3.2 x 350 mm")],
     "3m-g3000-safety-helmet": [("Shell", ["G3000, ventilated", "G3001, not ventilated"], "G3000, ventilated")],
     "asmaco-firestop-silicone-sealant": [("Colour", ["White", "Black", "Grey"], "White")],
     "asmaco-intumescent-acrylic-sealant": [("Colour", ["Red", "Grey"], "Red")],
@@ -104,6 +109,8 @@ PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/pro
 UNIT = {"Roll": "roll", "Packet": "pack", "Metre": "m", "KG": "kg", "Length": "length", "Set": "set", "Bundle": "bundle", "Dozen": "dozen"}
 UNIT_BY_SLUG = {"furse-copper-tape": "coil",      # each part number is one coil length
                 "furse-pvc-covered-copper-tape": "coil", "furse-flexible-copper-braid": "m", "himel-nylon-cable-ties": "pack",
+                **dict.fromkeys(("knauf-fire-resistant-gypsum-board-fr-15mm", "promat-supalux-fire-protection-board", "besgrade-marine-plywood-wbp", "doka-dokaply-birch-formwork-sheet", "tmi-expanded-metal-lath", "gyproc-gypfine-skim-plaster", "usg-me-solidrock-fibreglass-drywall-tape", "esab-ok-48-60-welding-electrode-e7018"), ""),
+                **dict.fromkeys(("gulf-extrusions-aluminium-angles", "gulf-extrusions-aluminium-tubes", "gti-drywall-metal-studs-and-tracks", "gti-furring-and-main-ceiling-channels", "tmi-plaster-beads-and-stops"), "length"),
                 "aerofoam-nbr-insulation-tubes-rolls": "", "armacell-af-armaflex-evo-insulation": "", "gulf-o-flex-nbr-insulation": "", "mueller-streamline-copper-tube": "",
                 "hotace-conduit-hd-25mm": "length",
                 "decoduct-pliable-corrugated-conduit-light-gauge": "", "kedbrooke-kfc-25-pvc-coated-flexible-conduit": ""}
