@@ -517,23 +517,23 @@ Federal Cable 4C x 70 mm²,cables,,
 Flexible Cable 2.5MMX3C,cables,flexible-cable-2-5mmx3c,
 Flexible Cable 3C x 2.5 mm²,cables,,
 MECS Flexible Cable 3C x 2.5 mm²,cables,,
-Mesc S.CORE Cable 2.5MM Black,cables,mesc-s-core-cable-2-5mm-black,
-Mesc S.CORE Cable 2.5MM Blue,cables,mesc-s-core-cable-2-5mm-blue,
-Mesc S.CORE Cable 2.5MM Y/G,cables,mesc-s-core-cable-2-5mm-y-g,
-Mesc S.CORE Cable 2.5MM Yellow,cables,mesc-s-core-cable-2-5mm-yellow,
-Mesc S.CORE Cable 4MM Black,cables,mesc-s-core-cable-4mm-black,
-Mesc S.CORE Cable 4MM Blue,cables,mesc-s-core-cable-4mm-blue,
-Mesc S.CORE Cable 4MM Red,cables,mesc-s-core-cable-4mm-red,
-Mesc S.CORE Cable 4MM Y/G,cables,mesc-s-core-cable-4mm-y-g,
-Mesc S.CORE Cable 4MM Yellow,cables,mesc-s-core-cable-4mm-yellow,
+Mesc S.CORE Cable 2.5MM Black,cables,mesc-s-core-cable-2-5mm-black,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 2.5MM Blue,cables,mesc-s-core-cable-2-5mm-blue,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 2.5MM Y/G,cables,mesc-s-core-cable-2-5mm-y-g,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 2.5MM Yellow,cables,mesc-s-core-cable-2-5mm-yellow,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 4MM Black,cables,mesc-s-core-cable-4mm-black,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 4MM Blue,cables,mesc-s-core-cable-4mm-blue,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 4MM Red,cables,mesc-s-core-cable-4mm-red,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 4MM Y/G,cables,mesc-s-core-cable-4mm-y-g,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
+Mesc S.CORE Cable 4MM Yellow,cables,mesc-s-core-cable-4mm-yellow,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
 My Cab Control Cable 3C x 2.5 mm²,cables,,
 My Cab Control Cable 4C x 2.5 mm²,cables,,
 NCI Armoured Cable 4C x 35 mm²,cables,,
 NCI Armoured Cable 4C x 70 mm²,cables,,
-NCI S.CORE Wire 10MM Y/G,cables,nci-s-core-wire-10mm-y-g,
-NCI S.CORE Wire 2.5MM Yellow 100YRD,cables,nci-s-core-wire-2-5mm-yellow-100yrd,
-NCI S.CORE Wire 4MM Red 100YRD,cables,nci-s-core-wire-4mm-red-100yrd,
-NCI S.CORE WIRE2.5MM Black 100YRD,cables,nci-s-core-wire2-5mm-black-100yrd,
+NCI S.CORE Wire 10MM Y/G,cables,nci-s-core-wire-10mm-y-g,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
+NCI S.CORE Wire 2.5MM Yellow 100YRD,cables,nci-s-core-wire-2-5mm-yellow-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
+NCI S.CORE Wire 4MM Red 100YRD,cables,nci-s-core-wire-4mm-red-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
+NCI S.CORE WIRE2.5MM Black 100YRD,cables,nci-s-core-wire2-5mm-black-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
 NCI Single Core Cable 2.5 mm² Yellow/Green,cables,,
 NCI Single Core Wire 6 mm² Yellow/Green,cables,,
 NIC Armoured Cable 10MMX2C,cables,nic-armourd-cable-10mmx2c,
@@ -546,19 +546,19 @@ Oman LSF Single Core Cable 4 mm² Yellow,cables,,
 Oman LSF Single Core Cable 6 mm² Blue,cables,,
 Oman LSF Single Core Cable 6 mm² Red,cables,,
 Oman LSF Single Core Cable 6 mm² Yellow,cables,,
-Oman S.CORE Cable 10MM Black,cables,oman-s-core-cable-10mm-black,
-Oman S.CORE Cable 10MM Blue,cables,oman-s-core-cable-10mm-blue,
-Oman S.CORE Cable 10MM Red,cables,oman-s-core-cable-10mm-red,
-Oman S.CORE Cable 10MM Y/G,cables,oman-s-core-cable-10mm-y-g,
-Oman S.CORE Cable 10MM Yellow,cables,oman-s-core-cable-10mm-yellow,
-Oman S.CORE Cable 2.5MM Blue,cables,oman-s-core-cable-2-5mm-blue,
-Oman S.CORE Cable 2.5MM Yellow,cables,oman-s-core-cable-2-5mm-yellow,
-Oman S.CORE Cable 25MM Y/G,cables,oman-s-core-cable-25mm-y-g,
+Oman S.CORE Cable 10MM Black,cables,oman-s-core-cable-10mm-black,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 10MM Blue,cables,oman-s-core-cable-10mm-blue,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 10MM Red,cables,oman-s-core-cable-10mm-red,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 10MM Y/G,cables,oman-s-core-cable-10mm-y-g,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 10MM Yellow,cables,oman-s-core-cable-10mm-yellow,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 2.5MM Blue,cables,oman-s-core-cable-2-5mm-blue,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 2.5MM Yellow,cables,oman-s-core-cable-2-5mm-yellow,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
+Oman S.CORE Cable 25MM Y/G,cables,oman-s-core-cable-25mm-y-g,oman-s-core-cable-2-5mm-red-technical-submittal.pdf
 Opterna Patch Cable Blue 3MTR,cables,opterna-patch-cable-blue-3mtr,
-Riyadh LSF S.CORE 4MM Black,cables,riyadh-lsf-s-core-4mm-black,
-Riyadh LSF S.CORE 4MM Blue,cables,riyadh-lsf-s-core-4mm-blue,
-Riyadh LSF S.CORE 4MM Y/G,cables,riyadh-lsf-s-core-4mm-y-g,
-Riyadh LSF S.CORE 4MM Yellow,cables,riyadh-lsf-s-core-4mm-yellow,
+Riyadh LSF S.CORE 4MM Black,cables,riyadh-lsf-s-core-4mm-black,riyadh-lsf-s-core-4mm-red-technical-submittal.pdf
+Riyadh LSF S.CORE 4MM Blue,cables,riyadh-lsf-s-core-4mm-blue,riyadh-lsf-s-core-4mm-red-technical-submittal.pdf
+Riyadh LSF S.CORE 4MM Y/G,cables,riyadh-lsf-s-core-4mm-y-g,riyadh-lsf-s-core-4mm-red-technical-submittal.pdf
+Riyadh LSF S.CORE 4MM Yellow,cables,riyadh-lsf-s-core-4mm-yellow,riyadh-lsf-s-core-4mm-red-technical-submittal.pdf
 RR Cable 4C x 6 mm²,cables,,
 RR Cable Reel 4G 25MTR,cables,rr-cable-reel-4g-25mtr,
 RR Flexible 1 mm² Black,cables,,
@@ -581,15 +581,15 @@ RR Panel Wire 1.5 mm² White,cables,,
 RR Panel Wire 1.5 mm² Yellow,cables,,
 RR Panel Wire 1.5 mm² Yellow/Green,cables,,
 RR Panel Wire 10 mm²,cables,,
-RR S.CORE 2.5MM Black,cables,rr-s-core-2-5mm-black,
-RR S.CORE 2.5MM Blue,cables,rr-s-core-2-5mm-blue,
-RR S.CORE 2.5MM Y/G,cables,rr-s-core-2-5mm-y-g,
-RR S.CORE 2.5MM Yellow,cables,rr-s-core-2-5mm-yellow,
-RR S.CORE 4MM Black,cables,rr-s-core-4mm-black,
-RR S.CORE 4MM Blue,cables,rr-s-core-4mm-blue,
-RR S.CORE 4MM Red,cables,rr-s-core-4mm-red,
-RR S.CORE 4MM Y/G,cables,rr-s-core-4mm-y-g,
-RR S.CORE 4MM Yellow,cables,rr-s-core-4mm-yellow,
+RR S.CORE 2.5MM Black,cables,rr-s-core-2-5mm-black,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 2.5MM Blue,cables,rr-s-core-2-5mm-blue,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 2.5MM Y/G,cables,rr-s-core-2-5mm-y-g,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 2.5MM Yellow,cables,rr-s-core-2-5mm-yellow,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 4MM Black,cables,rr-s-core-4mm-black,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 4MM Blue,cables,rr-s-core-4mm-blue,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 4MM Red,cables,rr-s-core-4mm-red,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 4MM Y/G,cables,rr-s-core-4mm-y-g,rr-s-core-2-5mm-red-technical-submittal.pdf
+RR S.CORE 4MM Yellow,cables,rr-s-core-4mm-yellow,rr-s-core-2-5mm-red-technical-submittal.pdf
 Top Cable Spin Rubber Cable 5C x 70 mm²,cables,,
 "110mm GI Backing Ring, PN16 Drilling",plumbing,,
 110mm HDPE Buttfusion 90° Elbow SDR11 PN16,plumbing,,
@@ -608,18 +608,18 @@ Ariston Solar Water Heater 200L Greece,sanitary,,
 Ariston Water Heater Horizontal 50L Italy,sanitary,,
 Ariston Water Heater Vertical 50L Italy,sanitary,,
 "Atlas GLV Backing Ring 6""",plumbing,,
-"Atlas HP Elbow 2""",plumbing,atlas-hp-elbow-2,
+"Atlas HP Elbow 2""",plumbing,atlas-hp-elbow-2,mpi-atlas-upvc-pressure-pipes-fittings-technical-submittal.pdf
 "Atlas HP Male Adaptor 2""",plumbing,atlas-hp-male-adopter-2,mpi-atlas-upvc-pressure-fittings-2-inch-class-e-technical-submittal.pdf
 "Atlas HP Pipe 1"" 6MTR",plumbing,atlas-hp-pipe-1-6mtr,mpi-atlas-upvc-pressure-pipe-1-inch-class-e-technical-submittal.pdf
-Atlas HP Pipe 50 Mm 6MTR,plumbing,atlas-hp-pipe-50-mm-6mtr,
+Atlas HP Pipe 50 Mm 6MTR,plumbing,atlas-hp-pipe-50-mm-6mtr,mpi-atlas-upvc-pressure-pipes-fittings-technical-submittal.pdf
 "Atlas HP Socket 2""",plumbing,atlas-hp-socket-2,mpi-atlas-upvc-pressure-fittings-2-inch-class-e-technical-submittal.pdf
 Atlas PVC Elbow 50 Mm x 90,plumbing,atlas-pvc-elbow-50-mm-x-90,
 Atlas PVC Socket 50 Mm,plumbing,atlas-pvc-socket-50-mm,
 "Atlas UPVC Flange Adaptor 6""",plumbing,,
-"Atlas UPVC Pipe 2"" 4MTR",plumbing,atlas-upvc-pipe-2-4mtr,
-"Atlas UPVC R Tee 3X2""",plumbing,atlas-upvc-r-tee-3x2,
-"Atlas UPVC R Tee 4X3""",plumbing,atlas-upvc-r-tee-4x3,
-"Atlas UPVC Reducer Y 4""X 3""",plumbing,atlas-upvc-reducer-y-4-x-3,
+"Atlas UPVC Pipe 2"" 4MTR",plumbing,atlas-upvc-pipe-2-4mtr,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
+"Atlas UPVC R Tee 3X2""",plumbing,atlas-upvc-r-tee-3x2,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
+"Atlas UPVC R Tee 4X3""",plumbing,atlas-upvc-r-tee-4x3,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
+"Atlas UPVC Reducer Y 4""X 3""",plumbing,atlas-upvc-reducer-y-4-x-3,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
 "Bibcock Brass 1/2""",plumbing,,
 Bmeters Water Flow Meter DN125 WDE-K50,plumbing,,
 Cast Iron Cube Box 15x15,plumbing,,
@@ -639,11 +639,11 @@ Cosmo PPR Tee 40MM,plumbing,cosmo-ppr-tee-40mm,
 Cosmo PPR Tee 50MM,plumbing,cosmo-ppr-tee-50mm,
 Cosmo PPR Tee 75MM,plumbing,cosmo-ppr-tee-75mm,
 Cosmo PPR Tee 75X32MM,plumbing,cosmo-ppr-tee-75x32mm,
-"Cosmo UPVC Elbow 45° Red 8""",plumbing,cosmo-upvc-elbow-45-red-8,
-"Cosmo UPVC Elbow Red 8""",plumbing,cosmo-upvc-elbow-red-8,
-"Cosmo UPVC Pipe Red 8""X5.8MTR",plumbing,cosmo-upvc-pipe-red-8-x5-8mtr,
-"Cosmo UPVC Socket Red 8""",plumbing,cosmo-upvc-socket-red-8,
-"Cosmo UPVC Y Branch Red 8""",plumbing,cosmo-upvc-y-branch-red-8,
+"Cosmo UPVC Elbow 45° Red 8""",plumbing,cosmo-upvc-elbow-45-red-8,cosmoplast-upvc-underground-drainage-pipes-fittings-technical-submittal.pdf
+"Cosmo UPVC Elbow Red 8""",plumbing,cosmo-upvc-elbow-red-8,cosmoplast-upvc-underground-drainage-pipes-fittings-technical-submittal.pdf
+"Cosmo UPVC Pipe Red 8""X5.8MTR",plumbing,cosmo-upvc-pipe-red-8-x5-8mtr,cosmoplast-upvc-underground-drainage-pipes-fittings-technical-submittal.pdf
+"Cosmo UPVC Socket Red 8""",plumbing,cosmo-upvc-socket-red-8,cosmoplast-upvc-underground-drainage-pipes-fittings-technical-submittal.pdf
+"Cosmo UPVC Y Branch Red 8""",plumbing,cosmo-upvc-y-branch-red-8,cosmoplast-upvc-underground-drainage-pipes-fittings-technical-submittal.pdf
 Cosmoplast PEX Pipe 16MM White,plumbing,cosmoplast-pex-pipe-16mm-white,
 "Duct Pipe Class D 2""x 6m BS3505 KM SS Grey",plumbing,,
 "Duct Pipe Class D 4""x 6m BS3505 KM SS Grey",plumbing,,
@@ -1766,3 +1766,16 @@ Gulf-O-Flex Sheet Insulation,hvac,sheet-insulation,gulf-o-flex-nbr-insulation-te
 Jotun Jotashield Tex Exterior Texture Paint,painting,texture-paint,texture-paint-technical-submittal.pdf
 Jotun Fenomastic Pure Colours Interior Paint,painting,fenomastic-paint,fenomastic-paint-technical-submittal.pdf
 RAKtherm PEX Pipes for Hot and Cold Water,plumbing,pex-pipes,pex-pipes-technical-submittal.pdf
+Elsewedy RG-58 Coaxial Cable,cables,elsewedy-rg-58-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy RG-59 Coaxial Cable,cables,elsewedy-rg-59-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy RG-6 Coaxial Cable,cables,elsewedy-rg-6-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy RG-8 Coaxial Cable,cables,elsewedy-rg-8-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy RG-11 Coaxial Cable,cables,elsewedy-rg-11-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy RG-213 Coaxial Cable,cables,elsewedy-rg-213-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy C-80 Coaxial Cable,cables,elsewedy-c-80-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy CF-160 Coaxial Cable,cables,elsewedy-cf-160-coaxial-cable,elsewedy-coaxial-cables-technical-submittal.pdf
+Elsewedy Cat5e LAN Cable,cables,elsewedy-cat5e-lan-cable,elsewedy-lan-cables-technical-submittal.pdf
+Elsewedy Cat6 LAN Cable,cables,elsewedy-cat6-lan-cable,elsewedy-lan-cables-technical-submittal.pdf
+Elsewedy Cat6A LAN Cable,cables,elsewedy-cat6a-lan-cable,elsewedy-lan-cables-technical-submittal.pdf
+Elsewedy Category 3 Telephone Cable,cables,elsewedy-category-3-telephone-cable,elsewedy-category-3-telephone-cable-technical-submittal.pdf
+Furse Copper Tape,earthing,furse-copper-tape,furse-copper-tape-technical-submittal.pdf

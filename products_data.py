@@ -587,12 +587,12 @@ PRODUCTS = [
         "wa_name": "Furse Copper Tape",
         "category": "earthing", "image": "furse-copper-tape-25x3.webp",
         "name": "Furse Copper Tape",
-        "detail": "Bare copper tape for earthing, 25 x 3, 25 x 4 and 40 x 4 mm",
+        "detail": "Bare copper tape for earthing, 12.5 x 1.5 to 100 x 6 mm",
         "price": 500,
         "brands": ["Furse"], "spec_table": True,
         # Source: Furse UK catalogue (June 2015), PDF p. 28.
         "description": "Furse bare copper tape in high conductivity annealed copper, used for down conductors and bonding conductors in lightning protection and earthing installations. Furse sells it in full coils only, so round your quantity up to the coil length for the size you need.",
-        "sizes": ["Size: 25 x 3 mm, 25 x 4 mm, 40 x 4 mm", "Material: high conductivity annealed copper, bare", "Coil length: 25 m or 50 m (25 x 3 mm), 50 m (25 x 4 mm), 30 m (40 x 4 mm)", "Supply: full coils only"],
+        "sizes": ["Size: 12.5 x 1.5 mm to 100 x 6 mm, 39 part numbers", "Material: high conductivity annealed copper, bare", "Coil length: 10 m to 320 m, fixed for each part number", "Supply: full coils only"],
     },
     {
         "slug": "protection-accessories",
@@ -2059,7 +2059,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-hp-pipe-50-mm-6mtr',
         "wa_name": 'Atlas HP Pipe 50 Mm 6MTR',
-        "category": 'plumbing', "image": 'prod-hp-pipe.webp',
+        "category": 'plumbing', "image": "atlas-hp-pipe-50-mm-6mtr.webp",
         "name": 'Atlas HP Pipe 50 Mm 6MTR',
         "detail": '50 Mm, 6MTR plumbing pipe or fitting',
         "price": 65,
@@ -2263,7 +2263,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-upvc-reducer-y-4-x-3',
         "wa_name": 'Atlas UPVC Reducer Y 4&quot;X 3&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "atlas-upvc-reducer-y-4-x-3.webp",
         "name": 'Atlas UPVC Reducer Y 4"X 3"',
         "detail": '4", 3" plumbing pipe or fitting',
         "price": 31,
@@ -4057,7 +4057,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-hp-elbow-2',
         "wa_name": 'Atlas HP Elbow 2&quot;',
-        "category": 'plumbing', "image": 'prod-hp-pipe.webp',
+        "category": 'plumbing', "image": "atlas-hp-elbow-2.webp",
         "name": 'Atlas HP Elbow 2"',
         "detail": '2" plumbing pipe or fitting',
         "price": 13,
@@ -4117,7 +4117,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-upvc-r-tee-4x3',
         "wa_name": 'Atlas UPVC R Tee 4X3&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "atlas-upvc-r-tee-4x3.webp",
         "name": 'Atlas UPVC R Tee 4X3"',
         "detail": '4" x 3" plumbing pipe or fitting',
         "price": 26,
@@ -4129,7 +4129,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-upvc-r-tee-3x2',
         "wa_name": 'Atlas UPVC R Tee 3X2&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "atlas-upvc-r-tee-3x2.webp",
         "name": 'Atlas UPVC R Tee 3X2"',
         "detail": '3" x 2" plumbing pipe or fitting',
         "price": 6,
@@ -4141,7 +4141,7 @@ PRODUCTS = [
     {
         "slug": 'atlas-upvc-pipe-2-4mtr',
         "wa_name": 'Atlas UPVC Pipe 2&quot; 4MTR',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "atlas-upvc-pipe-2-4mtr.webp",
         "name": 'Atlas UPVC Pipe 2" 4MTR',
         "detail": '2", 4MTR plumbing pipe or fitting',
         "price": 23,
@@ -4271,7 +4271,7 @@ PRODUCTS = [
     {
         "slug": 'cosmo-upvc-pipe-red-8-x5-8mtr',
         "wa_name": 'Cosmo UPVC Pipe Red 8&quot;X5.8MTR',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "cosmo-upvc-pipe-red-8-x5-8mtr.webp",
         "name": 'Cosmo UPVC Pipe Red 8"X5.8MTR',
         "detail": '8", 5.8MTR plumbing pipe or fitting',
         "price": 321,
@@ -4283,7 +4283,7 @@ PRODUCTS = [
     {
         "slug": 'cosmo-upvc-socket-red-8',
         "wa_name": 'Cosmo UPVC Socket Red 8&quot;',
-        "category": 'plumbing', "image": 'prod-socket.webp',
+        "category": 'plumbing', "image": "cosmo-upvc-socket-red-8.webp",
         "name": 'Cosmo UPVC Socket Red 8"',
         "detail": '8" plumbing pipe or fitting',
         "price": 56,
@@ -4295,7 +4295,7 @@ PRODUCTS = [
     {
         "slug": 'cosmo-upvc-elbow-red-8',
         "wa_name": 'Cosmo UPVC Elbow Red 8&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "cosmo-upvc-elbow-red-8.webp",
         "name": 'Cosmo UPVC Elbow Red 8"',
         "detail": '8" plumbing pipe or fitting',
         "price": 97,
@@ -4307,7 +4307,7 @@ PRODUCTS = [
     {
         "slug": 'cosmo-upvc-elbow-45-red-8',
         "wa_name": 'Cosmo UPVC Elbow 45° Red 8&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "cosmo-upvc-elbow-45-red-8.webp",
         "name": 'Cosmo UPVC Elbow 45° Red 8"',
         "detail": '8" plumbing pipe or fitting',
         "price": 60,
@@ -4319,7 +4319,7 @@ PRODUCTS = [
     {
         "slug": 'cosmo-upvc-y-branch-red-8',
         "wa_name": 'Cosmo UPVC Y Branch Red 8&quot;',
-        "category": 'plumbing', "image": 'prod-upvc-pipe.webp',
+        "category": 'plumbing', "image": "cosmo-upvc-y-branch-red-8.webp",
         "name": 'Cosmo UPVC Y Branch Red 8"',
         "detail": '8" plumbing pipe or fitting',
         "price": 119,
