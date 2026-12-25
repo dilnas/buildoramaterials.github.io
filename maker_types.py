@@ -10964,3 +10964,9 @@ _add('philips-ledinaire-wall-mounted-wl070v-wl060v', ['Model', 'Light colour', '
 _add('philips-smartbright-highbay-by239p-g2', ['Power', 'Light colour'],
      {(f'{w} W ({lm} lm)', k): f'BY239P LED{n}/{c} PSU GM G2 ({o})' for w, lm, n, a, b in ((60, '7,800', 80, '911401640007', '911401639907'), (100, '13,000', 130, '911401640207', '911401640107'), (150, '19,500', 195, '911401640407', '911401640307'), (200, '26,000', 260, '911401640607', '911401640507')) for k, c, o in (('4000 K', 'NW', a), ('6500 K', 'CW', b))},
      'BY239P LED130/CW PSU GM G2 (911401640107)')
+
+# Batch bvp152
+# Philips Essential LED Flood BVP152/153 Gen 3 leaflet, 14 December 2026, p. 3 and 4.
+_add('philips-essential-led-floodlight-bvp152-bvp153-g3', ['Power', 'Light colour'],
+     {(f'{w} W', k): f'BVP15{2 if w < 100 else 3} G3 LED{n}/{c} {w}W 110-277V SWB ({o})' for w, a, x, b, y in ((10, 9, '911401811586', 10, '911401831586'), (20, 18, '911401812586', 20, '911401832586'), (30, 28, '911401813586', 30, '911401833586'), (50, 47, '911401814586', 50, '911401834586'), (100, 94, '911401816586', 100, '911401836586'), (150, 141, '911401817586', 150, '911401837586'), (200, 188, '911401818586', 200, '911401838586')) for k, c, n, o in (('3000 K', 'WW', a, x), ('6500 K', 'CW', b, y))},
+     'BVP152 G3 LED50/CW 50W 110-277V SWB (911401834586)')

@@ -2670,4 +2670,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright Highbay BY239P G2 LED highbay, 60 to 200 W, IP65',
   'sizes': '60, 100, 150 and 200 W; 4000 or 6500 K',
-  'standards': 'CE mark (stated by the maker); CB and EMC (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker); CB and EMC (stated by the maker)'},
+ {'file': 'philips-essential-led-floodlight-bvp152-bvp153-g3-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Essential LED Flood BVP152/BVP153 Gen 3, 10 to 200 W, IP65',
+  'sizes': 'BVP152: 10, 20, 30 and 50 W; BVP153: 100, 150 and 200 W',
+  'standards': 'Not printed in the leaflet'}]
