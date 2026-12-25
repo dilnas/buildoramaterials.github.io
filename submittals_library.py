@@ -2685,4 +2685,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Slim Batten BN126C LED batten, 17 to 46 W',
   'sizes': 'L600, L1200 and L1500; 4000 or 6500 K',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-smartbright-pro-downlight-dn068b-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright Pro Downlight gen2 DN068B, 3.8 to 18 W',
+  'sizes': 'Cut-out D75, D100, D125, D150, D175 and D200',
+  'standards': 'CB and EMC (stated by the maker)'}]

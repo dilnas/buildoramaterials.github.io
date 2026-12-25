@@ -10982,3 +10982,9 @@ _add('philips-em120c-twin-head-pro-emergency-light', ['Light output'],
 _add('philips-coreline-slim-batten-bn126c', ['Length and power', 'Light colour'],
      {('600 mm, 17 W', '4000 K'): 'BN126C LED22S/840 PSU L600 (911401898780)', ('600 mm, 17 W', '6500 K'): 'BN126C LED22S/865 PSU L600 (911401898880)', ('1200 mm, 31 W', '4000 K'): 'BN126C LED41S/840 PSU L1200 (911401898980)', ('1200 mm, 31 W', '6500 K'): 'BN126C LED41S/865 PSU L1200 (911401899080)', ('1500 mm, 46 W', '4000 K'): 'BN126C LED60S/840 PSU L1500 (911401899180)', ('1500 mm, 46 W', '6500 K'): 'BN126C LED60S/865 PSU L1500 (911401899280)'},
      'BN126C LED41S/840 PSU L1200 (911401898980)')
+
+# Batch dn068b
+# Philips SmartBright Pro Downlight gen2 DN068B leaflet, 18 December 2026, p. 4 and 5.
+_add('philips-smartbright-pro-downlight-dn068b-g2', ['Size and power', 'Light colour'],
+     {(f'{d} mm, {w} W', k): f'DN068B G2 LED{n}/{c} PSU D{d} (9114018{o + i}87)' for d, w, a, b, o in ((75, 3.8, 4, 4, 612), (100, 5.5, 6, 6, 615), (100, 8, 9, 9, 618), (125, 8, 9, 9, 621), (125, 12, 12, 13, 624), (150, 11, 11, 12, 627), (150, 15, 15, 16, 630), (175, 14, 14, 15, 633), (200, 18, 19, 20, 636)) for i, (k, c, n) in enumerate((('3000 K', 830, a), ('4000 K', 840, b), ('6500 K', 865, b)))},
+     'DN068B G2 LED12/840 PSU D150 (911401862887)')
