@@ -2730,4 +2730,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace surface-mounted LED downlight SM291C to SM295C',
   'sizes': '1,000, 2,000, 3,800 and 6,600 lm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-slimdownlight-dn065b-g4-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire SlimDownlight DN065B and DN065C G4, 12 and 19 W',
+  'sizes': 'Recessed D150, D200 and L150; surface D175 and D225',
   'standards': 'CE mark (stated by the maker)'}]

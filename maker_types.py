@@ -11036,3 +11036,12 @@ _add('philips-greenspace-surface-mounted-downlight-sm29xc', ['Light output', 'Pr
       ('3800 lm, 36 to 38 W', 'IP65', '3000 K', 'SM294C LED40/830 PSU WP WH GM (911401848399)'), ('3800 lm, 36 to 38 W', 'IP65', '4000 K', 'SM294C LED40/840 PSU WP WH GM (911401847999)'), ('3800 lm, 36 to 38 W', 'IP65', '6500 K', 'SM294C LED40/865 PSU WP WH GM (911401848299)'),
       ('6600 lm, 66 W', 'IP20', '4000 K', 'SM295C LED70/840 PSU WH GM (911401848899)'), ('6600 lm, 66 W', 'IP65', '4000 K', 'SM295C LED70/840 PSU WP WH GM (911401847799)'), ('6600 lm, 66 W', 'IP65', '6500 K', 'SM295C LED70/865 PSU WP WH GM (911401848099)'))},
      'SM293C LED20/840 PSU WH GM (911401847599)')
+
+# Batch dn065b
+# Philips Ledinaire SlimDownlight DN065B G4 leaflet, order code tables.
+_add('philips-ledinaire-slimdownlight-dn065b-g4', ['Type and size', 'Light colour'],
+     {('Recessed round 150 mm, 12 W', '3000 K'): 'DN065B G4 LED12/830 12W 220-240V D150 RD (929003250532)', ('Recessed round 150 mm, 12 W', '4000 K'): 'DN065B G4 LED12/840 12W 220-240V D150 RD (929003250632)', ('Recessed round 150 mm, 12 W', '3000, 4000 or 6500 K, set on site'): 'DN065B G4 LED12/830_840_865 12W D150 RD (929003251332)',
+      ('Recessed round 200 mm, 19 W', '3000 K'): 'DN065B G4 LED20/830 19W 220-240V D200 RD (929003250832)', ('Recessed round 200 mm, 19 W', '4000 K'): 'DN065B G4 LED20/840 19W 220-240V D200 RD (929003250932)', ('Recessed round 200 mm, 19 W', '3000, 4000 or 6500 K, set on site'): 'DN065B G4 LED20/830_840_865 19W D200 RD (929003251432)',
+      ('Recessed square 150 mm, 12 W', '3000 K'): 'DN065B G4 LED12/830 12W 220-240V L150 SQ (929003251132)', ('Recessed square 150 mm, 12 W', '4000 K'): 'DN065B G4 LED12/840 12W 220-240V L150 SQ (929003251232)',
+      ('Surface round 175 mm, 12 W', '3000 K'): 'DN065C G4 LED12/830 12W 220-240V 6-D175 (929003251532)', ('Surface round 175 mm, 12 W', '4000 K'): 'DN065C G4 LED12/840 12W 220-240V 6-D175 (929003251632)', ('Surface round 225 mm, 19 W', '3000 K'): 'DN065C G4 LED20/830 19W 220-240V 8-D225 (929003251732)', ('Surface round 225 mm, 19 W', '4000 K'): 'DN065C G4 LED20/840 19W 220-240V 8-D225 (929003251832)'},
+     'DN065B G4 LED12/840 12W 220-240V D150 RD (929003250632)')
