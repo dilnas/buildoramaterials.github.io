@@ -10994,3 +10994,9 @@ _add('philips-smartbright-pro-downlight-dn068b-g2', ['Size and power', 'Light co
 _add('philips-smartbright-direct-lit-panel-rc048b-g3', ['Size', 'Light colour', 'Version'],
      {(z, f'{k} K', v): f'RC048B LED40S/{c} PSU {s} {v} (91140189{o})' for z, s, v, a, b in (('600 x 600 mm', 'W60L60', 'GM G3', 8587, 8687), ('300 x 1200 mm', 'W30L120', 'GM G3', 8787, 8887), ('600 x 600 mm', 'W60L60', 'PCV MR', 9387, 9487), ('300 x 1200 mm', 'W30L120', 'PCV MR', 9587, 9687)) for k, c, o in ((4000, 840, a), (6500, 865, b))},
      'RC048B LED40S/840 PSU W60L60 GM G3 (911401898587)')
+
+# Batch rc055b
+# Philips SmartBright Pro Panel RC055 leaflet, 18 December 2026, p. 3 and 4.
+_add('philips-smartbright-pro-panel-rc055b', ['Light output and power', 'Light colour'],
+     {('4000 lm, 38 W', '4000 K'): 'RC055B LED40S/840 PSU W60L60 GM G2 (911401816188)', ('4000 lm, 38 W', '6500 K'): 'RC055B LED40S/865 PSU W60L60 GM G2 (911401816088)', ('3440 lm, 40 W', '4000 K'): 'RC055B LED34S/840 PSU W60L60 GM (911401836385)', ('3440 lm, 40 W', '6500 K'): 'RC055B LED34S/865 PSU W60L60 GM (911401836285)'},
+     'RC055B LED40S/840 PSU W60L60 GM G2 (911401816188)')

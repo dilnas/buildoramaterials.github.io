@@ -2695,4 +2695,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright Direct-lit Panel RC048B G3, 38 W, 4,000 lm',
   'sizes': 'W60L60 and W30L120; 4000 or 6500 K',
+  'standards': 'Not printed in the leaflet'},
+ {'file': 'philips-smartbright-pro-panel-rc055b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright Pro Panel RC055B, 60 x 60 cm, 38 and 40 W',
+  'sizes': 'W60L60; 4000 or 6500 K',
   'standards': 'Not printed in the leaflet'}]
