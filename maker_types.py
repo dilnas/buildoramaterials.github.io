@@ -10988,3 +10988,9 @@ _add('philips-coreline-slim-batten-bn126c', ['Length and power', 'Light colour']
 _add('philips-smartbright-pro-downlight-dn068b-g2', ['Size and power', 'Light colour'],
      {(f'{d} mm, {w} W', k): f'DN068B G2 LED{n}/{c} PSU D{d} (9114018{o + i}87)' for d, w, a, b, o in ((75, 3.8, 4, 4, 612), (100, 5.5, 6, 6, 615), (100, 8, 9, 9, 618), (125, 8, 9, 9, 621), (125, 12, 12, 13, 624), (150, 11, 11, 12, 627), (150, 15, 15, 16, 630), (175, 14, 14, 15, 633), (200, 18, 19, 20, 636)) for i, (k, c, n) in enumerate((('3000 K', 830, a), ('4000 K', 840, b), ('6500 K', 865, b)))},
      'DN068B G2 LED12/840 PSU D150 (911401862887)')
+
+# Batch rc048b
+# Philips SmartBright Direct-lit Panel RC048 G3 leaflet, 18 December 2026, p. 4.
+_add('philips-smartbright-direct-lit-panel-rc048b-g3', ['Size', 'Light colour', 'Version'],
+     {(z, f'{k} K', v): f'RC048B LED40S/{c} PSU {s} {v} (91140189{o})' for z, s, v, a, b in (('600 x 600 mm', 'W60L60', 'GM G3', 8587, 8687), ('300 x 1200 mm', 'W30L120', 'GM G3', 8787, 8887), ('600 x 600 mm', 'W60L60', 'PCV MR', 9387, 9487), ('300 x 1200 mm', 'W30L120', 'PCV MR', 9587, 9687)) for k, c, o in ((4000, 840, a), (6500, 865, b))},
+     'RC048B LED40S/840 PSU W60L60 GM G3 (911401898587)')

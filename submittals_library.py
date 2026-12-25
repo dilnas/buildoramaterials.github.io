@@ -2690,4 +2690,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright Pro Downlight gen2 DN068B, 3.8 to 18 W',
   'sizes': 'Cut-out D75, D100, D125, D150, D175 and D200',
-  'standards': 'CB and EMC (stated by the maker)'}]
+  'standards': 'CB and EMC (stated by the maker)'},
+ {'file': 'philips-smartbright-direct-lit-panel-rc048b-g3-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright Direct-lit Panel RC048B G3, 38 W, 4,000 lm',
+  'sizes': 'W60L60 and W30L120; 4000 or 6500 K',
+  'standards': 'Not printed in the leaflet'}]
