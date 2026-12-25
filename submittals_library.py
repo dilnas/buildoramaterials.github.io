@@ -2650,4 +2650,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Projector gen2 ST151T LED track light, 3000 lm',
   'sizes': '3000 or 4000 K; 25° or 38° beam; white or black',
-  'standards': 'ENEC mark; EN 62778 (photobiological risk)'}]
+  'standards': 'ENEC mark; EN 62778 (photobiological risk)'},
+ {'file': 'philips-ledinaire-waterproof-wt060c-led-batten-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire waterproof WT060C LED batten, 15 to 65 W, IP66',
+  'sizes': 'L600, L1200, L1500 and L1800; 1,800 to 8,000 lm',
+  'standards': 'CE mark (stated by the maker)'}]
