@@ -14480,8 +14480,8 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
   'name': 'ABB WavePro-II Copper Busway, 400 to 6300 A',
   'seo_title': 'ABB WavePro-II Copper Busway 400-6300A | Buildora',
   'detail': 'Sandwich busbar trunking (busway), copper busbars, aluminium alloy housing, 400 A to 6300 A, IEC 61439-6',
-  'description': 'Sandwich-type busbar trunking with tin-plated copper busbars in an aluminium alloy housing, rated 400 A to 6300 A. It is used in commercial '
-                 'and industrial buildings as an alternative to large cable runs, with plug-in boxes for ABB Tmax XT or Formula MCCBs up to 1000 A.',
+  'description': 'Sandwich-type busbar trunking with tin-plated copper busbars in an aluminium alloy housing, rated 400 A to 6300 A. It is used in commercial and '
+                 'industrial buildings as an alternative to large cable runs, with plug-in boxes for ABB Tmax XT or Formula MCCBs up to 1000 A.',
   'specs': ['Construction: Sandwich busway, copper conductors',
             'Rated current (InA): 400A - 6300A',
             'Rated operational voltage (Ue): 690V',
@@ -14516,22 +14516,56 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'Rating 6300 A: H 764 mm, 99.3 to 171.7 kg/m'],
   'standards': ['IEC 61439-1 2011: LV switchgear and controlgear assemblies, general rules (stated by the maker)',
                 'IEC 61439-6 2012: busbar trunking systems (busways) (stated by the maker)'],
-  'notes': ['The leaflet gives two voltages: its WavePro-II text says 1000 V operational voltage, its technical table says Ue 690 V and Ui 1000 V. This page '
-            'uses the table. Confirm with ABB for the project.',
-            "Earth: Dubai and the Northern Emirates call for a copper earth bar, and Abu Dhabi allows the casing as earth only with the Distribution Company's "
-            'approval. Order the internal PE arrangement, not housing PE.',
-            'Neutral: the authorities ask for a neutral bar of the same cross-section as the phase bars. The leaflet does not state the neutral size for '
-            "WavePro-II: get ABB's confirmation of a 100 % neutral.",
-            "Ratings are at the maker's service conditions (40 °C upper, 35 °C daily average, indoor). UAE sites run hotter: the designer confirms the rating "
-            'at site conditions with ABB.',
+  'notes': ['The leaflet gives two voltages: its WavePro-II text says 1000 V operational voltage, its technical table says Ue 690 V and Ui 1000 V. This page uses the '
+            'table. Confirm with ABB for the project.',
+            "Earth: Dubai and the Northern Emirates call for a copper earth bar, and Abu Dhabi allows the casing as earth only with the Distribution Company's approval. "
+            'Order the internal PE arrangement, not housing PE.',
+            'Neutral: the authorities ask for a neutral bar of the same cross-section as the phase bars. The leaflet does not state the neutral size for WavePro-II: get '
+            "ABB's confirmation of a 100 % neutral.",
+            "Ratings are at the maker's service conditions (40 °C upper, 35 °C daily average, indoor). UAE sites run hotter: the designer confirms the rating at site "
+            'conditions with ABB.',
             'The weights in the table run from the lightest (3L+50%PE, housing PE) to the heaviest (3L+2N+50%PE, internal PE) arrangement for each rating.',
-            'The leaflet names KEMA KEUR test certificates and KEMA reports for flame propagation and the 240 min penetration test. Ask ABB for copies for the '
-            'project.',
-            'Elbows, flanged ends, tap-off boxes and fixing brackets are not detailed in the leaflet. Ask ABB for the layout drawing and fittings list of the '
-            'project.',
+            'The leaflet names KEMA KEUR test certificates and KEMA reports for flame propagation and the 240 min penetration test. Ask ABB for copies for the project.',
+            'Elbows, flanged ends, tap-off boxes and fixing brackets are not detailed in the leaflet. Ask ABB for the layout drawing and fittings list of the project.',
             'Leaflet edition 04-2022: confirm current data with ABB before approval.'],
   'applications': ["Power distribution in commercial and industrial buildings as an alternative to large cable runs (maker's stated use).",
-                   'Plug-in distribution runs with tap-off units using ABB Tmax XT or Formula MCCBs up to 1000 A.']}]
+                   'Plug-in distribution runs with tap-off units using ABB Tmax XT or Formula MCCBs up to 1000 A.']},
+ {'slug': 'philips-ledinaire-surface-mounted-sm060c-g2',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Ledinaire Surface-mounted SM060C G2',
+  'seo_title': 'Philips SM060C Surface Mounted LED Light 20x120 | Buildora',
+  'detail': '3400 or 4000 lm, 4000 K, 28 or 33 W, 20 x 120 cm, IP20',
+  'description': 'Surface-mounted LED luminaire for offices, healthcare and education, 200 x 1200 mm, with the light output set on site.',
+  'specs': ['Light output: 3,400 or 4,000 lm, set on site',
+            'Power: 28 or 33 W',
+            'Efficacy: 120 lm/W',
+            'Light colour: 4000 K',
+            'Colour rendering: Above 80',
+            'Optic: OC: beam 84°; NOC: wide beam',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Dimming: Not dimmable',
+            'Protection: IP20, IK03, Class II',
+            'Lifetime: 50,000 hours, L70',
+            'Ambient temperature: -10 to +40 °C',
+            'Housing colour: White',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: an installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). The leaflet does not print it: ask for the value.',
+            'OC means office compliant and NOC means not office compliant, as the maker states. For desks and screens choose OC. The leaflet does not print a UGR value: '
+            'ask for it.',
+            'The feature list prints up to 100 lm/W, while the table prints 120 lm/W. The table value is used here.',
+            'The leaflet shows no ENEC mark.',
+            'Dimensions are in the drawing on page 2 of the leaflet, attached here.',
+            'The leaflet does not print power factor or weight. Ask for the datasheet of the ordered type.'],
+  'applications': ['Offices, healthcare and education buildings.']}]
 
 
 def page_products():

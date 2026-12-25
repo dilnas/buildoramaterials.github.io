@@ -11006,3 +11006,9 @@ _add('philips-smartbright-pro-panel-rc055b', ['Light output and power', 'Light c
 _add('philips-ledinaire-high-bay-by020p-by030p', ['Type'],
      {('10,500 lm, 70 W (BY020P)',): 'BY020P G3 LED105S/840 PSU WB GR (911401565044)', ('20,000 lm, 133 W (BY021P)',): 'BY021P G3 LED200S/840 PSU WB GR (911401565144)', ('28,000 lm, 185 W (BY022P)',): 'BY022P G3 LED280S/840 PSU WB GR (911401565244)', ('15,000 to 28,000 lm, set on site (BY030P)',): 'BY030P LED150_220_280S/840_50_65 PSU WB (911401822687)'},
      'BY020P G3 LED105S/840 PSU WB GR (911401565044)')
+
+# Batch sm060c
+# Philips Ledinaire surface-mounted SM060C leaflet, 20 November 2026, p. 4.
+_add('philips-ledinaire-surface-mounted-sm060c-g2', ['Optic'],
+     {('Office compliant (OC), 84°',): 'SM060C G2 34_40S/840 PSU W20L120 OC (911401843887)', ('Wide beam (NOC)',): 'SM060C G2 34_40S/840 PSU W20L120 NOC (911401843787)'},
+     'SM060C G2 34_40S/840 PSU W20L120 OC (911401843887)')

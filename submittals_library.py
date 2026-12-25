@@ -2710,4 +2710,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'ABB',
   'name': 'WavePro-II copper conductor busway (sandwich busbar trunking), 400 to 6300 A',
   'sizes': 'WavePro-II, 400 A to 6300 A; feeder IP41, IP54 or IP65',
-  'standards': 'IEC 61439-1, IEC 61439-6'}]
+  'standards': 'IEC 61439-1, IEC 61439-6'},
+ {'file': 'philips-ledinaire-surface-mounted-sm060c-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire surface-mounted SM060C G2, 3,400 or 4,000 lm',
+  'sizes': 'W20L120; OC or NOC optic',
+  'standards': 'CE mark (stated by the maker)'}]
