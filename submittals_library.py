@@ -2655,4 +2655,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire waterproof WT060C LED batten, 15 to 65 W, IP66',
   'sizes': 'L600, L1200, L1500 and L1800; 1,800 to 8,000 lm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-batten-bn021c-led-batten-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire Batten BN021C LED batten, 5 to 24 W, IP20',
+  'sizes': 'L300, L600, L900, L1200 and L1500; 3000 or 4000 K',
   'standards': 'CE mark (stated by the maker)'}]
