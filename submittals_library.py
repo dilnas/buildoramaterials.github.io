@@ -2700,4 +2700,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright Pro Panel RC055B, 60 x 60 cm, 38 and 40 W',
   'sizes': 'W60L60; 4000 or 6500 K',
-  'standards': 'Not printed in the leaflet'}]
+  'standards': 'Not printed in the leaflet'},
+ {'file': 'philips-ledinaire-high-bay-by020p-by030p-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire High-bay BY020P to BY030P LED highbay, IP65',
+  'sizes': 'BY020P, BY021P, BY022P and BY030P All-in',
+  'standards': 'CE mark (stated by the maker)'}]

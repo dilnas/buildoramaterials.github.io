@@ -150,6 +150,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BY020P
+PHOTOS["philips-ledinaire-high-bay-by020p-by030p"] = {('Type', '20,000 lm, 133 W (BY021P)'): 'assets/images/products/extra/philips-ledinaire-high-bay-by020p-by030p-by021p.webp', ('Type', '28,000 lm, 185 W (BY022P)'): 'assets/images/products/extra/philips-ledinaire-high-bay-by020p-by030p-by021p.webp', ('Type', '15,000 to 28,000 lm, set on site (BY030P)'): 'assets/images/products/extra/philips-ledinaire-high-bay-by020p-by030p-by030p.webp'}
 # Philips photos of RC048B
 PHOTOS["philips-smartbright-direct-lit-panel-rc048b-g3"] = {('Size', '300 x 1200 mm'): 'assets/images/products/extra/philips-smartbright-direct-lit-panel-rc048b-g3-rc048b-30120.webp'}
 # Philips photos of DN068B

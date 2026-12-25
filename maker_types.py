@@ -11000,3 +11000,9 @@ _add('philips-smartbright-direct-lit-panel-rc048b-g3', ['Size', 'Light colour', 
 _add('philips-smartbright-pro-panel-rc055b', ['Light output and power', 'Light colour'],
      {('4000 lm, 38 W', '4000 K'): 'RC055B LED40S/840 PSU W60L60 GM G2 (911401816188)', ('4000 lm, 38 W', '6500 K'): 'RC055B LED40S/865 PSU W60L60 GM G2 (911401816088)', ('3440 lm, 40 W', '4000 K'): 'RC055B LED34S/840 PSU W60L60 GM (911401836385)', ('3440 lm, 40 W', '6500 K'): 'RC055B LED34S/865 PSU W60L60 GM (911401836285)'},
      'RC055B LED40S/840 PSU W60L60 GM G2 (911401816188)')
+
+# Batch by020p
+# Philips Ledinaire High-bay leaflet, 18 December 2026, p. 4.
+_add('philips-ledinaire-high-bay-by020p-by030p', ['Type'],
+     {('10,500 lm, 70 W (BY020P)',): 'BY020P G3 LED105S/840 PSU WB GR (911401565044)', ('20,000 lm, 133 W (BY021P)',): 'BY021P G3 LED200S/840 PSU WB GR (911401565144)', ('28,000 lm, 185 W (BY022P)',): 'BY022P G3 LED280S/840 PSU WB GR (911401565244)', ('15,000 to 28,000 lm, set on site (BY030P)',): 'BY030P LED150_220_280S/840_50_65 PSU WB (911401822687)'},
+     'BY020P G3 LED105S/840 PSU WB GR (911401565044)')
