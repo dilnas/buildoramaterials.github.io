@@ -2660,4 +2660,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire Batten BN021C LED batten, 5 to 24 W, IP20',
   'sizes': 'L300, L600, L900, L1200 and L1500; 3000 or 4000 K',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-wall-mounted-wl070v-wl060v-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire Wall-mounted gen2 LED luminaire, 11 to 22 W',
+  'sizes': 'WL070V 300 mm; WL060V 300 or 350 mm',
   'standards': 'CE mark (stated by the maker)'}]

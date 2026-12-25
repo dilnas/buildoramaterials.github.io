@@ -10950,3 +10950,11 @@ _add('philips-ledinaire-batten-bn021c-led-batten', ['Length and power', 'Light c
      {('300 mm, 5 W', '4000 K'): 'BN021C LED5S/840 L300 (911401841782)', ('300 mm, 5 W', '3000 K'): 'BN021C LED5S/830 L300 (911401841882)', ('600 mm, 10 W', '4000 K'): 'BN021C LED10S/840 L600 (911401841982)', ('600 mm, 10 W', '3000 K'): 'BN021C LED10S/830 L600 (911401842082)', ('900 mm, 15 W', '4000 K'): 'BN021C LED15S/840 L900 (911401842182)', ('900 mm, 15 W', '3000 K'): 'BN021C LED14S/830 L900 (911401842282)',
       ('1200 mm, 20 W', '4000 K'): 'BN021C LED20S/840 L1200 (911401842382)', ('1200 mm, 20 W', '3000 K'): 'BN021C LED19S/830 L1200 (911401842482)', ('1500 mm, 24 W', '4000 K'): 'BN021C LED25S/840 L1500 (911401842582)', ('1500 mm, 24 W', '3000 K'): 'BN021C LED24S/830 L1500 (911401842682)'},
      'BN021C LED20S/840 L1200 (911401842382)')
+
+# Batch wl070v
+# Philips Ledinaire Wall-mounted gen2 leaflet, 14 December 2026, p. 6.
+_add('philips-ledinaire-wall-mounted-wl070v-wl060v', ['Model', 'Light colour', 'Sensor'],
+     {('WL070V, IP65, 300 mm', '3000, 4000 or 5700 K, set on site', 'No sensor'): 'WL070V gen2 11_17S/830_840_860 PSU (911401846087)', ('WL070V, IP65, 300 mm', '3000, 4000 or 5700 K, set on site', 'Presence and daylight'): 'WL070V gen2 11_17S/830_840_860 PSU MDU (911401846187)',
+      ('WL060V, IP44, 300 mm', '3000 K', 'No sensor'): 'WL060V gen2 11S/830 PSU WH IP44 D300 (911401846287)', ('WL060V, IP44, 300 mm', '4000 K', 'No sensor'): 'WL060V gen2 11S/840 PSU WH IP44 D300 (911401846387)',
+      ('WL060V, IP44, 350 mm', '3000 or 4000 K, set on site', 'No sensor'): 'WL060V gen2 11_22S/830_840 PSU D350 (911401846687)', ('WL060V, IP44, 350 mm', '3000 or 4000 K, set on site', 'Presence and daylight'): 'WL060V gen2 11_22S/830_840 PSU MDU D350 (911401846787)'},
+     'WL070V gen2 11_17S/830_840_860 PSU (911401846087)')

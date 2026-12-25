@@ -150,6 +150,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of WL070V
+PHOTOS["philips-ledinaire-wall-mounted-wl070v-wl060v"] = {('Model', 'WL060V, IP44, 300 mm'): 'assets/images/products/extra/philips-ledinaire-wall-mounted-wl070v-wl060v-wl060v.webp', ('Model', 'WL060V, IP44, 350 mm'): 'assets/images/products/extra/philips-ledinaire-wall-mounted-wl070v-wl060v-wl060v.webp'}
 # Philips photo of the black ST151T
 PHOTOS["philips-coreline-projector-st151t-track-light"] = {("Colour", "Black"): "assets/images/products/extra/philips-st151t-black.webp"}
 # Grundfos CM booklet photo of the cast iron version
