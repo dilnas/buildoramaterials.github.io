@@ -2705,4 +2705,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire High-bay BY020P to BY030P LED highbay, IP65',
   'sizes': 'BY020P, BY021P, BY022P and BY030P All-in',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'abb-wavepro-ii-copper-busway-400a-6300a-technical-submittal.pdf',
+  'brand': 'ABB',
+  'name': 'WavePro-II copper conductor busway (sandwich busbar trunking), 400 to 6300 A',
+  'sizes': 'WavePro-II, 400 A to 6300 A; feeder IP41, IP54 or IP65',
+  'standards': 'IEC 61439-1, IEC 61439-6'}]

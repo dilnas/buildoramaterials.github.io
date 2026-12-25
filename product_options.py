@@ -90,6 +90,13 @@ OPTIONS = {
     ],
 }
 
+# ABB WavePro Series Busway leaflet (1SXH3432025_EN REV A 04-2022), pages 5 and 6. The leaflet prints no order codes, so no TYPES entry.
+OPTIONS["abb-wavepro-ii-copper-busway-400a-6300a"] = [
+    ("Rated current", [f"{a} A" for a in (400, 630, 800, 1000, 1250, 1600, 2000, 2500, 3200, 4000, 5000, 6300)], "1000 A"),
+    ("Conductor arrangement", ["3L+50%PE, housing PE", "3L+N+50%PE, housing PE", "3L+N+50%PE, internal PE", "3L+2N+50%PE, internal PE"],
+     "3L+N+50%PE, internal PE"),
+    ("Feeder protection", ["IP41", "IP54", "IP65"], "IP54")]
+
 # slug: {(one choice per dropdown): maker's type code}, every type the maker lists. The page then offers only these combinations.
 _AMPS = "0.5 1 1.6 2 3 4 6 8 10 13 16 20 25 32 40 50 63".split()
 TYPES = {
@@ -221,6 +228,7 @@ def quote_unit(product, one_product):
         return UNIT.get(product["unit"], "")
     return "" if not one_product else "m" if product["category"] == "cables" else "pcs"
 
+UNIT_BY_SLUG["abb-wavepro-ii-copper-busway-400a-6300a"] = "m"   # busway runs are quoted by length; weights are per metre (ABB leaflet p. 6)
 
 WORDS = {"Two": "2", "Three": "3", "Four": "4"}
 STAR = {"solid": (" (solid)", " (stranded)")}   # what * means in the table note: (starred, not starred)
