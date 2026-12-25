@@ -11025,3 +11025,14 @@ _add('philips-3-circuit-square-track-rcs750-rbs750', ['Mounting', 'Length', 'Col
 _add('philips-greenspace-accent-fixed-rs350b-g2', ['Light output', 'Dimming', 'Colour'],
      {('2700 lm, 3000 K', 'Not dimmable', 'White'): 'RS350B 27S/830 PSU-E WB WH (910505102741)', ('2800 lm, 4000 K', 'Not dimmable', 'White'): 'RS350B 27S/840 PSU-E WB WH (910505102742)', ('2800 lm, 3000 K, CRI above 90, front glass', 'Dimmable (WIA-E)', 'White'): 'RS350B 27S/PC930 WIA-E WB FG WH (910505102745)', ('4000 lm, 3000 K, CRI above 90', 'Dimmable (WIA-E)', 'Black'): 'RS350B 39S/PW930 WIA-E WB BK (910505102749)', ('4000 lm, 3000 K, CRI above 90', 'Dimmable (DIA-VLC-E)', 'White'): 'RS350B 39S/PW930 DIA-VLC-E WB WH (910505102748)'},
      'RS350B 27S/840 PSU-E WB WH (910505102742)')
+
+# Batch sm29xc
+# Philips GreenSpace surface-mounted downlight SM29xC leaflet, white GM types, p. 4 to 7.
+_add('philips-greenspace-surface-mounted-downlight-sm29xc', ['Light output', 'Protection', 'Light colour'],
+     {(a, p, k): c for a, p, k, c in (
+      ('1000 lm, 10 W', 'IP20', '3000 K', 'SM291C LED10/830 PSU WH GM (911401847199)'), ('1000 lm, 10 W', 'IP20', '4000 K', 'SM291C LED10/840 PSU WH GM (911401847299)'), ('1000 lm, 10 W', 'IP20', '6500 K', 'SM291C LED10/865 PSU WH GM (911401847399)'),
+      ('2000 lm, 19 W', 'IP20', '3000 K', 'SM293C LED20/830 PSU WH GM (911401847499)'), ('2000 lm, 19 W', 'IP20', '4000 K', 'SM293C LED20/840 PSU WH GM (911401847599)'), ('2000 lm, 19 W', 'IP20', '6500 K', 'SM293C LED20/865 PSU WH GM (911401847699)'),
+      ('3800 lm, 36 to 38 W', 'IP20', '3000 K', 'SM294C LED40/830 PSU WH GM (911401848599)'), ('3800 lm, 36 to 38 W', 'IP20', '4000 K', 'SM294C LED40/840 PSU WH GM (911401848699)'), ('3800 lm, 36 to 38 W', 'IP20', '6500 K', 'SM294C LED40/865 PSU WH GM (911401848799)'),
+      ('3800 lm, 36 to 38 W', 'IP65', '3000 K', 'SM294C LED40/830 PSU WP WH GM (911401848399)'), ('3800 lm, 36 to 38 W', 'IP65', '4000 K', 'SM294C LED40/840 PSU WP WH GM (911401847999)'), ('3800 lm, 36 to 38 W', 'IP65', '6500 K', 'SM294C LED40/865 PSU WP WH GM (911401848299)'),
+      ('6600 lm, 66 W', 'IP20', '4000 K', 'SM295C LED70/840 PSU WH GM (911401848899)'), ('6600 lm, 66 W', 'IP65', '4000 K', 'SM295C LED70/840 PSU WP WH GM (911401847799)'), ('6600 lm, 66 W', 'IP65', '6500 K', 'SM295C LED70/865 PSU WP WH GM (911401848099)'))},
+     'SM293C LED20/840 PSU WH GM (911401847599)')

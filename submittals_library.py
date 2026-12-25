@@ -2725,4 +2725,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Accent Fixed Gen2 RS350B, 2,700 to 4,000 lm',
   'sizes': '27S and 39S; white or black',
-  'standards': 'ENEC mark; CE mark (stated by the maker)'}]
+  'standards': 'ENEC mark; CE mark (stated by the maker)'},
+ {'file': 'philips-greenspace-surface-mounted-downlight-sm29xc-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace surface-mounted LED downlight SM291C to SM295C',
+  'sizes': '1,000, 2,000, 3,800 and 6,600 lm',
+  'standards': 'CE mark (stated by the maker)'}]
