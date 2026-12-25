@@ -2715,4 +2715,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire surface-mounted SM060C G2, 3,400 or 4,000 lm',
   'sizes': 'W20L120; OC or NOC optic',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-3-circuit-square-track-rcs750-rbs750-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': '3-circuit square track RCS750 and recessed track RBS750',
+  'sizes': 'RCS750: 1, 2, 3 and 4 m; RBS750: 2 and 3 m',
   'standards': 'CE mark (stated by the maker)'}]

@@ -11012,3 +11012,10 @@ _add('philips-ledinaire-high-bay-by020p-by030p', ['Type'],
 _add('philips-ledinaire-surface-mounted-sm060c-g2', ['Optic'],
      {('Office compliant (OC), 84°',): 'SM060C G2 34_40S/840 PSU W20L120 OC (911401843887)', ('Wide beam (NOC)',): 'SM060C G2 34_40S/840 PSU W20L120 NOC (911401843787)'},
      'SM060C G2 34_40S/840 PSU W20L120 OC (911401843887)')
+
+# Batch rcs750
+# Philips 3-circuit Square RCS750 leaflet, 25 November 2026, p. 3 and 4.
+_add('philips-3-circuit-square-track-rcs750-rbs750', ['Mounting', 'Length', 'Colour'],
+     {**{('Surface or suspended', f'{m} m', c): f'RCS750 3C L{m}000 {s} (XTS4{m}00-{n}) ({o + 100 * (m - 1)})' for c, s, n, o in (('White', 'WH', 3, 910500188815), ('Aluminium', 'ALU', 1, 910500188415), ('Black', 'BK', 2, 910930013218)) for m in (1, 2, 3, 4)},
+      ('Recessed', '2 m', 'White'): 'RBS750 3C L2000 WH (XTSF4200-3) (910930009118)', ('Recessed', '3 m', 'White'): 'RBS750 3C L3000 WH (XTSF4300-3) (910930009318)', ('Recessed', '2 m', 'Aluminium'): 'RBS750 3C L2000 ALU (XTSF4200-1) (910930009018)', ('Recessed', '3 m', 'Aluminium'): 'RBS750 3C L3000 ALU (XTSF4300-1) (910930009218)'},
+     'RCS750 3C L2000 WH (XTS4200-3) (910500188915)')
