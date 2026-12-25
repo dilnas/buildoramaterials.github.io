@@ -2720,4 +2720,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': '3-circuit square track RCS750 and recessed track RBS750',
   'sizes': 'RCS750: 1, 2, 3 and 4 m; RBS750: 2 and 3 m',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenspace-accent-fixed-rs350b-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Accent Fixed Gen2 RS350B, 2,700 to 4,000 lm',
+  'sizes': '27S and 39S; white or black',
+  'standards': 'ENEC mark; CE mark (stated by the maker)'}]

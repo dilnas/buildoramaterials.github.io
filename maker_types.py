@@ -11019,3 +11019,9 @@ _add('philips-3-circuit-square-track-rcs750-rbs750', ['Mounting', 'Length', 'Col
      {**{('Surface or suspended', f'{m} m', c): f'RCS750 3C L{m}000 {s} (XTS4{m}00-{n}) ({o + 100 * (m - 1)})' for c, s, n, o in (('White', 'WH', 3, 910500188815), ('Aluminium', 'ALU', 1, 910500188415), ('Black', 'BK', 2, 910930013218)) for m in (1, 2, 3, 4)},
       ('Recessed', '2 m', 'White'): 'RBS750 3C L2000 WH (XTSF4200-3) (910930009118)', ('Recessed', '3 m', 'White'): 'RBS750 3C L3000 WH (XTSF4300-3) (910930009318)', ('Recessed', '2 m', 'Aluminium'): 'RBS750 3C L2000 ALU (XTSF4200-1) (910930009018)', ('Recessed', '3 m', 'Aluminium'): 'RBS750 3C L3000 ALU (XTSF4300-1) (910930009218)'},
      'RCS750 3C L2000 WH (XTS4200-3) (910500188915)')
+
+# Batch rs350b
+# Philips GreenSpace Accent Fixed Gen2 RS350B leaflet, p. 4 and 5.
+_add('philips-greenspace-accent-fixed-rs350b-g2', ['Light output', 'Dimming', 'Colour'],
+     {('2700 lm, 3000 K', 'Not dimmable', 'White'): 'RS350B 27S/830 PSU-E WB WH (910505102741)', ('2800 lm, 4000 K', 'Not dimmable', 'White'): 'RS350B 27S/840 PSU-E WB WH (910505102742)', ('2800 lm, 3000 K, CRI above 90, front glass', 'Dimmable (WIA-E)', 'White'): 'RS350B 27S/PC930 WIA-E WB FG WH (910505102745)', ('4000 lm, 3000 K, CRI above 90', 'Dimmable (WIA-E)', 'Black'): 'RS350B 39S/PW930 WIA-E WB BK (910505102749)', ('4000 lm, 3000 K, CRI above 90', 'Dimmable (DIA-VLC-E)', 'White'): 'RS350B 39S/PW930 DIA-VLC-E WB WH (910505102748)'},
+     'RS350B 27S/840 PSU-E WB WH (910505102742)')
