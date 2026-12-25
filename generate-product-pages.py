@@ -42,7 +42,7 @@ EXTRA_DIR = IMG_DIR / "extra"
 with open(ROOT / "item_list.csv", encoding="utf-8", newline="") as _f:   # product page slug -> submittal PDF
     LIBRARY_PDF = {r["page"]: r["submittal"] for r in csv.DictReader(_f) if r["page"] and r["submittal"]}
 WA_NUMBER = "971501018048"
-BRAND_ON_REQUEST = "Multiple brands — confirmed on your quotation"
+BRAND_ON_REQUEST = "Multiple brands, confirmed on your quotation"
 
 # Product slugs with a matching blog guide — cross-linked from the product
 # page so the posts aren't orphaned (nothing else on the site links to them).
@@ -707,7 +707,7 @@ def render(product):
   <meta property="og:image" content="{SITE_URL}/{og_img}"/>
   <meta property="og:image:width" content="{og_w}"/>
   <meta property="og:image:height" content="{og_h}"/>
-  <meta property="og:image:alt" content="{esc(name)} — Buildora Materials"/>
+  <meta property="og:image:alt" content="{esc(name)}, Buildora Materials"/>
 
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="{esc(name)} | Buildora Materials"/>
@@ -884,7 +884,7 @@ def render(product):
       <a href="/" aria-label="Buildora Materials home">
         <img src="../assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" loading="lazy" style="display:block;">
       </a>
-      <p>Your B2B building materials supplier in Ajman, delivering across the UAE. 21 product categories. 50+ global brands. One partner for every phase of your project.</p>
+      <p>Building materials supplier in Ajman, delivering across the UAE. 21 product categories and 50+ brands.</p>
       <div class="footer-social">
         <a href="https://facebook.com/buildoramaterials" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>

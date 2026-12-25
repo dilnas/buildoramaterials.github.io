@@ -296,7 +296,7 @@ FOOTER = """
       <a href="/" aria-label="Buildora Materials home">
         <img src="/assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" style="display:block;">
       </a>
-      <p>Your trusted building materials supplier in Ajman, delivering across the UAE. 21 product categories. 50+ global brands. One partner for every phase of your project.</p>
+      <p>Building materials supplier in Ajman, delivering across the UAE. 21 product categories and 50+ brands.</p>
       <div class="footer-social">
         <a href="https://facebook.com/buildoramaterials" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
@@ -525,7 +525,7 @@ def render_page(cfg):
   <div class="cta-inner">
     <div class="cta-text">
       <h3>Need a quote today?</h3>
-      <p>Tell us the sizes and quantities — WhatsApp or email, same-day response.</p>
+      <p>Tell us the sizes and quantities by WhatsApp or email. We reply within 1 business day.</p>
     </div>
     <div class="cta-btns">
       <a href="https://wa.me/971501018048?text={cfg['wa_text']}" target="_blank" rel="noopener" class="btn-wa">WhatsApp Us</a>
@@ -546,7 +546,7 @@ PAGES = []
 PAGES.append({
     "slug": "pex-pipes-dubai",
     "title": "PEX Pipes in Dubai & UAE | Buildora Materials",
-    "description": "PEX pipe supply in Dubai and across the UAE — RAKtherm, RAK and Cosmoplast ranges for underfloor heating and plumbing. Get a quote from Buildora.",
+    "description": "PEX pipe supply in Dubai and across the UAE: RAKtherm, RAK and Cosmoplast ranges for underfloor heating and plumbing. Get a quote from Buildora.",
     "h1": "PEX Pipes in Dubai & UAE",
     "subhead": "Cross-linked polyethylene (PEX) pipe for underfloor heating, hot/cold water plumbing and radiant systems, available from Buildora Materials for delivery across Dubai and the wider UAE.",
     "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20PEX%20pipes",
@@ -555,7 +555,7 @@ PAGES.append({
   <div class="container">
     <h2>Overview</h2>
     <p>PEX (cross-linked polyethylene) pipe has become the default choice for underfloor heating loops and plumbing distribution on UAE residential and commercial projects, replacing rigid copper and PVC runs where flexibility and fewer joints matter. Buildora supplies PEX pipe in coil form across several brands, so contractors sourcing for Dubai, Ajman, Sharjah or Abu Dhabi projects can match the brand, size and coil length already specified on their drawings without chasing multiple suppliers.</p>
-    <p>We currently carry RAKtherm PEX pipe as our main underfloor-heating and radiant-system range, alongside RAK and Cosmoplast 16mm PEX for general plumbing distribution. If your project specification calls out a brand not listed here, ask us — we add ranges based on project demand.</p>
+    <p>We currently carry RAKtherm PEX pipe as our main underfloor-heating and radiant-system range, alongside RAK and Cosmoplast 16mm PEX for general plumbing distribution. If your project specification calls out a brand not listed here, ask us. We add ranges when projects need them.</p>
 
     <h2>Sizes & Specifications</h2>
     {spec_table([
@@ -582,7 +582,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "PEX Pipes", "RAKtherm — underfloor heating and plumbing", None),
+        ("pex-pipes", "PEX Pipes", "RAKtherm, underfloor heating and plumbing", None),
         ("rak-pex-pipe-16mm-white", "RAK PEX Pipe 16MM White", "16MM plumbing distribution", 230),
         ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
     ])}
@@ -597,7 +597,7 @@ PAGES.append({
           "Yes. We're based in Ajman and deliver PEX pipe to project sites across Dubai, Sharjah, Abu Dhabi and the wider UAE."),
          "Yes. We're based in Ajman and deliver PEX pipe to project sites across Dubai, Sharjah, Abu Dhabi and the wider UAE."),
         (("What's the difference between PEX and PVC plumbing pipe?",
-          "PEX is flexible and supplied in continuous coils, so a run can go from manifold to outlet with far fewer joints than rigid PVC or copper &mdash; useful for underfloor heating loops and tight ceiling voids. PVC stays the standard for larger-diameter drainage and water mains where rigidity and solvent-weld jointing are preferred."),
+          "PEX is flexible and supplied in continuous coils, so a run can go from manifold to outlet with far fewer joints than rigid PVC or copper. This helps in underfloor heating loops and tight ceiling voids. PVC stays the standard for larger-diameter drainage and water mains where rigidity and solvent-weld jointing are preferred."),
          "PEX is flexible and supplied in continuous coils, so a run can go from manifold to outlet with far fewer joints than rigid PVC or copper, useful for underfloor heating loops and tight ceiling voids. PVC stays the standard for larger-diameter drainage and water mains where rigidity and solvent-weld jointing are preferred."),
     ],
 })
@@ -643,7 +643,7 @@ PAGES.append({
 
     <h2>Related Products</h2>
     {related_grid([
-        ("pex-pipes", "PEX Pipes", "RAKtherm — underfloor heating and plumbing", None),
+        ("pex-pipes", "PEX Pipes", "RAKtherm, underfloor heating and plumbing", None),
     ])}
     <p style="margin-top:16px;"><a href="/pex-pipes-dubai.html" class="btn btn-green-outline">See all PEX pipe brands we supply &rarr;</a></p>
   </div>
@@ -669,7 +669,7 @@ PAGES.append({
     "title": "RAK Ceramics Products in Dubai | Buildora Materials",
     "description": "RAK Ceramics tiles, sanitaryware and bathroom fittings available from Buildora Materials, with delivery across Dubai and the UAE. Get a quote today.",
     "h1": "RAK Ceramics Products in Dubai",
-    "subhead": "RAK Ceramics tiles and sanitary fittings — WC pans, cisterns, basins and porcelain/ceramic tiles — available from Buildora Materials for delivery across Dubai and the UAE.",
+    "subhead": "RAK Ceramics tiles and sanitary fittings: WC pans, cisterns, basins, porcelain and ceramic tiles. Buildora Materials delivers across Dubai and the UAE.",
     "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20RAK%20Ceramics%20products",
     "body": f"""
 <div class="lp-section">
@@ -677,7 +677,7 @@ PAGES.append({
     <h2>Overview</h2>
     <p>RAK Ceramics is one of the brands we supply across two product lines: sanitary fittings and ware (WC pans, cisterns, basins) and porcelain/ceramic floor and wall tiles. We supply both ranges from our Ajman base to contractors and developers working on residential, commercial and hospitality fit-outs across Dubai and the wider UAE.</p>
     <p>Both ranges are available alongside the rest of our plumbing and finishing catalogue, so a bathroom fit-out order covering sanitaryware, tiles, pipe and fittings can be quoted and delivered as one order rather than several.</p>
-    <p>RAK Ceramics is headquartered in Ras Al Khaimah, UAE, and is one of the larger regional manufacturers of ceramic and porcelain tiles and sanitaryware, which keeps lead times short for UAE buyers compared with imported alternatives — relevant for contractors working to a fixed fit-out schedule where a late tile delivery holds up the whole handover.</p>
+    <p>RAK Ceramics is headquartered in Ras Al Khaimah, UAE, and is one of the larger regional manufacturers of ceramic and porcelain tiles and sanitaryware, so UAE buyers can order from a local maker. This helps when a late tile delivery would hold up the handover.</p>
 
     <h2>Sizes & Specifications</h2>
     {spec_table([
@@ -692,14 +692,14 @@ PAGES.append({
 
     <h2>Applications</h2>
     <ul class="lp-list">
-      <li>Bathroom and washroom fit-outs — villas, apartments, hotels and commercial buildings</li>
+      <li>Bathroom and washroom fit-outs: villas, apartments, hotels and commercial buildings</li>
       <li>Floor and wall tiling for residential and commercial interiors</li>
       <li>Facade tiling on select ranges</li>
       <li>New-build and renovation/retrofit sanitaryware replacement</li>
     </ul>
 
     <h2>Why Buy RAK Ceramics Products From Buildora</h2>
-    <p>We quote RAK Ceramics sanitaryware and tiles alongside the rest of your bathroom or finishing package — pipe, fittings, adhesives and sealants — so your fit-out contractor orders once instead of chasing separate suppliers for tiles and sanitaryware.</p>
+    <p>We quote RAK Ceramics sanitaryware and tiles alongside the rest of your bathroom or finishing package, including pipe, fittings, adhesives and sealants, so your fit-out contractor can order once.</p>
 
     <h2>Delivery Areas</h2>
     <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
@@ -739,7 +739,7 @@ PAGES.append({
   <div class="container">
     <h2>Overview</h2>
     <p>Cosmoplast is one of the pipe manufacturers we supply across several product lines: UPVC pressure pipe and fittings, HDPE pipe for water mains and sewerage, PVC white pipe for general plumbing, and 16mm PEX for plumbing distribution. We supply these ranges from our Ajman base to contractors across the UAE, usually alongside valves, fittings and solvent cement needed to complete the run.</p>
-    <p>Cosmoplast appears on several of our pipe product pages alongside other brands we supply in the same category (RAK, Atlas, GF, Hepworth, Prime) — if your BOQ specifies Cosmoplast specifically, tell us when requesting a quote and we'll confirm price and lead time.</p>
+    <p>Cosmoplast appears on several of our pipe product pages alongside other brands we supply in the same category (RAK, Atlas, GF, Hepworth, Prime). If your BOQ names Cosmoplast, tell us when requesting a quote and we'll confirm price and lead time.</p>
 
     <h2>Sizes & Specifications</h2>
     {spec_table([
