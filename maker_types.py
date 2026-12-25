@@ -10958,3 +10958,9 @@ _add('philips-ledinaire-wall-mounted-wl070v-wl060v', ['Model', 'Light colour', '
       ('WL060V, IP44, 300 mm', '3000 K', 'No sensor'): 'WL060V gen2 11S/830 PSU WH IP44 D300 (911401846287)', ('WL060V, IP44, 300 mm', '4000 K', 'No sensor'): 'WL060V gen2 11S/840 PSU WH IP44 D300 (911401846387)',
       ('WL060V, IP44, 350 mm', '3000 or 4000 K, set on site', 'No sensor'): 'WL060V gen2 11_22S/830_840 PSU D350 (911401846687)', ('WL060V, IP44, 350 mm', '3000 or 4000 K, set on site', 'Presence and daylight'): 'WL060V gen2 11_22S/830_840 PSU MDU D350 (911401846787)'},
      'WL070V gen2 11_17S/830_840_860 PSU (911401846087)')
+
+# Batch by239p
+# Philips SmartBright Highbay BY239P G2 leaflet, 14 December 2026, p. 4.
+_add('philips-smartbright-highbay-by239p-g2', ['Power', 'Light colour'],
+     {(f'{w} W ({lm} lm)', k): f'BY239P LED{n}/{c} PSU GM G2 ({o})' for w, lm, n, a, b in ((60, '7,800', 80, '911401640007', '911401639907'), (100, '13,000', 130, '911401640207', '911401640107'), (150, '19,500', 195, '911401640407', '911401640307'), (200, '26,000', 260, '911401640607', '911401640507')) for k, c, o in (('4000 K', 'NW', a), ('6500 K', 'CW', b))},
+     'BY239P LED130/CW PSU GM G2 (911401640107)')

@@ -2665,4 +2665,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire Wall-mounted gen2 LED luminaire, 11 to 22 W',
   'sizes': 'WL070V 300 mm; WL060V 300 or 350 mm',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-smartbright-highbay-by239p-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright Highbay BY239P G2 LED highbay, 60 to 200 W, IP65',
+  'sizes': '60, 100, 150 and 200 W; 4000 or 6500 K',
+  'standards': 'CE mark (stated by the maker); CB and EMC (stated by the maker)'}]
