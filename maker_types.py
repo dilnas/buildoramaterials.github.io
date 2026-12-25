@@ -10976,3 +10976,9 @@ _add('philips-essential-led-floodlight-bvp152-bvp153-g3', ['Power', 'Light colou
 _add('philips-em120c-twin-head-pro-emergency-light', ['Light output'],
      {('500 lm',): 'EM120C Twin-head LED5/865 IP65 (911401519647)', ('650 lm',): 'EM120C Twin-head LED6/865 IP65 (911401519747)', ('1000 lm',): 'EM120C Twin-head LED10/865 IP65 (911401519847)', ('1300 lm',): 'EM120C Twin-head LED13/865 IP65 (911401519947)'},
      'EM120C Twin-head LED6/865 IP65 (911401519747)')
+
+# Batch bn126c
+# Philips CoreLine Slim Batten BN126C leaflet, 18 December 2026, p. 3 and 4.
+_add('philips-coreline-slim-batten-bn126c', ['Length and power', 'Light colour'],
+     {('600 mm, 17 W', '4000 K'): 'BN126C LED22S/840 PSU L600 (911401898780)', ('600 mm, 17 W', '6500 K'): 'BN126C LED22S/865 PSU L600 (911401898880)', ('1200 mm, 31 W', '4000 K'): 'BN126C LED41S/840 PSU L1200 (911401898980)', ('1200 mm, 31 W', '6500 K'): 'BN126C LED41S/865 PSU L1200 (911401899080)', ('1500 mm, 46 W', '4000 K'): 'BN126C LED60S/840 PSU L1500 (911401899180)', ('1500 mm, 46 W', '6500 K'): 'BN126C LED60S/865 PSU L1500 (911401899280)'},
+     'BN126C LED41S/840 PSU L1200 (911401898980)')

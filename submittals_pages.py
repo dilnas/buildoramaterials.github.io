@@ -14291,7 +14291,42 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet prints the light output without saying if it is the output on battery. Get the battery-mode output and the photometric data for the emergency '
             'lighting design.',
             'The leaflet does not print spacing tables, battery capacity, charging time or weight. Ask for the datasheet of the ordered type.'],
-  'applications': ['Offices, retail, hospitality, factories and warehouses.']}]
+  'applications': ['Offices, retail, hospitality, factories and warehouses.']},
+ {'slug': 'philips-coreline-slim-batten-bn126c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips CoreLine Slim Batten BN126C, 17 to 46 W',
+  'seo_title': 'Philips CoreLine BN126C Slim LED Batten | Buildora',
+  'detail': '2200, 4100 or 6000 lm, 4000 or 6500 K, 600 to 1500 mm, IK04',
+  'description': 'Slim LED batten for offices, homes and parking garages, in three lengths, with a life of 50,000 hours stated by the maker.',
+  'specs': ['L600, 17 W: LED22S, 2,200 lm',
+            'L1200, 31 W: LED41S, 4,100 lm',
+            'L1500, 46 W: LED60S, 6,000 lm',
+            'Efficacy: 105 lm/W',
+            'Light colour: 4000 or 6500 K',
+            'Colour rendering: Above 80',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Dimming: Not dimmable',
+            'Protection: IP20/40, IK04, Class I',
+            'Cover: Polycarbonate diffuser',
+            'Lifetime: 50,000 hours, L70B50',
+            'Ambient temperature: -20 to +40 °C',
+            'Housing colour: White',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Use indoors in air-conditioned rooms, and get the maker's written confirmation for parking garages.",
+            'Power factor: an installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). The leaflet does not print it: ask for the value.',
+            'The table prints IP20/40, while the feature list prints IP20. Treat it as IP20: dry indoor places only.',
+            'The efficacy is printed as 105 lm/W for the family. Light output divided by power gives higher values (for example 4,100 lm at 31 W). Ask for the datasheet '
+            'of the ordered type.',
+            'The maker prints a 5 year warranty in the leaflet. The warranty of this supply is in section 7.',
+            'Dimensions are in the drawings on page 2 of the leaflet, attached here.',
+            'The leaflet does not print power factor or weight.'],
+  'applications': ['Offices, residential buildings and parking garages.']}]
 
 
 def page_products():

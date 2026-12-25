@@ -2680,4 +2680,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'EM120C Twin-head Pro LED emergency light, 500 to 1,300 lm',
   'sizes': '500, 650, 1,000 and 1,300 lm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-coreline-slim-batten-bn126c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Slim Batten BN126C LED batten, 17 to 46 W',
+  'sizes': 'L600, L1200 and L1500; 4000 or 6500 K',
   'standards': 'CE mark (stated by the maker)'}]
