@@ -2675,4 +2675,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Essential LED Flood BVP152/BVP153 Gen 3, 10 to 200 W, IP65',
   'sizes': 'BVP152: 10, 20, 30 and 50 W; BVP153: 100, 150 and 200 W',
-  'standards': 'Not printed in the leaflet'}]
+  'standards': 'Not printed in the leaflet'},
+ {'file': 'philips-em120c-twin-head-pro-emergency-light-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'EM120C Twin-head Pro LED emergency light, 500 to 1,300 lm',
+  'sizes': '500, 650, 1,000 and 1,300 lm',
+  'standards': 'CE mark (stated by the maker)'}]

@@ -10970,3 +10970,9 @@ _add('philips-smartbright-highbay-by239p-g2', ['Power', 'Light colour'],
 _add('philips-essential-led-floodlight-bvp152-bvp153-g3', ['Power', 'Light colour'],
      {(f'{w} W', k): f'BVP15{2 if w < 100 else 3} G3 LED{n}/{c} {w}W 110-277V SWB ({o})' for w, a, x, b, y in ((10, 9, '911401811586', 10, '911401831586'), (20, 18, '911401812586', 20, '911401832586'), (30, 28, '911401813586', 30, '911401833586'), (50, 47, '911401814586', 50, '911401834586'), (100, 94, '911401816586', 100, '911401836586'), (150, 141, '911401817586', 150, '911401837586'), (200, 188, '911401818586', 200, '911401838586')) for k, c, n, o in (('3000 K', 'WW', a, x), ('6500 K', 'CW', b, y))},
      'BVP152 G3 LED50/CW 50W 110-277V SWB (911401834586)')
+
+# Batch em120c
+# Philips EM120C Twin-head Pro leaflet, 14 December 2026, p. 3.
+_add('philips-em120c-twin-head-pro-emergency-light', ['Light output'],
+     {('500 lm',): 'EM120C Twin-head LED5/865 IP65 (911401519647)', ('650 lm',): 'EM120C Twin-head LED6/865 IP65 (911401519747)', ('1000 lm',): 'EM120C Twin-head LED10/865 IP65 (911401519847)', ('1300 lm',): 'EM120C Twin-head LED13/865 IP65 (911401519947)'},
+     'EM120C Twin-head LED6/865 IP65 (911401519747)')

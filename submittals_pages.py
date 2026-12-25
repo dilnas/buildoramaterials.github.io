@@ -14257,7 +14257,41 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The light source cannot be replaced.',
             'The leaflet does not print power factor, protection class, weight or salt spray resistance. Ask for the datasheet of the ordered type before use near the '
             'sea.'],
-  'applications': ['Security lighting, landscapes, sports areas, facades and parking areas.']}]
+  'applications': ['Security lighting, landscapes, sports areas, facades and parking areas.']},
+ {'slug': 'philips-em120c-twin-head-pro-emergency-light',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips EM120C Twin-head Pro Emergency Light, 3 h',
+  'seo_title': 'Philips EM120C Twin Head Emergency Light IP65 | Buildora',
+  'detail': '500 to 1300 lm, IP65, IK07, lithium battery, self-test',
+  'description': 'IP65 non-maintained emergency light with two adjustable LED heads, a lithium battery for 3 hours and self-test, for offices, shops and factories.',
+  'specs': ['LED5: 500 lm, 3 W, 110 lm/W',
+            'LED6: 650 lm, 3 W, 135 lm/W',
+            'LED10: 1,000 lm, 4.5 W, 110 lm/W',
+            'LED13: 1,300 lm, 4.5 W, 135 lm/W',
+            'Operation: Non-maintained: lights only when the mains fails',
+            'Battery: LiFePO4 lithium, 3 hours',
+            'Test: Manual test and automatic self-test',
+            'Light colour: 6500 K',
+            'Colour rendering: 80 or more',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Protection: IP65, IK07, Class II',
+            'Ambient temperature: 0 to +45 °C',
+            'Housing colour: Gray',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)'],
+  'notes': ['Emergency lighting: fittings must comply with BS 5266 and have a battery for at least 3 hours (DoE EWR 2020 cl. 7.3.14; FEWA 2020 cl. 10.9). The maker '
+            'prints 3 hours. The leaflet does not state BS 5266 or the luminaire standard EN 60598-2-22: get the certificates.',
+            'Emergency lighting: no Civil Defence approval is claimed here. Check it for the project before ordering.',
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 45 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Non-maintained: it cannot be used as normal lighting and it is not an exit sign.',
+            'The leaflet prints the light output without saying if it is the output on battery. Get the battery-mode output and the photometric data for the emergency '
+            'lighting design.',
+            'The leaflet does not print spacing tables, battery capacity, charging time or weight. Ask for the datasheet of the ordered type.'],
+  'applications': ['Offices, retail, hospitality, factories and warehouses.']}]
 
 
 def page_products():
