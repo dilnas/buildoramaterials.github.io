@@ -2780,4 +2780,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Recessed Spot gen2, 7.2 to 12.3 W',
   'sizes': 'Cut-out 68 mm (RS155B, RS156B) and 78 mm (RS150B, RS151B)',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-coreline-waterproof-wt120c-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Waterproof WT120C G2, 15 to 75 W',
+  'sizes': 'L600, L1200 and L1500',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
