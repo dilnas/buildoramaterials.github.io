@@ -136,10 +136,10 @@
     /* BRANDS */
     #brands-section { padding: var(--section-pad) 0; }
     .brands-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
-    .brand-badge { border: 1.5px solid #e4e8e4; border-radius: var(--radius-sm); padding: 16px 12px; text-align: center; background: var(--white); display: flex; align-items: center; justify-content: center; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; cursor: default; min-height: 72px; }
-    .brand-badge img { max-width: 120px; max-height: 44px; width: auto; height: auto; object-fit: contain; filter: grayscale(30%); opacity: 0.85; transition: filter 0.2s, opacity 0.2s; }
+    .brand-badge { border: 1.5px solid #e4e8e4; border-radius: var(--radius-sm); padding: 16px 12px; text-align: center; background: var(--white); display: flex; align-items: center; justify-content: center; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; cursor: default; min-height: 92px; }
+    .brand-badge img { max-width: 100%; max-height: 56px; width: auto; height: auto; object-fit: contain; }
+    .brand-badge.on-dark { background: var(--green); }
     .brand-badge:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(26,92,80,0.12); border-color: var(--green); }
-    .brand-badge:hover img { filter: grayscale(0%); opacity: 1; }
 
     #stats-bar { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
@@ -341,31 +341,83 @@
 <section id="brands-section" aria-label="Brand list">
   <div class="container">
     <div class="brands-grid reveal" role="list">
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/abb.svg" alt="ABB" loading="lazy" width="10" height="16"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/schneider.svg" alt="Schneider Electric" loading="lazy" width="200" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/hager.svg" alt="Hager" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/havells.svg" alt="Havells" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/alfanar.svg" alt="Alfanar" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/legrand.svg" alt="Legrand" loading="lazy" width="250" height="62"></div>
-      <div class="brand-badge" role="listitem"><a href="/ducab-cables-uae.html" title="Ducab cables and technical submittals"><img src="assets/images/brands/ducab.svg" alt="Ducab" loading="lazy" width="180" height="70"></a></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/nexans.svg" alt="Nexans" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/belden.svg" alt="Belden" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/prysmian.svg" alt="Prysmian" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/makita.svg" alt="Makita" loading="lazy" width="815" height="287"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/bosch.svg" alt="Bosch" loading="lazy" width="500" height="114"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/dewalt.svg" alt="DeWalt" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/philips.svg" alt="Philips" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/osram.svg" alt="OSRAM" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/grundfos.svg" alt="Grundfos" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/grohe.svg" alt="GROHE" loading="lazy" width="240" height="145"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/jotun.svg" alt="Jotun" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/rak-ceramics.svg" alt="RAK Ceramics" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/honeywell.svg" alt="Honeywell" loading="lazy" width="678" height="120"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/ariston.svg" alt="Ariston" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/furse.svg" alt="Furse" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/hepworth.svg" alt="Hepworth" loading="lazy" width="180" height="70"></div>
-      <div class="brand-badge" role="listitem"><img src="assets/images/brands/vaultex.svg" alt="Vaultex" loading="lazy" width="180" height="70"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/abb.webp" alt="ABB" loading="lazy" width="292" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/schneider-electric.webp" alt="Schneider Electric" loading="lazy" width="300" height="89"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/hager.webp" alt="Hager" loading="lazy" width="256" height="86"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/havells.webp" alt="Havells" loading="lazy" width="169" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/alfanar.webp" alt="Alfanar" loading="lazy" width="300" height="86"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/legrand.webp" alt="Legrand" loading="lazy" width="300" height="75"></div>
+      <div class="brand-badge on-dark" role="listitem"><a href="/ducab-cables-uae.html" title="Ducab cables and technical submittals"><img src="assets/images/brand-logos/ducab.webp" alt="Ducab" loading="lazy" width="263" height="94"></a></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/nexans.webp" alt="Nexans" loading="lazy" width="300" height="84"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/belden.webp" alt="Belden" loading="lazy" width="300" height="76"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/prysmian.webp" alt="Prysmian" loading="lazy" width="300" height="70"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/makita.webp" alt="Makita" loading="lazy" width="300" height="98"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/bosch.webp" alt="Bosch" loading="lazy" width="300" height="67"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/dewalt.webp" alt="DeWalt" loading="lazy" width="293" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/philips.webp" alt="Philips" loading="lazy" width="300" height="55"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/osram.webp" alt="OSRAM" loading="lazy" width="300" height="67"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/grohe.webp" alt="GROHE" loading="lazy" width="145" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/jotun.webp" alt="Jotun" loading="lazy" width="300" height="87"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/rak-ceramics.webp" alt="RAK Ceramics" loading="lazy" width="195" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/honeywell.webp" alt="Honeywell" loading="lazy" width="300" height="57"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/vaultex.webp" alt="Vaultex" loading="lazy" width="300" height="52"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/3m.webp" alt="3M" loading="lazy" width="214" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/ahuja.webp" alt="Ahuja" loading="lazy" width="181" height="93"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/ancon.webp" alt="Ancon" loading="lazy" width="300" height="73"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/asian-paints.webp" alt="Asian Paints" loading="lazy" width="300" height="59"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/british-general-bg.webp" alt="British General (BG)" loading="lazy" width="128" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/cellpack.webp" alt="Cellpack" loading="lazy" width="300" height="57"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/cimco.webp" alt="CIMCO" loading="lazy" width="300" height="102"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/cmp-products.webp" alt="CMP Products" loading="lazy" width="112" height="112"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/copeland.webp" alt="Copeland" loading="lazy" width="300" height="27"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/d-link.webp" alt="D-Link" loading="lazy" width="300" height="90"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/doka.webp" alt="Doka" loading="lazy" width="300" height="89"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/ele-international.webp" alt="ELE International" loading="lazy" width="300" height="84"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/elsewedy-electric.webp" alt="Elsewedy Electric" loading="lazy" width="252" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/energizer.webp" alt="Energizer" loading="lazy" width="267" height="100"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/esab.webp" alt="ESAB" loading="lazy" width="179" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/fischer.webp" alt="fischer" loading="lazy" width="300" height="47"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/fosroc.webp" alt="Fosroc" loading="lazy" width="300" height="99"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/frater.webp" alt="Frater" loading="lazy" width="300" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/gf-piping-systems.webp" alt="GF Piping Systems" loading="lazy" width="300" height="95"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/gulf-extrusions.webp" alt="Gulf Extrusions" loading="lazy" width="227" height="106"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/gulf-o-flex.webp" alt="Gulf-O-Flex" loading="lazy" width="300" height="69"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/hilti.webp" alt="Hilti" loading="lazy" width="300" height="71"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/himel.webp" alt="Himel" loading="lazy" width="281" height="85"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/kdk.webp" alt="KDK" loading="lazy" width="85" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/knauf.webp" alt="Knauf" loading="lazy" width="176" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/knipex.webp" alt="KNIPEX" loading="lazy" width="234" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/mapei.webp" alt="Mapei" loading="lazy" width="300" height="70"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/marshall-tufflex.webp" alt="Marshall-Tufflex" loading="lazy" width="300" height="68"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/mesc.webp" alt="MESC" loading="lazy" width="64" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/mueller-streamline.webp" alt="Mueller Streamline" loading="lazy" width="300" height="40"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/naffco.webp" alt="NAFFCO" loading="lazy" width="184" height="74"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/national-paints.webp" alt="National Paints" loading="lazy" width="300" height="68"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/oatey.webp" alt="Oatey" loading="lazy" width="220" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/obo-bettermann.webp" alt="OBO Bettermann" loading="lazy" width="180" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/oman-cables.webp" alt="Oman Cables" loading="lazy" width="191" height="72"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/omron.webp" alt="Omron" loading="lazy" width="300" height="61"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/panasonic.webp" alt="Panasonic" loading="lazy" width="300" height="46"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/pepperl-fuchs.webp" alt="Pepperl+Fuchs" loading="lazy" width="300" height="36"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/promat.webp" alt="Promat" loading="lazy" width="247" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/r-stahl.webp" alt="R. STAHL" loading="lazy" width="113" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/rittal.webp" alt="Rittal" loading="lazy" width="81" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/rr-kabel.webp" alt="RR Kabel" loading="lazy" width="300" height="88"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/siemens.webp" alt="Siemens" loading="lazy" width="300" height="47"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/sika.webp" alt="Sika" loading="lazy" width="129" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/solico.webp" alt="Solico" loading="lazy" width="300" height="82"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/stanley.webp" alt="Stanley" loading="lazy" width="300" height="79"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/starrett.webp" alt="Starrett" loading="lazy" width="300" height="71"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/terraco.webp" alt="Terraco" loading="lazy" width="300" height="47"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/top-cable.webp" alt="Top Cable" loading="lazy" width="300" height="62"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/uken.webp" alt="Uken" loading="lazy" width="287" height="112"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/usg-me.webp" alt="USG ME" loading="lazy" width="179" height="62"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/weidmuller.webp" alt="Weidmüller" loading="lazy" width="300" height="40"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/wilo.webp" alt="Wilo" loading="lazy" width="111" height="47"></div>
+      <div class="brand-badge" role="listitem"><img src="assets/images/brand-logos/wiska.webp" alt="WISKA" loading="lazy" width="300" height="103"></div>
+      <div class="brand-badge on-dark" role="listitem"><img src="assets/images/brand-logos/zemper.webp" alt="Zemper" loading="lazy" width="300" height="55"></div>
     </div>
+    <p style="margin-top:16px;font-size:14px;color:var(--grey-text);">Logos and brand names belong to their owners.</p>
 
     <div class="brand-groups" style="max-width:860px;margin:48px auto 0;display:grid;gap:18px;">
       <p style="font-size:15px;line-height:1.7;color:var(--grey-text);"><strong style="color:var(--green);">Electrical &amp; switchgear:</strong> ABB, Schneider Electric, Hager, Havells, Alfanar and Legrand cover distribution boards, circuit protection and wiring devices to IEC and DEWA-approved standards.</p>
