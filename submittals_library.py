@@ -2745,4 +2745,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire panel RC065B gen 5, 60 x 60 cm, 28 to 34 W',
   'sizes': '60 x 60 cm; 3,400, 3,600 and 4,100 lm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-solar-floodlight-bvp085-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire solar floodlight BVP085, 910 to 4,480 lm, IP65',
+  'sizes': 'LED09, LED17/18, LED26/28 and LED42/45; 3000 or 4000 K',
   'standards': 'CE mark (stated by the maker)'}]

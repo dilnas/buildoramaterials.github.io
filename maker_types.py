@@ -11067,3 +11067,15 @@ _add('philips-ledinaire-panel-rc065b-g5', ['Light output', 'Light colour', 'Beam
       ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '90° (OC)', 'DALI', 'Quick connector', 'RC065B G5 34_36S/830_40 PSD W60L60 OC SC (911401877485)'), ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '120° (NOC)', 'DALI', 'Quick connector', 'RC065B G5 34_36S/830_40 PSD 60x60 NOC SC (911401844387)'),
       ('4100 lm', '4000 K', '90° (OC)', 'On/off', 'Flying wire', 'RC065B G5 41S/840 PSU W60L60 OC CFW (911401876085)'), ('4100 lm', '4000 K', '120° (NOC)', 'On/off', 'Flying wire', 'RC065B G5 41S/840 PSU W60L60 NOC CFW (911401875985)'))},
      'RC065B G5 34S/840 PSU W60L60 OC SC (911401875285)')
+
+# Batch bvp085
+# Philips-BVP085-leaflet.pdf, 26 May 2026.
+_add('philips-ledinaire-solar-floodlight-bvp085', ['Power', 'Light colour'],
+     {('6.5 W', '4000 K'): 'BVP085 LED09/840 (911401881602)',
+      ('13 W', '3000 K'): 'BVP085 LED17/830 (911401881702)',
+      ('13 W', '4000 K'): 'BVP085 LED18/840 (911401881802)',
+      ('20 W', '3000 K'): 'BVP085 LED26/830 (911401881902)',
+      ('20 W', '4000 K'): 'BVP085 LED28/840 (911401882002)',
+      ('32 W', '3000 K'): 'BVP085 LED42/830 (911401882102)',
+      ('32 W', '4000 K'): 'BVP085 LED45/840 (911401882202)'},
+     'BVP085 LED28/840 (911401882002)')
