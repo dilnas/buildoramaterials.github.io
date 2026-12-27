@@ -11045,3 +11045,12 @@ _add('philips-ledinaire-slimdownlight-dn065b-g4', ['Type and size', 'Light colou
       ('Recessed square 150 mm, 12 W', '3000 K'): 'DN065B G4 LED12/830 12W 220-240V L150 SQ (929003251132)', ('Recessed square 150 mm, 12 W', '4000 K'): 'DN065B G4 LED12/840 12W 220-240V L150 SQ (929003251232)',
       ('Surface round 175 mm, 12 W', '3000 K'): 'DN065C G4 LED12/830 12W 220-240V 6-D175 (929003251532)', ('Surface round 175 mm, 12 W', '4000 K'): 'DN065C G4 LED12/840 12W 220-240V 6-D175 (929003251632)', ('Surface round 225 mm, 19 W', '3000 K'): 'DN065C G4 LED20/830 19W 220-240V 8-D225 (929003251732)', ('Surface round 225 mm, 19 W', '4000 K'): 'DN065C G4 LED20/840 19W 220-240V 8-D225 (929003251832)'},
      'DN065B G4 LED12/840 12W 220-240V D150 RD (929003250632)')
+
+# Batch bvp167
+# Philips Ledinaire All-in floodlights BVP167/BVP169 leaflet, 18 December 2026, p. 6 to 10 (PH types left out: not explained).
+_add('philips-ledinaire-all-in-floodlight-bvp167-bvp169', ['Version', 'Power'],
+     {**{('Symmetrical, gray', f'{w} W'): f'BVP16{7 if w < 100 else 9} LED{n}/830_40_65 PSU {w}W SWB ({o})' for w, n, o in ((10, 12, '911401871386'), (20, 24, '911401872386'), (30, 36, '911401873386'), (50, 60, '911401874386'), (70, 84, '911401875386'), (100, 120, '911401876386'), (150, 180, '911401877386'), (200, 240, '911401878386'))},
+      **{('Symmetrical, white', f'{w} W'): f'BVP16{7 if w < 100 else 9} LED{n}/830_40_65PSU {w}W SWB WH ({o})' for w, n, o in ((20, 24, '911401865988'), (30, 36, '911401866088'), (50, 60, '911401866188'), (100, 120, '911401866288'))},
+      **{('Asymmetrical, gray', f'{w} W'): f'BVP16{7 if w < 90 else 9} LED{n}/830_40_65 PSU {w}W AWB ({o})' for w, n, o in ((65, 73, '911401883386'), (90, 105, '911401884386'), (135, 157, '911401885386'), (180, 210, '911401886386'))},
+      **{('With motion sensor, gray', f'{w} W'): f'BVP167 LED{n}/830_40_65 PSU {w}W SWB MDU ({o})' for w, n, o in ((10, 12, '911401891386'), (20, 24, '911401892386'), (30, 36, '911401893386'), (50, 60, '911401894386'))}},
+     'BVP167 LED60/830_40_65 PSU 50W SWB (911401874386)')

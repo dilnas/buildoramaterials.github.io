@@ -2735,4 +2735,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire SlimDownlight DN065B and DN065C G4, 12 and 19 W',
   'sizes': 'Recessed D150, D200 and L150; surface D175 and D225',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-all-in-floodlight-bvp167-bvp169-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire All-in floodlight BVP167/BVP169, 10 to 200 W, IP65',
+  'sizes': 'Symmetrical 10 to 200 W; asymmetrical 65 to 180 W; sensor types 10 to 50 W',
   'standards': 'CE mark (stated by the maker)'}]
