@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of DN145B
+PHOTOS["philips-coreline-slimdownlight-dn145b-dn145c"] = {('Mounting', 'Surface (DN145C)'): 'assets/images/products/extra/philips-coreline-slimdownlight-dn145b-dn145c-dn145c.webp'}
 # Philips photos of RC136B
 PHOTOS["philips-coreline-recessed-rc136b-g4"] = {('Size', '30 x 120 cm'): 'assets/images/products/extra/philips-coreline-recessed-rc136b-g4-rc136b-30120.webp'}
 # Philips photos of BVP085

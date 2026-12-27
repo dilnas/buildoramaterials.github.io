@@ -2765,4 +2765,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Tango G4 LED floodlight BVP431, BVP432 and BVP433, 50 to 380 W, IP66',
   'sizes': 'BVP431: 50 to 100 W; BVP432: 120 to 200 W; BVP433: 230 to 380 W',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-coreline-slimdownlight-dn145b-dn145c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine SlimDownlight DN145B and DN145C, 6.5 to 22.5 W',
+  'sizes': 'LED6S, LED10S and LED20S recessed; LED10S and LED20S surface-mounted',
+  'standards': 'CE and ENEC marks (stated by the maker)'}]
