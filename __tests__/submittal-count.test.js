@@ -16,5 +16,14 @@ test('home page gives the same category and brand numbers everywhere', () => {
   const stat = label => home.match(new RegExp(`stat-number">(\\d+)(?:<span>\\+</span>)?</div>\\s*<div class="stat-label">${label}<`))[1];
   expect(Number(stat('Product Categories'))).toBe(cats);
   for (const m of home.matchAll(/(\d+)\+? (?:product )?categories/g)) expect(Number(m[1])).toBe(cats);
-  for (const m of home.matchAll(/(\d+)\+? (?:global )?brands/g)) expect(m[1]).toBe(stat('Global Brands'));
+  for (const m of home.matchAll(/(\d+)\+? brands/g)) expect(m[1]).toBe(stat('Brands'));
+});
+
+test('about and brands pages show the same numbers as the home page', () => {
+  const stats = file => [...fs.readFileSync(path.join(root, file), 'utf8')
+    .matchAll(/stat-number">([\d,]+)(?:<span>\+<\/span>)?<\/div>\s*<div class="stat-label">(Product Categories|Brands|Technical Submittals)/g)]
+    .map(m => `${m[2]} ${m[1]}`).sort();
+  expect(stats('index.html')).toHaveLength(3);
+  expect(stats('about.html')).toEqual(stats('index.html'));
+  expect(stats('brands.html')).toEqual(stats('index.html'));
 });

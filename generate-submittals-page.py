@@ -56,19 +56,19 @@ def write_numbers(submittals):
     """Writes the numbers of submittals, categories and brands in the hand-written pages. The home page must have them all."""
     brands, cats = BRANDS_SHOWN, len(CATEGORIES)
     stat = r'(<div class="stat-number">)\d+(?:<span>\+</span>)?(</div>\s*<div class="stat-label">%s</div>)'
-    home = [(stat % "Technical Submittals", rf"\g<1>{submittals}\g<2>"),
-            (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
-            (stat % "Global Brands", rf"\g<1>{brands}<span>+</span>\g<2>"),
-            (r'(<span class="accent">)\d+(\+</span> Global<br>Brands)', rf"\g<1>{brands}\g<2>")]
+    stats = [(stat % "Technical Submittals(?: to Download)?", rf"\g<1>{submittals}\g<2>"),
+             (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
+             (stat % "Brands", rf"\g<1>{brands}<span>+</span>\g<2>"),
+             (r'(<span class="accent">)\d+(\+</span><br>Brands)', rf"\g<1>{brands}\g<2>")]
     text_rules = [(r"\b\d+( (?:product )?categories)", rf"{cats}\g<1>"),
-                  (r"\b\d+(\+ (?:global )?brands)", rf"{brands}\g<1>"),
+                  (r"\b\d+(\+ brands)", rf"{brands}\g<1>"),
                   (r"([Mm]ore than )\d+( brands)", rf"\g<1>{brands}\g<2>")]
     for f in sorted(ROOT.glob("*.html")) + [ROOT / "llms.txt"]:
         if f.name == "all-products.html":   # generated, it takes the footer of a product page
             continue
         is_home = f.name == "index.html"
         old = text = f.read_text(encoding="utf-8")
-        for pattern, new in (home if is_home else []) + text_rules:
+        for pattern, new in stats + text_rules:
             text, k = re.subn(pattern, new, text)
             assert k or not is_home, f"not found in index.html: {pattern}"
         if text != old:
