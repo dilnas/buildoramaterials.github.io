@@ -11561,3 +11561,26 @@ _add('philips-clearflood-led-floodlight-bvp650', ['Power class', 'Optic', 'Light
       ('LED440, 280 W', 'Extra wide 50 (DX50)', '36000 lm'): 'BVP650 LED440-4S/740 DX50 ALU PSU (912300023956)',
       ('LED440, 280 W', 'Extra wide 60 (DX60)', '39000 lm'): 'BVP650 LED440-4S/740 DX60 ALU PSU (912300023998)'},
      'BVP650 LED120-4S/740 PSU S ALU (912300023508)')
+
+# Batch bvp651
+# Philips-BVP651-leaflet.pdf, order code tables.
+_add('philips-clearflood-large-led-floodlight-bvp651', ['Power class', 'Optic', 'Light output'],
+     {('LED450, 270 W', 'Symmetrical (S)', '39000 lm'): 'BVP651 LED450-4S/740 S ALU PSU (912300023731)',
+      ('LED450, 270 W', 'Extra wide 51 (DX51)', '22000 lm'): 'BVP651 LED450-4S/740 DX51 ALU PSU (912300023737)',
+      ('LED550, 335 W', 'Asymmetrical 52° (OFA52)', '48000 lm'): 'BVP651 LED550-4S/740 OFA52 ALU PSU (912300023746)',
+      ('LED550, 335 W', 'Extra wide 50 (DX50)', '46000 lm'): 'BVP651 LED550-4S/740 DX50 ALU PSU (912300023750)',
+      ('LED600, 370 W', 'Asymmetrical 52° (OFA52)', '52000 lm'): 'BVP651 LED600-4S/740 OFA52 ALU PSU (912300023753)',
+      ('LED650, 405 W', 'Symmetrical (S)', '56000 lm'): 'BVP651 LED650-4S/740 S ALU PSU (912300023759)',
+      ('LED650, 405 W', 'Medium 10 (DM10)', '54000 lm'): 'BVP651 LED650-4S/740 DM10 ALU PSU (912300023761)',
+      ('LED650, 405 W', 'Extra wide 50 (DX50)', '54000 lm'): 'BVP651 LED650-4S/740 DX50 ALU PSU (912300023764)',
+      ('LED700, 440 W', 'Symmetrical (S)', '60000 lm'): 'BVP651 LED700-4S/740 S ALU PSU (912300023766)',
+      ('LED700, 440 W', 'Extra wide 50 (DX50)', '56000 lm'): 'BVP651 LED700-4S/740 DX50 ALU PSU (912300023771)',
+      ('LED750, 475 W', 'Symmetrical (S)', '64000 lm'): 'BVP651 LED750-4S/740 S ALU PSU (912300023793)',
+      ('LED750, 475 W', 'Asymmetrical 52° (OFA52)', '64000 lm'): 'BVP651 LED750-4S/740 OFA52 ALU PSU (912300023794)',
+      ('LED750, 475 W', 'Extra wide 10 (DX10)', '60000 lm'): 'BVP651 LED750-4S/740 DX10 ALU PSU (912300023797)',
+      ('LED750, 475 W', 'Extra wide 51 (DX51)', '37000 lm'): 'BVP651 LED750-4S/740 DX51 ALU PSU (912300023799)',
+      ('LED800, 510 W', 'Extra wide 51 (DX51)', '39200 lm'): 'BVP651 LED800-4S/740 PSU DX51 ALU (912300024507)',
+      ('LED800, 510 W', 'Extra wide 50 (DX50)', '64000 lm'): 'BVP651 LED800-4S/740 PSU DX50 ALU (912300024508)',
+      ('LED800, 510 W', 'Asymmetrical 52° (OFA52)', '66000 lm'): 'BVP651 LED800-4S/740 PSU OFA52 ALU (912300024510)',
+      ('LED800, 510 W', 'Symmetrical (S)', '68000 lm'): 'BVP651 LED800-4S/740 PSU S ALU (912300024511)'},
+     'BVP651 LED650-4S/740 S ALU PSU (912300023759)')
