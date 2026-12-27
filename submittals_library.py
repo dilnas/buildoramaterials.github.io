@@ -2790,4 +2790,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Panel RC132V and RC133V gen 6, 22.5 to 45 W',
   'sizes': '60 x 60, 62 x 62, 30 x 120 and 60 x 120 cm',
-  'standards': 'CE and ENEC marks (stated by the maker)'}]
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-cleanroom-led-cr250b-cr150b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Cleanroom LED CR250B and CR150B, 40 and 63 W',
+  'sizes': '60 x 60 cm and 30 x 120 cm',
+  'standards': 'CE mark (stated by the maker)'}]

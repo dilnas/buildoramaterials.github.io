@@ -11410,3 +11410,24 @@ _add('philips-coreline-panel-rc132v-g6', ['Size', 'Light colour', 'Light output'
       ('60 x 60 cm', '4000 K, CRI 90', '48S', '90° (OC)', 'IP65', 'No', 'PSU, not dimmable'): 'RC132V G6 48S/940 PSU W60L60 OC IP65 (911401891785)',
       ('60 x 60 cm', '4000 K, CRI 90', '48S', '90° (OC)', 'IP65', 'No', 'PSD, dimmable'): 'RC132V G6 48S/940 PSD W60L60 OC IP65 (911401891885)'},
      'RC132V G6 36S/840 PSU W60L60 OC (911401890585)')
+
+# Batch cr250b
+# Philips-CR250B-CR150B-leaflet.pdf, order code tables.
+_add('philips-cleanroom-led-cr250b-cr150b', ['Model', 'Size', 'Light output', 'Version', 'Driver'],
+     {('CR150B, IP54', '60 x 60 cm', 'LED35S, 3500 lm', 'Standard', 'PSU, not dimmable'): 'CR150B LED35S/840 PSU W60L60 IP54 (910503910175)',
+      ('CR150B, IP54', '60 x 60 cm', 'LED35S, 3500 lm', 'Standard', 'PSD, dimmable'): 'CR150B LED35S/840 PSD W60L60 IP54 (910503910176)',
+      ('CR150B, IP54', '30 x 120 cm', 'LED35S, 3500 lm', 'Standard', 'PSU, not dimmable'): 'CR150B LED35S/840 PSU W30L120 IP54 (910503910177)',
+      ('CR150B, IP54', '30 x 120 cm', 'LED35S, 3500 lm', 'Standard', 'PSD, dimmable'): 'CR150B LED35S/840 PSD W30L120 IP54 (910503910178)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED35S, 3500 lm', 'Standard', 'PSU, not dimmable'): 'CR250B LED35S/840 PSU W60L60 IP65 (910503910167)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED35S, 3500 lm', 'Standard', 'PSD, dimmable'): 'CR250B LED35S/840 PSD W60L60 IP65 (910503910168)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED55S, 5500 lm', 'Standard', 'PSU, not dimmable'): 'CR250B LED55S/840 PSU W60L60 IP65 (910503910169)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED55S, 5500 lm', 'Standard', 'PSD, dimmable'): 'CR250B LED55S/840 PSD W60L60 IP65 (910503910170)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED35S, 3500 lm', 'Standard', 'PSU, not dimmable'): 'CR250B LED35S/840 PSU W30L120 IP65 (910503910171)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED35S, 3500 lm', 'Standard', 'PSD, dimmable'): 'CR250B LED35S/840 PSD W30L120 IP65 (910503910172)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED55S, 5500 lm', 'Standard', 'PSU, not dimmable'): 'CR250B LED55S/840 PSU W30L120 IP65 (910503910173)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED55S, 5500 lm', 'Standard', 'PSD, dimmable'): 'CR250B LED55S/840 PSD W30L120 IP65 (910503910174)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED35S, 3500 lm', 'OC', 'PSU, not dimmable'): 'CR250B LED35S/840 PSU W30L120 IP65 OC (912401483081)',
+      ('CR250B, IP65', '30 x 120 cm', 'LED35S, 3500 lm', 'OC', 'PSD, dimmable'): 'CR250B LED35S/840 PSD W30L120 IP65 OC (912401483082)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED35S, 3500 lm', 'OC', 'PSU, not dimmable'): 'CR250B LED35S/840 PSU W60L60 IP65 OC (912401483079)',
+      ('CR250B, IP65', '60 x 60 cm', 'LED35S, 3500 lm', 'OC', 'PSD, dimmable'): 'CR250B LED35S/840 PSD W60L60 IP65 OC (912401483080)'},
+     'CR250B LED35S/840 PSU W30L120 IP65 (910503910171)')
