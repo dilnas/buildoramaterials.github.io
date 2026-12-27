@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BDP100
+PHOTOS["philips-townguide-performer-post-top-light-bdp100-bdp104"] = {('Model', 'BDP101 Bowl'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp101.webp', ('Model', 'BDP102 Classic Cone'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp102.webp', ('Model', 'BDP103 Classic T'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp103.webp', ('Model', 'BDP104 T'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp104.webp'}
 # Philips photos of BGP701
 PHOTOS["philips-luma-gen2-led-street-light-bgp701-bgp705"] = {('Model', 'BGP701'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp701.webp', ('Model', 'BGP702'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp702.webp', ('Model', 'BGP704'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp704.webp', ('Model', 'BGP705'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp705.webp', ('Model', 'BGP713'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp713.webp'}
 # Philips photos of BRP101

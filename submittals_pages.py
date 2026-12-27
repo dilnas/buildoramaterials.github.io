@@ -15359,7 +15359,45 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet does not explain every letter code, such as GF, PGR, CTGO and SRT. Ask the maker before you change one type for another.',
             'One listed type is not offered: 910925868225 prints 3,510 lm at 38 W and 143 lm/W, which do not agree.',
             "Types with Interact or GPRS control need the maker's control system, which is a separate item."],
-  'applications': ['Roads, streets and other outdoor areas lit from poles.']}]
+  'applications': ['Roads, streets and other outdoor areas lit from poles.']},
+ {'slug': 'philips-townguide-performer-post-top-light-bdp100-bdp104',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips TownGuide Performer Post-Top Light BDP100 to BDP104',
+  'seo_title': 'Philips TownGuide Performer BDP100 to BDP104 | Buildora',
+  'detail': '11 to 92 W, 1060 to 5250 lm, 3000 or 4000 K, IP66, IK10',
+  'description': 'LED post-top light in five shapes for streets, parks, squares and parking areas.',
+  'specs': ['BDP100, BDP101: Flat Cone, Bowl',
+            'BDP102, BDP103: Classic Cone, Classic T',
+            'BDP104: T',
+            'Power: 11 to 92 W',
+            'Light output: 1,060 to 5,250 lm',
+            'Light colour: 3000 or 4000 K, colour rendering 70 or 80',
+            'Bowl: Clear (PCC) or frosted (PCF) polycarbonate',
+            'Supply: 220-240 V, 50 to 60 Hz',
+            'Protection class: Class I or Class II, depending on type',
+            'Power factor: 0.89 to 0.99',
+            'Protection: IP66, IK10',
+            'Ambient temperature: -40 to +35 °C',
+            'Mounting: Post-top, 62 or 76 mm',
+            'Weight: 6.2 to 8.2 kg'],
+  'standards': ['CE and ENEC marks (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Use outdoors in the UAE only with the maker's written approval for the site temperature. Philips Luma gen2 road lights are printed up "
+            'to 50 °C.',
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating, IP66, is higher.',
+            'Power factor: the printed value is 0.89 for the LED15 types and 0.92 to 0.99 for the others. An installation must stay between 0.9 and unity (DEWA 2017; '
+            'Dubai Building Code 2021).',
+            'Frosted bowls give less light than clear bowls for the same power. Compare the printed light output, not the LED class.',
+            'LS-6 and LS-8 types dim by LumiStep, DDF types by DynaDimmer, D9 types by DALI. CLO types keep the light output constant.',
+            'MSP types have the marine salt protection.',
+            'Three listed types are not offered, because the type name and the datasheet disagree on the optic: 910925866624 (BDP103), 910925866625 and 910925866627 '
+            '(both BDP105, Tzero).',
+            'The leaflet also mentions 2700 K and a translucent bowl. No such type is in the order tables.'],
+  'applications': ['Residential streets, cycle paths and footpaths, squares, parks, playgrounds and parking areas.']}]
 
 
 def page_products():

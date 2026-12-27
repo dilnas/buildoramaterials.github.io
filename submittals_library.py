@@ -2825,4 +2825,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Luma gen2, 6.1 to 375 W',
   'sizes': 'BGP701, BGP702, BGP703, BGP704, BGP705 and BGP713',
-  'standards': 'CE and ENEC plus marks (stated by the maker)'}]
+  'standards': 'CE and ENEC plus marks (stated by the maker)'},
+ {'file': 'philips-townguide-performer-post-top-light-bdp100-bdp104-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'TownGuide Performer, 11 to 92 W',
+  'sizes': 'Diameter 571 mm; height 209 to 458 mm',
+  'standards': 'CE and ENEC marks (stated by the maker)'}]
