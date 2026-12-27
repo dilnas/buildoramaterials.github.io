@@ -9,7 +9,8 @@ indexed (see site_seo.in_sitemap). Product pages marked noindex stay live on
 the site; they are just not submitted to search engines.
 
 lastmod is the date of the last git commit that touched each page's file
-(the product generator's output included). Files with no history, or run
+(the product generator's output included). Commits with "[footer only]" in the
+message do not count: Google wants lastmod for real content changes. Files with no history, or run
 outside git, fall back to today's date or the date given on the command line.
 
 Usage:
@@ -36,7 +37,8 @@ def lastmod_for(loc):
         return FIXED_LASTMOD
     path = "index.html" if loc == "/" else loc.lstrip("/")
     try:
-        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", path], cwd=ROOT,
+        out = subprocess.run(["git", "log", "-1", "--format=%cs",
+                              "--fixed-strings", "--invert-grep", "--grep=[footer only]", "--", path], cwd=ROOT,
                              capture_output=True, text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
         out = ""

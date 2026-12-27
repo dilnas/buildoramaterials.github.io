@@ -13,14 +13,14 @@ from pathlib import Path
 
 import pypdf
 
-from site_seo import SITE_URL, UNBRANDED
+from site_seo import SITE_URL, BRANDS_SHOWN
 from submittals_data import ITEMS, submittal_path
 import submittals_ducab as ducab
 import submittals_mk as mk
 import submittals_elsewedy as ew
 import submittals_ducab_more as dm
 import submittals_hotace as ht
-from products_data import CATEGORIES, PRODUCTS
+from products_data import CATEGORIES
 from submittals_library import LIBRARY
 import approvals
 
@@ -51,27 +51,28 @@ FAQ = [
      "sheet, with the brochure's own page number trimmed. For the other brands, page 3 of each submittal lists what was added or trimmed."),
 ]
 
-# other names of a brand that is already counted
-SAME_BRAND = {"schneider": "schneider electric", "apc by schneider electric": "schneider electric", "bosch professional": "bosch",
-              "ducab connect": "ducab", "gf": "gf piping systems", "rak": "rak ceramics", "raktherm": "rak ceramics", "rr cables": "rr kabel",
-              "asian paints berger": "berger", "mpi atlas": "atlas", "wavin hepworth": "hepworth"}
 
-
-def home_numbers(text, submittals):
-    """Writes the numbers of the home page: submittals and categories exact, brands rounded down to ten."""
-    names = {b.strip().lower() for p in PRODUCTS for b in p["brands"] if b not in UNBRANDED}
-    brands = len({SAME_BRAND.get(b, b) for b in names}) // 10 * 10
-    cats = len(CATEGORIES)
+def write_numbers(submittals):
+    """Writes the numbers of submittals, categories and brands in the hand-written pages. The home page must have them all."""
+    brands, cats = BRANDS_SHOWN, len(CATEGORIES)
     stat = r'(<div class="stat-number">)\d+(?:<span>\+</span>)?(</div>\s*<div class="stat-label">%s</div>)'
-    for pattern, new in ((stat % "Technical Submittals", rf"\g<1>{submittals}\g<2>"),
-                         (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
-                         (stat % "Global Brands", rf"\g<1>{brands}<span>+</span>\g<2>"),
-                         (r"\b\d+( (?:product )?categories)", rf"{cats}\g<1>"),
-                         (r"\b\d+(\+ (?:global )?brands)", rf"{brands}\g<1>"),
-                         (r"([Mm]ore than )\d+( brands)", rf"\g<1>{brands}\g<2>")):
-        text, k = re.subn(pattern, new, text)
-        assert k, f"not found in index.html: {pattern}"
-    return text
+    home = [(stat % "Technical Submittals", rf"\g<1>{submittals}\g<2>"),
+            (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
+            (stat % "Global Brands", rf"\g<1>{brands}<span>+</span>\g<2>"),
+            (r'(<span class="accent">)\d+(\+</span> Global<br>Brands)', rf"\g<1>{brands}\g<2>")]
+    text_rules = [(r"\b\d+( (?:product )?categories)", rf"{cats}\g<1>"),
+                  (r"\b\d+(\+ (?:global )?brands)", rf"{brands}\g<1>"),
+                  (r"([Mm]ore than )\d+( brands)", rf"\g<1>{brands}\g<2>")]
+    for f in sorted(ROOT.glob("*.html")) + [ROOT / "llms.txt"]:
+        if f.name == "all-products.html":   # generated, it takes the footer of a product page
+            continue
+        is_home = f.name == "index.html"
+        old = text = f.read_text(encoding="utf-8")
+        for pattern, new in (home if is_home else []) + text_rules:
+            text, k = re.subn(pattern, new, text)
+            assert k or not is_home, f"not found in index.html: {pattern}"
+        if text != old:
+            f.write_text(text, encoding="utf-8")
 
 
 def main():
@@ -275,10 +276,7 @@ def main():
 {bottom}"""
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page, encoding="utf-8")
-    # keep the numbers on the home page right
-    count = len(set(re.findall(r'submittals/([^"/]+\.pdf)"', page)))
-    home = ROOT / "index.html"
-    home.write_text(home_numbers(home.read_text(encoding="utf-8"), count), encoding="utf-8")
+    write_numbers(len(set(re.findall(r'submittals/([^"/]+\.pdf)"', page))))
     print(OUT.relative_to(ROOT), len(META), "char meta,", len(TITLE), "char title")
 
 

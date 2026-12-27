@@ -13,6 +13,8 @@ import html
 import json
 from pathlib import Path
 
+from site_seo import BRANDS_SHOWN
+
 import site_search
 
 ROOT = Path(__file__).parent
@@ -296,7 +298,7 @@ FOOTER = """
       <a href="/" aria-label="Buildora Materials home">
         <img src="/assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" style="display:block;">
       </a>
-      <p>Building materials supplier in Ajman, delivering across the UAE. 21 product categories and 50+ brands.</p>
+      <p>Building materials supplier in Ajman, delivering across the UAE. 21 product categories and BRANDS_SHOWN+ brands.</p>
       <div class="footer-social">
         <a href="https://facebook.com/buildoramaterials" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
@@ -389,7 +391,7 @@ FOOTER = """
 <script src="/js/cart.js"></script>
 </body>
 </html>
-"""
+""".replace("BRANDS_SHOWN", str(BRANDS_SHOWN))
 
 
 def spec_table(rows):

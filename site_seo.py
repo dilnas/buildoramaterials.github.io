@@ -33,6 +33,13 @@ CURATED_COUNT = 98
 
 UNBRANDED = {"Buildora Materials", "General"}
 
+# other names of a brand that is already counted
+SAME_BRAND = {"schneider": "schneider electric", "apc by schneider electric": "schneider electric", "bosch professional": "bosch",
+              "ducab connect": "ducab", "gf": "gf piping systems", "rak": "rak ceramics", "raktherm": "rak ceramics", "rr cables": "rr kabel",
+              "asian paints berger": "berger", "mpi atlas": "atlas", "wavin hepworth": "hepworth"}
+# number of brands shown on the site ("170+ brands"): counted from the product list, rounded down to ten
+BRANDS_SHOWN = len({SAME_BRAND.get(b, b) for b in {b.strip().lower() for p in PRODUCTS for b in p["brands"] if b not in UNBRANDED}}) // 10 * 10
+
 # Manufacturers we can recognise when they are named in a product's own
 # name or spec line (used to show honest brands on generic pages).
 _EXTRA_MAKERS = {

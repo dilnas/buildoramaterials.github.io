@@ -30,6 +30,7 @@ from seo_top_pages import SEO_TOP_PAGES
 from product_options import OPTIONS, PHOTOS, TYPES, product_options, quote_unit
 import site_search
 from site_seo import (
+    BRANDS_SHOWN,
     SITE_URL, ADDRESS_SHORT, MAPS_URL, GEO_REGION,
     brand_status, display_brands, clean_description, clean_sizes, is_indexed, is_range_page,
     canonical_slug, in_sitemap,
@@ -884,7 +885,7 @@ def render(product):
       <a href="/" aria-label="Buildora Materials home">
         <img src="../assets/images/buildora-logo-light.svg" alt="Buildora Materials" width="248" height="48" loading="lazy" style="display:block;">
       </a>
-      <p>Building materials supplier in Ajman, delivering across the UAE. 21 product categories and 50+ brands.</p>
+      <p>Building materials supplier in Ajman, delivering across the UAE. {len(CATEGORIES)} product categories and {BRANDS_SHOWN}+ brands.</p>
       <div class="footer-social">
         <a href="https://facebook.com/buildoramaterials" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
