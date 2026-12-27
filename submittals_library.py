@@ -2750,4 +2750,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire solar floodlight BVP085, 910 to 4,480 lm, IP65',
   'sizes': 'LED09, LED17/18, LED26/28 and LED42/45; 3000 or 4000 K',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-coreline-recessed-rc136b-g4-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine recessed RC136B gen 4, 27.5 and 38.5 W',
+  'sizes': '60 x 60 cm and 30 x 120 cm; 3000 or 4000 K',
+  'standards': 'CE and ENEC marks (stated by the maker)'}]

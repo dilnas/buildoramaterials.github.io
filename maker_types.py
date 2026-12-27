@@ -11079,3 +11079,17 @@ _add('philips-ledinaire-solar-floodlight-bvp085', ['Power', 'Light colour'],
       ('32 W', '3000 K'): 'BVP085 LED42/830 (911401882102)',
       ('32 W', '4000 K'): 'BVP085 LED45/840 (911401882202)'},
      'BVP085 LED28/840 (911401882002)')
+
+# Batch rc136b
+# Philips-RC136B-G4-leaflet.pdf, 26 May 2026.
+_add('philips-coreline-recessed-rc136b-g4', ['Size', 'Light colour', 'Driver', 'Beam'],
+     {('60 x 60 cm', '3000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'RC136B G4 40S/830 WIA W60L60 OC (911401841287)',
+      ('60 x 60 cm', '4000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'RC136B G4 43S/840 WIA W60L60 OC (911401841487)',
+      ('60 x 60 cm', '3000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 34_43_57S/830 PSD W60L60 OC (911401840787)',
+      ('60 x 60 cm', '4000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 36_45_60S/840 PSD W60L60 OC (911401840987)',
+      ('60 x 60 cm', '4000 K', 'PSU, not dimmable', 'Very wide (NOC)'): 'RC136B G4 36_45_60S/840 PSU W60L60 NOC (911401841087)',
+      ('60 x 60 cm', '4000 K', 'PSU, not dimmable', 'Wide, office (OC)'): 'RC136B G4 36_45_60S/840 PSU W60L60 OC (911401841187)',
+      ('30 x 120 cm', '4000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'RC136B G4 43S/840 WIA W30L120 OC (911401841387)',
+      ('30 x 120 cm', '3000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 34_43_57S/830 PSD W30L120 OC (911401840687)',
+      ('30 x 120 cm', '4000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 36_45_60S/840 PSD W30L120 OC (911401840887)'},
+     'RC136B G4 36_45_60S/840 PSU W60L60 OC (911401841187)')
