@@ -53,8 +53,11 @@ FAQ = [
 
 
 def write_numbers(submittals):
-    """Writes the numbers of submittals, categories and brands in the hand-written pages. The home page must have them all."""
+    """Writes the numbers of submittals, categories, brands and products in the hand-written pages.
+    products is the length of the full product list (all-products.html), rounded down to a hundred."""
     brands, cats = BRANDS_SHOWN, len(CATEGORIES)
+    with open(ROOT / "item_list.csv", encoding="utf-8", newline="") as f:
+        products = f"{(sum(1 for _ in csv.DictReader(f)) - 1) // 100 * 100:,}"
     stat = r'(<div class="stat-number">)\d+(?:<span>\+</span>)?(</div>\s*<div class="stat-label">%s</div>)'
     stats = [(stat % "Technical Submittals(?: to Download)?", rf"\g<1>{submittals}\g<2>"),
              (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
@@ -63,6 +66,8 @@ def write_numbers(submittals):
     text_rules = [(r"\b\d+( (?:product )?categories)", rf"{cats}\g<1>"),
                   (r"\b\d+(\+ brands)", rf"{brands}\g<1>"),
                   (r"([Mm]ore than )\d+( brands)", rf"\g<1>{brands}\g<2>")]
+    product_rules = [(stat.replace(r"\d+", r"[\d,]+") % "Products Listed", rf"\g<1>{products}<span>+</span>\g<2>"),
+                     (r"\b[\d,]+(\+ (?:building material )?products)", rf"{products}\g<1>")]
     for f in sorted(ROOT.glob("*.html")) + [ROOT / "llms.txt"]:
         if f.name == "all-products.html":   # generated, it takes the footer of a product page
             continue
@@ -71,6 +76,8 @@ def write_numbers(submittals):
         for pattern, new in stats + text_rules:
             text, k = re.subn(pattern, new, text)
             assert k or not is_home, f"not found in index.html: {pattern}"
+        for pattern, new in product_rules:
+            text = re.sub(pattern, new, text)
         if text != old:
             f.write_text(text, encoding="utf-8")
 

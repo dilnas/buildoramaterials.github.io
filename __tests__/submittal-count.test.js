@@ -27,3 +27,16 @@ test('about and brands pages show the same numbers as the home page', () => {
   expect(stats('about.html')).toEqual(stats('index.html'));
   expect(stats('brands.html')).toEqual(stats('index.html'));
 });
+
+test('brands and products pages show the size of the full product list', () => {
+  const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+  const listed = Number(read('all-products.html').match(/All ([\d,]+) items/)[1].replace(',', ''));
+  const shown = [...(read('brands.html') + read('products.html'))
+    .matchAll(/([\d,]+)(?:\+|<span>\+<\/span><\/div>\s*<div class="stat-label">)\s*(?:building material )?products/gi)]
+    .map(m => Number(m[1].replace(',', '')));
+  expect(shown).toHaveLength(4);
+  for (const n of shown) {
+    expect(n).toBeLessThan(listed);
+    expect(listed - n).toBeLessThanOrEqual(100);
+  }
+});
