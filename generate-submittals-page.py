@@ -253,6 +253,12 @@ def main():
 {bottom}"""
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page, encoding="utf-8")
+    # the home page shows how many submittals this library lists
+    count = len(set(re.findall(r'submittals/([^"/]+\.pdf)"', page)))
+    home = ROOT / "index.html"
+    text, k = re.subn(r'(<div class="stat-number">)\d+(</div>\s*<div class="stat-label">Technical Submittals</div>)', rf"\g<1>{count}\g<2>", home.read_text(encoding="utf-8"))
+    assert k == 1, "Technical Submittals number not found in index.html"
+    home.write_text(text, encoding="utf-8")
     print(OUT.relative_to(ROOT), len(META), "char meta,", len(TITLE), "char title")
 
 
