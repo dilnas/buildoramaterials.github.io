@@ -2805,4 +2805,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'KeyLine surface and suspended, 20.5 to 38 W',
   'sizes': 'L1200, L1500 and L-corner',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-clearflood-led-floodlight-bvp650-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'ClearFlood BVP650, 47 to 280 W',
+  'sizes': '95 x 580 x 562 mm (529 mm for LED420 and LED440)',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
