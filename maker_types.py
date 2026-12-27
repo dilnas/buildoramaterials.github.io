@@ -11054,3 +11054,16 @@ _add('philips-ledinaire-all-in-floodlight-bvp167-bvp169', ['Version', 'Power'],
       **{('Asymmetrical, gray', f'{w} W'): f'BVP16{7 if w < 90 else 9} LED{n}/830_40_65 PSU {w}W AWB ({o})' for w, n, o in ((65, 73, '911401883386'), (90, 105, '911401884386'), (135, 157, '911401885386'), (180, 210, '911401886386'))},
       **{('With motion sensor, gray', f'{w} W'): f'BVP167 LED{n}/830_40_65 PSU {w}W SWB MDU ({o})' for w, n, o in ((10, 12, '911401891386'), (20, 24, '911401892386'), (30, 36, '911401893386'), (50, 60, '911401894386'))}},
      'BVP167 LED60/830_40_65 PSU 50W SWB (911401874386)')
+
+# Batch rc065b
+# Philips Ledinaire panel gen5 leaflet, 18 December 2026, p. 9 to 11, 60 x 60 cm types.
+_add('philips-ledinaire-panel-rc065b-g5', ['Light output', 'Light colour', 'Beam', 'Control', 'Connection'],
+     {(a, k, b, c, x): t for a, k, b, c, x, t in (
+      ('3400 lm', '4000 K', '90° (OC)', 'On/off', 'Quick connector', 'RC065B G5 34S/840 PSU W60L60 OC SC (911401875285)'), ('3400 lm', '4000 K', '120° (NOC)', 'On/off', 'Quick connector', 'RC065B G5 34S/840 PSU W60L60 NOC SC (911401875585)'),
+      ('3400 lm', '4000 K', '90° (OC)', 'On/off', 'Flying wire', 'RC065B G5 34S/840 PSU W60L60 OC CFW (911401875185)'), ('3400 lm', '4000 K', '120° (NOC)', 'On/off', 'Flying wire', 'RC065B G5 34S/840 PSU W60L60 NOC CFW (911401875485)'),
+      ('3400 lm', '6500 K', '90° (OC)', 'On/off', 'Flying wire', 'RC065B G5 34S/865 PSU W60L60 OC CFW (911401875385)'), ('3400 lm', '6500 K', '120° (NOC)', 'On/off', 'Flying wire', 'RC065B G5 34S/865 PSU W60L60 NOC CFW (911401875685)'),
+      ('3400 lm', '4000 K', '90° (OC)', 'DALI', 'Flying wire', 'RC065B G5 34S/840 PSD W60L60 OC CFW (911401875785)'), ('3400 lm', '4000 K', '90° (OC)', 'DALI', 'Quick connector', 'RC065B G5 34S/840 PSD W60L60 OC SC (911401875885)'),
+      ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '90° (OC)', 'On/off', 'Quick connector', 'RC065B G5 34_36S/830_40 PSU W60L60 OC SC (911401877285)'), ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '120° (NOC)', 'On/off', 'Quick connector', 'RC065B G5 34_36S/830_40 PSU 60x60 NOC SC (911401877385)'),
+      ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '90° (OC)', 'DALI', 'Quick connector', 'RC065B G5 34_36S/830_40 PSD W60L60 OC SC (911401877485)'), ('3400 or 3600 lm', '3000, 3500 or 4000 K, set on site', '120° (NOC)', 'DALI', 'Quick connector', 'RC065B G5 34_36S/830_40 PSD 60x60 NOC SC (911401844387)'),
+      ('4100 lm', '4000 K', '90° (OC)', 'On/off', 'Flying wire', 'RC065B G5 41S/840 PSU W60L60 OC CFW (911401876085)'), ('4100 lm', '4000 K', '120° (NOC)', 'On/off', 'Flying wire', 'RC065B G5 41S/840 PSU W60L60 NOC CFW (911401875985)'))},
+     'RC065B G5 34S/840 PSU W60L60 OC SC (911401875285)')

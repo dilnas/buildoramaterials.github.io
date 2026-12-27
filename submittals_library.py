@@ -2740,4 +2740,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Ledinaire All-in floodlight BVP167/BVP169, 10 to 200 W, IP65',
   'sizes': 'Symmetrical 10 to 200 W; asymmetrical 65 to 180 W; sensor types 10 to 50 W',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-ledinaire-panel-rc065b-g5-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Ledinaire panel RC065B gen 5, 60 x 60 cm, 28 to 34 W',
+  'sizes': '60 x 60 cm; 3,400, 3,600 and 4,100 lm',
   'standards': 'CE mark (stated by the maker)'}]
