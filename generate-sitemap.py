@@ -23,6 +23,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from brand_pages import open_pages
 from products_data import PRODUCTS
 from site_seo import SITE_URL, in_sitemap
 
@@ -76,7 +77,7 @@ def write_xml(name, tag, entries):
 
 def main():
     products = [p for p in PRODUCTS if in_sitemap(p)]
-    files = {"pages": [url(*p) for p in PAGES]
+    files = {"pages": [url(*p) for p in PAGES] + [url(p, "monthly", "0.7") for p in open_pages()]
              + [url(f"/blog/{post.name}", "monthly", "0.7") for post in sorted((ROOT / "blog").glob("*.html"))]}
     for hub in sorted((ROOT / "categories").glob("*.html")):
         files[hub.stem] = [url(f"/categories/{hub.name}", "weekly", "0.8")]

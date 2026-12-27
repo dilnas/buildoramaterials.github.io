@@ -462,7 +462,7 @@ def render_page(cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>{esc(cfg['title'])}</title>
   <meta name="description" content="{esc(cfg['description'])}"/>
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <meta name="robots" content="{cfg.get('robots') or 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'}"/>
   <meta name="author" content="Buildora Materials Trading LLC"/>
   <meta name="geo.region" content="AE-AJ"/>
   <meta name="geo.placename" content="Amber Gem Tower, Ajman, UAE"/>
