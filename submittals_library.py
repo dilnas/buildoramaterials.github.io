@@ -2795,4 +2795,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Cleanroom LED CR250B and CR150B, 40 and 63 W',
   'sizes': '60 x 60 cm and 30 x 120 cm',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-truefashion-track-spot-st704t-st715t-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'TrueFashion track spot, 18.8 to 22.5 W',
+  'sizes': 'Head 66 mm (mini) and 80 mm (compact)',
+  'standards': 'CE and ENEC marks (stated by the maker)'}]

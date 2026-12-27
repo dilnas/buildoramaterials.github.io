@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of ST700T
+PHOTOS["philips-truefashion-track-spot-st704t-st715t"] = {('Model', 'ST705T, black'): 'assets/images/products/extra/philips-truefashion-track-spot-st704t-st715t-st705-bk.webp', ('Model', 'ST705T, white'): 'assets/images/products/extra/philips-truefashion-track-spot-st704t-st715t-st705-wh.webp', ('Model', 'ST704T, black'): 'assets/images/products/extra/philips-truefashion-track-spot-st704t-st715t-st704-bk.webp', ('Model', 'ST704T, white'): 'assets/images/products/extra/philips-truefashion-track-spot-st704t-st715t-st704-wh.webp'}
 # Philips photos of RC132V
 PHOTOS["philips-coreline-panel-rc132v-g6"] = {('Size', '60 x 120 cm'): 'assets/images/products/extra/philips-coreline-panel-rc132v-g6-rc132v-60120.webp'}
 # Philips photos of RS150B
