@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BRP101
+PHOTOS["philips-coreline-malaga-led-street-light-brp101-brp102"] = {('Model', 'BRP101, 333 mm'): 'assets/images/products/extra/philips-coreline-malaga-led-street-light-brp101-brp102-brp101.webp'}
 # Philips photos of SM350C
 PHOTOS["philips-keyline-sm350c-sm351c-sm350x"] = {('Model', 'SM350C straight, white'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm350-wh.webp', ('Model', 'SM350C straight, black'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm350-bk.webp', ('Model', 'SM351C asymmetric, white'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm351-wh.webp', ('Model', 'SM350X L-corner, aluminium'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm350x-alu.webp', ('Model', 'SM350X L-corner, white'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm350x-wh.webp', ('Model', 'SM350X L-corner, black'): 'assets/images/products/extra/philips-keyline-sm350c-sm351c-sm350x-sm350x-bk.webp'}
 # Philips photos of ST700T

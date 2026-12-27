@@ -2815,4 +2815,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'ClearFlood Large BVP651, 270 to 510 W',
   'sizes': '100 x 656 x 880 mm',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-coreline-malaga-led-street-light-brp101-brp102-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Malaga LED, 25 to 69 W',
+  'sizes': 'BRP101 333 mm long; BRP102 493 mm long',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
