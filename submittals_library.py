@@ -2830,4 +2830,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TownGuide Performer, 11 to 92 W',
   'sizes': 'Diameter 571 mm; height 209 to 458 mm',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-trueline-surface-linear-light-sm530c-sm531c-sm534c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'TrueLine surface mounted, 9.1 to 61 W',
+  'sizes': 'Length 570 to 2850 mm; 55 mm wide, 88 mm high',
   'standards': 'CE and ENEC marks (stated by the maker)'}]

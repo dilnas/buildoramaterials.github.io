@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of SM530C
+PHOTOS["philips-trueline-surface-linear-light-sm530c-sm531c-sm534c"] = {('Finish', 'White'): 'assets/images/products/extra/philips-trueline-surface-linear-light-sm530c-sm531c-sm534c-sm530-wh.webp', ('Finish', 'Black'): 'assets/images/products/extra/philips-trueline-surface-linear-light-sm530c-sm531c-sm534c-sm530-bk.webp'}
 # Philips photos of BDP100
 PHOTOS["philips-townguide-performer-post-top-light-bdp100-bdp104"] = {('Model', 'BDP101 Bowl'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp101.webp', ('Model', 'BDP102 Classic Cone'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp102.webp', ('Model', 'BDP103 Classic T'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp103.webp', ('Model', 'BDP104 T'): 'assets/images/products/extra/philips-townguide-performer-post-top-light-bdp100-bdp104-bdp104.webp'}
 # Philips photos of BGP701

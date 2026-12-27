@@ -15397,7 +15397,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'Three listed types are not offered, because the type name and the datasheet disagree on the optic: 910925866624 (BDP103), 910925866625 and 910925866627 '
             '(both BDP105, Tzero).',
             'The leaflet also mentions 2700 K and a translucent bowl. No such type is in the order tables.'],
-  'applications': ['Residential streets, cycle paths and footpaths, squares, parks, playgrounds and parking areas.']}]
+  'applications': ['Residential streets, cycle paths and footpaths, squares, parks, playgrounds and parking areas.']},
+ {'slug': 'philips-trueline-surface-linear-light-sm530c-sm531c-sm534c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips TrueLine Surface Linear Light SM530C, SM531C, SM534C',
+  'seo_title': 'Philips TrueLine Surface Linear LED Light SM530C | Buildora',
+  'detail': '570 to 2850 mm, 1200 to 8600 lm, 3000 K, 4000 K or tunable white',
+  'description': 'Surface mounted linear LED light for offices, schools and shops, 55 mm wide.',
+  'specs': ['Models: SM530C, SM531C; SM534C with asymmetrical optic',
+            'Lengths: L570 to L2850, see the drawings',
+            'Power: 9.1 to 61 W',
+            'Light output: 1,200 to 8,600 lm',
+            'Light colour: 3000 K, 4000 K or tunable white 2700-6500 K',
+            'Colour rendering: Above 90; UltraEfficient and BioUp types above 80',
+            'Glare (UGR): 16 to 28, depending on type',
+            'Dimming: DALI, or wireless with a sensor slot, to 1 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz, Class I',
+            'Power factor: 0.9',
+            'Protection: IP20, IK03',
+            'Ambient temperature: +10 to +40 °C; UE and BU types +10 to +35 °C',
+            'Finish: Aluminium, white or black',
+            'Weight: 1.95 to 6.5 kg'],
+  'standards': ['CE and ENEC marks (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'The front page states UGR below 19 for the whole range. The datasheets of ten types print UGR 22, 25 or 28, and the asymmetrical types have no value. Check '
+            'the datasheet of the ordered type.',
+            'SEIA types have a sensor slot (U4). The sensor is a separate item.',
+            'The leaflet does not explain LE and LN in the type names. Ask the maker before you change one type for another.',
+            'The product is IPX0: not protected against water.'],
+  'applications': ['Offices, education and retail.']}]
 
 
 def page_products():
