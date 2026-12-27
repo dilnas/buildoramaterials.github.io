@@ -27,6 +27,7 @@ import sys
 from pathlib import Path
 
 import approvals
+from brand_pages import category_links
 from category_types import FRONT, PHOTOS, TYPES
 from product_enrichment import ENRICHMENT
 from products_data import PRODUCTS, CATEGORIES
@@ -443,6 +444,10 @@ def render(cat_slug):
         parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Product types and specifications</h2>'
                      '<div class="hub-table-wrap"><table class="hub-table"><thead><tr><th>Product</th><th>Brands</th><th>Specifications</th></tr></thead><tbody>'
                      + "".join(row_family(p) for p in families) + "</tbody></table></div></div></section>")
+    links = category_links(cat_slug)
+    if links:
+        parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Brand pages</h2><ul class="hub-guides">'
+                     + "".join(f'<li><a href="..{u}">{esc(n)}</a></li>' for n, u in links) + "</ul></div></section>")
     if guides:
         parts.append('<section class="hub-sec"><div class="container"><h2 class="pd-h2">Guides</h2><ul class="hub-guides">'
                      + "".join(f'<li><a href="..{u}">{esc(t)}</a></li>' for u, t in guides) + "</ul></div></section>")

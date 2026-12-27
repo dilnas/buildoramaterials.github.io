@@ -7,6 +7,7 @@ own and have a submittal; the smaller pages are noindex and stay out of the site
 
 Usage: python3 brand_pages.py      (after generate-product-pages.py, it reads the submittal links there)
 """
+import functools
 import html
 import importlib.util
 import json
@@ -95,6 +96,21 @@ def slug_of(logo):
     return re.sub(r"[^a-z0-9]+", "-", NAME.get(logo, logo).lower().replace("ü", "u")).strip("-") + "-uae"
 
 
+def pdf_of(slug):
+    m = re.search(r'href="\.\.(/assets/submittals/[^"]+\.pdf)" download', (ROOT / "products" / f"{slug}.html").read_text(encoding="utf-8"))
+    return m and m[1]
+
+
+def category_links(cat_slug):
+    """[(brand, page)] of the pages open to Google that list a product of this category, for the category page."""
+    out = [(NAME.get(b, b), OWN_PAGE.get(b) or f"/{slug_of(b)}.html") for b in logos()
+           if (b in OWN_PAGE or is_open(brand_products(b))) and any(p["category"] == cat_slug for p in brand_products(b))]
+    if cat_slug == "plumbing":
+        out += [("Cosmoplast", "/cosmoplast-pipes-uae.html"), ("RAKtherm", "/raktherm-pex-pipes-dubai.html"), ("PEX pipes", "/pex-pipes-dubai.html")]
+    return sorted(out, key=lambda x: x[0].lower())
+
+
+@functools.cache
 def brand_products(logo):
     key = KEY.get(logo, logo.lower())
     found = []
@@ -102,8 +118,7 @@ def brand_products(logo):
         brands = {SAME_BRAND.get(b.strip().lower(), b.strip().lower()) for b in p["brands"]}
         if key in brands and in_sitemap(p):
             own = len(brands) == 1   # the PDF of a shared range can be of another brand
-            m = own and re.search(r'href="\.\.(/assets/submittals/[^"]+\.pdf)" download', (ROOT / "products" / f"{p['slug']}.html").read_text(encoding="utf-8"))
-            found.append({**p, "own": own, "pdf": m and m[1]})
+            found.append({**p, "own": own, "pdf": own and pdf_of(p["slug"])})
     return sorted(found, key=lambda p: not p["own"])   # stable: the shared ranges go last
 
 

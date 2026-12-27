@@ -16,6 +16,8 @@ from pathlib import Path
 from site_seo import BRANDS_SHOWN
 
 import site_search
+from brand_pages import pdf_of
+from products_data import PRODUCTS
 
 ROOT = Path(__file__).parent
 SITE_URL = "https://buildoramaterials.com"
@@ -419,6 +421,19 @@ def related_grid(items):
     return f'<div class="related-products-grid">{"".join(cards)}</div>'
 
 
+def product_table(items):
+    """Name, main data and submittal PDF of each product, from products_data and its product page. An item is a slug, or (slug, main data)."""
+    by = {p["slug"]: p for p in PRODUCTS}
+    rows = []
+    for item in items:
+        slug, detail = (item, by[item]["detail"]) if isinstance(item, str) else item
+        pdf = pdf_of(slug)
+        rows.append(f'<tr><td><a href="/products/{slug}.html">{esc(by[slug]["name"])}</a></td><td>{esc(detail)}</td>'
+                    f'<td>{f"""<a href="{pdf}" download>PDF</a>""" if pdf else "Ask us"}</td></tr>')
+    return ('<div class="spec-table-wrap"><table class="spec-table"><thead><tr><th>Product</th><th>Main data</th><th>Technical submittal</th>'
+            f'</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+
+
 def faq_block(items):
     out = []
     for (q, a_html), _a_plain in items:
@@ -547,60 +562,48 @@ PAGES = []
 # ---------------------------------------------------------------------------
 PAGES.append({
     "slug": "pex-pipes-dubai",
-    "title": "PEX Pipes in Dubai & UAE | Buildora Materials",
-    "description": "PEX pipe supply in Dubai and across the UAE: RAKtherm, RAK and Cosmoplast ranges for underfloor heating and plumbing. Get a quote from Buildora.",
-    "h1": "PEX Pipes in Dubai & UAE",
-    "subhead": "Cross-linked polyethylene (PEX) pipe for underfloor heating, hot/cold water plumbing and radiant systems, available from Buildora Materials for delivery across Dubai and the wider UAE.",
+    "title": 'PEX Pipes in Dubai & UAE | Buildora Materials',
+    "description": 'PEX pipes and fittings in Dubai and the UAE: RAKtherm 16 to 32 mm and Cosmoplast PE-Xb 16 to 40 mm, with technical submittals. Get a quote from Buildora.',
+    "h1": 'PEX Pipes in Dubai & UAE',
+    "subhead": 'PEX pipe for hot and cold water and underfloor heating, from RAKtherm, Cosmoplast and RAK. Buildora Materials delivers from Ajman to Dubai and the rest of the UAE.',
     "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20PEX%20pipes",
     "body": f"""
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>PEX (cross-linked polyethylene) pipe has become the default choice for underfloor heating loops and plumbing distribution on UAE residential and commercial projects, replacing rigid copper and PVC runs where flexibility and fewer joints matter. Buildora supplies PEX pipe in coil form across several brands, so contractors sourcing for Dubai, Ajman, Sharjah or Abu Dhabi projects can match the brand, size and coil length already specified on their drawings without chasing multiple suppliers.</p>
-    <p>We currently carry RAKtherm PEX pipe as our main underfloor-heating and radiant-system range, alongside RAK and Cosmoplast 16mm PEX for general plumbing distribution. If your project specification calls out a brand not listed here, ask us. We add ranges when projects need them.</p>
+    <p>PEX is cross-linked polyethylene. The pipe is flexible and comes in coils, so one length can run from the manifold to the tap without a joint in the wall or floor.</p>
+    <p>RAKtherm makes three types: monolayer, aluminium composite and EVOH multilayer. Cosmoplast makes white PE-Xb pipe, which it says to install inside corrugated conduit.</p>
 
-    <h2>Sizes & Specifications</h2>
-    {spec_table([
-        ("Diameter range (RAKtherm)", "16mm&ndash;32mm"),
-        ("Coil lengths (RAKtherm)", "100m, 200m, 500m"),
-        ("Pressure rating (RAKtherm)", "PN10/PN16, tested to 95&deg;C"),
-        ("Fittings", "Brass compression, press-fit"),
-        ("16mm PEX (RAK, Cosmoplast)", "Roll-supplied"),
-    ])}
+    <h2>PEX pipes and fittings we supply</h2>
+    {product_table(["pex-pipes", ("cosmoplast-pex-pipe-16mm-white", "White PE-Xb pipe, PN 12.5 and PN 20"), ("rak-pex-pipe-16mm-white", "16 mm pipe, white"), ("rak-brass-elbow-16x1-2-with-box-blue", "16 mm x 1/2 inch female elbow with wall box"), ("rak-brass-elbow-16x1-2-with-box-red", "16 mm x 1/2 inch elbow with wall box"), ("rak-blue-sleeve-25mm", "Protective sleeve for PEX pipe, 25 mm inside diameter")])}
 
-    <h2>Applications</h2>
-    <ul class="lp-list">
-      <li>Underfloor and radiant heating loops in villas, apartments and commercial fit-outs</li>
-      <li>Hot and cold water plumbing distribution inside walls and risers</li>
-      <li>Chilled water run-outs in MEP installations where flexibility reduces fitting count</li>
-      <li>Retrofit plumbing where a continuous coil avoids extra joints in tight ceiling voids</li>
-    </ul>
+    <h2 style="margin-top:32px;">RAKtherm and Cosmoplast PEX compared</h2>
+    <div class="spec-table-wrap"><table class="spec-table"><thead><tr><th>Data</th><th>RAKtherm</th><th>Cosmoplast</th></tr></thead><tbody>
+      <tr><td>Sizes</td><td>16, 20, 25 and 32 mm</td><td>16, 20, 25, 32 and 40 mm</td></tr>
+      <tr><td>16 mm wall</td><td>2.0 or 2.2 mm</td><td>2.2 mm (PN 20)</td></tr>
+      <tr><td>Pressure</td><td>10 bar maximum, 10 bar at 70 &deg;C</td><td>PN 12.5 and PN 20; PN 20 pipe carries 11.2 bar at 70 &deg;C for 50 years (safety factor 1.5)</td></tr>
+      <tr><td>Temperature</td><td>0 to 95 &deg;C</td><td>10 to 95 &deg;C</td></tr>
+      <tr><td>Coils</td><td>Not printed by the maker, confirm on the order</td><td>16 mm in 100 m rolls, 20 mm in 50 m rolls</td></tr>
+      <tr><td>Pipe standard</td><td>Not stated by the maker</td><td>DIN 16892 and DIN 16893</td></tr>
+    </tbody></table></div>
+    <p style="margin-top:10px;">Values are from the makers' catalogues. The PDFs above have the catalogue pages.</p>
 
-    <h2>Why Buy PEX Pipes From Buildora</h2>
-    <p>We supply PEX pipe from our Ajman base with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE. Tell us the brand, diameter and coil length on your BOQ and we'll confirm availability and lead time before you commit.</p>
-
-    <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
-
-    <h2>Related Products</h2>
-    {related_grid([
-        ("pex-pipes", "PEX Pipes", "RAKtherm, underfloor heating and plumbing", None),
-        ("rak-pex-pipe-16mm-white", "RAK PEX Pipe 16MM White", "16MM plumbing distribution", 230),
-        ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
-    ])}
-    <p style="margin-top:16px;"><a href="/raktherm-pex-pipes-dubai.html" class="btn btn-green-outline">See RAKtherm PEX Pipes in detail &rarr;</a></p>
+    <h2>Before you order</h2>
+    <p>For Dubai, water supply pipes and fittings need WRAS or WRc approval (Dubai Building Code 2021, H.5.11). The RAKtherm pages do not state either approval. Cosmoplast prints a WRAS mark for the pipe. Ask us for the current certificate before you send the material for approval.</p>
+    <p>State the pipe type, size and wall thickness, because the fitting must match the wall. Keep PEX out of sunlight.</p>
+    <p>See also <a href="/raktherm-pex-pipes-dubai.html"><u>RAKtherm pipes</u></a>, <a href="/cosmoplast-pipes-uae.html"><u>Cosmoplast pipes</u></a> and <a href="/categories/plumbing.html"><u>all plumbing products</u></a>.</p>
   </div>
 </div>""",
     "faq": [
-        (("What PEX pipe brands does Buildora supply?",
-          "We currently supply RAKtherm PEX pipe for underfloor heating and radiant systems, plus RAK and Cosmoplast 16mm PEX for general plumbing distribution."),
-         "We currently supply RAKtherm PEX pipe for underfloor heating and radiant systems, plus RAK and Cosmoplast 16mm PEX for general plumbing distribution."),
-        (("Do you deliver PEX pipe in Dubai?",
-          "Yes. We're based in Ajman and deliver PEX pipe to project sites across Dubai, Sharjah, Abu Dhabi and the wider UAE."),
-         "Yes. We're based in Ajman and deliver PEX pipe to project sites across Dubai, Sharjah, Abu Dhabi and the wider UAE."),
-        (("What's the difference between PEX and PVC plumbing pipe?",
-          "PEX is flexible and supplied in continuous coils, so a run can go from manifold to outlet with far fewer joints than rigid PVC or copper. This helps in underfloor heating loops and tight ceiling voids. PVC stays the standard for larger-diameter drainage and water mains where rigidity and solvent-weld jointing are preferred."),
-         "PEX is flexible and supplied in continuous coils, so a run can go from manifold to outlet with far fewer joints than rigid PVC or copper, useful for underfloor heating loops and tight ceiling voids. PVC stays the standard for larger-diameter drainage and water mains where rigidity and solvent-weld jointing are preferred."),
+        (('Which PEX pipe brands does Buildora supply?',
+          'RAKtherm, Cosmoplast and RAK. Technical submittals are ready for the RAKtherm and Cosmoplast PEX pipes.'),
+         'RAKtherm, Cosmoplast and RAK. Technical submittals are ready for the RAKtherm and Cosmoplast PEX pipes.'),
+        (('What sizes of PEX pipe can I order?',
+          'RAKtherm PEX is made in 16, 20, 25 and 32 mm. Cosmoplast PE-Xb is made in 16, 20, 25, 32 and 40 mm; the 25, 32 and 40 mm pipes are special order.'),
+         'RAKtherm PEX is made in 16, 20, 25 and 32 mm. Cosmoplast PE-Xb is made in 16, 20, 25, 32 and 40 mm; the 25, 32 and 40 mm pipes are special order.'),
+        (('Do you deliver PEX pipe in Dubai?',
+          'Yes. Buildora is in Ajman and delivers to Dubai, Sharjah, Abu Dhabi and the rest of the UAE.'),
+         'Yes. Buildora is in Ajman and delivers to Dubai, Sharjah, Abu Dhabi and the rest of the UAE.'),
     ],
 })
 
@@ -609,57 +612,53 @@ PAGES.append({
 # ---------------------------------------------------------------------------
 PAGES.append({
     "slug": "raktherm-pex-pipes-dubai",
-    "title": "RAKtherm PEX Pipes in Dubai | Buildora Materials",
-    "description": "RAKtherm PEX pipe for underfloor heating and plumbing, available from Buildora Materials with delivery across Dubai and the UAE. Get a quote.",
-    "h1": "RAKtherm PEX Pipes in Dubai",
-    "subhead": "RAKtherm cross-linked polyethylene (PEX) pipe for underfloor heating, radiant systems and plumbing distribution, supplied by Buildora Materials for delivery across Dubai and the UAE.",
-    "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20RAKtherm%20PEX%20pipes",
+    "title": 'RAKtherm PEX and PPR Pipes in Dubai | Buildora Materials',
+    "description": 'RAKtherm PEX, PP-R and uPVC drainage pipes and fittings, with sizes, pressures and technical submittals. Delivery to Dubai and the UAE from Buildora.',
+    "h1": 'RAKtherm PEX and PPR Pipes in Dubai',
+    "subhead": 'RAKtherm PEX and PP-R pipes for hot and cold water, and uPVC pipes for drainage. Buildora Materials delivers from Ajman to Dubai and the rest of the UAE.',
+    "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20RAKtherm%20pipes",
     "body": f"""
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>RAKtherm is one of the PEX pipe ranges we supply at Buildora Materials, used on UAE projects for underfloor heating loops, radiant cooling/heating systems and general hot and cold water plumbing distribution. We supply RAKtherm PEX pipe in coil form from our Ajman base, with delivery available to Dubai, Sharjah, Abu Dhabi and sites across the wider UAE.</p>
-    <p>PEX's main advantage over rigid pipe on these runs is continuity: a single coil can run from manifold to outlet with no joints in the slab or screed, which matters directly for underfloor heating where an in-slab leak is expensive to trace and repair.</p>
+    <p>RAKtherm pipes are made in Ras Al Khaimah by Gulf Plastic and Converting Industries (Tahweel), the maker named in the RAKtherm catalogue. Buildora supplies the PEX, PP-R and uPVC drainage ranges.</p>
 
-    <h2>Sizes & Specifications</h2>
+    <h2>RAKtherm products and submittals</h2>
+    {product_table(["pex-pipes", "raktherm-ppr-pipes-fittings", "raktherm-grey-upvc-soil-waste-pipes-fittings", "raktherm-orange-upvc-underground-drainage-pipes-fittings", "raktherm-white-reinforced-upvc-dwv-pipes-fittings", "raktherm-pipe-bracket-bt-20"])}
+
+    <h2 style="margin-top:32px;">RAKtherm PEX pipe data</h2>
     {spec_table([
-        ("Diameter range", "16mm&ndash;32mm"),
-        ("Coil lengths", "100m, 200m, 500m"),
-        ("Pressure rating", "PN10/PN16, tested to 95&deg;C"),
-        ("Fittings", "Brass compression, press-fit"),
+        ("Pipe types", "Monolayer (PX), aluminium composite (PML1), EVOH multilayer (PXO)"),
+        ("Sizes", "16, 20, 25 and 32 mm"),
+        ("Working temperature", "0 to 95 &deg;C"),
+        ("Working pressure", "10 bar maximum; 10 bar at 70 &deg;C permanent"),
+        ("Use", "Indoor and buried use only"),
     ])}
 
-    <h2>Applications</h2>
-    <ul class="lp-list">
-      <li>Underfloor heating loops in villas, apartments and commercial fit-outs</li>
-      <li>Radiant heating and cooling systems</li>
-      <li>Hot and cold water plumbing distribution</li>
-      <li>Manifold-to-outlet runs where continuous pipe avoids in-slab joints</li>
-    </ul>
-
-    <h2>Why Buy RAKtherm PEX Pipes From Buildora</h2>
-    <p>We hold RAKtherm PEX pipe as part of our regular plumbing range and quote it alongside fittings, manifolds and related pipe-in-pipe accessories your installer needs for a complete underfloor heating or plumbing run. Confirm your diameter, coil length and quantity and we'll turn around pricing the same day.</p>
-
-    <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
-
-    <h2>Related Products</h2>
-    {related_grid([
-        ("pex-pipes", "PEX Pipes", "RAKtherm, underfloor heating and plumbing", None),
+    <h2 style="margin-top:32px;">RAKtherm PP-R pipe data</h2>
+    {spec_table([
+        ("Sizes", "20 to 110 mm"),
+        ("Classes", "PN 10, PN 16, PN 20 and PN 25"),
+        ("Standards", "DIN 8077 and DIN 8078"),
+        ("Temperature", "0 to 90 &deg;C continuous"),
+        ("Jointing", "Heat fusion"),
     ])}
-    <p style="margin-top:16px;"><a href="/pex-pipes-dubai.html" class="btn btn-green-outline">See all PEX pipe brands we supply &rarr;</a></p>
+
+    <h2 style="margin-top:32px;">Before you order</h2>
+    <p>For Dubai, water supply pipes and fittings need WRAS or WRc approval (Dubai Building Code 2021, H.5.11). The RAKtherm catalogue states neither, so ask for the current certificate before you send the PEX or PP-R pipe for approval in Dubai.</p>
+    <p>The coil length and colour of the PEX pipe are not printed in the catalogue. We confirm them on the quotation. See also <a href="/pex-pipes-dubai.html"><u>all PEX pipes</u></a> and <a href="/categories/plumbing.html"><u>all plumbing products</u></a>.</p>
   </div>
 </div>""",
     "faq": [
-        (("Does Buildora supply RAKtherm PEX pipe?",
-          "Yes, RAKtherm PEX pipe is part of our regular plumbing range, supplied from our Ajman base with delivery across Dubai and the UAE."),
-         "Yes, RAKtherm PEX pipe is part of our regular plumbing range, supplied from our Ajman base with delivery across Dubai and the UAE."),
-        (("What is RAKtherm PEX pipe used for?",
-          "Underfloor heating loops, radiant heating/cooling systems and hot/cold water plumbing distribution, where a continuous flexible coil avoids extra joints in the slab or screed."),
-         "Underfloor heating loops, radiant heating/cooling systems and hot/cold water plumbing distribution, where a continuous flexible coil avoids extra joints in the slab or screed."),
-        (("What sizes of RAKtherm PEX pipe are available?",
-          "16mm to 32mm diameter, in 100m, 200m and 500m coils, rated PN10/PN16 and tested to 95°C."),
-         "16mm to 32mm diameter, in 100m, 200m and 500m coils, rated PN10/PN16 and tested to 95°C."),
+        (('Does Buildora supply RAKtherm pipes?',
+          'Yes. Buildora supplies RAKtherm PEX, PP-R and uPVC drainage pipes and fittings from Ajman, with delivery to Dubai and the rest of the UAE.'),
+         'Yes. Buildora supplies RAKtherm PEX, PP-R and uPVC drainage pipes and fittings from Ajman, with delivery to Dubai and the rest of the UAE.'),
+        (('What sizes does RAKtherm PEX pipe come in?',
+          '16, 20, 25 and 32 mm. The 16 and 20 mm pipes come in two wall thicknesses, so state the wall on the order.'),
+         '16, 20, 25 and 32 mm. The 16 and 20 mm pipes come in two wall thicknesses, so state the wall on the order.'),
+        (('Is there a RAKtherm technical submittal?',
+          'Yes. The PDFs for the PEX, PP-R and uPVC drainage ranges are in the table on this page.'),
+         'Yes. The PDFs for the PEX, PP-R and uPVC drainage ranges are in the table on this page.'),
     ],
 })
 
@@ -731,62 +730,48 @@ PAGES.append({
 # ---------------------------------------------------------------------------
 PAGES.append({
     "slug": "cosmoplast-pipes-uae",
-    "title": "Cosmoplast Pipes in the UAE | Buildora Materials",
-    "description": "Cosmoplast UPVC, HDPE, PVC and PEX pipe ranges available from Buildora Materials, with delivery across Dubai, Ajman and the UAE. Get a quote today.",
-    "h1": "Cosmoplast Pipes in the UAE",
-    "subhead": "Cosmoplast UPVC, HDPE, PVC and PEX pipe ranges for plumbing, drainage and water distribution, supplied by Buildora Materials for delivery across the UAE.",
+    "title": 'Cosmoplast Pipes in the UAE | Buildora Materials',
+    "description": 'Cosmoplast uPVC, HDPE and PEX pipes and fittings for water and drainage, with sizes, pressure classes and technical submittals. Quote from Buildora, Ajman.',
+    "h1": 'Cosmoplast Pipes in the UAE',
+    "subhead": 'Cosmoplast uPVC, HDPE and PEX pipes and fittings for water supply and drainage. Buildora Materials delivers from Ajman across the UAE.',
     "wa_text": "Hello%20Buildora%2C%20I%20would%20like%20a%20quote%20for%20Cosmoplast%20pipes",
     "body": f"""
 <div class="lp-section">
   <div class="container">
     <h2>Overview</h2>
-    <p>Cosmoplast is one of the pipe manufacturers we supply across several product lines: UPVC pressure pipe and fittings, HDPE pipe for water mains and sewerage, PVC white pipe for general plumbing, and 16mm PEX for plumbing distribution. We supply these ranges from our Ajman base to contractors across the UAE, usually alongside valves, fittings and solvent cement needed to complete the run.</p>
-    <p>Cosmoplast appears on several of our pipe product pages alongside other brands we supply in the same category (RAK, Atlas, GF, Hepworth, Prime). If your BOQ names Cosmoplast, tell us when requesting a quote and we'll confirm price and lead time.</p>
+    <p>Cosmoplast Industrial Company LLC makes its pipes in the UAE. Buildora supplies the pressure pipes for water, the drainage pipes for inside and below the ground, and the PEX pipe for hot and cold water.</p>
 
-    <h2>Sizes & Specifications</h2>
+    <h2>Cosmoplast products and submittals</h2>
+    {product_table([("upvc-pipes-fittings", "Pressure pipe for cold water, inch and metric"), "hdpe-pipes-fittings", "cosmoplast-upvc-soil-waste-pipes-fittings", "cosmoplast-upvc-underground-drainage-pipes-fittings", ("cosmoplast-pex-pipe-16mm-white", "White PE-Xb pipe, PN 12.5 and PN 20"), "pvc-white-pipes"])}
+
+    <h2 style="margin-top:32px;">Sizes and standards</h2>
     {spec_table([
-        ("UPVC pressure pipe diameter", "20mm&ndash;315mm"),
-        ("UPVC pressure class", "Class B (6 bar), Class C (9 bar), Class D (12 bar)"),
-        ("HDPE diameter", "20mm&ndash;630mm (PE100)"),
-        ("HDPE pressure rating", "PN6&ndash;PN16"),
-        ("PVC white pipe diameter", "20mm&ndash;160mm"),
-        ("PVC white pipe wall thickness", "Schedule 40 / Schedule 80 options"),
-        ("Jointing methods", "Solvent cement weld, rubber ring push-fit (UPVC/PVC); butt fusion, electrofusion (HDPE)"),
+        ("uPVC pressure pipe, inch", "1/2&Prime; to 12&Prime;, PN 9, PN 12 and PN 15, BS EN 1452"),
+        ("uPVC pressure pipe, metric", "12 to 630 mm, PN 6 to PN 25, BS EN 1452-2"),
+        ("HDPE water pipe", "16 to 1600 mm, PE 100 PN 10 to PN 25, BS EN 12201-2"),
+        ("uPVC soil and waste pipe", "32 to 315 mm, BS EN 1329-1 and BS 5255"),
+        ("uPVC underground drainage pipe", "110 to 1000 mm, SN 2, SN 4 and SN 8, BS EN 1401-1"),
+        ("PEX pipe", "16 to 40 mm, PN 12.5 and PN 20, DIN 16892 and DIN 16893"),
     ])}
+    <p style="margin-top:10px;">Values are from the Cosmoplast catalogues. The PDFs above have the catalogue pages.</p>
 
-    <h2>Applications</h2>
-    <ul class="lp-list">
-      <li>Cold water supply and general plumbing distribution (UPVC)</li>
-      <li>Water mains and sewerage (HDPE)</li>
-      <li>General plumbing (PVC white pipe)</li>
-      <li>Hot/cold water distribution (16mm PEX)</li>
-    </ul>
-
-    <h2>Why Buy Cosmoplast Pipes From Buildora</h2>
-    <p>We quote Cosmoplast pipe ranges alongside the fittings, valves and jointing materials your installation actually needs, from Ajman, with delivery across Dubai, Sharjah, Abu Dhabi and the rest of the UAE.</p>
-
-    <h2>Delivery Areas</h2>
-    <p>Dubai, Ajman, Sharjah, Abu Dhabi, and project sites across the wider UAE.</p>
-
-    <h2>Related Products</h2>
-    {related_grid([
-        ("upvc-pipes-fittings", "UPVC Pipes & Fittings", "Pressure pipe, Class B/C/D", None),
-        ("hdpe-pipes-fittings", "HDPE Pipes & Fittings", "Water mains and sewerage", None),
-        ("pvc-white-pipes", "PVC White Pipes", "General plumbing pipe", None),
-        ("cosmoplast-pex-pipe-16mm-white", "Cosmoplast PEX Pipe 16MM White", "16MM plumbing distribution", None),
-    ])}
+    <h2>Before you order</h2>
+    <p>Inch and metric uPVC parts do not fit each other. State the system, size and class.</p>
+    <p>The pressure class is for water at 20 &deg;C. At 40 &deg;C, a PN 16 HDPE pipe carries 11.8 bar. uPVC pressure pipe is for cold water; use PEX or PP-R for hot water.</p>
+    <p>For Dubai, water supply pipes and fittings need WRAS or WRc approval (Dubai Building Code 2021, H.5.11). Cosmoplast prints a WRAS mark. Ask us for the current certificate for your item.</p>
+    <p>See also <a href="/pex-pipes-dubai.html"><u>PEX pipes</u></a> and <a href="/categories/plumbing.html"><u>all plumbing products</u></a>.</p>
   </div>
 </div>""",
     "faq": [
-        (("Does Buildora supply Cosmoplast pipes?",
-          "Yes, across UPVC pressure pipe, HDPE pipe, PVC white pipe and 16mm PEX, supplied from our Ajman base with delivery across the UAE."),
-         "Yes, across UPVC pressure pipe, HDPE pipe, PVC white pipe and 16mm PEX, supplied from our Ajman base with delivery across the UAE."),
-        (("What pressure classes does Cosmoplast UPVC pipe come in?",
-          "Class B (6 bar), Class C (9 bar) and Class D (12 bar), in 20mm to 315mm diameter."),
-         "Class B (6 bar), Class C (9 bar) and Class D (12 bar), in 20mm to 315mm diameter."),
-        (("Do you deliver Cosmoplast pipe across the UAE?",
-          "Yes, we deliver to Dubai, Ajman, Sharjah, Abu Dhabi and other project sites across the UAE from our Ajman base."),
-         "Yes, we deliver to Dubai, Ajman, Sharjah, Abu Dhabi and other project sites across the UAE from our Ajman base."),
+        (('Which Cosmoplast pipes does Buildora supply?',
+          'uPVC pressure pipe, HDPE water pipe, uPVC soil and waste pipe, uPVC underground drainage pipe and PEX pipe, with the fittings.'),
+         'uPVC pressure pipe, HDPE water pipe, uPVC soil and waste pipe, uPVC underground drainage pipe and PEX pipe, with the fittings.'),
+        (('What pressure classes does Cosmoplast uPVC pipe come in?',
+          'Inch pipe to BS EN 1452 is made in PN 9, PN 12 and PN 15. Metric pipe to BS EN 1452-2 is made from PN 6 to PN 25.'),
+         'Inch pipe to BS EN 1452 is made in PN 9, PN 12 and PN 15. Metric pipe to BS EN 1452-2 is made from PN 6 to PN 25.'),
+        (('Do you deliver Cosmoplast pipes across the UAE?',
+          'Yes. Buildora delivers from Ajman to Dubai, Sharjah, Abu Dhabi and the other emirates.'),
+         'Yes. Buildora delivers from Ajman to Dubai, Sharjah, Abu Dhabi and the other emirates.'),
     ],
 })
 
