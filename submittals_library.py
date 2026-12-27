@@ -2775,4 +2775,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Downlight DN142B gen 5, 9.8 to 24.9 W',
   'sizes': '10S for 150 mm cut-out; 20S for 200 mm cut-out',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-coreline-recessed-spot-rs150b-rs156b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Recessed Spot gen2, 7.2 to 12.3 W',
+  'sizes': 'Cut-out 68 mm (RS155B, RS156B) and 78 mm (RS150B, RS151B)',
+  'standards': 'CE and ENEC marks (stated by the maker)'}]
