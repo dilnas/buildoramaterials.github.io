@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BGP701
+PHOTOS["philips-luma-gen2-led-street-light-bgp701-bgp705"] = {('Model', 'BGP701'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp701.webp', ('Model', 'BGP702'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp702.webp', ('Model', 'BGP704'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp704.webp', ('Model', 'BGP705'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp705.webp', ('Model', 'BGP713'): 'assets/images/products/extra/philips-luma-gen2-led-street-light-bgp701-bgp705-bgp713.webp'}
 # Philips photos of BRP101
 PHOTOS["philips-coreline-malaga-led-street-light-brp101-brp102"] = {('Model', 'BRP101, 333 mm'): 'assets/images/products/extra/philips-coreline-malaga-led-street-light-brp101-brp102-brp101.webp'}
 # Philips photos of SM350C

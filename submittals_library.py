@@ -2820,4 +2820,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Malaga LED, 25 to 69 W',
   'sizes': 'BRP101 333 mm long; BRP102 493 mm long',
-  'standards': 'CE and ENEC marks (stated by the maker)'}]
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-luma-gen2-led-street-light-bgp701-bgp705-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Luma gen2, 6.1 to 375 W',
+  'sizes': 'BGP701, BGP702, BGP703, BGP704, BGP705 and BGP713',
+  'standards': 'CE and ENEC plus marks (stated by the maker)'}]
