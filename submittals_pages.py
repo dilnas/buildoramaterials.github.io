@@ -14845,6 +14845,42 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet says office compliant for OC types but prints no UGR value. It also does not print power factor or weight. Ask for the datasheet of the ordered '
             'type.',
             'The maker states that these types are not suitable for random switching.'],
+  'applications': ['Offices, healthcare and education.']},
+ {'slug': 'philips-coreline-surface-mounted-sm136v-g4',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips CoreLine Surface-mounted SM136V G4, 20 x 120 and 157 cm',
+  'seo_title': 'Philips CoreLine SM136V Surface LED Luminaire | Buildora',
+  'detail': '145 to 160 lm/W, IP20/44',
+  'description': 'Slim surface-mounted LED luminaire for offices, schools and healthcare, with light output set on site on the PSU and PSD types.',
+  'specs': ['WIA types, 27.5 W: 4,000 lm (3000 K); 4,300 lm (4000 K)',
+            '20 x 120 cm, 38.5 W: 3,400 lm (3000 K) or 3,600 lm (4000 K) printed, light output set on site',
+            '20 x 157 cm, 43.5 W: 3,400 lm (3000 K) or 3,600 lm (4000 K) printed, light output set on site',
+            'Efficacy: 145 to 160 lm/W',
+            'Colour rendering: Above 80',
+            'Beam: OC: wide beam, office compliant; NOC: very wide beam',
+            'Supply: 220-240 V, 50 or 60 Hz',
+            'Dimming: WIA and PSD types dimmable; PSU types not dimmable',
+            'Protection: IP20/44, IK03, Class II',
+            'Lifetime: L90 at 50,000 hours, L80 at 100,000 hours',
+            'Ambient temperature: -10 to +40 °C',
+            'Housing colour: White',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE and ENEC marks (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: an installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). The leaflet does not print it: ask for the value.',
+            'The order table prints one light output and one power for the types that are set on site. The type name shows the three packages, for example 36_45_68S. '
+            'Ask for the power at each setting.',
+            'NOC is listed only as 36_45_60S PSU, 20 x 120 cm, 4000 K.',
+            'The leaflet says office compliant for OC types but prints no UGR value. It also does not print power factor or weight. Ask for the datasheet of the ordered '
+            'type.',
+            'The maker states that these types are not suitable for random switching.'],
   'applications': ['Offices, healthcare and education.']}]
 
 

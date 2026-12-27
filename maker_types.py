@@ -11093,3 +11093,20 @@ _add('philips-coreline-recessed-rc136b-g4', ['Size', 'Light colour', 'Driver', '
       ('30 x 120 cm', '3000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 34_43_57S/830 PSD W30L120 OC (911401840687)',
       ('30 x 120 cm', '4000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'RC136B G4 36_45_60S/840 PSD W30L120 OC (911401840887)'},
      'RC136B G4 36_45_60S/840 PSU W60L60 OC (911401841187)')
+
+# Batch sm136v
+# Philips-SM136V-G4-leaflet.pdf, 26 May 2026.
+_add('philips-coreline-surface-mounted-sm136v-g4', ['Size', 'Light colour', 'Driver', 'Beam'],
+     {('20 x 120 cm', '3000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'SM136V G4 40S/830 WIA W20L120 OC (911401842087)',
+      ('20 x 120 cm', '4000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'SM136V G4 43S/840 WIA W20L120 OC (911401842187)',
+      ('20 x 157 cm', '3000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'SM136V G4 40S/830 WIA W20L157 OC (911401842687)',
+      ('20 x 157 cm', '4000 K', 'WIA, dimmable', 'Wide, office (OC)'): 'SM136V G4 43S/840 WIA W20L157 OC (911401842787)',
+      ('20 x 120 cm', '4000 K', 'PSU, not dimmable', 'Very wide (NOC)'): 'SM136V G4 36_45_60S/840 PSU W20L120 NOC (911401841687)',
+      ('20 x 120 cm', '4000 K', 'PSU, not dimmable', 'Wide, office (OC)'): 'SM136V G4 36_45_60S/840 PSU W20L120 OC (911401841787)',
+      ('20 x 120 cm', '3000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'SM136V G4 34_43_57S/830 PSD W20L120 OC (911401841887)',
+      ('20 x 120 cm', '4000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'SM136V G4 36_45_60S/840 PSD W20L120 OC (911401841987)',
+      ('20 x 157 cm', '4000 K', 'PSU, not dimmable', 'Wide, office (OC)'): 'SM136V G4 36_45_68S/840 PSU W20L157 OC (911401842287)',
+      ('20 x 157 cm', '3000 K', 'PSU, not dimmable', 'Wide, office (OC)'): 'SM136V G4 34_43_65S/830 PSU W20L157 OC (911401842387)',
+      ('20 x 157 cm', '4000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'SM136V G4 36_45_68S/840 PSD W20L157 OC (911401842487)',
+      ('20 x 157 cm', '3000 K', 'PSD, dimmable', 'Wide, office (OC)'): 'SM136V G4 34_43_65S/830 PSD W20L157 OC (911401842587)'},
+     'SM136V G4 36_45_60S/840 PSU W20L120 OC (911401841787)')

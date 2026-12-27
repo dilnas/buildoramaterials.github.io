@@ -2755,4 +2755,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine recessed RC136B gen 4, 27.5 and 38.5 W',
   'sizes': '60 x 60 cm and 30 x 120 cm; 3000 or 4000 K',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-coreline-surface-mounted-sm136v-g4-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine surface-mounted SM136V gen 4, 27.5 to 43.5 W',
+  'sizes': '20 x 120 cm and 20 x 157 cm; 3000 or 4000 K',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
