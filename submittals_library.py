@@ -2785,4 +2785,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Waterproof WT120C G2, 15 to 75 W',
   'sizes': 'L600, L1200 and L1500',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-coreline-panel-rc132v-g6-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Panel RC132V and RC133V gen 6, 22.5 to 45 W',
+  'sizes': '60 x 60, 62 x 62, 30 x 120 and 60 x 120 cm',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
