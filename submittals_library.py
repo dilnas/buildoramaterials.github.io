@@ -2835,4 +2835,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TrueLine surface mounted, 9.1 to 61 W',
   'sizes': 'Length 570 to 2850 mm; 55 mm wide, 88 mm high',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-maxos-fusion-led-trunking-light-ll512x-ll523x-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Maxos fusion light unit, 16 to 97 W',
+  'sizes': 'Length 1138, 1257, 1517, 2276 or 2395 mm',
   'standards': 'CE and ENEC marks (stated by the maker)'}]

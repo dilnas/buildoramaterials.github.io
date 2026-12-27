@@ -157,6 +157,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of LL500X
+PHOTOS["philips-maxos-fusion-led-trunking-light-ll512x-ll523x"] = {('Model', 'LL512X, 1138 mm, IP20'): 'assets/images/products/extra/philips-maxos-fusion-led-trunking-light-ll512x-ll523x-ll512.webp', ('Model', 'LL515X, 1517 mm, IP20'): 'assets/images/products/extra/philips-maxos-fusion-led-trunking-light-ll512x-ll523x-ll515.webp', ('Model', 'LL612X, 1257 mm, IP54'): 'assets/images/products/extra/philips-maxos-fusion-led-trunking-light-ll512x-ll523x-ll612.webp', ('Model', 'LL623X, 2395 mm, IP54'): 'assets/images/products/extra/philips-maxos-fusion-led-trunking-light-ll512x-ll523x-ll623.webp'}
 # Philips photos of SM530C
 PHOTOS["philips-trueline-surface-linear-light-sm530c-sm531c-sm534c"] = {('Finish', 'White'): 'assets/images/products/extra/philips-trueline-surface-linear-light-sm530c-sm531c-sm534c-sm530-wh.webp', ('Finish', 'Black'): 'assets/images/products/extra/philips-trueline-surface-linear-light-sm530c-sm531c-sm534c-sm530-bk.webp'}
 # Philips photos of BDP100
