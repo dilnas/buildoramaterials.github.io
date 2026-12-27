@@ -2760,4 +2760,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine surface-mounted SM136V gen 4, 27.5 to 43.5 W',
   'sizes': '20 x 120 cm and 20 x 157 cm; 3000 or 4000 K',
-  'standards': 'CE and ENEC marks (stated by the maker)'}]
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-tango-g4-led-floodlight-bvp431-bvp433-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Tango G4 LED floodlight BVP431, BVP432 and BVP433, 50 to 380 W, IP66',
+  'sizes': 'BVP431: 50 to 100 W; BVP432: 120 to 200 W; BVP433: 230 to 380 W',
+  'standards': 'CE mark (stated by the maker)'}]
