@@ -2800,4 +2800,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TrueFashion track spot, 18.8 to 22.5 W',
   'sizes': 'Head 66 mm (mini) and 80 mm (compact)',
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-keyline-sm350c-sm351c-sm350x-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'KeyLine surface and suspended, 20.5 to 38 W',
+  'sizes': 'L1200, L1500 and L-corner',
   'standards': 'CE and ENEC marks (stated by the maker)'}]
