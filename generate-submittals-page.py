@@ -13,14 +13,14 @@ from pathlib import Path
 
 import pypdf
 
-from site_seo import SITE_URL
+from site_seo import SITE_URL, UNBRANDED
 from submittals_data import ITEMS, submittal_path
 import submittals_ducab as ducab
 import submittals_mk as mk
 import submittals_elsewedy as ew
 import submittals_ducab_more as dm
 import submittals_hotace as ht
-from products_data import CATEGORIES
+from products_data import CATEGORIES, PRODUCTS
 from submittals_library import LIBRARY
 import approvals
 
@@ -50,6 +50,28 @@ FAQ = [
      "Ducab catalogue pages keep all their data; page stamps are added, and the footer bar and former partner marks are removed. MK brochure pages are reproduced unchanged, one brochure page per "
      "sheet, with the brochure's own page number trimmed. For the other brands, page 3 of each submittal lists what was added or trimmed."),
 ]
+
+# other names of a brand that is already counted
+SAME_BRAND = {"schneider": "schneider electric", "apc by schneider electric": "schneider electric", "bosch professional": "bosch",
+              "ducab connect": "ducab", "gf": "gf piping systems", "rak": "rak ceramics", "raktherm": "rak ceramics", "rr cables": "rr kabel",
+              "asian paints berger": "berger", "mpi atlas": "atlas", "wavin hepworth": "hepworth"}
+
+
+def home_numbers(text, submittals):
+    """Writes the numbers of the home page: submittals and categories exact, brands rounded down to ten."""
+    names = {b.strip().lower() for p in PRODUCTS for b in p["brands"] if b not in UNBRANDED}
+    brands = len({SAME_BRAND.get(b, b) for b in names}) // 10 * 10
+    cats = len(CATEGORIES)
+    stat = r'(<div class="stat-number">)\d+(?:<span>\+</span>)?(</div>\s*<div class="stat-label">%s</div>)'
+    for pattern, new in ((stat % "Technical Submittals", rf"\g<1>{submittals}\g<2>"),
+                         (stat % "Product Categories", rf"\g<1>{cats}\g<2>"),
+                         (stat % "Global Brands", rf"\g<1>{brands}<span>+</span>\g<2>"),
+                         (r"\b\d+( (?:product )?categories)", rf"{cats}\g<1>"),
+                         (r"\b\d+(\+ (?:global )?brands)", rf"{brands}\g<1>"),
+                         (r"([Mm]ore than )\d+( brands)", rf"\g<1>{brands}\g<2>")):
+        text, k = re.subn(pattern, new, text)
+        assert k, f"not found in index.html: {pattern}"
+    return text
 
 
 def main():
@@ -253,12 +275,10 @@ def main():
 {bottom}"""
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page, encoding="utf-8")
-    # the home page shows how many submittals this library lists
+    # keep the numbers on the home page right
     count = len(set(re.findall(r'submittals/([^"/]+\.pdf)"', page)))
     home = ROOT / "index.html"
-    text, k = re.subn(r'(<div class="stat-number">)\d+(</div>\s*<div class="stat-label">Technical Submittals</div>)', rf"\g<1>{count}\g<2>", home.read_text(encoding="utf-8"))
-    assert k == 1, "Technical Submittals number not found in index.html"
-    home.write_text(text, encoding="utf-8")
+    home.write_text(home_numbers(home.read_text(encoding="utf-8"), count), encoding="utf-8")
     print(OUT.relative_to(ROOT), len(META), "char meta,", len(TITLE), "char title")
 
 
