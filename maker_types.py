@@ -11904,3 +11904,18 @@ _add('philips-maxos-fusion-led-trunking-light-ll512x-ll523x', ['Model', 'Power c
       ('LL523X, 2276 mm, IP20', '62S, 6200 lm, 34.5 W', '4000 K', 'Double asymmetric optic 35° wide beam (DA35W)', 'DALI (PSD)', 'White', '7', 'Standard (HE)'): 'LL523X LED62S/840 PSD DA35W 7 WH HE (910925870812)',
       ('LL523X, 2276 mm, IP20', '123S, 12300 lm, 76 W', '4000 K', 'Wide beam (WB)', 'DALI, Interact ready (DIA)', 'White', '13', 'Standard (HE), emergency 3 hours (ELP3)'): 'LL523X LED123S/840 DIA WB 13 ELP3 WH HE (910925870819)'},
      'LL523X LED123S/840 PSD WB 7 WH HE (910925868955)')
+
+# Batch wt068c
+# Philips-WT068C-G2-leaflet.pdf, order code tables.
+_add('philips-sb-waterproof-wt068c-g2', ['Length', 'Light colour', 'Wiring'],
+     {('600 mm', '4000 K', 'Standard'): 'WT068C NW LED18 L600 PSU G2 (911401862985)',
+      ('600 mm', '6500 K', 'Standard'): 'WT068C CW LED18 L600 PSU G2 (911401862685)',
+      ('600 mm', '6500 K', 'Through wiring (TW1)'): 'WT068C CW LED18 L600 PSU TW1 G2 (911401863285)',
+      ('1200 mm', '4000 K', 'Standard'): 'WT068C NW LED36 L1200 PSU G2 (911401863085)',
+      ('1200 mm', '6500 K', 'Standard'): 'WT068C CW LED36 L1200 PSU G2 (911401862785)',
+      ('1200 mm', '6500 K', 'Through wiring (TW1)'): 'WT068C CW LED36 L1200 PSU TW1 G2 (911401863385)',
+      ('1500 mm', '4000 K', 'Standard'): 'WT068C NW LED56 L1500 PSU G2 (911401863185)',
+      ('1500 mm', '4000 K', 'Through wiring (TW1)'): 'WT068C NW LED56 L1500 PSU TW1 G2 (911401863785)',
+      ('1500 mm', '6500 K', 'Standard'): 'WT068C CW LED56 L1500 PSU G2 (911401862885)',
+      ('1500 mm', '6500 K', 'Through wiring (TW1)'): 'WT068C CW LED56 L1500 PSU TW1 G2 (911401863485)'},
+     'WT068C NW LED36 L1200 PSU G2 (911401863085)')

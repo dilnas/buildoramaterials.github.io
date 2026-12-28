@@ -2840,4 +2840,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Maxos fusion light unit, 16 to 97 W',
   'sizes': 'Length 1138, 1257, 1517, 2276 or 2395 mm',
-  'standards': 'CE and ENEC marks (stated by the maker)'}]
+  'standards': 'CE and ENEC marks (stated by the maker)'},
+ {'file': 'philips-sb-waterproof-wt068c-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SB Waterproof WT068C G2 LED batten, 15 to 46.5 W, IP66',
+  'sizes': '600, 1200 and 1500 mm; 4000 or 6500 K',
+  'standards': 'CE mark (stated by the maker)'}]
