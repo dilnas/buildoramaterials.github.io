@@ -7,6 +7,7 @@ from maker_types import MAKER_TYPES
 OPTIONS = {
     "aluminium-patti-6-mtr": [("Length", ["3 m", "6 m"], "6 m")],
     "allen-marking-tape-dewa-red-150mm": [],
+    "thermocol-sheets": [("Sheet size", ["1200 x 600 mm", "2400 x 1200 mm"], "2400 x 1200 mm")],
     "abb-s200mt-uc-dc-ac-miniature-circuit-breaker": [
         ("Poles", ["1P", "2P", "3P", "4P"], "2P"), ("Curve", ["B", "C", "K", "Z"], "C"),
         ("Rated current", [f"{a} A" for a in "0.2 0.3 0.5 0.75 1 1.6 2 3 4 5 6 8 10 13 15 16 20 25 30 32 35 40 50 60 63".split()], "16 A")],
@@ -256,6 +257,7 @@ def quote_unit(product, one_product):
         return UNIT.get(product["unit"], "")
     return "" if not one_product else "m" if product["category"] == "cables" else "pcs"
 
+UNIT_BY_SLUG["thermocol-sheets"] = "sheet"
 UNIT_BY_SLUG["abb-wavepro-ii-copper-busway-400a-6300a"] = "m"   # busway runs are quoted by length; weights are per metre (ABB leaflet p. 6)
 
 WORDS = {"Two": "2", "Three": "3", "Four": "4"}

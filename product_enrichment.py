@@ -185,3 +185,31 @@ ENRICHMENT["switch-sockets-standard"] = {"submittal": "/assets/submittals/mk-mv2
     "submittal_docs": "the maker's pages. This PDF covers the MK MV2747DPWHI double-pole twin socket"}
 ENRICHMENT["dd-conduit-25mm"] = {"submittal": "/assets/submittals/decoduct-heavy-grade-conduit-technical-submittal.pdf",
     "submittal_docs": "the maker's pages. This PDF covers Decoduct heavy grade conduit, code DCV 3 for 25 mm"}
+
+# Weight and volume are arithmetic on the sizes and densities listed on the page.
+# EN 13163 types, softening point and fire behaviour: EUMEPS EPS White Book (2011), sections 2.5.2, 2.5.3.9, 2.13 and 4.3.2.
+# Solvents and storage: Caparol TI 164 (polystyrene insulation board).
+ENRICHMENT["thermocol-sheets"] = {
+    "size_table": (["Sheet (mm)", "Thickness (mm)", "Sheets per m³", "Weight (kg)"], [
+        [f"{w} x {h}", str(t), f"{1000 / (a * t):.1f}", f"{a * t * 0.012:.2f} to {a * t * 0.024:.2f}"]
+        for w, h in ((1200, 600), (2400, 1200)) for t in (25, 50, 75, 100) for a in [w * h / 1e6]]),
+    "size_table_note": "Weight is per sheet, from 12 to 24 kg/m³ density. Both columns are calculated from the sheet size. "
+                       "Tell us if you need another thickness between 25 and 100 mm.",
+    "applications": [
+        "Roof and wall insulation, where the project specification accepts EPS.",
+        "Void fill: a light block to take up depth, or to form a recess or box-out before concrete is poured.",
+        "Packaging: padding and corner protection for tiles, glass, fittings and equipment in transport.",
+    ],
+    "notes": [
+        "Thermocol is the everyday name in the UAE and India for EPS, expanded polystyrene. It is a white closed-cell foam made from fused beads.",
+        "Density: a denser sheet is stronger in compression and heavier. Choose the lower densities for packaging and void fill, and ask for a higher density where the sheet carries load.",
+        "EPS types: in EN 13163 the number in EPS 50, EPS 70 or EPS 100 is the compressive stress in kPa at 10% deformation. It is not the density. If your specification names a type, send it with the enquiry.",
+        "How many sheets: 100 m² needs 139 sheets of 1200 x 600 mm or 35 sheets of 2400 x 1200 mm, before cutting waste.",
+        "Heat: EPS softens and shrinks from about 80 °C. Keep it away from hot pipes, welding and hot-applied bitumen.",
+        "Fire: EPS is combustible. Standard grade catches fire from a small flame; flame-retardant grade is a separate product and must be asked for. For use in a building, get the fire test report and check it with the project consultant and Civil Defence before ordering.",
+        "Adhesives: keep EPS away from aromatic solvents. Use an adhesive whose maker states it is suitable for polystyrene.",
+        "Storage: keep sheets dry, out of direct sun and weighted down against wind.",
+        "For a quote, send the sheet size, thickness, density, number of sheets, standard or flame-retardant grade, and delivery location.",
+    ],
+    "see_also": [("sheet-insulation", "Flexible insulation in 6 to 50 mm thickness")],
+}
