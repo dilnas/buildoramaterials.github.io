@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of WT228G2
+PHOTOS["philips-greenperform-waterproof-tubular-g2-wt228c-wt238c"] = {('Length', '1200 mm'): 'assets/images/products/extra/philips-greenperform-waterproof-tubular-g2-wt228c-wt238c-wt228g2-t0.webp', ('Length', '1500 mm'): 'assets/images/products/extra/philips-greenperform-waterproof-tubular-g2-wt228c-wt238c-wt228g2-t1.webp'}
 # Philips photos of CR350B
 PHOTOS["philips-cleanroom-cr350b-cr352b"] = {('Size', 'CR350B, W30L120'): 'assets/images/products/extra/philips-cleanroom-cr350b-cr352b-cr350b-t0.webp', ('Size', 'CR350B, W60L60'): 'assets/images/products/extra/philips-cleanroom-cr350b-cr352b-cr350b-t1.webp', ('Size', 'CR352B, W31L125'): 'assets/images/products/extra/philips-cleanroom-cr350b-cr352b-cr350b-t0.webp', ('Size', 'CR352B, W62L62'): 'assets/images/products/extra/philips-cleanroom-cr350b-cr352b-cr350b-t1.webp'}
 # Philips photos of SM250C

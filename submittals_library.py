@@ -2890,4 +2890,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Cleanroom CR350B and CR352B, 37 to 60 W, IP65',
   'sizes': '595 x 595, 620 x 620, 295 x 1195 and 308 x 1245 mm',
-  'standards': 'CE and ENEC marks (stated by the maker); ISO 14644-1 Class 1'}]
+  'standards': 'CE and ENEC marks (stated by the maker); ISO 14644-1 Class 1'},
+ {'file': 'philips-greenperform-waterproof-tubular-g2-wt228c-wt238c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenPerform Waterproof Tubular G2 WT228C and WT238C, 31 and 43.5 W',
+  'sizes': '1200 mm, 31 W; 1500 mm, 43.5 W',
+  'standards': 'CE mark (stated by the maker)'}]

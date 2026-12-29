@@ -12030,3 +12030,16 @@ _add('philips-cleanroom-cr350b-cr352b', ['Size', 'Light output', 'Colour renderi
       ('CR352B, W62L62', '4000 lm', 'Above 90', 'DALI (PSD)'): 'CR352B LED40S/940 PSD W62L62 (912401483381)',
       ('CR352B, W62L62', '6000 lm', 'Above 90', 'DALI (PSD)'): 'CR352B LED60S/940 PSD W62L62 (912401483387)'},
      'CR350B LED40S/940 PSD W60L60 (912401483357)')
+
+# Batch wt228g2
+# Philips-WT228C-WT238C-G2-leaflet.pdf, order code tables.
+_add('philips-greenperform-waterproof-tubular-g2-wt228c-wt238c', ['Model', 'Length', 'Driver'],
+     {('WT228C, PMMA, IP67', '1200 mm', 'Not dimmable (PSU)'): 'WT228C G2 LED50S/840 PSU L1200 TW (911401834588)',
+      ('WT228C, PMMA, IP67', '1200 mm', 'Dimmable (PSD)'): 'WT228C G2 LED50S/840 PSD L1200 TW (911401835188)',
+      ('WT228C, PMMA, IP67', '1500 mm', 'Not dimmable (PSU)'): 'WT228C G2 LED70S/840 PSU L1500 TW (911401834688)',
+      ('WT228C, PMMA, IP67', '1500 mm', 'Dimmable (PSD)'): 'WT228C G2 LED70S/840 PSD L1500 TW (911401835288)',
+      ('WT238C, PC, IP68', '1200 mm', 'Not dimmable (PSU)'): 'WT238C G2 LED50S/840 PSU L1200 TW GM (911401834388)',
+      ('WT238C, PC, IP68', '1200 mm', 'Dimmable (PSD)'): 'WT238C G2 LED50S/840 PSD L1200 TW GM (911401834988)',
+      ('WT238C, PC, IP68', '1500 mm', 'Not dimmable (PSU)'): 'WT238C G2 LED70S/840 PSU L1500 TW GM (911401834488)',
+      ('WT238C, PC, IP68', '1500 mm', 'Dimmable (PSD)'): 'WT238C G2 LED70S/840 PSD L1500 TW GM (911401835088)'},
+     'WT238C G2 LED50S/840 PSU L1200 TW GM (911401834388)')
