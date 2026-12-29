@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of SM250C
+PHOTOS["philips-truecircle-surface-suspended-sm250c"] = {('Finish', 'White'): 'assets/images/products/extra/philips-truecircle-surface-suspended-sm250c-sm250c-t1.webp', ('Finish', 'Black'): 'assets/images/products/extra/philips-truecircle-surface-suspended-sm250c-sm250c-t0.webp'}
 # Philips photos of RC250B
 PHOTOS["philips-truecircle-recessed-rc250b"] = {('Size', '380 mm, 2000 lm'): 'assets/images/products/extra/philips-truecircle-recessed-rc250b-rc250b-t0.webp', ('Size', '500 mm, 3700 lm'): 'assets/images/products/extra/philips-truecircle-recessed-rc250b-rc250b-t1.webp'}
 # Philips photos of DN150G2

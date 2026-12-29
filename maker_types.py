@@ -11988,3 +11988,24 @@ _add('philips-truecircle-recessed-rc250b', ['Size', 'Light colour', 'Driver'],
       ('500 mm, 3700 lm', '4000 K', 'Not dimmable (PSU)'): 'RC250B 37S/840 PSU O D500 WH (912401483436)',
       ('500 mm, 3700 lm', '4000 K', 'DALI (PSD)'): 'RC250B 37S/840 PSD O D500 WH (912401483438)'},
      'RC250B 20S/840 PSU PSP D380 WH (912401483456)')
+
+# Batch sm250c
+# Philips-SM250C-leaflet.pdf, order code tables.
+_add('philips-truecircle-surface-suspended-sm250c', ['Size', 'Light colour', 'Driver', 'Finish'],
+     {('380 mm, 2000 lm', '3000 K', 'Not dimmable (PSU)', 'Black'): 'SM250C 20S/830 PSU PSP D380 BK (912401483443)',
+      ('380 mm, 2000 lm', '3000 K', 'Not dimmable (PSU)', 'White'): 'SM250C 20S/830 PSU PSP D380 WH (912401483442)',
+      ('380 mm, 2000 lm', '3000 K', 'DALI (PSD)', 'Black'): 'SM250C 20S/830 PSD PSP D380 BK (912401483447)',
+      ('380 mm, 2000 lm', '3000 K', 'DALI (PSD)', 'White'): 'SM250C 20S/830 PSD PSP D380 WH (912401483446)',
+      ('380 mm, 2000 lm', '4000 K', 'Not dimmable (PSU)', 'Black'): 'SM250C 20S/840 PSU PSP D380 BK (912401483441)',
+      ('380 mm, 2000 lm', '4000 K', 'Not dimmable (PSU)', 'White'): 'SM250C 20S/840 PSU PSP D380 WH (912401483440)',
+      ('380 mm, 2000 lm', '4000 K', 'DALI (PSD)', 'Black'): 'SM250C 20S/840 PSD PSP D380 BK (912401483445)',
+      ('380 mm, 2000 lm', '4000 K', 'DALI (PSD)', 'White'): 'SM250C 20S/840 PSD PSP D380 WH (912401483444)',
+      ('500 mm, 3700 lm', '3000 K', 'Not dimmable (PSU)', 'Black'): 'SM250C 37S/830 PSU O D500 BK (912401483451)',
+      ('500 mm, 3700 lm', '3000 K', 'Not dimmable (PSU)', 'White'): 'SM250C 37S/830 PSU O D500 WH (912401483450)',
+      ('500 mm, 3700 lm', '3000 K', 'DALI (PSD)', 'Black'): 'SM250C 37S/830 PSD O D500 BK (912401483455)',
+      ('500 mm, 3700 lm', '3000 K', 'DALI (PSD)', 'White'): 'SM250C 37S/830 PSD O D500 WH (912401483454)',
+      ('500 mm, 3700 lm', '4000 K', 'Not dimmable (PSU)', 'Black'): 'SM250C 37S/840 PSU O D500 BK (912401483449)',
+      ('500 mm, 3700 lm', '4000 K', 'Not dimmable (PSU)', 'White'): 'SM250C 37S/840 PSU O D500 WH (912401483448)',
+      ('500 mm, 3700 lm', '4000 K', 'DALI (PSD)', 'Black'): 'SM250C 37S/840 PSD O D500 BK (912401483453)',
+      ('500 mm, 3700 lm', '4000 K', 'DALI (PSD)', 'White'): 'SM250C 37S/840 PSD O D500 WH (912401483452)'},
+     'SM250C 20S/840 PSU PSP D380 WH (912401483440)')
