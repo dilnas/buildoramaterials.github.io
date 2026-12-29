@@ -2845,4 +2845,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SB Waterproof WT068C G2 LED batten, 15 to 46.5 W, IP66',
   'sizes': '600, 1200 and 1500 mm; 4000 or 6500 K',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-essential-smartbright-bulkhead-wt045c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Essential Smartbright Bulkhead WT045C, 12 and 20 W, IP65',
+  'sizes': '12 W, Ø170 mm; 20 W, Ø220 mm',
   'standards': 'CE mark (stated by the maker)'}]

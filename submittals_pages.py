@@ -15508,7 +15508,41 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'Only the types with CE mark: Yes are offered. The leaflet also lists GC types with CE mark: No.',
             'TW1 types have through wiring and are 45 mm longer than the standard types.',
             'The leaflet gives the lifetime without the ambient temperature. Ask for the value at the site temperature.'],
-  'applications': ['Car parks, stores, service corridors and offices.']}]
+  'applications': ['Car parks, stores, service corridors and offices.']},
+ {'slug': 'philips-essential-smartbright-bulkhead-wt045c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Essential Smartbright Bulkhead WT045C, 12 and 20 W',
+  'seo_title': 'Philips WT045C LED Bulkhead Light 12W 20W IP65 | Buildora',
+  'detail': '170 or 220 mm round, 4000 K, IP65, IK06',
+  'description': 'Round white IP65, IK06 LED bulkhead light, 170 or 220 mm, 4000 K, mounting parts in the pack, for bathrooms, stairs and corridors.',
+  'specs': ['LED12: 960 lm, 12 W, Ø170 x 76 mm, 0.190 kg',
+            'LED20: 1,600 lm, 20 W, Ø220 x 88 mm, 0.300 kg',
+            'Efficacy: 80 lm/W',
+            'Light colour: 4000 K, CRI above 70',
+            'Beam angle: 120°',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.5',
+            'Dimming: Not dimmable',
+            'Protection: IP65, IK06, Class II',
+            'Ambient temperature: -30 to +35 °C',
+            'Cover: Polycarbonate',
+            'Colour: White',
+            'Lifetime: 20,000 hours L70B50',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)', 'Glow wire test 650 °C, 30 s (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value, 0.5, is below 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Plan power '
+            'factor correction for the circuit, or choose a range with 0.9.',
+            'The ambient limit is +35 °C. The IP65 rating does not make it suitable for outdoor walls in the UAE summer.',
+            'The colour rendering is above 70. Check this where the specification asks for 80.',
+            'The leaflet shows no flammability mark. Ask before fixing it on a flammable surface.',
+            'The mounting accessories are in the pack, as the maker states.'],
+  'applications': ['Corridors, stairs, bathrooms and store rooms in homes, hotels and offices.']}]
 
 
 def page_products():

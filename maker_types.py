@@ -11919,3 +11919,10 @@ _add('philips-sb-waterproof-wt068c-g2', ['Length', 'Light colour', 'Wiring'],
       ('1500 mm', '6500 K', 'Standard'): 'WT068C CW LED56 L1500 PSU G2 (911401862885)',
       ('1500 mm', '6500 K', 'Through wiring (TW1)'): 'WT068C CW LED56 L1500 PSU TW1 G2 (911401863485)'},
      'WT068C NW LED36 L1200 PSU G2 (911401863085)')
+
+# Batch wt045c
+# Philips-WT045C-leaflet.pdf, order code tables.
+_add('philips-essential-smartbright-bulkhead-wt045c', ['Power'],
+     {('12 W',): 'WT045C LED12/NW PSU CFW L1065 (911401735842)',
+      ('20 W',): 'WT045C LED20/NW PSU CFW L1665 (911401735862)'},
+     'WT045C LED12/NW PSU CFW L1065 (911401735842)')
