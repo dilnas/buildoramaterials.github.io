@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BGP235
+PHOTOS["philips-tubepoint-gen2-tunnel-light-bgp235-bgp236"] = {('Type', 'LED30, 18.8 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t0.webp', ('Type', 'LED50, 31.5 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t0.webp', ('Type', 'LED90, 53 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t0.webp', ('Type', 'LED120, 73 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t0.webp', ('Type', 'LED180, 104 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t0.webp', ('Type', 'LED360, 210 W'): 'assets/images/products/extra/philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-bgp235-t1.webp'}
 # Philips photos of WT158C
 PHOTOS["philips-greenup-waterproof-wt158c"] = {('Type', '600 mm, 15 W'): 'assets/images/products/extra/philips-greenup-waterproof-wt158c-wt158c-t0.webp', ('Type', '1200 mm, 30 W'): 'assets/images/products/extra/philips-greenup-waterproof-wt158c-wt158c-t1.webp', ('Type', '1500 mm, 46 W'): 'assets/images/products/extra/philips-greenup-waterproof-wt158c-wt158c-t2.webp'}
 # Philips photos of WT178C

@@ -2910,4 +2910,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Value Highbay BY100P, BY101P and BY102P, 77 to 187 W, IP65',
   'sizes': 'BY100P Ø278 mm; BY101P Ø305 mm; BY102P Ø358 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-tubepoint-gen2-tunnel-light-bgp235-bgp236-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'TubePoint gen2 BGP235 and BGP236, 18.8 to 210 W, IP66',
+  'sizes': 'BGP235 363.5 x 485.5 mm; BGP236 727 x 485.5 mm',
   'standards': 'CE mark (stated by the maker)'}]
