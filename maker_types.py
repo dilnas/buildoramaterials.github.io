@@ -11947,3 +11947,15 @@ _add('philips-essential-smartbright-t8-batten-bn016c-g2', ['Length', 'Light colo
       ('1200 mm, 16 W', '4000 K'): 'BN016C LED16/NW L1200 GM G2 (911401893381)',
       ('1200 mm, 16 W', '6500 K'): 'BN016C LED16/CW L1200 GM G2 (911401893481)'},
      'BN016C LED16/NW L1200 GM G2 (911401893381)')
+
+# Batch dn150g2
+# Philips-DN150-G2-leaflet.pdf, order code tables.
+_add('philips-greenspace-slim-downlight-g2-dn150b-dn150x', ['Light output', 'Driver'],
+     {('715 lm', 'Not dimmable (PSU)'): 'DN150B LED7S/830_840 PSU WH G2 (911401895287)',
+      ('1150 lm', 'Not dimmable (PSU)'): 'DN150B LED11S/830_840 PSU WH G2 (911401895387)',
+      ('1150 lm', 'DALI (PSD)'): 'DN150B LED11S/830_840 PSD WH G2 (911401895587)',
+      ('1150 lm', 'Wireless (WIA)'): 'DN150X LED11S/830_840 WIA WH G2 (911401895787)',
+      ('2100 lm', 'Not dimmable (PSU)'): 'DN150B LED21S/830_840 PSU WH G2 (911401895487)',
+      ('2100 lm', 'DALI (PSD)'): 'DN150B LED21S/830_840 PSD WH G2 (911401895687)',
+      ('2100 lm', 'Wireless (WIA)'): 'DN150X LED21S/830_840 WIA WH G2 (911401895887)'},
+     'DN150B LED11S/830_840 PSU WH G2 (911401895387)')
