@@ -2870,4 +2870,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenUp Slim Downlight DN150B, 6.5 and 15 W',
   'sizes': 'Ø85 mm, 6.5 W; Ø166 mm, 15 W',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenspace-surface-mounted-downlight-dn397c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Surface mounted DN397C, 102 W, 12,000 lm, IP65',
+  'sizes': 'Ø220 mm; 30° or 55° beam; 3000 or 4000 K',
   'standards': 'CE mark (stated by the maker)'}]

@@ -11967,3 +11967,11 @@ _add('philips-greenup-slim-downlight-dn150b', ['Power', 'Light colour'],
       ('15 W, 1500 lm', '3000 K'): 'DN150B LED15S 830 PSU GM (911401803780)',
       ('15 W, 1500 lm', '4000 K'): 'DN150B LED15S 840 PSU GM (911401803880)'},
      'DN150B LED15S 840 PSU GM (911401803880)')
+
+# Batch dn397c
+# Philips-DN397C-leaflet.pdf, order code tables.
+_add('philips-greenspace-surface-mounted-downlight-dn397c', ['Light colour', 'Beam'],
+     {('3000 K', '55°'): 'DN397C LED12/830 PSU WH WB GM (911401557351)',
+      ('4000 K', '30°'): 'DN397C LED12/840 PSU WH MB GM (911401557751)',
+      ('4000 K', '55°'): 'DN397C LED12/840 PSU WH WB GM (911401557451)'},
+     'DN397C LED12/840 PSU WH WB GM (911401557451)')
