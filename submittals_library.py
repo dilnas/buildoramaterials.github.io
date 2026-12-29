@@ -2930,4 +2930,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Grid GD309B, three-lamp LED downlight',
   'sizes': '3 x P20, 3 x P24 and 3 x P33',
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-greenspace-accent-elbow-rs305b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Accent Elbow RS305B, recessed LED spotlight',
+  'sizes': 'P6, P9 and P12',
   'standards': 'CE mark: No (as printed)'}]

@@ -12137,3 +12137,16 @@ _add('philips-greenspace-grid-gd309b', ['Power', 'Light colour', 'Beam', 'Driver
       ('P33, 89.1 to 108.9 W', '4000 K', 'NB', 'Dimmable (PSD-E)'): 'GD309B 3*P33 940 PSD-E NB (911401572012)',
       ('P33, 89.1 to 108.9 W', '4000 K', 'WB', 'Not dimmable (PSU-E)'): 'GD309B 3*P33 940 PSU-E WB (911401560212)'},
      'GD309B 3*P20 930 PSU-E MB (911401511312)')
+
+# Batch rs305b
+# Philips-RS305B-leaflet.pdf, order code tables.
+_add('philips-greenspace-accent-elbow-rs305b', ['Power', 'Light colour', 'Beam', 'Driver'],
+     {('P6, 5.4 to 6.6 W', '3000 K', 'MB', 'Dimmable (PSD-E)'): 'RS305B P6 930 PSD-E MB (911401575302)',
+      ('P6, 5.4 to 6.6 W', '3000 K', 'VWB', 'Not dimmable (PSU-E)'): 'RS305B P6 930 PSU-E VWB (911401563502)',
+      ('P6, 5.4 to 6.6 W', '4000 K', 'MB', 'Not dimmable (PSU-E)'): 'RS305B P6 940 PSU-E MB (911401564102)',
+      ('P9, 8.1 to 9.9 W', '4000 K', 'VWB', 'Not dimmable (PSU-E)'): 'RS305B P9 940 PSU-E VWB (911401580302)',
+      ('P9, 8.1 to 9.9 W', '4000 K', 'WB', 'Not dimmable (PSU-E)'): 'RS305B P9 940 PSU-E WB (911401580202)',
+      ('P12, 10.8 to 13.2 W', '4000 K', 'MB', 'Not dimmable (PSU-E)'): 'RS305B P12 940 PSU-E MB (911401596102)',
+      ('P12, 10.8 to 13.2 W', '4000 K', 'WB', 'Not dimmable (PSU-E)'): 'RS305B P12 940 PSU-E WB (911401596202)',
+      ('P12, 10.8 to 13.2 W', '4000 K', 'WB', 'Dimmable (PSD-E)'): 'RS305B P12 940 PSD-E WB (911401508212)'},
+     'RS305B P12 940 PSU-E MB (911401596102)')
