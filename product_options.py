@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of WT178C
+PHOTOS["philips-greenperform-waterproof-5-wt178c"] = {('Type', '600 mm, 15 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t0.webp', ('Type', '600 mm, 17.5 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t0.webp', ('Type', '1200 mm, 28.5 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t1.webp', ('Type', '1200 mm, 35 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t1.webp', ('Type', '1500 mm, 42 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t2.webp', ('Type', '1500 mm, 56.5 W'): 'assets/images/products/extra/philips-greenperform-waterproof-5-wt178c-wt178c-t2.webp'}
 # Philips photos of WT228G2
 PHOTOS["philips-greenperform-waterproof-tubular-g2-wt228c-wt238c"] = {('Length', '1200 mm'): 'assets/images/products/extra/philips-greenperform-waterproof-tubular-g2-wt228c-wt238c-wt228g2-t0.webp', ('Length', '1500 mm'): 'assets/images/products/extra/philips-greenperform-waterproof-tubular-g2-wt228c-wt238c-wt228g2-t1.webp'}
 # Philips photos of CR350B

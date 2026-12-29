@@ -2895,4 +2895,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenPerform Waterproof Tubular G2 WT228C and WT238C, 31 and 43.5 W',
   'sizes': '1200 mm, 31 W; 1500 mm, 43.5 W',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenperform-waterproof-5-wt178c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenPerform Waterproof +5 WT178C, 15 to 56.5 W, IP66',
+  'sizes': '600, 1200 and 1500 mm; 3000 to 6500 K',
+  'standards': 'CE mark: No (as printed)'}]
