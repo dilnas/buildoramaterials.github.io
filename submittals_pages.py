@@ -15542,7 +15542,40 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The colour rendering is above 70. Check this where the specification asks for 80.',
             'The leaflet shows no flammability mark. Ask before fixing it on a flammable surface.',
             'The mounting accessories are in the pack, as the maker states.'],
-  'applications': ['Corridors, stairs, bathrooms and store rooms in homes, hotels and offices.']}]
+  'applications': ['Corridors, stairs, bathrooms and store rooms in homes, hotels and offices.']},
+ {'slug': 'philips-essential-smartbright-wide-batten-bn005c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Essential Smartbright Wide Batten BN005C, 20 and 40 W',
+  'seo_title': 'Philips BN005C Wide LED Batten Light 20W 40W | Buildora',
+  'detail': '600 or 1200 mm, up to 4000 lm, 27 mm high, IP20',
+  'description': 'Flat wide LED batten for ceilings, 600 or 1200 mm long, opal cover, 3000, 4000 or 6500 K, for shops, stores and hotel service areas.',
+  'specs': ['LED22, L600: 2,200 lm, 20 W, 0.150 kg',
+            'LED40, L1200: 3,800 lm (3000 K) or 4,000 lm, 40 W, 0.250 kg',
+            'Light colour: L600: 4000 or 6500 K; L1200: 3000, 4000 or 6500 K',
+            'Colour rendering: 80 or above',
+            'Beam angle: 115°',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: L1200: 0.9; L600: 0.5',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: -20 to +40 °C',
+            'Section: 27 x 70 mm',
+            'Colour: White, opal cover',
+            'Lifetime: 20,000 hours L70B50 at 25 °C',
+            'Light output tolerance: ±10 %'],
+  'standards': ['Glow wire test 650 °C, 30 s (stated by the maker)', 'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed values are 0.9 (1200 mm) and 0.5 (600 mm). An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). '
+            'Plan power factor correction for circuits with the 600 mm type.',
+            'The front page of the leaflet says CCC, CB and CE certified. The data table and the datasheets print CE mark: No. Ask the maker for the certificate.',
+            'The LA types of the same leaflet are made for 120 and 240 V and are not offered.',
+            'The 600 mm type in 3000 K (911401899084) is not offered: its printed light output does not match its efficacy and power.',
+            'The lifetime is given at 25 °C. Ask for the value at the site temperature.'],
+  'applications': ['Shops, stores, service rooms and hotel back areas.']}]
 
 
 def page_products():

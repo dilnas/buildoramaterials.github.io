@@ -2850,4 +2850,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Essential Smartbright Bulkhead WT045C, 12 and 20 W, IP65',
   'sizes': '12 W, Ø170 mm; 20 W, Ø220 mm',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-essential-smartbright-wide-batten-bn005c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Essential Smartbright Wide Batten BN005C, 20 and 40 W',
+  'sizes': '600 mm, 20 W; 1200 mm, 40 W',
+  'standards': 'CE mark: No (as printed)'}]

@@ -11926,3 +11926,13 @@ _add('philips-essential-smartbright-bulkhead-wt045c', ['Power'],
      {('12 W',): 'WT045C LED12/NW PSU CFW L1065 (911401735842)',
       ('20 W',): 'WT045C LED20/NW PSU CFW L1665 (911401735862)'},
      'WT045C LED12/NW PSU CFW L1065 (911401735842)')
+
+# Batch bn005c
+# Philips-BN005C-leaflet.pdf, order code tables.
+_add('philips-essential-smartbright-wide-batten-bn005c', ['Length', 'Light colour'],
+     {('600 mm, 20 W', '4000 K'): 'BN005C LED22/NW L600 PSU GM (911401899184)',
+      ('600 mm, 20 W', '6500 K'): 'BN005C LED22/CW L600 PSU GM (911401899284)',
+      ('1200 mm, 40 W', '3000 K'): 'BN005C LED40/WW L1200 PSU GM (911401899384)',
+      ('1200 mm, 40 W', '4000 K'): 'BN005C LED40/NW L1200 PSU GM (911401899484)',
+      ('1200 mm, 40 W', '6500 K'): 'BN005C LED40/CW L1200 PSU GM (911401899584)'},
+     'BN005C LED40/NW L1200 PSU GM (911401899484)')
