@@ -2885,4 +2885,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TrueCircle Surface & Suspended SM250C, 380 and 500 mm',
   'sizes': 'Ø380 mm, 2,000 lm; Ø500 mm, 3,700 lm',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-cleanroom-cr350b-cr352b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Cleanroom CR350B and CR352B, 37 to 60 W, IP65',
+  'sizes': '595 x 595, 620 x 620, 295 x 1195 and 308 x 1245 mm',
+  'standards': 'CE and ENEC marks (stated by the maker); ISO 14644-1 Class 1'}]
