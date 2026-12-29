@@ -15935,7 +15935,39 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The LED25S GM type (911401896580) is not offered: its name says 1200 mm and its datasheet prints 1,501 mm.',
             'The TW1 type is 1,258 mm long and weighs 0.800 kg. Of the GM types, only the 1200 mm, 6500 K one is made as TW1. The leaflet does not explain TW1: ask the '
             'maker.'],
-  'applications': ['Industry, corridors, walkways and indoor car parks.']}]
+  'applications': ['Industry, corridors, walkways and indoor car parks.']},
+ {'slug': 'philips-coreline-value-highbay-by100p-by102p',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips CoreLine Value Highbay BY100P, BY101P, BY102P',
+  'seo_title': 'Philips CoreLine Value LED Highbay BY100P-BY102P | Buildora',
+  'detail': '77, 154 or 187 W, up to 26,000 lm, IP65, 4000 K',
+  'description': 'Round IP65 LED highbay in die-cast aluminium, 10,000, 20,000 or 26,000 lm, 4000 K, with suspension hook, for warehouses and factories.',
+  'specs': ['BY100P LED100S: 10,000 lm, 77 W, 129 lm/W, Ø278 x 89 mm, 1.900 kg',
+            'BY101P LED200S: 20,000 lm, 154 W, 129 lm/W, Ø305 x 99 mm, 2.300 kg',
+            'BY102P LED260S: 26,000 lm, 187 W, 139 lm/W, Ø358 x 99 mm, 3.000 kg',
+            'Light colour: 4000 K, CRI above 80',
+            'Optic: Wide beam',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.95',
+            'Dimming: Not dimmable',
+            'Protection: IP65, IK06, Class I',
+            'Ambient temperature: -20 to +45 °C',
+            'Housing: Die-cast aluminium, gray',
+            'Lifetime: 50,000 hours, 70 % of the light left',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)', 'Glow wire test 650 °C, 30 s (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 45 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Use in cooled halls, and get the maker's written confirmation for halls without cooling: heat collects under the roof.",
+            'Power factor: the printed value, 0.95, is between the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021).',
+            'The leaflet gives the lifetime without the ambient temperature. Ask for the value at the site temperature.',
+            'Reflectors and the mounting bracket are accessories. Order them separately.',
+            'The leaflet shows no flammability mark. Ask before fixing it on a flammable surface.',
+            'The datasheets print suitable for random switching: No. Ask the maker before using motion sensors.'],
+  'applications': ['Warehouses, logistics centres and factories.']}]
 
 
 def page_products():

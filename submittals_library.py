@@ -2905,4 +2905,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenUp Waterproof WT158C, 15 to 46 W, IP66',
   'sizes': '600, 1200 and 1500 mm; 4000 or 6500 K',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-coreline-value-highbay-by100p-by102p-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Value Highbay BY100P, BY101P and BY102P, 77 to 187 W, IP65',
+  'sizes': 'BY100P Ø278 mm; BY101P Ø305 mm; BY102P Ø358 mm',
+  'standards': 'CE mark (stated by the maker)'}]

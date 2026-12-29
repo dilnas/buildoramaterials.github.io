@@ -12081,3 +12081,11 @@ _add('philips-greenup-waterproof-wt158c', ['Type', 'Light colour', 'Version'],
       ('1500 mm, 46 W', '4000 K', 'Standard'): 'WT158C LED56S/840 PSU L1500 GM (911401895780)',
       ('1500 mm, 46 W', '6500 K', 'Standard'): 'WT158C LED56S/865 PSU L1500 GM (911401896380)'},
      'WT158C LED36S/840 PSU L1200 GM (911401895580)')
+
+# Batch by100p
+# Philips-BY100P-leaflet.pdf, order code tables.
+_add('philips-coreline-value-highbay-by100p-by102p', ['Model'],
+     {('BY100P, 77 W',): 'BY100P LED100S/840 PSU WB (911401671107)',
+      ('BY101P, 154 W',): 'BY101P LED200S/840 PSU WB (911401646207)',
+      ('BY102P, 187 W',): 'BY102P LED260S/840 PSU WB (911401646307)'},
+     'BY101P LED200S/840 PSU WB (911401646207)')
