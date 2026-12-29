@@ -1,16 +1,16 @@
 name,category,page,submittal
 63A 3-Pole (3P) Industrial Circuit Breaker,electrical,,
 "ABB 1SVR405601R3000 CR-P230VAC2 8A 230VAC, 2C/O Relay 8 Pinplus Socket",electrical,abb-cr-p230ac2-plug-in-interface-relay,abb-cr-p230ac2-plug-in-interface-relay-technical-submittal.pdf
-"ABB 20A Single Pole (1P) MCB, Type C Curve",electrical,,
-ABB Isolator 40A 3P Metal Body,electrical,,
+"ABB 20A Single Pole (1P) MCB, Type C Curve",electrical,abb-s200-s200m-miniature-circuit-breaker,
+ABB Isolator 40A 3P Metal Body,electrical,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors,
 ABB Isolator Weatherproof 20A SP,electrical,,
 ABB Isolator Weatherproof 32A,electrical,,
 ABB MCB 16A 2P 6kA S202 C16,electrical,abb-s202-c16-mcb-2p-16a,abb-s202-c16-mcb-2p-16a-technical-submittal.pdf
-ABB MCB 16A SP,electrical,,
+ABB MCB 16A SP,electrical,abb-s200-s200m-miniature-circuit-breaker,
 ABB MCB 6A 2P 6kA SH202,electrical,,
-ABB MCCB 100A 3P 25kA,electrical,,
-ABB MCCB 250A 3P 36kA,electrical,,
-ABB MCCB 63A 3P 25kA,electrical,,
+ABB MCCB 100A 3P 25kA,electrical,abb-sace-tmax-xt-50c-rated-mccb,
+ABB MCCB 250A 3P 36kA,electrical,abb-sace-tmax-xt-50c-rated-mccb,
+ABB MCCB 63A 3P 25kA,electrical,abb-sace-tmax-xt-50c-rated-mccb,
 ABB MCCB 800A 3P,electrical,,
 Alfanar 16 Modules 4 Rows,electrical,,
 Alfanar Panel Enclosure 400x400x200,electrical,,

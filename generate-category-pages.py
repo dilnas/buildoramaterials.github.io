@@ -366,6 +366,17 @@ def grouped_parts(cat_slug, items, brands):
     return parts
 
 
+# Items sold from a range page whose title does not show their rating: they keep their own search result.
+RANGE_ITEMS = {
+    "ABB 20A Single Pole (1P) MCB, Type C Curve",
+    "ABB MCB 16A SP",
+    "ABB MCCB 63A 3P 25kA",
+    "ABB MCCB 100A 3P 25kA",
+    "ABB MCCB 250A 3P 36kA",
+    "ABB Isolator 40A 3P Metal Body",
+}
+
+
 def write_search_index():
     """assets/data/search-index.json for the products.html search box: [name, url, category, brands, image].
     Includes noindexed generic pages too: they are live for visitors, only kept out of Google."""
@@ -375,12 +386,18 @@ def write_search_index():
             continue
         rows.append([p["name"], f"products/{p['slug']}.html", CATEGORIES[p["category"]]["title"],
                      ", ".join(display_brands(p)), card_img(p)])
-    # Items without their own page (item_list.csv) open at their line in the full list; the logo stands in for a photo.
+    # Items without their own page (item_list.csv) open at their line in the full list, with a "Photo on request" tile.
     spec = importlib.util.spec_from_file_location("gap", ROOT / "generate-all-products.py")
     gap = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gap)
-    rows += [[r["name"], f"all-products.html#{gap.item_id(r['name'])}", CATEGORIES[r["category"]]["title"], "",
-              "assets/images/buildora-logo.svg"] for r in gap.items() if not r["page"]]
+    by_slug = {p["slug"]: p for p in PRODUCTS}
+    for r in gap.items():
+        title = CATEGORIES[r["category"]]["title"]
+        if not r["page"]:
+            rows.append([r["name"], f"all-products.html#{gap.item_id(r['name'])}", title, "", "assets/images/photo-on-request.svg"])
+        elif r["name"] in RANGE_ITEMS:
+            p = by_slug[r["page"]]
+            rows.append([r["name"], f"products/{p['slug']}.html", title, ", ".join(display_brands(p)), card_img(p)])
     out = ROOT / "assets" / "data" / "search-index.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
