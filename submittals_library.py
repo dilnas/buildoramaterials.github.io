@@ -3015,4 +3015,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Essential Suspended TCBRLP and TCBRMP, 390 or 580 mm',
   'sizes': 'Ø580 mm (TCBRLP) or Ø390 mm (TCBRMP), 85 mm high',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenspace-linear-accent-rs386b-sm386c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Linear Accent RS386B and SM386C, 575 or 1,150 lm',
+  'sizes': 'RS386B S5: 147 x 45 mm; RS386B S10: 280 x 45 mm; SM386C S10: 270 x 35 x 85 mm',
+  'standards': 'CE mark: No (as printed)'}]

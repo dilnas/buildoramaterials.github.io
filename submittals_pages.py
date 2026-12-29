@@ -16709,7 +16709,43 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'specification.',
             'The first pages name three sizes, more colours, and surface and recessed mounting. The order table has only these five white suspended types.',
             'The wireless type needs an Interact system, which is not part of the luminaire.'],
-  'applications': ['Offices, healthcare, hotels and shops.']}]
+  'applications': ['Offices, healthcare, hotels and shops.']},
+ {'slug': 'philips-greenspace-linear-accent-rs386b-sm386c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips GreenSpace Linear Accent Light RS386B, SM386C',
+  'seo_title': 'Philips GreenSpace Linear Accent RS386B, SM386C | Buildora',
+  'detail': '575 or 1150 lm, CRI above 90, recessed or surface, IP20',
+  'description': 'Short linear LED accent light, recessed or surface, 575 or 1,150 lm, CRI above 90, on/off, 1-10 V or DALI.',
+  'specs': ['RS386B S5, recessed: 575 lm; 9 W on/off, 10 W 1-10 V or DALI',
+            'RS386B S10, recessed: 1,150 lm, 18 W',
+            'SM386C S10, surface: 1,150 lm, 18 W',
+            'Light colour: 3000, 3500 or 4000 K, CRI above 90',
+            'Beam: WB wide, MB medium, NB narrow',
+            'Dimming: PSU: none; PSR: 1-10 V; PSD: DALI',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: -20 to +40 °C',
+            'Housing: Aluminium alloy, white or black',
+            'Weight, RS386B: S5: 0.260 or 0.290 kg; S10: 0.450 or 0.470 kg',
+            'Weight, SM386C: 0.510 or 0.520 kg',
+            'Light output tolerance: ±10 %'],
+  'standards': ['None printed: the leaflet states CE mark: No'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms, and check the heat in the ceiling void.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
+            'The leaflet prints the same lumen per watt for the 9 W and the 10 W types, although both give 575 lm. No efficacy is given here: calculate it from the '
+            'light output and the power.',
+            'The leaflet does not print the beam angles in degrees, the ceiling opening or the lifetime. Ask for them before the ceiling is cut.',
+            'The narrow and medium beams are listed only for one 3500 K type each.'],
+  'applications': ['Open offices, shops, meeting rooms and hotels.']}]
 
 
 def page_products():

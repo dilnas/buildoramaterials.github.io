@@ -12411,3 +12411,30 @@ _add('philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp', ['Size', 'Li
       ('580 mm, 34.5 W', '3000 K', 'DALI'): 'TCBRLP 46S/930 DIA OC WH401T102 WH (912500108725)',
       ('580 mm, 34.5 W', '4000 K', 'DALI'): 'TCBRLP 46S/940 DIA OC WH401T102 WH (912500108726)'},
      'TCBRLP 46S/940 DIA OC WH401T102 WH (912500108726)')
+
+# Batch sm386
+# Philips-SM386-leaflet.pdf, order code tables.
+_add('philips-greenspace-linear-accent-rs386b-sm386c', ['Type', 'Light colour and beam', 'Control'],
+     {('RS386B recessed, 575 lm, white', '3000 K, wide', 'On/off'): 'RS386B S5 P10 930 PSU-E WB WH (911401510402)',
+      ('RS386B recessed, 575 lm, white', '3500 K, wide', 'On/off'): 'RS386B S5 P10 935 PSU-E WB WH (911401510702)',
+      ('RS386B recessed, 575 lm, white', '4000 K, wide', 'DALI'): 'RS386B S5 P10 940 PSD-E WB WH (911401522002)',
+      ('RS386B recessed, 575 lm, white', '4000 K, wide', 'On/off'): 'RS386B S5 P10 940 PSU-E WB WH (911401510802)',
+      ('RS386B recessed, 575 lm, black', '3000 K, wide', '1-10 V'): 'RS386B S5 P10 930 PSR-E WB BK (911401513902)',
+      ('RS386B recessed, 575 lm, black', '3000 K, wide', 'DALI'): 'RS386B S5 P10 930 PSD-E WB BK (911401522302)',
+      ('RS386B recessed, 575 lm, black', '3000 K, wide', 'On/off'): 'RS386B S5 P10 930 PSU-E WB BK (911401511102)',
+      ('RS386B recessed, 575 lm, black', '3500 K, medium', 'DALI'): 'RS386B S5 P10 935 PSD-E MB BK (911401522502)',
+      ('RS386B recessed, 575 lm, black', '4000 K, wide', 'DALI'): 'RS386B S5 P10 940 PSD-E WB BK (911401522702)',
+      ('RS386B recessed, 575 lm, black', '4000 K, wide', 'On/off'): 'RS386B S5 P10 940 PSU-E WB BK (911401511502)',
+      ('RS386B recessed, 1150 lm, white', '3000 K, wide', 'On/off'): 'RS386B S10 P20 930 PSU-E WB WH (911401511802)',
+      ('RS386B recessed, 1150 lm, white', '3500 K, narrow', 'On/off'): 'RS386B S10 P20 935 PSU-E NB WH (911401511902)',
+      ('RS386B recessed, 1150 lm, white', '4000 K, wide', 'DALI'): 'RS386B S10 P20 940 PSD-E WB WH (911401523402)',
+      ('RS386B recessed, 1150 lm, white', '4000 K, wide', 'On/off'): 'RS386B S10 P20 940 PSU-E WB WH (911401512202)',
+      ('RS386B recessed, 1150 lm, black', '3000 K, wide', 'On/off'): 'RS386B S10 P20 930 PSU-E WB BK (911401512502)',
+      ('RS386B recessed, 1150 lm, black', '3500 K, wide', 'DALI'): 'RS386B S10 P20 935 PSD-E WB BK (911401524002)',
+      ('RS386B recessed, 1150 lm, black', '4000 K, wide', '1-10 V'): 'RS386B S10 P20 940 PSR-E WB BK (911401515702)',
+      ('RS386B recessed, 1150 lm, black', '4000 K, wide', 'DALI'): 'RS386B S10 P20 940 PSD-E WB BK (911401524102)',
+      ('RS386B recessed, 1150 lm, black', '4000 K, wide', 'On/off'): 'RS386B S10 P20 940 PSU-E WB BK (911401512902)',
+      ('SM386C surface, 1150 lm, black', '4000 K, wide', 'DALI'): 'SM386C S10 P20 940 PSD WB BK (911401526902)',
+      ('SM386C surface, 1150 lm, black', '4000 K, wide', 'On/off'): 'SM386C S10 P20 940 PSU WB BK (911401518502)',
+      ('SM386C surface, 1150 lm, white', '4000 K, wide', 'On/off'): 'SM386C S10 P20 940 PSU WB WH (911401517802)'},
+     'RS386B S10 P20 940 PSU-E WB WH (911401512202)')
