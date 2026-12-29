@@ -2865,4 +2865,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Slim Downlight G2 DN150B and DN150X, 6.5 to 18 W',
   'sizes': 'Ø90, 170 and 218 mm; 3000/4000 K selectable',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenup-slim-downlight-dn150b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenUp Slim Downlight DN150B, 6.5 and 15 W',
+  'sizes': 'Ø85 mm, 6.5 W; Ø166 mm, 15 W',
   'standards': 'CE mark (stated by the maker)'}]

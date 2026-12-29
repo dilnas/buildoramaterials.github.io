@@ -15647,7 +15647,40 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             "WIA types are named DN150X. They need the maker's wireless control system.",
             'Only the front is IP44. The body above the ceiling is IP20.',
             'The cut-out for each size is in the drawings on pages 2 and 3 of the leaflet, attached here.'],
-  'applications': ['Offices, corridors and general indoor areas.']}]
+  'applications': ['Offices, corridors and general indoor areas.']},
+ {'slug': 'philips-greenup-slim-downlight-dn150b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips GreenUp Slim Downlight DN150B, 6.5 and 15 W',
+  'seo_title': 'Philips GreenUp DN150B Slim LED Downlight | Buildora',
+  'detail': '650 or 1500 lm, 100 lm/W, 3000 or 4000 K, IP20, 30 mm high',
+  'description': 'Slim recessed LED downlight, 30 mm high, 650 or 1,500 lm, 100 lm/W, fixed output, for offices, shops and hotels.',
+  'specs': ['LED6S: 650 lm, 6.5 W, 4000 K, Ø85 x 30 mm, 0.160 kg',
+            'LED15S: 1,500 lm, 15 W, 3000 or 4000 K, Ø166 x 30 mm, 0.280 kg',
+            'Efficacy: 100 lm/W',
+            'Colour rendering: Above 80',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.9',
+            'Dimming: Not dimmable',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: -20 to +40 °C',
+            'Cover: Polycarbonate diffuser',
+            'Colour: White',
+            'Lifetime: 35,000 hours L80B50',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)', 'Glow wire test 650 °C, 30 s (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The first page of the leaflet names more light outputs, DALI and 1-10 V. The order table has only these three types, all with fixed output.',
+            'The leaflet does not print the ceiling cut-out for each type. Ask for it before the ceiling is cut.',
+            'The leaflet shows no flammability mark. Ask before fixing it in a flammable ceiling.'],
+  'applications': ['Offices, shops and hotels.']}]
 
 
 def page_products():

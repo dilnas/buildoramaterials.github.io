@@ -11959,3 +11959,11 @@ _add('philips-greenspace-slim-downlight-g2-dn150b-dn150x', ['Light output', 'Dri
       ('2100 lm', 'DALI (PSD)'): 'DN150B LED21S/830_840 PSD WH G2 (911401895687)',
       ('2100 lm', 'Wireless (WIA)'): 'DN150X LED21S/830_840 WIA WH G2 (911401895887)'},
      'DN150B LED11S/830_840 PSU WH G2 (911401895387)')
+
+# Batch dn150gm
+# Philips-DN150B-GreenUp-leaflet.pdf, order code tables.
+_add('philips-greenup-slim-downlight-dn150b', ['Power', 'Light colour'],
+     {('6.5 W, 650 lm', '4000 K'): 'DN150B LED6S 840 PSU GM (911401803080)',
+      ('15 W, 1500 lm', '3000 K'): 'DN150B LED15S 830 PSU GM (911401803780)',
+      ('15 W, 1500 lm', '4000 K'): 'DN150B LED15S 840 PSU GM (911401803880)'},
+     'DN150B LED15S 840 PSU GM (911401803880)')
