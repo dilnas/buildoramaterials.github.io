@@ -376,6 +376,12 @@ RANGE_ITEMS = {
     "ABB Isolator 40A 3P Metal Body",
 }
 
+# Maker's photo of items without their own page. The MCCB is the Tmax XT6N 800, 1SDA100718R1.
+ITEM_PHOTOS = {
+    "ABB MCB 6A 2P 6kA SH202": "abb-sh202-c6.webp",
+    "ABB MCCB 800A 3P": "abb-tmax-xt6n-800a-3p.webp",
+}
+
 
 def write_search_index():
     """assets/data/search-index.json for the products.html search box: [name, url, category, brands, image].
@@ -394,7 +400,9 @@ def write_search_index():
     for r in gap.items():
         title = CATEGORIES[r["category"]]["title"]
         if not r["page"]:
-            rows.append([r["name"], f"all-products.html#{gap.item_id(r['name'])}", title, "", "assets/images/photo-on-request.svg?v=2"])
+            photo = ITEM_PHOTOS.get(r["name"])
+            rows.append([r["name"], f"all-products.html#{gap.item_id(r['name'])}", title, "",
+                         f"assets/images/products/{photo}" if photo else "assets/images/photo-on-request.svg?v=2"])
         elif r["name"] in RANGE_ITEMS:
             p = by_slug[r["page"]]
             rows.append([r["name"], f"products/{p['slug']}.html", title, ", ".join(display_brands(p)), card_img(p)])

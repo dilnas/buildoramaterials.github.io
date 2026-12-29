@@ -2,6 +2,7 @@
 import html
 
 ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
+  'image': 'abb-s202-c16.webp',
   'category': 'electrical',
   'brand': 'ABB',
   'name': 'ABB S202-C16 MCB, 2P, 16 A, C Curve, 6 kA',
@@ -30,6 +31,7 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
   'applications': ['Overload and short-circuit protection of circuits with resistive and inductive loads of low inrush current.',
                    'Residential, commercial and industrial distribution boards.']},
  {'slug': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors',
+  'image': 'abb-kse340tpn.webp',
   'category': 'electrical',
   'brand': 'ABB',
   'name': 'ABB KSE340TPN and KSE363TPN Enclosed Switch-Disconnectors, 3P+N',
@@ -15512,7 +15514,7 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
 def page_products():
     """Product dicts in the products_data.py shape."""
     return [{
-        "slug": it["slug"], "wa_name": html.escape(it["name"], quote=True), "category": it["category"], "image": f"{it['slug']}.webp",
+        "slug": it["slug"], "wa_name": html.escape(it["name"], quote=True), "category": it["category"], "image": it.get("image", f"{it['slug']}.webp"),
         "name": it["name"], "detail": it["detail"], "brands": [it["brand"]], "description": it["description"],
         "sizes": it["specs"], "spec_table": True, "seo_title": it["seo_title"],
     } for it in ITEMS]

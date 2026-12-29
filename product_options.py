@@ -201,6 +201,7 @@ PHOTOS["philips-coreline-projector-st151t-track-light"] = {("Colour", "Black"): 
 # Grundfos CM booklet photo of the cast iron version
 PHOTOS["grundfos-cm-horizontal-multistage-pump"] = {("Material", "Cast iron (CM-A)"): "assets/images/products/extra/grundfos-cm-cast-iron.webp"}
 # Decoduct catalogue photos of the second type
+PHOTOS["abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors"] = {("Type", "KSE363TPN, 63 A"): "assets/images/products/abb-kse363tpn.webp"}
 PHOTOS["dd-coupler-25mm"] = {("Type", "Expansion coupler"): "assets/images/products/extra/decoduct-expansion-coupler.webp"}
 PHOTOS["dd-saddle-clip-25mm"] = {("Type", "Round spring clip"): "assets/images/products/extra/decoduct-round-spring-clip.webp"}
 # RAKtherm catalogue photos of each colour
