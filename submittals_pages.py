@@ -16637,7 +16637,47 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The on/off type LED24S/830 (910505100951) is not offered: its printed 10.8 W does not agree with its printed 2,400 lm and 164 lm/W. Ask the maker for the '
             'right value.',
             'The first pages name more optics, colours, rimless and emergency versions. The order table has only the high-gloss white types.'],
-  'applications': ['Offices, shops, hospitals, hotels and airports.']}]
+  'applications': ['Offices, shops, hospitals, hotels and airports.']},
+ {'slug': 'philips-luxspace-mini-recessed-downlight-dn560b-dn561b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips LuxSpace Mini Recessed Downlight DN560B, DN561B',
+  'seo_title': 'Philips LuxSpace Mini Downlight DN560B, DN561B | Buildora',
+  'detail': '1150 to 2200 lm, 150 mm cut-out, emergency option',
+  'description': 'Recessed LED downlight for a 150 mm opening, 1,150 to 2,200 lm, with DALI, glass cover or 3 hour emergency types.',
+  'specs': ['LED12S on/off: 1,200 lm (3000 K) or 1,250 lm (4000 K), 8.1 W',
+            'LED12S with glass: 1,150 lm (3000 K) or 1,200 lm (4000 K), 8.1 W, IP20/54',
+            'LED12S emergency: 1,200 lm (3000 K) or 1,250 lm (4000 K), 12 W, 3 hours, 1.000 kg',
+            'LED12S DALI: 1,200 lm (3000 K) or 1,250 lm (4000 K), 8.9 W, to 1 %',
+            'LED20S on/off: 2,100 lm (3000 K) or 2,200 lm (4000 K), 13 W',
+            'Colour rendering: CRI above 80',
+            'Glare: DN561B: UGR 19; DN560B: 19 or 22 by type',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: +10 to +25 °C',
+            'Ceiling opening: Ø150 mm, ceiling 2-30 mm thick',
+            'Lifetime: 50,000 hours L90',
+            'Weight: 0.800 kg'],
+  'standards': ['CE mark (stated by the maker)',
+                'ENEC mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 25 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms that stay at 25 °C or below, and check the temperature in the ceiling void.',
+            'Emergency lighting: fittings must comply with BS 5266 and have a battery for at least 3 hours (DoE EWR 2020 cl. 7.3.14; FEWA 2020 cl. 10.9). The ELP3 types '
+            'print 3 hours; the leaflet does not state BS 5266. Civil Defence approval was not checked.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The datasheets print different UGR values for DN560B types with the same light output. Where the specification has a UGR limit, choose DN561B or ask the '
+            'maker for the UGR table.',
+            'The first pages name more optics and colours. The order table has only the high-gloss white types.',
+            'IP54 of the glass types is for the front side in the ceiling.'],
+  'applications': ['Offices, shops, hospitals, care centres and hotels.']}]
 
 
 def page_products():

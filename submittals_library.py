@@ -3005,4 +3005,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace square DN572B, 1,200 to 2,500 lm, UGR 19',
   'sizes': '214 x 214 mm, height 119 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-luxspace-mini-recessed-downlight-dn560b-dn561b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace Mini DN560B and DN561B, 1,150 to 2,200 lm',
+  'sizes': 'Ø164 mm; height 72 mm (DN560B) or 86 mm (DN561B)',
   'standards': 'CE mark (stated by the maker)'}]
