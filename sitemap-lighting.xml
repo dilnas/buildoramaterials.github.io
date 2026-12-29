@@ -487,12 +487,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://buildoramaterials.com/products/philips-greenspace-slim-downlight-g2-dn150b-dn150x.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://buildoramaterials.com/products/philips-greenup-slim-downlight-dn150b.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -512,6 +506,12 @@
   </url>
   <url>
     <loc>https://buildoramaterials.com/products/philips-essential-smartbright-t8-batten-bn016c-g2.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://buildoramaterials.com/products/philips-greenspace-slim-downlight-g2-dn150b-dn150x.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

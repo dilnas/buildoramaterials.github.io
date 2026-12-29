@@ -2851,11 +2851,6 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'name': 'Essential Smartbright Wide Batten BN005C, 20 and 40 W',
   'sizes': '600 mm, 20 W; 1200 mm, 40 W',
   'standards': 'CE mark: No (as printed)'},
- {'file': 'philips-greenspace-slim-downlight-g2-dn150b-dn150x-technical-submittal.pdf',
-  'brand': 'Philips',
-  'name': 'GreenSpace Slim Downlight G2 DN150B and DN150X, 6.5 to 18 W',
-  'sizes': 'Ø90, 170 and 218 mm; 3000/4000 K selectable',
-  'standards': 'CE mark (stated by the maker)'},
  {'file': 'philips-greenup-slim-downlight-dn150b-technical-submittal.pdf',
   'brand': 'Philips',
   'name': 'GreenUp Slim Downlight DN150B, 6.5 and 15 W',
@@ -2875,4 +2870,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Essential Smartbright T8 Batten BN016C G2, 8 and 16 W',
   'sizes': '600 mm, 8 W; 1200 mm, 16 W',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-greenspace-slim-downlight-g2-dn150b-dn150x-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Slim Downlight G2 DN150B and DN150X, 6.5 to 18 W',
+  'sizes': 'Ø90, 170 and 218 mm; 3000/4000 K selectable',
+  'standards': 'CE mark (stated by the maker)'}]
