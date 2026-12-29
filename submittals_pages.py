@@ -16677,7 +16677,39 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'maker for the UGR table.',
             'The first pages name more optics and colours. The order table has only the high-gloss white types.',
             'IP54 of the glass types is for the front side in the ceiling.'],
-  'applications': ['Offices, shops, hospitals, care centres and hotels.']}]
+  'applications': ['Offices, shops, hospitals, care centres and hotels.']},
+ {'slug': 'philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Essential Suspended Round LED Pendant',
+  'seo_title': 'Philips Essential Suspended LED Pendant Light | Buildora',
+  'detail': '390 or 580 mm, up to 4600 lm, UGR 19, CRI above 90',
+  'description': 'Round LED pendant, 390 or 580 mm, 1,817 to 4,600 lm, UGR 19, CRI above 90, DALI or wireless, for offices and hotels.',
+  'specs': ['TCBRLP 46S, 580 mm: 4,416 lm (3000 K) or 4,600 lm (4000 K), 34.5 W, 4.000 kg',
+            'TCBRMP 19S, 390 mm: 1,817 lm (3000 K) or 1,890 lm (4000 K), 15.4 W, 2.200 kg',
+            'Colour rendering: CRI above 90',
+            'Glare, beam: UGR 19, 90°',
+            'Dimming: DIA: DALI; IA5: wireless with built-in sensor',
+            'Supply: 220/240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK04, Class II',
+            'Ambient temperature: +10 to +35 °C',
+            'Housing, cover: White polycarbonate, polystyrene',
+            'Suspension: 1000 to 2800 mm',
+            'Lifetime: 100,000 hours L80'],
+  'standards': ['CE mark (stated by the maker)', 'ENEC mark (stated by the maker)', 'Glow wire test 650 °C, 30 s (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'The housing is 3D printed and the light source cover has diffuser flammability class TP(b) (stated by the maker). Check this against the ceiling and fire '
+            'specification.',
+            'The first pages name three sizes, more colours, and surface and recessed mounting. The order table has only these five white suspended types.',
+            'The wireless type needs an Interact system, which is not part of the luminaire.'],
+  'applications': ['Offices, healthcare, hotels and shops.']}]
 
 
 def page_products():

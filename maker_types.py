@@ -12401,3 +12401,13 @@ _add('philips-luxspace-mini-recessed-downlight-dn560b-dn561b', ['Type', 'Light c
       ('DN561B LED12S, UGR 19', '4000 K', 'DALI'): 'DN561B LED12S/840UE DIA-VLC-E C WH (910505100926)',
       ('DN561B LED12S, UGR 19', '4000 K', 'On/off'): 'DN561B LED12S/840UE PSU-E C WH (910505100920)'},
      'DN560B LED12S/840UE PSU-E C WH (910505100916)')
+
+# Batch essus
+# Philips-Essential-suspended-leaflet.pdf, order code tables.
+_add('philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp', ['Size', 'Light colour', 'Control'],
+     {('390 mm, 15.4 W', '3000 K', 'DALI'): 'TCBRMP 19S/930 DIA OC WH401T102 WH (912500108729)',
+      ('390 mm, 15.4 W', '3000 K', 'Wireless with sensor'): 'TCBRMP 19S/930 IA5 OC WH401T102 WH (912500108782)',
+      ('390 mm, 15.4 W', '4000 K', 'DALI'): 'TCBRMP 19S/940 DIA OC WH401T102 WH (912500108730)',
+      ('580 mm, 34.5 W', '3000 K', 'DALI'): 'TCBRLP 46S/930 DIA OC WH401T102 WH (912500108725)',
+      ('580 mm, 34.5 W', '4000 K', 'DALI'): 'TCBRLP 46S/940 DIA OC WH401T102 WH (912500108726)'},
+     'TCBRLP 46S/940 DIA OC WH401T102 WH (912500108726)')

@@ -3010,4 +3010,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace Mini DN560B and DN561B, 1,150 to 2,200 lm',
   'sizes': 'Ø164 mm; height 72 mm (DN560B) or 86 mm (DN561B)',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Essential Suspended TCBRLP and TCBRMP, 390 or 580 mm',
+  'sizes': 'Ø580 mm (TCBRLP) or Ø390 mm (TCBRMP), 85 mm high',
   'standards': 'CE mark (stated by the maker)'}]

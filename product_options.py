@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of ESS-SUS
+PHOTOS["philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp"] = {('Size', '580 mm, 34.5 W'): 'assets/images/products/extra/philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp-essential-suspended-t0.webp', ('Size', '390 mm, 15.4 W'): 'assets/images/products/extra/philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp-essential-suspended-t1.webp'}
 # Philips photos of DN560B
 PHOTOS["philips-luxspace-mini-recessed-downlight-dn560b-dn561b"] = {('Type', 'DN560B LED12S'): 'assets/images/products/extra/philips-luxspace-mini-recessed-downlight-dn560b-dn561b-dn560b-t0.webp', ('Type', 'DN561B LED12S, UGR 19'): 'assets/images/products/extra/philips-luxspace-mini-recessed-downlight-dn560b-dn561b-dn560b-t1.webp'}
 # Philips photos of GD350B
