@@ -15719,7 +15719,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The cut-out for each size is in the drawings on pages 2 and 3 of the leaflet, attached here.',
             'The datasheets print unified glare ratings of 27 and 33. Have the lighting designer check glare for offices.',
             'The datasheets print suitable for random switching: No. Ask the maker before using motion sensors.'],
-  'applications': ['Offices, corridors and general indoor areas.']}]
+  'applications': ['Offices, corridors and general indoor areas.']},
+ {'slug': 'philips-truecircle-recessed-rc250b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips TrueCircle Recessed RC250B, 380 and 500 mm',
+  'seo_title': 'Philips TrueCircle RC250B Recessed LED Downlight | Buildora',
+  'detail': '2000 or 3700 lm, 19.5 to 35.5 W, 3000 or 4000 K, DALI option',
+  'description': 'Round recessed LED luminaire in 380 and 500 mm, 2,000 or 3,700 lm, 3000 or 4000 K, fixed output or DALI, for offices and schools.',
+  'specs': ['20S, Ø380 mm, PSP: 2,000 lm, 19.5 to 20.5 W, 98 to 102 lm/W, 2.000 kg',
+            '37S, Ø500 mm, opal: 3,700 lm, 35.5 W, 104 lm/W, 3.400 kg',
+            'Light colour: 3000 or 4000 K, CRI above 80',
+            'Dimming: PSU: none; PSD: DALI to 1 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20/40, IK02, Class I',
+            'Ambient, Ø380 mm: -10 to +40 °C',
+            'Ambient, Ø500 mm: -10 to +35 °C',
+            'Colour: White',
+            'Lifetime: 50,000 hours L80',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 (380 mm) or 35 (500 mm) °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR '
+            '2020) and the Northern Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The leaflet text gives UGR below 19 with the PSP optic. The datasheets print unified glare ratings of 22 and 23: have the lighting designer check glare for '
+            'each room.',
+            'The leaflet text names white and black. The order table of this recessed range has white only.',
+            'The driver failure rate at 5,000 hours is printed as 80 %. This looks like a printing error: ask the maker.',
+            'Dimensions and ceiling opening are in the drawings on page 2 of the leaflet, attached here.',
+            'The datasheets print suitable for random switching: No. Ask the maker before using motion sensors.'],
+  'applications': ['Offices, meeting rooms, schools, hotels and homes.']}]
 
 
 def page_products():

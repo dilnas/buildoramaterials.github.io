@@ -11975,3 +11975,16 @@ _add('philips-greenspace-surface-mounted-downlight-dn397c', ['Light colour', 'Be
       ('4000 K', '30°'): 'DN397C LED12/840 PSU WH MB GM (911401557751)',
       ('4000 K', '55°'): 'DN397C LED12/840 PSU WH WB GM (911401557451)'},
      'DN397C LED12/840 PSU WH WB GM (911401557451)')
+
+# Batch rc250b
+# Philips-RC250B-leaflet.pdf, order code tables.
+_add('philips-truecircle-recessed-rc250b', ['Size', 'Light colour', 'Driver'],
+     {('380 mm, 2000 lm', '3000 K', 'Not dimmable (PSU)'): 'RC250B 20S/830 PSU PSP D380 WH (912401483433)',
+      ('380 mm, 2000 lm', '3000 K', 'DALI (PSD)'): 'RC250B 20S/830 PSD PSP D380 WH (912401483435)',
+      ('380 mm, 2000 lm', '4000 K', 'Not dimmable (PSU)'): 'RC250B 20S/840 PSU PSP D380 WH (912401483456)',
+      ('380 mm, 2000 lm', '4000 K', 'DALI (PSD)'): 'RC250B 20S/840 PSD PSP D380 WH (912401483434)',
+      ('500 mm, 3700 lm', '3000 K', 'Not dimmable (PSU)'): 'RC250B 37S/830 PSU O D500 WH (912401483437)',
+      ('500 mm, 3700 lm', '3000 K', 'DALI (PSD)'): 'RC250B 37S/830 PSD O D500 WH (912401483439)',
+      ('500 mm, 3700 lm', '4000 K', 'Not dimmable (PSU)'): 'RC250B 37S/840 PSU O D500 WH (912401483436)',
+      ('500 mm, 3700 lm', '4000 K', 'DALI (PSD)'): 'RC250B 37S/840 PSD O D500 WH (912401483438)'},
+     'RC250B 20S/840 PSU PSP D380 WH (912401483456)')
