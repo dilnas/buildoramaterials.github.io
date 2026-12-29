@@ -26,8 +26,8 @@ Gewiss 4 Module ELCB Box GW40001,electrical,gewiss-4-module-elcb-box-gw40001,gew
 Gewiss Surface Enclosure 4 Modules IP65 GW40101,electrical,gewiss-gw40101-4-module-enclosure-ip65,gewiss-gw40101-4-module-enclosure-ip65-technical-submittal.pdf
 Glass Fuse 0.5A 5x20,electrical,,
 Glass Fuse 2A 6x30,electrical,,
-"Hager 40A 4-Pole (4P) RCCB, 100mA Sensitivity",electrical,,
-Hager MCCB 200A 3P 40kA,electrical,,
+"Hager 40A 4-Pole (4P) RCCB, 100mA Sensitivity",electrical,hager-rccb-2-pole-4-pole,
+Hager MCCB 200A 3P 40kA,electrical,hager-h3-mccb-16a-1600a,
 Havells MCB 10A 2P,electrical,,
 Himel Control Transformer 50VA 230V/24V HBK00050E9,electrical,himel-hbk00050e9-control-transformer-50va,himel-hbk00050e9-control-transformer-50va-technical-submittal.pdf
 KSE340TPN,electrical,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors,abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-technical-submittal.pdf
@@ -60,7 +60,7 @@ Squvo Current Transformer 60A/5A,electrical,,
 Squvo Current Transformer 80A/5A,electrical,,
 Transformer 220V,electrical,,
 Walkie Talkie Pair,site-equipment,,
-Barton Copex Pipe 25mm 30m,cable-management,,
+Barton Copex Pipe 25mm 30m,cable-management,barton-flexible-conduit-and-fittings,
 Barton Dome Cover 25mm,cable-management,,
 Barton GI Bend 20mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
 Barton GI Bend 25mm,cable-management,barton-galvanised-conduit-bends-and-couplings,barton-galvanised-conduit-bends-and-couplings-technical-submittal.pdf
@@ -87,8 +87,8 @@ Bend / Riser / Reducer for Cable Tray 400x50,cable-management,,
 Bend 300x50,cable-management,,
 Bending Spring 20mm,cable-management,,
 Bending Spring 25MM,cable-management,bending-spring-25mm,
-BICC Brass Cable Gland A2 50,cable-management,,
-BICC Brass Cable Gland BW 75,cable-management,,
+BICC Brass Cable Gland A2 50,cable-management,bicc-components-a2-cable-gland-unarmoured,
+BICC Brass Cable Gland BW 75,cable-management,bicc-components-armoured-cable-gland-bw-cw-e1w,
 BICC Cable Lugs Straight Entry 150-12,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
 BICC Cable Lugs Straight Entry 300-12,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
 BICC Cable Lugs Straight Entry 630-16,cable-management,bicc-components-bct-se-copper-lugs,bicc-components-bct-se-copper-lugs-technical-submittal.pdf
@@ -141,8 +141,8 @@ Copex Gland 25mm,cable-management,,
 DD 1-Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD 2-Way PVC Junction Box Angle 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD 2-Way PVC Junction Box Through 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD 3-Way PVC Junction Box 25mm,cable-management,,
-DD 4-Way PVC Junction Box 25mm,cable-management,,
+DD 3-Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,
+DD 4-Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,
 DD Adaptor 20mm,cable-management,,
 DD Adaptor 25mm,cable-management,,
 DD Bend 50mm,cable-management,,
@@ -159,9 +159,9 @@ DD H Way PVC Junction Box 20mm,cable-management,decoduct-circular-junction-boxes
 DD H Way PVC Junction Box 25mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD HD Conduit 25MM,cable-management,dd-hd-conduit-25mm,decoduct-heavy-grade-conduit-technical-submittal.pdf
 DD Heavy Type Bend 50mm,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
-DD Junction Box 20mm 2-Way,cable-management,,
-DD Junction Box 20mm 3-Way,cable-management,,
-DD Junction Box 20mm 4-Way,cable-management,,
+DD Junction Box 20mm 2-Way,cable-management,decoduct-circular-junction-boxes,
+DD Junction Box 20mm 3-Way,cable-management,decoduct-circular-junction-boxes,
+DD Junction Box 20mm 4-Way,cable-management,decoduct-circular-junction-boxes,
 DD Junction Box 20mm U-Way,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD Loopin Box 20mm DLI2,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD Loopin Box 25mm DLI3,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
@@ -190,7 +190,7 @@ DD PVC Conduit Pipe Medium 32mm 2.1 DCH4,cable-management,decoduct-medium-grade-
 DD PVC Conduit Pipe Medium 38mm 2.2 DCH5,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
 DD PVC Conduit Pipe Medium 50mm 2.5 DCH6,cable-management,decoduct-medium-grade-conduit,decoduct-medium-grade-conduit-technical-submittal.pdf
 DD PVC Coupler 20mm,cable-management,,
-DD PVC Coupler 25mm,cable-management,,
+DD PVC Coupler 25mm,cable-management,dd-coupler-25mm,
 DD PVC Coupler 32mm,cable-management,,
 DD PVC Coupler 38mm,cable-management,,
 DD PVC Coupler 50mm,cable-management,,
@@ -203,8 +203,8 @@ DD PVC Junction Box 1 Way 20mm,cable-management,decoduct-circular-junction-boxes
 DD PVC Junction Box 2-Way Angle 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD PVC Junction Box 2-Way Straight 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD PVC Junction Box 2-Way U 20mm,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
-DD PVC Junction Box 3-Way 20mm,cable-management,,
-DD PVC Junction Box 4-Way 20mm,cable-management,,
+DD PVC Junction Box 3-Way 20mm,cable-management,decoduct-circular-junction-boxes,
+DD PVC Junction Box 4-Way 20mm,cable-management,decoduct-circular-junction-boxes,
 DD PVC Round Cover Black/White,cable-management,decoduct-circular-junction-boxes,decoduct-circular-junction-boxes-technical-submittal.pdf
 DD PVC Slip Type Bend 20mm DLB2,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
 DD PVC Slip Type Bend 25mm DLB3,cable-management,decoduct-conduit-normal-bends,decoduct-conduit-normal-bends-technical-submittal.pdf
@@ -443,11 +443,11 @@ Ducab 1C x 10 mm²,cables,,
 Ducab 1C x 35 mm²,cables,,
 Ducab Armoured Cable 1C x 16 mm²,cables,,
 Ducab Armoured Cable 4C x 10 mm²,cables,,
-Ducab Armoured Cable 4C x 25 mm²,cables,,
-Ducab Armoured Cable 4C x 35 mm²,cables,,
+Ducab Armoured Cable 4C x 25 mm²,cables,ducab-4-core-xlpe-swa-pvc-armoured-copper-cable,
+Ducab Armoured Cable 4C x 35 mm²,cables,ducab-4-core-xlpe-swa-pvc-armoured-copper-cable,
 Ducab Armoured Cable 4C x 6 mm²,cables,,
-Ducab Armoured Cable 4C x 70 mm²,cables,,
-Ducab Armoured Cable 4C x 95 mm²,cables,,
+Ducab Armoured Cable 4C x 70 mm²,cables,ducab-4-core-xlpe-swa-pvc-armoured-copper-cable,
+Ducab Armoured Cable 4C x 95 mm²,cables,ducab-4-core-xlpe-swa-pvc-armoured-copper-cable,
 Ducab Control Cable 4C x 2.5 mm²,cables,,
 Ducab Control Cable 4C x 4 mm²,cables,,
 Ducab Flexible Cable 2.5MMX3C,cables,ducab-flexible-cable-2-5mmx3c,
@@ -528,8 +528,8 @@ Mesc S.CORE Cable 4MM Y/G,cables,mesc-s-core-cable-4mm-y-g,mesc-s-core-cable-2-5
 Mesc S.CORE Cable 4MM Yellow,cables,mesc-s-core-cable-4mm-yellow,mesc-s-core-cable-2-5mm-red-technical-submittal.pdf
 My Cab Control Cable 3C x 2.5 mm²,cables,,
 My Cab Control Cable 4C x 2.5 mm²,cables,,
-NCI Armoured Cable 4C x 35 mm²,cables,,
-NCI Armoured Cable 4C x 70 mm²,cables,,
+NCI Armoured Cable 4C x 35 mm²,cables,nci-armoured-cable-bs-5467-bs-6724,
+NCI Armoured Cable 4C x 70 mm²,cables,nci-armoured-cable-bs-5467-bs-6724,
 NCI S.CORE Wire 10MM Y/G,cables,nci-s-core-wire-10mm-y-g,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
 NCI S.CORE Wire 2.5MM Yellow 100YRD,cables,nci-s-core-wire-2-5mm-yellow-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
 NCI S.CORE Wire 4MM Red 100YRD,cables,nci-s-core-wire-4mm-red-100yrd,nci-s-core-wire-2-5mm-red-100yrd-technical-submittal.pdf
@@ -566,21 +566,21 @@ RR Flexible 1.5 mm² Red,cables,,
 RR Flexible 1.5 mm² Yellow,cables,,
 RR Flexible Cable 1 mm² Red,cables,,
 RR Flexible Cable 1.5 mm²,cables,,
-RR Flexible Cable 3C x 2.5 mm²,cables,,
-RR Flexible Cable 4C x 2.5 mm²,cables,,
+RR Flexible Cable 3C x 2.5 mm²,cables,rr-kabel-h05vv-f-flexible-cable,
+RR Flexible Cable 4C x 2.5 mm²,cables,rr-kabel-h05vv-f-flexible-cable,
 RR Flexible Cable 5C x 6 mm²,cables,,
 RR Panel Wire 1 mm² Black,cables,,
 RR Panel Wire 1 mm² Grey,cables,,
 RR Panel Wire 1 mm² White,cables,,
 RR Panel Wire 1.5 mm² Black,cables,,
-RR Panel Wire 1.5 mm² Blue,cables,,
+RR Panel Wire 1.5 mm² Blue,cables,rr-s-core-2-5mm-red,
 RR Panel Wire 1.5 mm² Brown,cables,,
 RR Panel Wire 1.5 mm² Green,cables,,
 RR Panel Wire 1.5 mm² Red,cables,,
 RR Panel Wire 1.5 mm² White,cables,,
 RR Panel Wire 1.5 mm² Yellow,cables,,
 RR Panel Wire 1.5 mm² Yellow/Green,cables,,
-RR Panel Wire 10 mm²,cables,,
+RR Panel Wire 10 mm²,cables,rr-s-core-2-5mm-red,
 RR S.CORE 2.5MM Black,cables,rr-s-core-2-5mm-black,rr-s-core-2-5mm-red-technical-submittal.pdf
 RR S.CORE 2.5MM Blue,cables,rr-s-core-2-5mm-blue,rr-s-core-2-5mm-red-technical-submittal.pdf
 RR S.CORE 2.5MM Y/G,cables,rr-s-core-2-5mm-y-g,rr-s-core-2-5mm-red-technical-submittal.pdf
@@ -590,7 +590,7 @@ RR S.CORE 4MM Blue,cables,rr-s-core-4mm-blue,rr-s-core-2-5mm-red-technical-submi
 RR S.CORE 4MM Red,cables,rr-s-core-4mm-red,rr-s-core-2-5mm-red-technical-submittal.pdf
 RR S.CORE 4MM Y/G,cables,rr-s-core-4mm-y-g,rr-s-core-2-5mm-red-technical-submittal.pdf
 RR S.CORE 4MM Yellow,cables,rr-s-core-4mm-yellow,rr-s-core-2-5mm-red-technical-submittal.pdf
-Top Cable Spin Rubber Cable 5C x 70 mm²,cables,,
+Top Cable Spin Rubber Cable 5C x 70 mm²,cables,top-cable-xtrem-h07rn-f-rubber-cable,
 "110mm GI Backing Ring, PN16 Drilling",plumbing,,
 110mm HDPE Buttfusion 90° Elbow SDR11 PN16,plumbing,,
 110mm HDPE Buttfusion Stub End SDR11 PN16,plumbing,,
@@ -615,7 +615,7 @@ Atlas HP Pipe 50 Mm 6MTR,plumbing,atlas-hp-pipe-50-mm-6mtr,mpi-atlas-upvc-pressu
 "Atlas HP Socket 2""",plumbing,atlas-hp-socket-2,mpi-atlas-upvc-pressure-fittings-2-inch-class-e-technical-submittal.pdf
 Atlas PVC Elbow 50 Mm x 90,plumbing,atlas-pvc-elbow-50-mm-x-90,
 Atlas PVC Socket 50 Mm,plumbing,atlas-pvc-socket-50-mm,
-"Atlas UPVC Flange Adaptor 6""",plumbing,,
+"Atlas UPVC Flange Adaptor 6""",plumbing,mpi-atlas-upvc-pressure-pipes-fittings,
 "Atlas UPVC Pipe 2"" 4MTR",plumbing,atlas-upvc-pipe-2-4mtr,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
 "Atlas UPVC R Tee 3X2""",plumbing,atlas-upvc-r-tee-3x2,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
 "Atlas UPVC R Tee 4X3""",plumbing,atlas-upvc-r-tee-4x3,flowtech-upvc-soil-waste-pipes-fittings-technical-submittal.pdf
@@ -658,8 +658,8 @@ ERA UPVC R/TEE 110 Mm x 50 Mm,plumbing,era-upvc-r-tee-110-mm-x-50-mm,era-upvc-dr
 Flowplast Lubricant 946 Ml,plumbing,flowplast-lubricant-946-ml,
 Frizone Angle Valve,plumbing,,
 "GF RAK UPVC Tee 4"" Push",plumbing,gf-rak-upvc-tee-4-push,
-"GF UPVC Elbow 6"" Grey",plumbing,,
-"GF UPVC Pipe 6"" 4 m",plumbing,,
+"GF UPVC Elbow 6"" Grey",plumbing,gf-pvc-u-pressure-pipes-fittings-valves,
+"GF UPVC Pipe 6"" 4 m",plumbing,gf-pvc-u-pressure-pipes-fittings-valves,
 "GF UPVC Reducer Y 6""X 4"" Push",plumbing,gf-upvc-reducer-y-6-x-4-push,
 "GF UPVC Socket 4"" Push",plumbing,gf-upvc-socket-4-push,
 "GF UPVC Socket 6"" Push",plumbing,gf-upvc-socket-6-push,
@@ -691,11 +691,11 @@ HDPE Pipe 63mm SDR11 PN16 PE100 x 6m,plumbing,,
 HDPE Pipe 90mm SDR11 PN16 PE100 x 6m,plumbing,,
 "Herz DRV DZR PN20 120C 2"" FxF -EU #1401706",plumbing,herz-stromax-4017m-dn50-commissioning-valve,herz-stromax-4017m-dn50-commissioning-valve-technical-submittal.pdf
 "HP Pipe 2"" 6MTR",plumbing,hp-pipe-2-6mtr,
-"Pegler Brass Gate Valve 1-1/2""",plumbing,,
-"Pegler Brass Gate Valve 2""",plumbing,,
+"Pegler Brass Gate Valve 1-1/2""",plumbing,pegler-1065-1068-brass-gate-valves,
+"Pegler Brass Gate Valve 2""",plumbing,pegler-1065-1068-brass-gate-valves,
 Pegler Brass Pressure Reducing Valve 2 IMP 5A2036,plumbing,pegler-prv4pt-pressure-reducing-valve-dn50,pegler-prv4pt-pressure-reducing-valve-dn50-technical-submittal.pdf
 Pegler DI Butterfly Valve DN 150 PN16 IMP-8 Hole,plumbing,,
-Pegler DZR Double Regulating Valve 2,plumbing,,
+Pegler DZR Double Regulating Valve 2,plumbing,pegler-proflow-1260-v955-static-balancing-valves,
 PP Backing Ring 110mm PN16 Drilling,plumbing,,
 PVC Black Pipe 75MMX2.7MTR,plumbing,pvc-black-pipe-75mmx2-7mtr,
 PVC Tank 5000GLN,plumbing,pvc-tank-5000gln,
@@ -749,8 +749,8 @@ UPVC Pipe 160mm 6m Class C Black,plumbing,,
 "UPVC Pipe 6""",plumbing,,
 "UPVC Pipe 6"" 3 m",plumbing,,
 Crabtree 10A 1G 2W Switch 4170,switch,crabtree-4170-1-gang-2-way-switch-10ax,crabtree-4170-1-gang-2-way-switch-10ax-technical-submittal.pdf
-Gewiss Weatherproof 16A 3-Pin 220V Connector GW62026H,switch,,
-Gewiss Weatherproof 16A 3-Pin 220V Plug GW60026H,switch,,
+Gewiss Weatherproof 16A 3-Pin 220V Connector GW62026H,switch,gewiss-iec-309-16a-plug-and-connector-ip67,
+Gewiss Weatherproof 16A 3-Pin 220V Plug GW60026H,switch,gewiss-iec-309-16a-plug-and-connector-ip67,
 HB 10A 1G 1W Switch White G301,switch,hb-10a-1g-1w-switch-white-g301,
 HB 13A 1G Socket G405,switch,hb-13a-1g-socket-g405,
 Industrial Socket Female 16A 3-Pin,switch,,
@@ -766,7 +766,7 @@ Legrand 1G Multistandard SP Switched Socket USB 281125ACH,switch,legrand-281125a
 Legrand 20A Cable Outlet 281147CH,switch,legrand-mallia-senses-20a-cable-outlet-281147ch,
 Legrand 2G 2W 16AX Switch 281003CH,switch,legrand-mallia-senses-2-gang-2-way-switch-281003ch,
 Legrand 2G Bs 13A SP Switched Socket W2E 281113CH,switch,legrand-mallia-senses-2-gang-13a-switched-socket-281113ch,
-Legrand 2G Multistandard Switched Switched Socket USB A+C,switch,,
+Legrand 2G Multistandard Switched Switched Socket USB A+C,switch,legrand-mallia-senses-2-gang-usb-a-c-socket-281123ch,
 Legrand 2G Shaver Socket 281135CH,switch,legrand-mallia-senses-shaver-socket-230v-120v-281135ch,
 Legrand 2W Bs Switch Socket 2P+E 069750L,switch,legrand-plexo-ip55-13a-socket-with-switch-grey-069750l,
 Legrand 45A Cable Outlet 281148CH,switch,legrand-mallia-senses-45a-cable-outlet-281148ch,
@@ -787,8 +787,8 @@ Single Phase Socket,switch,,
 Telephone Jack RJ45,switch,,
 Wall Mount Socket 32A,switch,,
 "Aceko Masking Tape 2"" 25 Yard",painting,,
-Allen Marking Tape DEWA - Color Red 150mm x 2mm x 50m Per Roll,safety,,
-"Asmaco Masking Tape 2""",painting,,
+Allen Marking Tape DEWA - Color Red 150mm x 2mm x 50m Per Roll,safety,allen-marking-tape-dewa-red-150mm,
+"Asmaco Masking Tape 2""",painting,asmaco-masking-tape-general-purpose-yellow,
 Berger Royale Matt Emulsion Base W 4LTR RAL9010,painting,berger-royale-matt-emulsion-base-w-18ltr-rai9010,berger-royale-matt-emulsion-base-w-18ltr-rai9010-technical-submittal.pdf
 Bitumen Neocoat RBE 3510 200L,painting,,
 Bitumen Paint,painting,,
@@ -987,7 +987,7 @@ SDS Bit 6x110mm,tools,,
 SDS Plus Drill Bit 25X310MM,tools,sds-plus-drill-bit-25x310mm,
 Shovel Handle,tools,shovel-handle,
 Soft Brush with Stick,tools,soft-brush-with-stick,
-SPIT C620 Nails,tools,,
+SPIT C620 Nails,tools,spit-pulsa-c6-concrete-pins,
 SPIT Pulsa 40P+ - Premium Cordless Nailer,tools,spit-pulsa-40p-plus-cordless-nailer,spit-pulsa-40p-plus-cordless-nailer-technical-submittal.pdf
 SS Cutting Disc 4.5x1mm,tools,,
 Stanley Cordless Drill 18V 1.5Ah SCD20S2K,tools,,
@@ -1089,11 +1089,11 @@ Cooling Fan 120x120x25mm,hvac,,
 Crystal Water Cooler 4 Tap 75 gallon,hvac,,
 "Exhaust Fan 24""",hvac,exhaust-fan-24,
 Freeze R410,hvac,,
-Gulf O Flex Insulation 19mm Thickness 1/2,hvac,,
-Gulf O Flex Insulation 19mm Thickness 1/4,hvac,,
-Gulf O Flex Insulation 19mm Thickness 3/4,hvac,,
-Gulf O Flex Insulation 19mm Thickness 3/8,hvac,,
-Gulf O Flex Insulation 19mm Thickness 5/8,hvac,,
+Gulf O Flex Insulation 19mm Thickness 1/2,hvac,gulf-o-flex-nbr-insulation,
+Gulf O Flex Insulation 19mm Thickness 1/4,hvac,gulf-o-flex-nbr-insulation,
+Gulf O Flex Insulation 19mm Thickness 3/4,hvac,gulf-o-flex-nbr-insulation,
+Gulf O Flex Insulation 19mm Thickness 3/8,hvac,gulf-o-flex-nbr-insulation,
+Gulf O Flex Insulation 19mm Thickness 5/8,hvac,gulf-o-flex-nbr-insulation,
 "Hunru Floor Heating Mat 2 m² with Digital WiFi Thermostat, 220 V",hvac,,
 "Hunru Floor Heating Mat 4 m² with Digital WiFi Thermostat, 220 V",hvac,,
 "Insulation 11/8X1""",hvac,insulation-11-8x1,
