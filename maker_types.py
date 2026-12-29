@@ -12461,3 +12461,26 @@ _add('philips-luxspace-compact-cylinder-downlight-dn610c-dn610p', ['Mounting and
       ('Suspended, white', '20S, about 2000 lm', 'High gloss, opal glass'): 'DN610P 20S/840UE PSU-E C WH PGO (910505104884)',
       ('Suspended, white', '20S, about 2000 lm', 'White'): 'DN610P 20S/840UE PSU-E WR WH (910505104881)'},
      'DN610C 20S/840UE PSU-E C WH (910505104870)')
+
+# Batch rs781b
+# Philips-RS781B-leaflet.pdf, order code tables.
+_add('philips-luxspace-accent-performance-adjustable-spot-rs781b', ['Type'],
+     {('39S, 2700 K, NB 16°, on/off, white',): 'RS781B 39S/827 PSU-E NB WH (910505101568)',
+      ('39S, 3000 K, MB 24°, on/off, white',): 'RS781B 39S/830 PSU-E MB WH (910505101621)',
+      ('39S, 3000 K, HMB 24°, DALI, white',): 'RS781B 39S/830 DIA-VLC-E HMB WH (910505101622)',
+      ('39S, 3000 K, MB 24°, wireless, white',): 'RS781B 39S/830 WIA-E MB WH (910505101623)',
+      ('39S, 4000 K, WB 36°, on/off, white',): 'RS781B 39S/840 PSU-E WB WH (910505101624)',
+      ('39S, 3000 K CRI 90, WB 36°, on/off, black',): 'RS781B 39S/930 PSU-E WB BK (910505101625)',
+      ('39S, 3000 K PW930, HWB 36°, on/off, white',): 'RS781B 39S/PW930 PSU-E HWB WH (910505101626)',
+      ('27S, Rosé 2200 K, HWB 36°, front glass, on/off, white',): 'RS781B 27S/ROSE PSU-E HWB FG WH (910505101628)',
+      ('27S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS781B 27S/FMT PSU-E HWB FG WH (910505101629)',
+      ('39S, Champagne 2700 K, HWB 36°, front glass, on/off, white',): 'RS781B 39S/CH PSU-E HWB FG WH (910505101630)',
+      ('49S, 2700 K, VWB 60°, on/off, silver',): 'RS781B 49S/827 PSU-E VWB SI (910505101632)',
+      ('49S, 3000 K, WB 36°, on/off, white',): 'RS781B 49S/830 PSU-E WB WH (910505101633)',
+      ('49S, 4000 K, WB 36°, on/off, white',): 'RS781B 49S/840 PSU-E WB WH (910505101634)',
+      ('49S, 3000 K CRI 90, WB 36°, on/off, white',): 'RS781B 49S/930 PSU-E WB WH (910505101635)',
+      ('49S, 3000 K PW930, WB 36°, on/off, white',): 'RS781B 49S/PW930 PSU-E WB WH (910505101636)',
+      ('60S, 2700 K, HMB 24°, on/off, white',): 'RS781B 60S/827 PSU-E HMB WH (910505101637)',
+      ('60S, 3000 K, HMB 24°, on/off, white',): 'RS781B 60S/830 PSU-E HMB WH (910505101638)',
+      ('60S, 4000 K, HMB 24°, on/off, white',): 'RS781B 60S/840 PSU-E HMB WH (910505101639)'},
+     'RS781B 39S/830 PSU-E MB WH (910505101621)')

@@ -3025,4 +3025,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace Compact DN610C (surface) and DN610P (suspended)',
   'sizes': 'Ø200 mm, height 230 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-luxspace-accent-performance-adjustable-spot-rs781b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace Accent Performance Adjustable RS781B, 2,800 to 6,200 lm',
+  'sizes': 'Ø170 mm, 142 mm high in the drawing',
   'standards': 'CE mark (stated by the maker)'}]
