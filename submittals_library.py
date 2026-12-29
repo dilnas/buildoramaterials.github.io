@@ -2915,4 +2915,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TubePoint gen2 BGP235 and BGP236, 18.8 to 210 W, IP66',
   'sizes': 'BGP235 363.5 x 485.5 mm; BGP236 727 x 485.5 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-tunlite-led-gen2-tunnel-light-bgp285-bgp287-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'TunLite LED gen2 BGP285, BGP286 and BGP287, 86 to 315 W, IP66',
+  'sizes': 'BGP285 medium; BGP286 large; BGP287 extra large',
   'standards': 'CE mark (stated by the maker)'}]
