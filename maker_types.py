@@ -12184,3 +12184,24 @@ _add('philips-luxspace-recessed-downlight-dn570b-dn571b', ['Type'],
       ('LED40S, 3100 lm, tunable white, DALI',): 'DN571B LED40S/TWH PSD-E C WH (910505100902)',
       ('LED60S, 6200 lm, 4000 K',): 'DN570B LED60S/840 PSU-E C WH (910505100904)'},
      'DN571B LED24S/840 PSU-E C WH (910505100871)')
+
+# Batch rc360b
+# Philips-RC360B-leaflet.pdf, order code tables, and the connection printed in the datasheet of each type.
+_add('philips-powerbalance-gen2-recessed-rc360b-rc362b', ['Size', 'Light colour', 'Driver', 'Connection'],
+     {('597 x 597 mm', '4000 K', 'Not dimmable (PSE)', 'Push-in'): 'RC360B 34S/940 PSE W60L60 VPC (910505100255)',
+      ('597 x 597 mm', '4000 K', 'Not dimmable (PSE)', 'Push-in, safety cable'): 'RC360B 34S/940 PSE W60L60 VPC SC (910505101016)',
+      ('597 x 597 mm', '3000 K', 'DALI, Interact Ready (DEIA)', 'Push-in'): 'RC360B 34S/930 DEIA W60L60 VPC (910505100247)',
+      ('597 x 597 mm', '4000 K', 'DALI, Interact Ready (DEIA)', 'Wieland 3-pole and 2-pole'): 'RC360B 34S/940 DEIA W60L60 VPC W3W2 (910505100267)',
+      ('597 x 597 mm', '3000 K', 'Wireless, Interact Ready (SEIA)', 'Push-in, safety cable'): 'RC360B 34S/930 SEIA W60L60 VPC U4 SC (910505101723)',
+      ('597 x 597 mm', '4000 K', 'Wireless, Interact Ready (SEIA)', 'Push-in, safety cable'): 'RC360B 34S/940 SEIA W60L60 VPC U4 SC (910505101724)',
+      ('597 x 597 mm', '4000 K', 'Wireless, Interact Ready (SEIA)', 'Wieland 3-pole'): 'RC360B 34S/940 SEIA W60L60 VPC U4 W3 (910505101709)',
+      ('597 x 597 mm', '4000 K', 'Wireless, Interact Ready (SEIA)', 'Wieland 3-pole, safety cable'): 'RC360B 34S/940 SEIA W60L60 VPC U4 W3 SC (910505101725)',
+      ('622 x 622 mm', '4000 K', 'Not dimmable (PSE)', 'Push-in'): 'RC362B 34S/940 PSE W62L62 VPC (910505100253)',
+      ('622 x 622 mm', '4000 K', 'DALI (PSD)', 'Push-in'): 'RC362B 34S/940 PSD W62L62 VPC (910505100248)',
+      ('297 x 1197 mm', '4000 K', 'DALI, Interact Ready (DEIA)', 'Push-in'): 'RC360B 34S/940 DEIA W30L120 VPC (910505100242)',
+      ('297 x 1197 mm', '3000 K', 'DALI, Interact Ready (DEIA)', 'Wieland 3-pole and 2-pole'): 'RC360B 34S/930 DEIA W30L120 VPC W3W2 (910505100240)',
+      ('297 x 1197 mm', '4000 K', 'DALI, Interact Ready (DEIA)', 'Wieland 3-pole and 2-pole'): 'RC360B 34S/940 DEIA W30L120 VPC W3W2 (910505100231)',
+      ('297 x 1197 mm', '3000 K', 'Wireless, Interact Ready (SEIA)', 'Wieland 3-pole'): 'RC360B 34S/930 SEIA W30L120 VPC U4 W3 (910505101726)',
+      ('297 x 1197 mm', '4000 K', 'Wireless, Interact Ready (SEIA)', 'Push-in, safety cable'): 'RC360B 34S/940 SEIA W30L120VPCU4 SC (910505101732)',
+      ('310 x 1247 mm', '4000 K', 'Not dimmable (PSE)', 'Push-in'): 'RC362B 34S/940 PSE W31L125 VPC (910505100239)'},
+     'RC360B 34S/940 PSE W60L60 VPC (910505100255)')

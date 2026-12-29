@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of RC360B
+PHOTOS["philips-powerbalance-gen2-recessed-rc360b-rc362b"] = {('Size', '597 x 597 mm'): 'assets/images/products/extra/philips-powerbalance-gen2-recessed-rc360b-rc362b-rc360b-t0.webp', ('Size', '622 x 622 mm'): 'assets/images/products/extra/philips-powerbalance-gen2-recessed-rc360b-rc362b-rc360b-t0.webp', ('Size', '297 x 1197 mm'): 'assets/images/products/extra/philips-powerbalance-gen2-recessed-rc360b-rc362b-rc360b-t1.webp', ('Size', '310 x 1247 mm'): 'assets/images/products/extra/philips-powerbalance-gen2-recessed-rc360b-rc362b-rc360b-t1.webp'}
 # Philips photos of DN570B
 PHOTOS["philips-luxspace-recessed-downlight-dn570b-dn571b"] = {('Type', 'LED24S, 2600 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED40S, 4400 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED40S, 3100 lm, tunable white, DALI'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED60S, 6200 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t1.webp'}
 # Philips photos of BRP490

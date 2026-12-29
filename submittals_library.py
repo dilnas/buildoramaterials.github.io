@@ -2945,4 +2945,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace recessed DN570B and DN571B, 18.4 to 44 W',
   'sizes': 'Ø214 mm; height 119 mm (DN571B) or 161.5 mm (DN570B)',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-powerbalance-gen2-recessed-rc360b-rc362b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'PowerBalance Gen2 RC360B and RC362B, 26 and 27 W, UGR 19',
+  'sizes': '597 x 597, 622 x 622, 297 x 1197 and 310 x 1247 mm',
   'standards': 'CE mark (stated by the maker)'}]

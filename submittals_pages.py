@@ -16214,7 +16214,47 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             '12-digit code of any other.',
             'The drawings print a free height above the ceiling of 120 mm for DN571B and 200 mm for DN570B.',
             'The datasheet of the tunable white type (910505100902) prints no ENEC mark. The other three print it.'],
-  'applications': ['Offices, shops, hotels, hospitals, airports and museums.']}]
+  'applications': ['Offices, shops, hotels, hospitals, airports and museums.']},
+ {'slug': 'philips-powerbalance-gen2-recessed-rc360b-rc362b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips PowerBalance Gen2 Recessed RC360B, RC362B',
+  'seo_title': 'Philips PowerBalance RC360B Recessed LED Light | Buildora',
+  'detail': '3400 lm, 26 or 27 W, UGR 19, 3000 or 4000 K',
+  'description': 'Recessed LED office light, 3,400 lm, UGR 19, CRI above 90, square or long, with fixed output, DALI or wireless driver.',
+  'specs': ['Light output: 3,400 lm',
+            'Power: 4000 K: 26 W; 3000 K: 27 W',
+            'Colour rendering: Above 90',
+            'Glare rating: UGR 19',
+            'Beam: 86°, wide beam office compliant',
+            'Drivers: PSE: fixed; PSD: DALI; DEIA: DALI, Interact Ready; SEIA: wireless, Interact Ready',
+            'Dimming: PSD, DEIA and SEIA: to 1 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20/40, IK03, Class I',
+            'Ambient temperature: +10 to +35 °C',
+            'Height: 72 to 95 mm, by type',
+            'Housing: Steel, white',
+            'Weight: 4.900 to 5.500 kg',
+            'Lifetime: 100,000 hours L80',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The printed efficacy is 119 to 139 lm/W and differs between types with the same light output and power. Use the light output and the power for the design.',
+            'W3 types have a 3-pole Wieland plug, W3W2 types a 3-pole plug and a 2-pole control plug. SC types have a safety cable. The datasheets of the SEIA types '
+            'print an Interact SC200 sensor; at 597 x 597 mm it is in an upgradable slot.',
+            'DEIA and SEIA types are printed for DC operated central emergency lighting. The central supply is not included.',
+            'Two CWL types in the leaflet are not offered: their datasheets print 1.540 kg, against about 5 kg for the same size, and one prints no full dimensions.'],
+  'applications': ['Offices, schools and healthcare buildings.']}]
 
 
 def page_products():
