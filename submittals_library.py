@@ -2965,4 +2965,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright LED Floodlight Max BVP231, BVP232 and BVP233, IP65',
   'sizes': 'BVP231: 556 x 384 x 52 mm; BVP232: 637 x 449 x 52 mm; BVP233: 692 x 491 x 52 mm',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-uni-posttop-classic-led-lantern-bdp400-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Uni Posttop Classic BDP400, 30 to 80 W, IP66',
+  'sizes': '425 x 425 mm, height 827 mm',
+  'standards': 'CE mark (stated by the maker)'}]

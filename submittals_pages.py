@@ -16352,7 +16352,42 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
             'The lifetime is printed for 25 °C ambient temperature. Ask for the value at the temperature of the site.',
             'The leaflet has only 6500 K, without dimming data. Floodlighting levels and glare are designed for each site.'],
-  'applications': ['Parking areas, playgrounds, parks, billboards and general outdoor areas.']}]
+  'applications': ['Parking areas, playgrounds, parks, billboards and general outdoor areas.']},
+ {'slug': 'philips-uni-posttop-classic-led-lantern-bdp400',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Uni Posttop Classic LED Lantern BDP400',
+  'seo_title': 'Philips Uni Posttop Classic LED Lantern BDP400 | Buildora',
+  'detail': '30 to 80 W, up to 9600 lm, IP66, classic lantern',
+  'description': 'IP66 classic LED street lantern, 30, 60 or 80 W, up to 9,600 lm, 3000 or 4000 K, with DALI and 7-pole socket types.',
+  'specs': ['30 W: 3,600 lm',
+            '60 W: 7,200 lm',
+            '80 W: 9,600 lm',
+            'Light colour: 3000 K or 4000 K, CRI 70',
+            "Optic: TA or TS (maker's codes)",
+            'Dimming: PSU: none; PSD P7: DALI, 7-pole connection unit',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP66, IK09, Class I',
+            'Ambient temperature: -35 to +50 °C',
+            'Housing: Die-cast aluminium, black',
+            'Cover: Clear polycarbonate dome',
+            'Weight, wind area: 9.300 kg, 0.18 m²',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 50 °C, leaves no margin above 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the '
+            "Northern Emirates (FEWA 2020). Get the maker's confirmation for places that get hotter.",
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating, IP66, is higher.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'The leaflet says that a symmetric and an asymmetric optic exist, but does not say which of the codes TA and TS is which. Confirm the optic with the maker '
+            'before ordering.',
+            'The control node for the 7-pole socket is not in the leaflet: order it separately.',
+            'The leaflet does not print the diameter of the post, surge protection or lifetime. Ask for them before the post is ordered.'],
+  'applications': ['Streets, squares, parks, historical areas, cycle and pedestrian paths.']}]
 
 
 def page_products():
