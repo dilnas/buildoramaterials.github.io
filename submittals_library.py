@@ -2940,4 +2940,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'RoadFlair ECO BRP490 and BRP490L, 30 to 120 W, IP66',
   'sizes': 'BRP490 420 mm, 30 to 70 W; BRP490L 543 mm, 80 to 120 W',
-  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'}]
+  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'},
+ {'file': 'philips-luxspace-recessed-downlight-dn570b-dn571b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace recessed DN570B and DN571B, 18.4 to 44 W',
+  'sizes': 'Ø214 mm; height 119 mm (DN571B) or 161.5 mm (DN570B)',
+  'standards': 'CE mark (stated by the maker)'}]

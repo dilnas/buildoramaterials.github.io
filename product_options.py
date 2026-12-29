@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of DN570B
+PHOTOS["philips-luxspace-recessed-downlight-dn570b-dn571b"] = {('Type', 'LED24S, 2600 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED40S, 4400 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED40S, 3100 lm, tunable white, DALI'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t0.webp', ('Type', 'LED60S, 6200 lm, 4000 K'): 'assets/images/products/extra/philips-luxspace-recessed-downlight-dn570b-dn571b-dn570b-t1.webp'}
 # Philips photos of BRP490
 PHOTOS["philips-roadflair-eco-led-street-light-brp490"] = {('Power', 'BRP490L, 80 W'): 'assets/images/products/extra/philips-roadflair-eco-led-street-light-brp490-brp490l.webp', ('Power', 'BRP490L, 100 W'): 'assets/images/products/extra/philips-roadflair-eco-led-street-light-brp490-brp490l.webp', ('Power', 'BRP490L, 120 W'): 'assets/images/products/extra/philips-roadflair-eco-led-street-light-brp490-brp490l.webp'}
 # Philips photos of BWP352

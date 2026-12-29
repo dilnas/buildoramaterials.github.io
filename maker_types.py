@@ -12175,3 +12175,12 @@ _add('philips-roadflair-eco-led-street-light-brp490', ['Power', 'Light colour', 
       ('BRP490L, 120 W', '4000 K', 'PSRD'): 'BRP490L LED187/NW 120W DW2n PSRD SP1 (911401680209)',
       ('BRP490L, 120 W', '4000 K', 'PSA, P5'): 'BRP490L LED181/NW 120W DW2n PSA SP1P5 GC (911401647809)'},
      'BRP490 LED99/NW 70W DW2n PSA SP1 GC (911401647509)')
+
+# Batch dn570b
+# Philips-DN570B-leaflet.pdf, order code tables.
+_add('philips-luxspace-recessed-downlight-dn570b-dn571b', ['Type'],
+     {('LED24S, 2600 lm, 4000 K',): 'DN571B LED24S/840 PSU-E C WH (910505100871)',
+      ('LED40S, 4400 lm, 4000 K',): 'DN571B LED40S/840 PSU-E C WH (910505100887)',
+      ('LED40S, 3100 lm, tunable white, DALI',): 'DN571B LED40S/TWH PSD-E C WH (910505100902)',
+      ('LED60S, 6200 lm, 4000 K',): 'DN570B LED60S/840 PSU-E C WH (910505100904)'},
+     'DN571B LED24S/840 PSU-E C WH (910505100871)')

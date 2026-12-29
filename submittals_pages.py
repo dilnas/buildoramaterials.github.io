@@ -16177,7 +16177,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet does not print surge protection. Ask for the value for road lighting.',
             'The leaflet text names 2200, 2700 and 5700 K. The order table has 3000 and 4000 K.',
             'The leaflet gives the lifetime without the ambient temperature. Ask for the value at the site temperature.'],
-  'applications': ['Pedestrian and residential roads, highways and interchanges.']}]
+  'applications': ['Pedestrian and residential roads, highways and interchanges.']},
+ {'slug': 'philips-luxspace-recessed-downlight-dn570b-dn571b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips LuxSpace Recessed Downlight DN570B, DN571B',
+  'seo_title': 'Philips LuxSpace DN570B Recessed LED Downlight | Buildora',
+  'detail': '2600 to 6200 lm, 18.4 to 44 W, 200 mm cut-out, IP20',
+  'description': 'Recessed LED downlight for a 200 mm ceiling opening, 2,600 to 6,200 lm, 4000 K or DALI tunable white, for offices, shops and hotels.',
+  'specs': ['DN571B LED24S/840: 2,600 lm, 18.4 W, 141 lm/W, UGR 19, 75°, 1.100 kg',
+            'DN571B LED40S/840: 4,400 lm, 30 W, 147 lm/W, UGR 22, 75°, 1.100 kg',
+            'DN571B LED40S/TWH: 3,100 lm, 30 W, 100 lm/W, UGR 19, 75°, 1.900 kg',
+            'DN570B LED60S/840: 6,200 lm, 44 W, 141 lm/W, UGR 22, 80°, 1.500 kg',
+            'Light colour: 4000 K; TWH: 2700-6500 K tunable white; CRI above 80',
+            'Dimming: PSU-E: none; TWH PSD-E: DALI to 1 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: +10 to +25 °C',
+            'Ceiling opening: Ø200 mm, ceiling 2-30 mm thick',
+            'Reflector, colour: High-gloss reflector, white housing',
+            'Lifetime: 50,000 hours L90',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 25 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms that stay at 25 °C or below, and check the temperature in the ceiling void.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The first pages of the leaflet name more sizes, optics, colours, IP54 and emergency versions. The order table has only these four types: ask for the '
+            '12-digit code of any other.',
+            'The drawings print a free height above the ceiling of 120 mm for DN571B and 200 mm for DN570B.',
+            'The datasheet of the tunable white type (910505100902) prints no ENEC mark. The other three print it.'],
+  'applications': ['Offices, shops, hotels, hospitals, airports and museums.']}]
 
 
 def page_products():
