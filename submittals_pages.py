@@ -16494,7 +16494,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The order tables print IP40, the value of the rear side. IP65 is for the front side in the ceiling.',
             'The specification table prints -20 to +35 °C, the order tables +20 to +35 °C. The narrower range is used here.',
             'The leaflet states no cleanroom class (ISO 14644). Ask for it if the specification needs one.'],
-  'applications': ['Cleanrooms in pharmaceutical and electronics production.']}]
+  'applications': ['Cleanrooms in pharmaceutical and electronics production.']},
+ {'slug': 'philips-smartbright-g3-led-floodlight-bvp151',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips SmartBright G3 LED Floodlight BVP151',
+  'seo_title': 'Philips SmartBright G3 LED Floodlight BVP151 | Buildora',
+  'detail': '10 to 300 W, up to 36,000 lm, IP65, 110° beam',
+  'description': 'IP65 LED floodlight, 10 to 300 W, 1,200 to 36,000 lm, 110° beam, die-cast aluminium housing with bracket.',
+  'specs': ['10, 20, 30 W: 1,200 / 2,400 / 3,600 lm',
+            '50, 70, 100 W: 6,000 / 8,400 / 12,000 lm',
+            '150, 200 W: 18,000 / 24,000 lm',
+            '250, 300 W: 30,000 / 36,000 lm',
+            'Light colour: 6500 K; 250 and 300 W also 4000 K; CRI 80',
+            'Beam: 110°',
+            'Dimming: None',
+            'Supply: 220-240 V, 50 or 60 Hz',
+            'Power factor: 0.95 to 200 W; 0.9 for 250 and 300 W',
+            'Protection: IP65, Class I, IK07 (10 to 50 W) or IK08',
+            'Ambient temperature: -25 to +40 °C to 200 W; -25 to +50 °C for 250 and 300 W',
+            'Housing: Die-cast aluminium',
+            'Connection: Flying leads',
+            'Lifetime: 50,000 hours (stated without L value)'],
+  'standards': ['None printed: the leaflet states CE mark: No',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit of the 10 to 200 W types, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR '
+            "2020) and the Northern Emirates (FEWA 2020). Do not use these types outdoors in summer without the maker's written confirmation. The 250 and 300 W types "
+            'are printed to 50 °C, without margin.',
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating, IP65, is higher.',
+            'Power factor: the printed values, 0.95 and 0.9, are within the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for 0.9 in the power '
+            'factor correction.',
+            'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
+            'The leaflet lists 50 to 300 W types under two order codes, ending GM and CN. The page offers the GM codes.',
+            'The cable joint of the flying leads must have the same IP rating as the place needs.'],
+  'applications': ['Warehouses, billboards, parking areas and landscape, within the printed temperature.']}]
 
 
 def page_products():

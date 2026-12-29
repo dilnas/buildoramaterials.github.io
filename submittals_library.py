@@ -2985,4 +2985,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenPerform cleanroom CR467B and CR468B, 31 or 52 W',
   'sizes': '597 x 597 x 58 mm or 297 x 1197 x 58 mm',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-smartbright-g3-led-floodlight-bvp151-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright G3 LED Floodlight BVP151, 10 to 300 W, IP65',
+  'sizes': '10 W: 110 x 79 mm to 200 W: 474 x 336 mm; 250 and 300 W: see the drawings',
+  'standards': 'CE mark: No (as printed)'}]
