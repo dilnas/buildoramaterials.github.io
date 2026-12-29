@@ -7,7 +7,7 @@
  */
 'use strict';
 
-var CACHE_VERSION = 'buildora-v6';
+var CACHE_VERSION = 'buildora-v7';
 var IMAGE_CACHE = CACHE_VERSION + '-images';
 var ASSET_CACHE = CACHE_VERSION + '-assets';
 

@@ -1671,7 +1671,7 @@ PRODUCTS = [
     {
         "slug": 'dd-conduit-25mm',
         "wa_name": 'DD Conduit 25MM',
-        "category": 'cable-management', "image": "dd-conduit-25mm.webp",
+        "category": 'cable-management', "image": "dd-conduit-25mm-standard.webp",
         "name": 'DD Conduit 25MM',
         "detail": '25MM cable management accessory',
         "price": 6,
@@ -4165,7 +4165,7 @@ PRODUCTS = [
     {
         "slug": 'dd-hd-conduit-25mm',
         "wa_name": 'DD HD Conduit 25MM',
-        "category": 'cable-management', "image": "dd-hd-conduit-25mm.webp",
+        "category": 'cable-management', "image": "dd-conduit-25mm-standard.webp",
         "name": 'DD HD Conduit 25MM',
         "detail": '25MM cable management accessory',
         "price": 7,
