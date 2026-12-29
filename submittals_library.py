@@ -3000,4 +3000,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Accent Gridlight Gen2 GD351B and GD352B',
   'sizes': 'GD351B: 174 x 174 x 93 mm; GD352B: 324 x 174 x 93 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-luxspace-square-recessed-downlight-dn572b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace square DN572B, 1,200 to 2,500 lm, UGR 19',
+  'sizes': '214 x 214 mm, height 119 mm',
   'standards': 'CE mark (stated by the maker)'}]

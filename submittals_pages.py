@@ -16600,7 +16600,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet says that the light output is measured without front glass and falls by 3.5 % with it. The FG types have a front glass.',
             "Install the luminaire out of arm's reach and switch it off before maintenance (leaflet page 2).",
             'The first page names a version with three spots. The order table has only one and two spots.'],
-  'applications': ['Fashion shops, supermarkets, large shops and shopping malls.']}]
+  'applications': ['Fashion shops, supermarkets, large shops and shopping malls.']},
+ {'slug': 'philips-luxspace-square-recessed-downlight-dn572b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips LuxSpace Square Recessed Downlight DN572B',
+  'seo_title': 'Philips LuxSpace Square LED Downlight DN572B | Buildora',
+  'detail': '1200 to 2500 lm, 200 x 200 mm cut-out, UGR 19, IP20',
+  'description': 'Square recessed LED downlight for a 200 mm opening, 1,200 to 2,500 lm, UGR 19, 3000 or 4000 K, on/off or DALI.',
+  'specs': ['LED12S: 1,200 lm (3000 K) or 1,250 lm (4000 K), 7.9 W',
+            'LED20S: 2,100 lm (3000 K) or 2,200 lm (4000 K); 13 W on/off, 12.8 W DALI',
+            'LED24S: 2,400 lm (3000 K) or 2,500 lm (4000 K); 14.8 W on/off, 14.4 W DALI',
+            'Colour rendering: CRI above 80',
+            'Glare, beam: UGR 19, 80°',
+            'Dimming: PSU-E: none; DIA-VLC-E: DALI to 1 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: +10 to +25 °C',
+            'Ceiling opening: 200 x 200 mm, ceiling 2-30 mm thick',
+            'Reflector, colour: High-gloss reflector, white housing',
+            'Lifetime: 50,000 hours L90',
+            'Weight: 1.500 kg'],
+  'standards': ['CE mark (stated by the maker)',
+                'ENEC mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 25 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms that stay at 25 °C or below, and check the temperature in the ceiling void.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The on/off type LED24S/830 (910505100951) is not offered: its printed 10.8 W does not agree with its printed 2,400 lm and 164 lm/W. Ask the maker for the '
+            'right value.',
+            'The first pages name more optics, colours, rimless and emergency versions. The order table has only the high-gloss white types.'],
+  'applications': ['Offices, shops, hospitals, hotels and airports.']}]
 
 
 def page_products():

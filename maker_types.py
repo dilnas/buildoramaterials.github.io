@@ -12367,3 +12367,19 @@ _add('philips-greenspace-accent-gridlight-gen2-gd351b-gd352b', ['Housing', 'Ligh
       ('2 spots, white', '3000 K, 36°, on/off'): 'GD352B 27S/830 PSU-E WB WH (910505102776)',
       ('2 spots, white', '4000 K, 24°, front glass, on/off'): 'GD352B 39S/840 PSU-E MB FG WH (910505102780)'},
      'GD351B 27S/830 PSU-E WB WH (910505102770)')
+
+# Batch dn572b
+# Philips-DN572B-leaflet.pdf, order code tables.
+_add('philips-luxspace-square-recessed-downlight-dn572b', ['Light output', 'Light colour', 'Control'],
+     {('LED12S, 1200 lm class', '3000 K', 'DALI'): 'DN572B LED12S/830UE DIA-VLC-E C WH (910505100945)',
+      ('LED12S, 1200 lm class', '3000 K', 'On/off'): 'DN572B LED12S/830UE PSU-E C WH (910505100943)',
+      ('LED12S, 1200 lm class', '4000 K', 'DALI'): 'DN572B LED12S/840UE DIA-VLC-E C WH (910505100946)',
+      ('LED12S, 1200 lm class', '4000 K', 'On/off'): 'DN572B LED12S/840UE PSU-E C WH (910505100944)',
+      ('LED20S, 2100 lm class', '3000 K', 'DALI'): 'DN572B LED20S/830UE DIA-VLC-E C WH (910505100949)',
+      ('LED20S, 2100 lm class', '3000 K', 'On/off'): 'DN572B LED20S/830UE PSU-E C WH (910505100947)',
+      ('LED20S, 2100 lm class', '4000 K', 'DALI'): 'DN572B LED20S/840UE DIA-VLC-E C WH (910505100950)',
+      ('LED20S, 2100 lm class', '4000 K', 'On/off'): 'DN572B LED20S/840UE PSU-E C WH (910505100948)',
+      ('LED24S, 2400 lm class', '3000 K', 'DALI'): 'DN572B LED24S/830UE DIA-VLC-E C WH (910505100953)',
+      ('LED24S, 2400 lm class', '4000 K', 'DALI'): 'DN572B LED24S/840UE DIA-VLC-E C WH (910505100954)',
+      ('LED24S, 2400 lm class', '4000 K', 'On/off'): 'DN572B LED24S/840UE PSU-E C WH (910505100952)'},
+     'DN572B LED12S/840UE PSU-E C WH (910505100944)')
