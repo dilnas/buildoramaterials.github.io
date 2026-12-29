@@ -12124,3 +12124,16 @@ _add('philips-flowbase-g2-tunnel-light-bwp352', ['Power'],
       ('180 W',): 'BWP352 LED245/NW 180W 220-240V DM2 G2 (911401631007)',
       ('220 W',): 'BWP352 LED316/NW 220W 220-240V DTXB G2 (911401631407)'},
      'BWP352 LED139/NW 100W 220-240V DM2 G2 (911401630507)')
+
+# Batch gd309b
+# Philips-GD309B-leaflet.pdf, order code tables.
+_add('philips-greenspace-grid-gd309b', ['Power', 'Light colour', 'Beam', 'Driver'],
+     {('P20, 54 to 66 W', '3000 K', 'MB', 'Not dimmable (PSU-E)'): 'GD309B 3*P20 930 PSU-E MB (911401511312)',
+      ('P20, 54 to 66 W', '3000 K', 'WB', 'Not dimmable (PSU-E)'): 'GD309B 3*P20 930 PSU-E WB (911401511412)',
+      ('P20, 54 to 66 W', '4000 K', 'NB', 'Not dimmable (PSU-E)'): 'GD309B 3*P20 940 PSU-E NB (911401512012)',
+      ('P20, 54 to 66 W', '4000 K', 'VWB', 'Not dimmable (PSU-E)'): 'GD309B 3*P20 940 PSU-E VWB (911401512312)',
+      ('P24, 64.8 to 79.2 W', '4000 K', 'MB', 'Not dimmable (PSU-E)'): 'GD309B 3*P24 940 PSU-E MB (911401528112)',
+      ('P33, 89.1 to 108.9 W', '3000 K', 'MB', 'Not dimmable (PSU-E)'): 'GD309B 3*P33 930 PSU-E MB (911401559312)',
+      ('P33, 89.1 to 108.9 W', '4000 K', 'NB', 'Dimmable (PSD-E)'): 'GD309B 3*P33 940 PSD-E NB (911401572012)',
+      ('P33, 89.1 to 108.9 W', '4000 K', 'WB', 'Not dimmable (PSU-E)'): 'GD309B 3*P33 940 PSU-E WB (911401560212)'},
+     'GD309B 3*P20 930 PSU-E MB (911401511312)')

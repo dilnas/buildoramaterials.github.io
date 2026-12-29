@@ -2925,4 +2925,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'FlowBase G2 BWP352, 40 to 220 W, IP66',
   'sizes': '40 to 60 W, 80 to 120 W, 150 and 180 W, 220 W',
-  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'}]
+  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'},
+ {'file': 'philips-greenspace-grid-gd309b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Grid GD309B, three-lamp LED downlight',
+  'sizes': '3 x P20, 3 x P24 and 3 x P33',
+  'standards': 'CE mark: No (as printed)'}]
