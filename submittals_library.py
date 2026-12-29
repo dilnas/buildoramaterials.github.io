@@ -3030,4 +3030,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace Accent Performance Adjustable RS781B, 2,800 to 6,200 lm',
   'sizes': 'Ø170 mm, 142 mm high in the drawing',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-luxspace-accent-performance-elbow-spot-rs782b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace Accent Performance Elbow RS782B, 2,800 to 5,200 lm',
+  'sizes': 'Ø167 mm, 130 mm high and 180 mm deep in the drawing',
   'standards': 'CE mark (stated by the maker)'}]

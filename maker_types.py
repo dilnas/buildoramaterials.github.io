@@ -12484,3 +12484,23 @@ _add('philips-luxspace-accent-performance-adjustable-spot-rs781b', ['Type'],
       ('60S, 3000 K, HMB 24°, on/off, white',): 'RS781B 60S/830 PSU-E HMB WH (910505101638)',
       ('60S, 4000 K, HMB 24°, on/off, white',): 'RS781B 60S/840 PSU-E HMB WH (910505101639)'},
      'RS781B 39S/830 PSU-E MB WH (910505101621)')
+
+# Batch rs782b
+# Philips-RS782B-leaflet.pdf, order code tables.
+_add('philips-luxspace-accent-performance-elbow-spot-rs782b', ['Type'],
+     {('39S, 2700 K, NB 16°, on/off, white',): 'RS782B 39S/827 PSU-E NB WH (910505101569)',
+      ('39S, 3000 K, MB 24°, on/off, white',): 'RS782B 39S/830 PSU-E MB WH (910505101640)',
+      ('39S, 3000 K, HMB 24°, DALI, white',): 'RS782B 39S/830 DIA-VLC-E HMB WH (910505101641)',
+      ('39S, 3000 K, MB 24°, wireless, white',): 'RS782B 39S/830 WIA-E MB WH (910505101642)',
+      ('39S, 4000 K, WB 36°, on/off, white',): 'RS782B 39S/840 PSU-E WB WH (910505101643)',
+      ('39S, 3000 K CRI 90, WB 36°, on/off, black',): 'RS782B 39S/930 PSU-E WB BK (910505101644)',
+      ('39S, 3000 K PW930, HWB 36°, on/off, white',): 'RS782B 39S/PW930 PSU-E HWB WH (910505101645)',
+      ('27S, Rosé 2200 K, HWB 36°, front glass, on/off, white',): 'RS782B 27S/ROSE PSU-E HWB FG WH (910505101647)',
+      ('27S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS782B 27S/FMT PSU-E HWB FG WH (910505101648)',
+      ('39S, Champagne 2700 K, HWB 36°, front glass, on/off, white',): 'RS782B 39S/CH PSU-E HWB FG WH (910505101649)',
+      ('49S, 2700 K, VWB 60°, on/off, silver',): 'RS782B 49S/827 PSU-E VWB SI (910505101651)',
+      ('49S, 3000 K, WB 36°, on/off, white',): 'RS782B 49S/830 PSU-E WB WH (910505101652)',
+      ('49S, 4000 K, WB 36°, on/off, white',): 'RS782B 49S/840 PSU-E WB WH (910505101653)',
+      ('49S, 3000 K CRI 90, OVL-H 20° x 68°, on/off, white',): 'RS782B 49S/930 PSU-E OVL-H WH (910505101654)',
+      ('49S, 3000 K PW930, WB 36°, on/off, white',): 'RS782B 49S/PW930 PSU-E WB WH (910505101655)'},
+     'RS782B 39S/830 PSU-E MB WH (910505101640)')
