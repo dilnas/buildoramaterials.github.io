@@ -2970,4 +2970,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Uni Posttop Classic BDP400, 30 to 80 W, IP66',
   'sizes': '425 x 425 mm, height 827 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-fwc-led-wall-light-bwc110-bwc120-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'FWC LED BWC110 and BWC120, 9 or 16 W, IP54',
+  'sizes': 'BWC110: 242 mm wide, 136 mm; BWC120: 282 mm wide, 178 mm',
   'standards': 'CE mark (stated by the maker)'}]

@@ -12262,3 +12262,16 @@ _add('philips-uni-posttop-classic-led-lantern-bdp400', ['Power', 'Light colour',
       ('80 W', '4000 K', 'TS', 'DALI, 7-pole socket'): 'BDP400 LED NW 220V 80W TS PSD P7 9005 (911401700064)',
       ('80 W', '4000 K', 'TS', 'On/off'): 'BDP400 LED NW 220V 80W TS PSU 9005 (911401700054)'},
      'BDP400 LED WW 220V 30W TA PSU 9005 (911401799833)')
+
+# Batch bwc110
+# Philips-BWC110-leaflet.pdf, order code tables.
+_add('philips-fwc-led-wall-light-bwc110-bwc120', ['Type', 'Colour', 'Photocell'],
+     {('9 W, 900 lm', 'White', 'Without photocell'): 'BWC110 LED9-/830 PSU II WH (910500454097)',
+      ('9 W, 900 lm', 'White', 'With photocell'): 'BWC110 LED9-/830 PSU II WH PH (910500454098)',
+      ('9 W, 900 lm', 'Black', 'Without photocell'): 'BWC110 LED9-/830 PSU II BK (910500454099)',
+      ('9 W, 900 lm', 'Black', 'With photocell'): 'BWC110 LED9-/830 PSU II BK PH (910500454101)',
+      ('16 W, 1800 lm', 'White', 'Without photocell'): 'BWC120 LED18-/830 PSU II WH (910500454102)',
+      ('16 W, 1800 lm', 'White', 'With photocell'): 'BWC120 LED18-/830 PSU II WH PH (910500454103)',
+      ('16 W, 1800 lm', 'Black', 'Without photocell'): 'BWC120 LED18-/830 PSU II BK (910500454104)',
+      ('16 W, 1800 lm', 'Black', 'With photocell'): 'BWC120 LED18-/830 PSU II BK PH (910500454105)'},
+     'BWC110 LED9-/830 PSU II WH (910500454097)')

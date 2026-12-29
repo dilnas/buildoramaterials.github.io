@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BWC110
+PHOTOS["philips-fwc-led-wall-light-bwc110-bwc120"] = {('Colour', 'White'): 'assets/images/products/extra/philips-fwc-led-wall-light-bwc110-bwc120-bwc110-t0.webp', ('Colour', 'Black'): 'assets/images/products/extra/philips-fwc-led-wall-light-bwc110-bwc120-bwc110-t1.webp'}
 # Philips photos of BVP231
 PHOTOS["philips-smartbright-led-floodlight-max-bvp231-bvp233"] = {('Type', 'BVP231, 300 W, 36000 lm'): 'assets/images/products/extra/philips-smartbright-led-floodlight-max-bvp231-bvp233-bvp231-t0.webp', ('Type', 'BVP232, 400 W, 48000 lm'): 'assets/images/products/extra/philips-smartbright-led-floodlight-max-bvp231-bvp233-bvp231-t1.webp', ('Type', 'BVP233, 500 W, 60000 lm'): 'assets/images/products/extra/philips-smartbright-led-floodlight-max-bvp231-bvp233-bvp231-t2.webp'}
 # Philips photos of BWP420
