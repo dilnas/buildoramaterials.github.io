@@ -12069,3 +12069,15 @@ _add('philips-greenperform-waterproof-5-wt178c', ['Type', 'Light colour'],
       ('1500 mm, 56.5 W', '5000 K'): 'WT178C LED87S/850 PSU L1500 (911401555346)',
       ('1500 mm, 56.5 W', '6500 K'): 'WT178C LED87S/865 PSU L1500 (911401555446)'},
      'WT178C LED54S/840 PSU L1200 (911401554446)')
+
+# Batch wt158c
+# Philips-WT158C-leaflet.pdf, order code tables.
+_add('philips-greenup-waterproof-wt158c', ['Type', 'Light colour', 'Version'],
+     {('600 mm, 15 W', '4000 K', 'Standard'): 'WT158C LED18S/840 PSU L600 GM (911401895380)',
+      ('600 mm, 15 W', '6500 K', 'Standard'): 'WT158C LED18S/865 PSU L600 GM (911401895980)',
+      ('1200 mm, 30 W', '4000 K', 'Standard'): 'WT158C LED36S/840 PSU L1200 GM (911401895580)',
+      ('1200 mm, 30 W', '6500 K', 'Standard'): 'WT158C LED36S/865 PSU L1200 GM (911401896180)',
+      ('1200 mm, 30 W', '6500 K', 'TW1 type'): 'WT158C LED36S/865 PSU TW1 L1200 GM (911401896280)',
+      ('1500 mm, 46 W', '4000 K', 'Standard'): 'WT158C LED56S/840 PSU L1500 GM (911401895780)',
+      ('1500 mm, 46 W', '6500 K', 'Standard'): 'WT158C LED56S/865 PSU L1500 GM (911401896380)'},
+     'WT158C LED36S/840 PSU L1200 GM (911401895580)')

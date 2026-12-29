@@ -15899,7 +15899,43 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             '5000 K is made as LED54S, LED64S and LED87S. The 5000 K LED43S (911401559646) is not offered: its light colour is printed as 6500 K.',
             'The lifetime is given at 25 °C. Ask for the value at the site temperature.',
             'The drawings give lengths of 640, 1,205 and 1,505 mm.'],
-  'applications': ['Parking garages, warehouses and factories.']}]
+  'applications': ['Parking garages, warehouses and factories.']},
+ {'slug': 'philips-greenup-waterproof-wt158c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips GreenUp Waterproof WT158C, 15 to 46 W',
+  'seo_title': 'Philips GreenUp WT158C LED Waterproof Light IP66 | Buildora',
+  'detail': '1800 to 5600 lm, 120 lm/W, IP66, IK08, 4000 or 6500 K',
+  'description': 'IP66, IK08 LED batten with opal polycarbonate cover, 600, 1200 or 1500 mm, 4000 or 6500 K, Class II, for industry and indoor car parks.',
+  'specs': ['LED18S, L600: 1,800 lm, 15 W, 611 mm long, 0.380 kg',
+            'LED36S, L1200: 3,600 lm, 30 W, 1,201 mm long, 0.750 kg',
+            'LED56S, L1500: 5,600 lm, 46 W, 1,501 mm long, 0.950 kg',
+            'Efficacy: 120 lm/W',
+            'Light colour: 4000 or 6500 K, CRI above 80',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.9',
+            'Dimming: Not dimmable',
+            'Protection: IP66, IK08, Class II',
+            'Ambient temperature: -20 to +45 °C',
+            'Section: 90 x 69 mm',
+            'Cover: Polycarbonate, opal',
+            'Mounting: Surface or suspended',
+            'Lifetime: 50,000 hours L70',
+            'Light output tolerance: ±10 %'],
+  'standards': ['None printed: the leaflet states CE mark: No'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 45 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Use indoors, and in covered car parks only with the maker's written approval for the site temperature.",
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
+            'The GM types are offered. The leaflet also lists GC types.',
+            'The LED25S GM type (911401896580) is not offered: its name says 1200 mm and its datasheet prints 1,501 mm.',
+            'The TW1 type is 1,258 mm long and weighs 0.800 kg. Of the GM types, only the 1200 mm, 6500 K one is made as TW1. The leaflet does not explain TW1: ask the '
+            'maker.'],
+  'applications': ['Industry, corridors, walkways and indoor car parks.']}]
 
 
 def page_products():

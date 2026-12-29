@@ -2900,4 +2900,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenPerform Waterproof +5 WT178C, 15 to 56.5 W, IP66',
   'sizes': '600, 1200 and 1500 mm; 3000 to 6500 K',
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-greenup-waterproof-wt158c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenUp Waterproof WT158C, 15 to 46 W, IP66',
+  'sizes': '600, 1200 and 1500 mm; 4000 or 6500 K',
   'standards': 'CE mark: No (as printed)'}]

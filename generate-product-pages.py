@@ -66,7 +66,7 @@ BLOG_GUIDE_BY_SLUG = {
 # ---------------------------------------------------------------------------
 # Sanity checks — fail loudly before writing anything
 # ---------------------------------------------------------------------------
-assert len(PRODUCTS) == 2187, f"Expected 2187 products, found {len(PRODUCTS)}"
+assert len(PRODUCTS) == 2188, f"Expected 2188 products, found {len(PRODUCTS)}"
 slugs = [p["slug"] for p in PRODUCTS]
 assert len(slugs) == len(set(slugs)), "Duplicate slugs found"
 for p in PRODUCTS:
