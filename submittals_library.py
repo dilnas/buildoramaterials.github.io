@@ -2990,4 +2990,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright G3 LED Floodlight BVP151, 10 to 300 W, IP65',
   'sizes': '10 W: 110 x 79 mm to 200 W: 474 x 336 mm; 250 and 300 W: see the drawings',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-coreline-fastset-led-batten-sm155c-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine FastSet SM155C, 602 to 1440 mm, IP44',
+  'sizes': '602, 1160 or 1440 mm long, 163 mm wide, 67 mm high',
+  'standards': 'CE mark (stated by the maker)'}]

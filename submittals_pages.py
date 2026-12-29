@@ -16531,7 +16531,42 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
             'The leaflet lists 50 to 300 W types under two order codes, ending GM and CN. The page offers the GM codes.',
             'The cable joint of the flying leads must have the same IP rating as the place needs.'],
-  'applications': ['Warehouses, billboards, parking areas and landscape, within the printed temperature.']}]
+  'applications': ['Warehouses, billboards, parking areas and landscape, within the printed temperature.']},
+ {'slug': 'philips-coreline-fastset-led-batten-sm155c',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips CoreLine FastSet LED Batten SM155C',
+  'seo_title': 'Philips CoreLine FastSet LED Batten SM155C | Buildora',
+  'detail': '602 to 1440 mm, up to 6000 lm, IP44, white',
+  'description': 'Surface LED batten, 602 to 1440 mm, up to 6,000 lm, IP44, IK06, on/off, DALI or wireless.',
+  'specs': ['602 mm: On/off 1,700 to 2,600 lm; wireless 2,600 lm',
+            '1160 mm: 3,000 to 4,800 lm; one-output types 4,800 lm',
+            '1440 mm: 3,700 to 6,000 lm; one-output types 6,000 lm',
+            'Light colour: 3000/4000 K by switch, or 4000 K; CRI above 80',
+            'Beam: 110°, opal cover',
+            'Dimming: PSU: none; PSED: DALI; WIA: wireless (Interact Ready)',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.95 (PSU); 0.9 (PSED, WIA)',
+            'Protection: IP20/44, IK06, Class I',
+            'Ambient temperature: -20 to +45 °C',
+            'Housing, cover: White steel, polycarbonate',
+            'Lifetime: 50,000 hours L80',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'ENEC mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 45 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Use indoors, and in covered car parks only with the maker's written approval for the site temperature.",
+            'Power factor: the printed values, 0.95 and 0.9, are within the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for 0.9 in the power '
+            'factor correction.',
+            'The light output and power of the All-in types depend on the switch setting. Set them before handover and write the setting in the as-built documents.',
+            'The DALI types (PSED) are for central DC emergency supply. The other types print Central Emergency: No.',
+            'The datasheets print IP20/44. Ask the maker how the unit must be mounted to reach IP44.'],
+  'applications': ['Staircases, laundry rooms, corridors, schools and offices.']}]
 
 
 def page_products():

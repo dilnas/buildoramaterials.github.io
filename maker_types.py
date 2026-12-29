@@ -12335,3 +12335,18 @@ _add('philips-smartbright-g3-led-floodlight-bvp151', ['Power', 'Light colour'],
       ('300 W', '4000 K'): 'BVP151 LED360/NW PSU 300W SWB G3 GM (911401839287)',
       ('300 W', '6500 K'): 'BVP151 LED360/CW PSU 300W SWB G3 GM (911401831087)'},
      'BVP151 LED120/CW PSU 100W SWB G3 GM (911401866286)')
+
+# Batch sm155c
+# Philips-SM155C-leaflet.pdf, order code tables.
+_add('philips-coreline-fastset-led-batten-sm155c', ['Length', 'Version'],
+     {('602 mm', 'On/off, settable lm and K'): 'SM155C 17_26S/830_840 PSU TW3 PI5 L602 (911401841385)',
+      ('602 mm', 'Wireless, settable K'): 'SM155C 26S/830_840 WIA TW3 PI5 L602 (911401803487)',
+      ('1160 mm', 'DALI, settable lm and K'): 'SM155C 30_48S/830_840 PSED TW1 PI5 L1160 (911401803587)',
+      ('1160 mm', 'On/off, 4000 K'): 'SM155C 48S/840 PSU TW3 PI5 L1160 (911401841185)',
+      ('1160 mm', 'On/off, settable lm and K'): 'SM155C 30_48S/830_840 PSU TW3 PI5 L1160 (911401841485)',
+      ('1160 mm', 'Wireless, settable K'): 'SM155C 48S/830_840 WIA TW3 PI5 L1160 (911401803287)',
+      ('1440 mm', 'DALI, settable lm and K'): 'SM155C 37_60S/830_840 PSED TW1 PI5 L1440 (911401803687)',
+      ('1440 mm', 'On/off, 4000 K'): 'SM155C 60S/840 PSU TW3 PI5 L1440 (911401841285)',
+      ('1440 mm', 'On/off, settable lm and K'): 'SM155C 37_60S/830_840 PSU TW3 PI5 L1440 (911401841585)',
+      ('1440 mm', 'Wireless, settable K'): 'SM155C 60S/830_840 WIA TW3 PI5 L1440 (911401803387)'},
+     'SM155C 30_48S/830_840 PSU TW3 PI5 L1160 (911401841485)')
