@@ -12438,3 +12438,26 @@ _add('philips-greenspace-linear-accent-rs386b-sm386c', ['Type', 'Light colour an
       ('SM386C surface, 1150 lm, black', '4000 K, wide', 'On/off'): 'SM386C S10 P20 940 PSU WB BK (911401518502)',
       ('SM386C surface, 1150 lm, white', '4000 K, wide', 'On/off'): 'SM386C S10 P20 940 PSU WB WH (911401517802)'},
      'RS386B S10 P20 940 PSU-E WB WH (911401512202)')
+
+# Batch dn610c
+# Philips-DN610C-leaflet.pdf, order code tables.
+_add('philips-luxspace-compact-cylinder-downlight-dn610c-dn610p', ['Mounting and housing', 'Light output', 'Reflector'],
+     {('Surface, black', '20S, about 2000 lm', 'High gloss'): 'DN610C 20S/840UE PSU-E C BK (910505104879)',
+      ('Surface, black', '20S, about 2000 lm', 'Black'): 'DN610C 20S/840 PSU-E BKR BK (910505104880)',
+      ('Surface, white', '20S, about 2000 lm', 'High gloss'): 'DN610C 20S/840UE PSU-E C WH (910505104870)',
+      ('Surface, white', '20S, about 2000 lm', 'Black'): 'DN610C 20S/840 PSU-E BKR WH (910505104874)',
+      ('Surface, white', '20S, about 2000 lm', 'Faded lines'): 'DN610C 20S/840UE PSU-E FLR WH (910505104871)',
+      ('Surface, white', '20S, about 2000 lm', 'High gloss, clear glass'): 'DN610C 20S/840UE PSU-E C WH PG (910505104877)',
+      ('Surface, white', '20S, about 2000 lm', 'High gloss, opal glass'): 'DN610C 20S/840UE PSU-E C WH PGO (910505104878)',
+      ('Surface, white', '20S, about 2000 lm', 'Matte'): 'DN610C 20S/840 PSU-E M WH (910505104873)',
+      ('Surface, white', '20S, about 2000 lm', 'White'): 'DN610C 20S/840UE PSU-E WR WH (910505104872)',
+      ('Surface, white', '40S, 4200 lm', 'High gloss'): 'DN610C 40S/840UE PSU-E C WH (910505104875)',
+      ('Surface, white', '60S, 5900 lm', 'High gloss'): 'DN610C 60S/840UE PSU-E C WH (910505104876)',
+      ('Suspended, black', '20S, about 2000 lm', 'High gloss'): 'DN610P 20S/840UE PSU-E C BK (910505104885)',
+      ('Suspended, black', '20S, about 2000 lm', 'Black'): 'DN610P 20S/840 PSU-E BKR BK (910505104886)',
+      ('Suspended, grey', '20S, about 2000 lm', 'High gloss'): 'DN610P 20S/840UE PSU-E C SI (910505104887)',
+      ('Suspended, white', '20S, about 2000 lm', 'High gloss'): 'DN610P 20S/840UE PSU-E C WH (910505104882)',
+      ('Suspended, white', '20S, about 2000 lm', 'High gloss, clear glass'): 'DN610P 20S/840UE PSU-E C WH PG (910505104883)',
+      ('Suspended, white', '20S, about 2000 lm', 'High gloss, opal glass'): 'DN610P 20S/840UE PSU-E C WH PGO (910505104884)',
+      ('Suspended, white', '20S, about 2000 lm', 'White'): 'DN610P 20S/840UE PSU-E WR WH (910505104881)'},
+     'DN610C 20S/840UE PSU-E C WH (910505104870)')

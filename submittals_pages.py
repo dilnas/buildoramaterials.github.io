@@ -16745,7 +16745,44 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'light output and the power.',
             'The leaflet does not print the beam angles in degrees, the ceiling opening or the lifetime. Ask for them before the ceiling is cut.',
             'The narrow and medium beams are listed only for one 3500 K type each.'],
-  'applications': ['Open offices, shops, meeting rooms and hotels.']}]
+  'applications': ['Open offices, shops, meeting rooms and hotels.']},
+ {'slug': 'philips-luxspace-compact-cylinder-downlight-dn610c-dn610p',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips LuxSpace Compact Cylinder Downlight DN610C, DN610P',
+  'seo_title': 'Philips LuxSpace Compact Light DN610C, DN610P | Buildora',
+  'detail': '1850 to 5900 lm, surface or suspended, UGR 19, 4000 K',
+  'description': 'Surface or suspended LED cylinder downlight, 200 mm wide, 1,850 to 5,900 lm, 4000 K, UGR 19, white, black or grey.',
+  'specs': ['20S, high gloss or faded lines: 2,000 lm, 10.8 W',
+            '20S, white reflector: 1,850 lm, 10.8 W',
+            '20S, matte reflector: 2,100 lm, 18 W',
+            '20S, black reflector: 2,200 lm, 23 W',
+            '40S, high gloss: 4,200 lm, 25 W',
+            '60S, high gloss: 5,900 lm, 37 W',
+            'Light colour: 4000 K, CRI above 80',
+            'Glare: UGR 19',
+            'Dimming: None',
+            'Supply: 220-240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: +10 to +35 °C',
+            'Lifetime: 50,000 hours L90',
+            'Weight: 1.100 kg'],
+  'standards': ['CE mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Page 2 of the leaflet names an IP54 front face for the glass covers PG and PGO. The datasheets of these types print IP20. Ask the maker before you use them '
+            'where IP54 is specified.',
+            'The datasheets print the housing colour White for every type. The type names and the photos show black (BK) and grey (SI) as well.',
+            'The matte and black reflectors need 18 W and 23 W for about the same light output as the 10.8 W types.'],
+  'applications': ['Offices, shops, hospitals, hotels, airports and atriums.']}]
 
 
 def page_products():

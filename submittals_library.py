@@ -3020,4 +3020,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Linear Accent RS386B and SM386C, 575 or 1,150 lm',
   'sizes': 'RS386B S5: 147 x 45 mm; RS386B S10: 280 x 45 mm; SM386C S10: 270 x 35 x 85 mm',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-luxspace-compact-cylinder-downlight-dn610c-dn610p-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace Compact DN610C (surface) and DN610P (suspended)',
+  'sizes': 'Ø200 mm, height 230 mm',
+  'standards': 'CE mark (stated by the maker)'}]
