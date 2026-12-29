@@ -394,7 +394,7 @@ def write_search_index():
     for r in gap.items():
         title = CATEGORIES[r["category"]]["title"]
         if not r["page"]:
-            rows.append([r["name"], f"all-products.html#{gap.item_id(r['name'])}", title, "", "assets/images/photo-on-request.svg"])
+            rows.append([r["name"], f"all-products.html#{gap.item_id(r['name'])}", title, "", "assets/images/photo-on-request.svg?v=2"])
         elif r["name"] in RANGE_ITEMS:
             p = by_slug[r["page"]]
             rows.append([r["name"], f"products/{p['slug']}.html", title, ", ".join(display_brands(p)), card_img(p)])
