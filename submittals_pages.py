@@ -16143,7 +16143,41 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The beam angle in degrees is not printed. Ask for the light distribution of the ordered type.',
             'The leaflet text names 1-10 V and triac dimming. The order table has fixed output and two DALI types.',
             'The leaflet does not say if the driver is in the pack. Ask before ordering.'],
-  'applications': ['Shops, fashion stores and hotels: accent light on goods and walls.']}]
+  'applications': ['Shops, fashion stores and hotels: accent light on goods and walls.']},
+ {'slug': 'philips-roadflair-eco-led-street-light-brp490',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips RoadFlair ECO LED Street Light BRP490, 30 to 120 W',
+  'seo_title': 'Philips RoadFlair ECO LED Street Light BRP490 | Buildora',
+  'detail': 'up to 18,700 lm, IP66, IK08, 3000 or 4000 K',
+  'description': 'IP66, IK08 LED street light for 40 to 60 mm side entry, 4,700 to 18,700 lm, 3000 or 4000 K, with or without 1-10 V dimming.',
+  'specs': ['BRP490, 30 / 50 / 70 W: 4,700 to 9,900 lm',
+            'BRP490L, 80 / 100 / 120 W: 12,000 to 18,700 lm',
+            'Light colour: 3000 K (WW) or 4000 K (NW), CRI 70',
+            'Dimming: PSA: 1-10 V; PSRD: not dimmable',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.95',
+            'Protection: IP66, IK08, Class I',
+            'Ambient temperature: -40 to +50 °C',
+            'Mounting: Side entry, 40 to 60 mm',
+            'Housing, cover: Die-cast aluminium, RAL 7040; UV-resistant polycarbonate',
+            'Weight: BRP490 1.790 or 1.915 kg; BRP490L 2.690 or 2.790 kg',
+            'Lifetime: 100,000 hours',
+            'Light output tolerance: ±7 %'],
+  'standards': ['CE mark (stated by the maker)', 'IECEE CB and CQC (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 50 °C, leaves no margin above 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the '
+            "Northern Emirates (FEWA 2020). Get the maker's confirmation for places that get hotter.",
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating, IP66, is higher.',
+            'Power factor: the printed value, 0.95, is between the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021).',
+            "P5 types are higher: 151 mm (BRP490) or 132 mm (BRP490L) in place of about 104 mm. The maker's pictures show a round black cap on top of the P5 types. The "
+            'leaflet does not explain P5: ask the maker what it includes.',
+            'The leaflet does not print surge protection. Ask for the value for road lighting.',
+            'The leaflet text names 2200, 2700 and 5700 K. The order table has 3000 and 4000 K.',
+            'The leaflet gives the lifetime without the ambient temperature. Ask for the value at the site temperature.'],
+  'applications': ['Pedestrian and residential roads, highways and interchanges.']}]
 
 
 def page_products():

@@ -2935,4 +2935,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'GreenSpace Accent Elbow RS305B, recessed LED spotlight',
   'sizes': 'P6, P9 and P12',
-  'standards': 'CE mark: No (as printed)'}]
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-roadflair-eco-led-street-light-brp490-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'RoadFlair ECO BRP490 and BRP490L, 30 to 120 W, IP66',
+  'sizes': 'BRP490 420 mm, 30 to 70 W; BRP490L 543 mm, 80 to 120 W',
+  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'}]
