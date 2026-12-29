@@ -3035,4 +3035,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'LuxSpace Accent Performance Elbow RS782B, 2,800 to 5,200 lm',
   'sizes': 'Ø167 mm, 130 mm high and 180 mm deep in the drawing',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-coreline-highbay-gen5-by120p-by122x-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'CoreLine Highbay Gen5 BY120P, BY121P, BY122P and BY122X, IP65',
+  'sizes': 'Ø290 mm (BY120P), Ø330 mm (BY121P), Ø393 mm (BY122P, BY122X)',
   'standards': 'CE mark (stated by the maker)'}]

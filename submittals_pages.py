@@ -16859,7 +16859,48 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The first pages name 6,000 lm. The order table ends at 5,200 lm.',
             'The datasheets print an overall height of 180 mm; in the drawing 180 mm is the depth and 130 mm the height. Plan the ceiling void with the free height of '
             '265 mm.'],
-  'applications': ['Convenience stores, supermarkets, offices and hotels.']}]
+  'applications': ['Convenience stores, supermarkets, offices and hotels.']},
+ {'slug': 'philips-coreline-highbay-gen5-by120p-by122x',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips CoreLine Highbay Gen5 BY120P to BY122X',
+  'seo_title': 'Philips CoreLine Highbay Gen5 BY120P to BY122X | Buildora',
+  'detail': '63 to 190 W, up to 31,000 lm, IP65, 55° or 85° beam',
+  'description': 'IP65 LED highbay, 10,500 to 31,000 lm, 4000 or 6500 K, 55° or 85° beam, on/off, DALI or wireless.',
+  'specs': ['BY120P, on/off: 10,500 lm, 63 W; 15,000 lm, 88 W; 1.990 kg',
+            'BY121P, on/off: 20,500 lm, 121 W; 2.690 kg',
+            'BY122P, on/off: 25,000 lm, 144 W; 31,000 lm, 181 W',
+            'BY121P, DALI: 10,500 / 15,000 / 20,500 lm; 69 / 93 / 126 W',
+            'BY122P, DALI: 25,000 / 31,000 lm; 154 / 190 W; 6.290 kg',
+            'BY122X, wireless: 10,500 / 20,500 / 25,000 / 31,000 lm; 69 / 122 / 147 / 182 W',
+            'Weight, BY122X: 6.600 kg (LED250S)',
+            'Light colour: 4000 K or 6500 K, CRI above 80',
+            'Beam, glare: NB 55°, UGR 22; WB 85°, UGR 25',
+            'Supply, power factor: 220 to 240 V, 50 or 60 Hz; 0.95',
+            'Protection: IP65, Class I, IK08 (BY122X: IK05)',
+            'Ambient temperature: -30 to +50 °C',
+            'Housing: Die-cast aluminium, grey',
+            'Lifetime: 50,000 hours L85, 100,000 hours L75',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)',
+                'ENEC mark (stated by the maker)',
+                'Glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 50 °C, leaves no margin above 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the '
+            "Northern Emirates (FEWA 2020). Get the maker's confirmation for places that get hotter. Heat collects under the roof, so check the temperature at mounting "
+            'height.',
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating is IP65, but the leaflet names '
+            'indoor halls only.',
+            'Power factor: the printed value, 0.95, is between the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021).',
+            'The light output is printed for a performance temperature (Tq) of 35 °C. Ask for the value and the lifetime at the temperature under the roof.',
+            'BY122X has a movement and daylight sensor (SNH210) and needs an Interact system, which is not part of the luminaire.',
+            'The number of luminaires on one circuit breaker is limited by the inrush current: the datasheet of the type prints it for 16 A type B.',
+            'Pages 10 to 12 of the leaflet hold only polar diagrams and are left out here. Ask for the photometric files for the lighting calculation.',
+            'The light source cannot be replaced (stated by the maker).'],
+  'applications': ['Factories, warehouses, logistics centres, exhibition halls and high lounges.']}]
 
 
 def page_products():
