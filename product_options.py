@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BN016C
+PHOTOS["philips-essential-smartbright-t8-batten-bn016c-g2"] = {('Length', '600 mm, 8 W'): 'assets/images/products/extra/philips-essential-smartbright-t8-batten-bn016c-g2-bn016c-t0.webp', ('Length', '1200 mm, 16 W'): 'assets/images/products/extra/philips-essential-smartbright-t8-batten-bn016c-g2-bn016c-t1.webp'}
 # Philips photos of BN005C
 PHOTOS["philips-essential-smartbright-wide-batten-bn005c"] = {('Length', '600 mm, 20 W'): 'assets/images/products/extra/philips-essential-smartbright-wide-batten-bn005c-bn005c-t0.webp', ('Length', '1200 mm, 40 W'): 'assets/images/products/extra/philips-essential-smartbright-wide-batten-bn005c-bn005c-t1.webp'}
 # Philips photos of WT045C

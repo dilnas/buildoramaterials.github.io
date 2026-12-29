@@ -11936,3 +11936,14 @@ _add('philips-essential-smartbright-wide-batten-bn005c', ['Length', 'Light colou
       ('1200 mm, 40 W', '4000 K'): 'BN005C LED40/NW L1200 PSU GM (911401899484)',
       ('1200 mm, 40 W', '6500 K'): 'BN005C LED40/CW L1200 PSU GM (911401899584)'},
      'BN005C LED40/NW L1200 PSU GM (911401899484)')
+
+# Batch bn016c
+# Philips-BN016C-G2-leaflet.pdf, order code tables.
+_add('philips-essential-smartbright-t8-batten-bn016c-g2', ['Length', 'Light colour'],
+     {('600 mm, 8 W', '3000 K'): 'BN016C LED8/WW L600 GM G2 (911401892981)',
+      ('600 mm, 8 W', '4000 K'): 'BN016C LED8/NW L600 GM G2 (911401893081)',
+      ('600 mm, 8 W', '6500 K'): 'BN016C LED8/CW L600 GM G2 (911401893181)',
+      ('1200 mm, 16 W', '3000 K'): 'BN016C LED16/WW L1200 GM G2 (911401893281)',
+      ('1200 mm, 16 W', '4000 K'): 'BN016C LED16/NW L1200 GM G2 (911401893381)',
+      ('1200 mm, 16 W', '6500 K'): 'BN016C LED16/CW L1200 GM G2 (911401893481)'},
+     'BN016C LED16/NW L1200 GM G2 (911401893381)')

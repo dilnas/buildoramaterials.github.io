@@ -15575,7 +15575,41 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The LA types of the same leaflet are made for 120 and 240 V and are not offered.',
             'The 600 mm type in 3000 K (911401899084) is not offered: its printed light output does not match its efficacy and power.',
             'The lifetime is given at 25 °C. Ask for the value at the site temperature.'],
-  'applications': ['Shops, stores, service rooms and hotel back areas.']}]
+  'applications': ['Shops, stores, service rooms and hotel back areas.']},
+ {'slug': 'philips-essential-smartbright-t8-batten-bn016c-g2',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips Essential Smartbright T8 Batten BN016C G2, 8 and 16 W',
+  'seo_title': 'Philips BN016C G2 LED T8 Batten 8W and 16W | Buildora',
+  'detail': '600 or 1200 mm, 100 lm/W, 3 light colours, IP20',
+  'description': 'Slim one-piece LED batten, 600 or 1200 mm, 100 lm/W, 3000, 4000 or 6500 K, for surface or suspended mounting in homes, hotels and offices.',
+  'specs': ['LED8, L600: 800 lm, 8 W, 574 mm long, 0.083 kg',
+            'LED16, L1200: 1,600 lm, 16 W, 1,174 mm long, 0.142 kg',
+            'Efficacy: 100 lm/W',
+            'Light colour: 3000 K (WW), 4000 K (NW) or 6500 K (CW)',
+            'Colour rendering: Above 70',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.5',
+            'Dimming: Not dimmable',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: -20 to +40 °C',
+            'Section: 35.7 x 28.4 mm',
+            'Mounting: Surface or suspended',
+            'Lifetime: 15,000 hours L70/B50',
+            'Light output tolerance: ±10 %'],
+  'standards': ['None printed: the leaflet states CE mark: No'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value, 0.5, is below 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Plan power '
+            'factor correction for the circuit, or choose a range with 0.9.',
+            'The leaflet prints CE mark: No. If the specification asks for CE or ENEC, choose another range.',
+            'The GM types are offered. The leaflet lists four more types without GM in the name, in 4000 and 6500 K only.',
+            'The colour rendering is above 70. Check this where the specification asks for 80.',
+            'The mounting accessories are in the pack, as the maker states.'],
+  'applications': ['Homes, hotels and offices.']}]
 
 
 def page_products():

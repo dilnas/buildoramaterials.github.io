@@ -2855,4 +2855,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Essential Smartbright Wide Batten BN005C, 20 and 40 W',
   'sizes': '600 mm, 20 W; 1200 mm, 40 W',
+  'standards': 'CE mark: No (as printed)'},
+ {'file': 'philips-essential-smartbright-t8-batten-bn016c-g2-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Essential Smartbright T8 Batten BN016C G2, 8 and 16 W',
+  'sizes': '600 mm, 8 W; 1200 mm, 16 W',
   'standards': 'CE mark: No (as printed)'}]
