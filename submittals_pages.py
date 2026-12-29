@@ -16566,7 +16566,41 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The light output and power of the All-in types depend on the switch setting. Set them before handover and write the setting in the as-built documents.',
             'The DALI types (PSED) are for central DC emergency supply. The other types print Central Emergency: No.',
             'The datasheets print IP20/44. Ask the maker how the unit must be mounted to reach IP44.'],
-  'applications': ['Staircases, laundry rooms, corridors, schools and offices.']}]
+  'applications': ['Staircases, laundry rooms, corridors, schools and offices.']},
+ {'slug': 'philips-greenspace-accent-gridlight-gen2-gd351b-gd352b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips GreenSpace Accent Gridlight Gen2 GD351B, GD352B',
+  'seo_title': 'Philips Accent Gridlight Gen2 GD351B, GD352B | Buildora',
+  'detail': '1 or 2 spots, 19.6 to 64 W, up to 8400 lm, 24° or 36°',
+  'description': 'Recessed LED gridlight with one or two spots, 2,700 to 8,400 lm, 24° or 36° beam, on/off, DALI or wireless.',
+  'specs': ['GD351B, 1 spot: 2,700 to 4,200 lm, 19.6 to 32 W',
+            'GD352B, 2 spots: 5,400 to 8,400 lm, 39.5 to 64 W',
+            'Light colour: 2700, 3000 or 4000 K; CRI above 80 or above 90',
+            'Beam: WB 36°, MB 24°',
+            'Tilt, rotation: 30°, 355°',
+            'Dimming: PSU-E: none; DIA-E: DALI to 1 %; WIA-E: wireless to 10 %',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP20, IK02, Class II',
+            'Ambient temperature: +10 to +35 °C',
+            'Ceiling opening: 154 x 154 mm or 154 x 304 mm',
+            'Colour: White or black',
+            'Lifetime: 50,000 hours L90; PC930 types L85',
+            'Weight: 1.000 kg (printed for both sizes)'],
+  'standards': ['CE mark (stated by the maker)', 'ENEC mark (stated by the maker)', 'Glow wire test 650 °C, 30 s (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms, and check the heat in the ceiling void.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The leaflet says that the light output is measured without front glass and falls by 3.5 % with it. The FG types have a front glass.',
+            "Install the luminaire out of arm's reach and switch it off before maintenance (leaflet page 2).",
+            'The first page names a version with three spots. The order table has only one and two spots.'],
+  'applications': ['Fashion shops, supermarkets, large shops and shopping malls.']}]
 
 
 def page_products():

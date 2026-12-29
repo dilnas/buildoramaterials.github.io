@@ -12350,3 +12350,20 @@ _add('philips-coreline-fastset-led-batten-sm155c', ['Length', 'Version'],
       ('1440 mm', 'On/off, settable lm and K'): 'SM155C 37_60S/830_840 PSU TW3 PI5 L1440 (911401841585)',
       ('1440 mm', 'Wireless, settable K'): 'SM155C 60S/830_840 WIA TW3 PI5 L1440 (911401803387)'},
      'SM155C 30_48S/830_840 PSU TW3 PI5 L1160 (911401841485)')
+
+# Batch gd350b
+# Philips-GD350B-leaflet.pdf, order code tables.
+_add('philips-greenspace-accent-gridlight-gen2-gd351b-gd352b', ['Housing', 'Light and control'],
+     {('1 spot, black', '3000 K PC930, 36°, DALI'): 'GD351B 27S/PC930 DIA-E WB BK (910505102771)',
+      ('1 spot, black', '3000 K, 24°, wireless'): 'GD351B 39S/830 WIA-E MB BK (910505102773)',
+      ('1 spot, white', '2700 K, 24°, front glass, on/off'): 'GD351B 39S/827 PSU-E MB FG WH (910505102772)',
+      ('1 spot, white', '3000 K PW930, 36°, DALI'): 'GD351B 39S/PW930 DIA-E WB WH (910505102775)',
+      ('1 spot, white', '3000 K, 36°, on/off'): 'GD351B 27S/830 PSU-E WB WH (910505102770)',
+      ('1 spot, white', '4000 K, 24°, front glass, on/off'): 'GD351B 39S/840 PSU-E MB FG WH (910505102774)',
+      ('2 spots, black', '3000 K PC930, 36°, DALI'): 'GD352B 27S/PC930 DIA-E WB BK (910505102777)',
+      ('2 spots, black', '3000 K, 24°, wireless'): 'GD352B 39S/830 WIA-E MB BK (910505102779)',
+      ('2 spots, white', '2700 K, 24°, front glass, on/off'): 'GD352B 39S/827 PSU-E MB FG WH (910505102778)',
+      ('2 spots, white', '3000 K PW930, 36°, DALI'): 'GD352B 39S/PW930 DIA-E WB WH (910505102781)',
+      ('2 spots, white', '3000 K, 36°, on/off'): 'GD352B 27S/830 PSU-E WB WH (910505102776)',
+      ('2 spots, white', '4000 K, 24°, front glass, on/off'): 'GD352B 39S/840 PSU-E MB FG WH (910505102780)'},
+     'GD351B 27S/830 PSU-E WB WH (910505102770)')

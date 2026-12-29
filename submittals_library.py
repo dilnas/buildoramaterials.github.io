@@ -2995,4 +2995,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine FastSet SM155C, 602 to 1440 mm, IP44',
   'sizes': '602, 1160 or 1440 mm long, 163 mm wide, 67 mm high',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenspace-accent-gridlight-gen2-gd351b-gd352b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenSpace Accent Gridlight Gen2 GD351B and GD352B',
+  'sizes': 'GD351B: 174 x 174 x 93 mm; GD352B: 324 x 174 x 93 mm',
   'standards': 'CE mark (stated by the maker)'}]

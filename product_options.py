@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of GD350B
+PHOTOS["philips-greenspace-accent-gridlight-gen2-gd351b-gd352b"] = {('Housing', '1 spot, white'): 'assets/images/products/extra/philips-greenspace-accent-gridlight-gen2-gd351b-gd352b-gd350b-t0.webp', ('Housing', '1 spot, black'): 'assets/images/products/extra/philips-greenspace-accent-gridlight-gen2-gd351b-gd352b-gd350b-t1.webp', ('Housing', '2 spots, white'): 'assets/images/products/extra/philips-greenspace-accent-gridlight-gen2-gd351b-gd352b-gd350b-t2.webp', ('Housing', '2 spots, black'): 'assets/images/products/extra/philips-greenspace-accent-gridlight-gen2-gd351b-gd352b-gd350b-t3.webp'}
 # Philips photos of SM155C
 PHOTOS["philips-coreline-fastset-led-batten-sm155c"] = {('Length', '1160 mm'): 'assets/images/products/extra/philips-coreline-fastset-led-batten-sm155c-sm155c-t1.webp', ('Length', '1440 mm'): 'assets/images/products/extra/philips-coreline-fastset-led-batten-sm155c-sm155c-t2.webp', ('Length', '602 mm'): 'assets/images/products/extra/philips-coreline-fastset-led-batten-sm155c-sm155c-t3.webp'}
 # Philips photos of BVP151
