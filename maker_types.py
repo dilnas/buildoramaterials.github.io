@@ -12573,3 +12573,397 @@ _add('philips-smartbright-all-in-led-floodlight-bvp158', ['Version', 'Power'],
       ('Wide beam with sensor', '50 W'): 'BVP158 LED60/WW_NW_CW PSU 50W SWB MDU GM (911401894286)',
       ('Wide beam with sensor', '70 W'): 'BVP158 LED84/WW_NW_CW PSU 70W SWB MDU GM (911401895286)'},
      'BVP158 LED120/WW_NW_CW PSU 100W SWB GM (911401876286)')
+
+# Batch rs771b
+# Philips-RS771B-leaflet.pdf, order code tables.
+_add('philips-luxspace-accent-compact-adjustable-spot-rs771b', ['Type'],
+     {('17S, 3000 K CRI 90, HWB 36°, on/off, white',): 'RS771B 17S/930 PSU-E HWB WH (910505101566)',
+      ('19S, Rosé 2200 K, HWB 36°, front glass, on/off, white',): 'RS771B 19S/ROSE PSU-E HWB FG WH (910505101570)',
+      ('19S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS771B 19S/FMT PSU-E HWB FG WH (910505101571)',
+      ('20S, 3000 K, NB 16°, on/off, white',): 'RS771B 20S/830 PSU-E NB WH (910505101572)',
+      ('27S, 2700 K, WB 36°, on/off, white',): 'RS771B 27S/827 PSU-E WB WH (910505101573)',
+      ('27S, 3000 K, MB 24°, on/off, white',): 'RS771B 27S/830 PSU-E MB WH (910505101574)',
+      ('27S, 3000 K, HMB 24°, DALI, white',): 'RS771B 27S/830 DIA-VLC-E HMB WH (910505101575)',
+      ('27S, 3000 K, MB 24°, wireless, white',): 'RS771B 27S/830 WIA-E MB WH (910505101576)',
+      ('27S, 4000 K, WB 36°, on/off, white',): 'RS771B 27S/840 PSU-E WB WH (910505101577)',
+      ('27S, 3000 K CRI 90, WB 36°, on/off, black',): 'RS771B 27S/930 PSU-E WB BK (910505101578)',
+      ('27S, 3000 K PW930, HWB 36°, on/off, white',): 'RS771B 27S/PW930 PSU-E HWB WH (910505101579)',
+      ('27S, 3000 K PC930, HWB 36°, on/off, white',): 'RS771B 27S/PC930 PSU-E HWB WH (910505101580)',
+      ('27S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS771B 27S/FMT PSU-E HWB FG WH (910505101582)',
+      ('27S, Champagne 2700 K, HWB 36°, front glass, on/off, white',): 'RS771B 27S/CH PSU-E HWB FG WH (910505101583)',
+      ('27S, Frost 5000 K, HWB 36°, front glass, on/off, white',): 'RS771B 27S/FR PSU-E HWB FG WH (910505101584)',
+      ('39S, 2700 K, WB 36°, on/off, silver',): 'RS771B 39S/827 PSU-E WB SI (910505101585)',
+      ('39S, 3000 K, VWB 60°, on/off, white',): 'RS771B 39S/830 PSU-E VWB WH (910505101586)',
+      ('39S, 4000 K, WB 36°, on/off, white',): 'RS771B 39S/840 PSU-E WB WH (910505101587)',
+      ('39S, 3000 K CRI 90, WB 36°, on/off, white',): 'RS771B 39S/930 PSU-E WB WH (910505101588)',
+      ('39S, 3000 K PW930, WB 36°, on/off, white',): 'RS771B 39S/PW930 PSU-E WB WH (910505101589)',
+      ('49S, 2700 K, HWB 36°, on/off, white',): 'RS771B 49S/827 PSU-E HWB WH (910505101590)',
+      ('49S, 3000 K, HWB 36°, on/off, white',): 'RS771B 49S/830 PSU-E HWB WH (910505101591)',
+      ('49S, 4000 K, HWB 36°, on/off, white',): 'RS771B 49S/840 PSU-E HWB WH (910505101592)',
+      ('49S, 3000 K CRI 90, HWB 36°, on/off, white',): 'RS771B 49S/930 PSU-E HWB WH (910505101593)',
+      ('49S, 3000 K PW930, HWB 36°, on/off, white',): 'RS771B 49S/PW930 PSU-E HWB WH (910505101594)'},
+     'RS771B 27S/830 PSU-E MB WH (910505101574)')
+
+# Batch rs772b
+# Philips-RS772B-leaflet.pdf, order code tables.
+_add('philips-luxspace-accent-compact-elbow-spot-rs772b', ['Type'],
+     {('17S, 3000 K CRI 90, HWB 36°, on/off, white',): 'RS772B 17S/930 PSU-E HWB WH (910505101567)',
+      ('19S, Rosé 2200 K, HWB 36°, front glass, on/off, white',): 'RS772B 19S/ROSE PSU-E HWB FG WH (910505101595)',
+      ('19S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS772B 19S/FMT PSU-E HWB FG WH (910505101596)',
+      ('20S, 3000 K, NB 16°, on/off, white',): 'RS772B 20S/830 PSU-E NB WH (910505101597)',
+      ('27S, 2700 K, WB 36°, on/off, white',): 'RS772B 27S/827 PSU-E WB WH (910505101598)',
+      ('27S, 3000 K, MB 24°, on/off, white',): 'RS772B 27S/830 PSU-E MB WH (910505101599)',
+      ('27S, 3000 K, HMB 24°, DALI, white',): 'RS772B 27S/830 DIA-VLC-E HMB WH (910505101601)',
+      ('27S, 3000 K, MB 24°, wireless, white',): 'RS772B 27S/830 WIA-E MB WH (910505101602)',
+      ('27S, 4000 K, WB 36°, on/off, white',): 'RS772B 27S/840 PSU-E WB WH (910505101603)',
+      ('27S, 3000 K CRI 90, WB 36°, on/off, black',): 'RS772B 27S/930 PSU-E WB BK (910505101604)',
+      ('27S, 3000 K PW930, HWB 36°, on/off, white',): 'RS772B 27S/PW930 PSU-E HWB WH (910505101605)',
+      ('27S, 3000 K PC930, HWB 36°, on/off, white',): 'RS772B 27S/PC930 PSU-E HWB WH (910505101606)',
+      ('27S, Rosé 2200 K, HWB 36°, front glass, on/off, white',): 'RS772B 27S/ROSE PSU-E HWB FG WH (910505101607)',
+      ('27S, Fresh meat 3000 K, HWB 36°, front glass, on/off, white',): 'RS772B 27S/FMT PSU-E HWB FG WH (910505101608)',
+      ('27S, Champagne 2700 K, HWB 36°, front glass, on/off, white',): 'RS772B 27S/CH PSU-E HWB FG WH (910505101609)',
+      ('27S, Frost 5000 K, HWB 36°, front glass, on/off, white',): 'RS772B 27S/FR PSU-E HWB FG WH (910505101610)',
+      ('39S, 2700 K, WB 36°, on/off, silver',): 'RS772B 39S/827 PSU-E WB SI (910505101611)',
+      ('39S, 3000 K, VWB 60°, on/off, white',): 'RS772B 39S/830 PSU-E VWB WH (910505101612)',
+      ('39S, 4000 K, WB 36°, on/off, white',): 'RS772B 39S/840 PSU-E WB WH (910505101613)',
+      ('39S, 3000 K CRI 90, HOVL-H 20° x 68°, on/off, white',): 'RS772B 39S/930 PSU-E HOVL-H WH (910505101614)',
+      ('39S, 3000 K PW930, WB 36°, on/off, white',): 'RS772B 39S/PW930 PSU-E WB WH (910505101615)',
+      ('49S, 2700 K, HWB 36°, on/off, white',): 'RS772B 49S/827 PSU-E HWB WH (910505101616)',
+      ('49S, 3000 K, HWB 36°, on/off, white',): 'RS772B 49S/830 PSU-E HWB WH (910505101617)',
+      ('49S, 4000 K, HWB 36°, on/off, white',): 'RS772B 49S/840 PSU-E HWB WH (910505101618)',
+      ('49S, 3000 K CRI 90, HWB 36°, on/off, white',): 'RS772B 49S/930 PSU-E HWB WH (910505101619)',
+      ('49S, 3000 K PW930, HWB 36°, on/off, white',): 'RS772B 49S/PW930 PSU-E HWB WH (910505101620)'},
+     'RS772B 27S/830 PSU-E MB WH (910505101599)')
+
+# Batch sm150c
+# Philips-SM150C-leaflet.pdf, order code tables.
+_add('philips-fastset-led-batten-sm150c', ['Length', 'Light output'],
+     {('602 mm', '1600 lm, 14 W'): 'SM150C LED15S/840 PSU L602 (911401543091)',
+      ('1160 mm', '3500 lm, 28 W'): 'SM150C LED35S/840 PSU L1160 (911401543191)',
+      ('1160 mm', '6000 lm, 48 W'): 'SM150C LED60S/840 PSU L1160 (911401543291)',
+      ('1440 mm', '3700 lm, 30 W'): 'SM150C LED37S/840 PSU L1440 (911401543391)',
+      ('1440 mm', '5000 lm, 40 W'): 'SM150C LED50S/840 PSU L1440 (911401543491)',
+      ('1440 mm', '8000 lm, 63 W'): 'SM150C LED80S/840 PSU L1440 (911401543591)'},
+     'SM150C LED35S/840 PSU L1160 (911401543191)')
+
+# Batch rc550b
+# Philips-RC550B-leaflet.pdf, order code tables.
+_add('philips-slimbalance-linear-led-light-rc550b-sp550p', ['Model', 'Length', 'Version'],
+     {('RC550B', '1230 mm', '4000 lm, on/off, SD'): 'RC550B LED40S 840 L120 PSU SD GM (911401523141)',
+      ('SM550C', '600 mm', '1250 lm, on/off, CD'): 'SM550C LED12S 840 L60 PSU CD (911401520641)',
+      ('SP550P', '1200 mm', '2500 lm, DALI, CD'): 'SP550P LED25S 840 L120 PSD CD (911401521541)',
+      ('SP550P', '1200 mm', '4000 lm, on/off, CD'): 'SP550P LED40S 840 L120 PSU CD GM (911401524641)',
+      ('SP550P', '1230 mm', '2500 lm, DALI, SD SQ'): 'SP550P LED25S 840 L120 PSD SD SQ (911401529241)',
+      ('SP550P', '1230 mm', '4000 lm, on/off, SD'): 'SP550P LED40S 840 L120 PSU SD GM (911401524141)',
+      ('SP550P', '1555 mm', '4000 lm, DALI, SD'): 'SP550P LED40S 840 L150 PSD SD GM (911401525141)',
+      ('SP550P', '1555 mm', '4000 lm, DALI, SD SQ'): 'SP550P LED40S 840 L150 PSD SD GM SQ (911401530741)',
+      ('SP550P', '1555 mm', '4000 lm, on/off, SD'): 'SP550P LED40S 840 L150 PSU SD GM (911401525041)',
+      ('SP551P', '1230 mm', '4000 lm, on/off, SD'): 'SP551P LED40S 840 L120 PSU SD (911401519341)'},
+     'SP550P LED40S 840 L120 PSU SD GM (911401524141)')
+
+# Batch bds490
+# Philips-BDS490-leaflet.pdf, order code tables.
+_add('philips-citycharm-cordoba-led-post-top-light-bds490', ['Type'],
+     {('12.8 W, 1579.5 lm, 4000 K',): 'BDS490 LED20-/740 I DM GRB DF-S GR CLO S (912300024680)',
+      ('22 W, 2117 lm, 3000 K, 76 mm spigot',): 'BDS490 CG25-/730 II A GR D11 76 (910505017425)',
+      ('33.5 W, 4100 lm, 3000 K, S1F-PCN optic',): 'BDS490 LED50/730 PSU II S1F GR PCN 60 (912300024718)',
+      ('40.5 W, 3900 lm, 3000 K',): 'BDS490 LED50-/830 II DM GRB GR 60 (912300024688)',
+      ('53 W, 5400 lm, 3000 K',): 'BDS490 LED70-/830 II DM GRB GR 60 (912300024689)',
+      ('61 W, 6400 lm, 3000 K',): 'BDS490 LED80-4S/830 PSU I S GRB GR 60 (912300024686)'},
+     'BDS490 LED50-/830 II DM GRB GR 60 (912300024688)')
+
+# Batch bds491
+# Philips-BDS491-leaflet.pdf, order code tables.
+_add('philips-citycharm-cone-led-post-top-light-bds491', ['Type'],
+     {('22 W, 2117 lm, 3000 K',): 'BDS491 CG25-/730 II S GR 60 (910505017432)',
+      ('23.5 W, 2400 lm, 3000 K',): 'BDS491 LED30-/830 II DM GRB GR 60 (912300024693)',
+      ('53 W, 5670 lm, 3000 K',): 'BDS491 LED70-/830 I S GRB GR 60 (912300024687)',
+      ('58 W, 7600 lm, 4000 K',): 'BDS491 LED100-/740 I DM GRB DF-S GR CLO (912300024684)'},
+     'BDS491 LED70-/830 I S GRB GR 60 (912300024687)')
+
+# Batch bdp794
+# Philips-BDP794-leaflet.pdf, order code tables.
+_add('philips-classicstreet-led-post-top-light-bdp794-bsp794', ['Mounting', 'Light version'],
+     {('Post top 60 mm, black plate', '3840 lm, 40 W, 4000 K, DM50, frosted glass, DALI'): 'BDP794 LED63-4S/740 DM50 MK-BK GF BK D9 (912300060034)',
+      ('Post top 60 mm, black plate', '4288 lm, 40 W, 4000 K, DM70, flat glass, DALI'): 'BDP794 LED63-4S/740 DM70 MK-BK FG BK D9 (912300060033)',
+      ('Post top 60 mm, white plate', '2898 lm, 26 W, 4000 K, DS50, flat glass, DALI'): 'BDP794 LED42-4S/740 II DS50 MK-WH FG BK (912300023852)',
+      ('Post top 60 mm, white plate', '2993 lm, 25 W, 4000 K, DW10, flat glass'): 'BDP794 LED42-4S/740 II DW10 MK-WH FG BK (912300023858)',
+      ('Post top 60 mm, white plate', '3172 lm, 42 W, 3000 K, DS50, frosted glass'): 'BDP794 LED52-4S/830 PSU II DS50 MK-WH GF (912300023850)',
+      ('Post top 60 mm, white plate', '3250 lm, 40.5 W, 3000 K, DW10, frosted glass'): 'BDP794 LED52-4S/830 II DW10 MK-WH GF BK (912300023861)',
+      ('Post top 60 mm, white plate', '3348 lm, 33 W, 4000 K, DS50, frosted glass'): 'BDP794 LED53-4S/740 PSU II DS50 MK-WH GF (912300023849)',
+      ('Post top 60 mm, white plate', '3796 lm, 32 W, 4000 K, DW10, flat glass'): 'BDP794 LED53-4S/740 II DW10 MK-WH FG BK (912300023859)',
+      ('Post top 60 mm, white plate', '3904 lm, 40 W, 4000 K, DM50, frosted glass, DALI'): 'BDP794 LED63-4S/740 DM50 MK-WH GF BK D9 (912300060036)',
+      ('Post top 60 mm, white plate', '4320 lm, 38.5 W, 4000 K, DW10, flat glass'): 'BDP794 LED63-4S/740 II DW10 MK-WH FG BK (912300023860)',
+      ('Post top 60 mm, white plate', '4352 lm, 40 W, 4000 K, DM70, flat glass, DALI'): 'BDP794 LED63-4S/740 DM70 MK-WH FG BK D9 (912300060035)',
+      ('Post top 76 mm, white plate', '3348 lm, 33 W, 4000 K, DS50, frosted glass'): 'BDP794 LED53-4S/740 PSU II DS50 MK-WH GF (912300023851)',
+      ('Suspended, black plate', '3840 lm, 40 W, 4000 K, DM50, frosted glass, DALI'): 'BSP794 LED63-4S/740 DM50 MK-BK GF BK D9 (912300060038)',
+      ('Suspended, black plate', '4288 lm, 40 W, 4000 K, DM70, flat glass, DALI'): 'BSP794 LED63-4S/740 DM70 MK-BK FG BK D9 (912300060037)',
+      ('Suspended, white plate', '3904 lm, 40 W, 4000 K, DM50, frosted glass, DALI'): 'BSP794 LED63-4S/740 DM50 MK-WH GF BK D9 (912300060040)',
+      ('Suspended, white plate', '4352 lm, 40 W, 4000 K, DM70, flat glass, DALI'): 'BSP794 LED63-4S/740 DM70 MK-WH FG BK D9 (912300060039)'},
+     'BDP794 LED63-4S/740 DM70 MK-WH FG BK D9 (912300060035)')
+
+# Batch brp775
+# Philips-BRP775-leaflet.pdf, order code tables.
+_add('philips-quebec-led-street-light-brp775-brp776', ['Type'],
+     {('Post top, 4018 lm, 30.5 W',): 'BRP775 LED49-4S/740 PSD DW50 PGR BK D9 (912300023481)',
+      ('Side entry, 1328 lm, 10.4 W',): 'BRP776 LED16-4S/740 PSD DW50 PGR BK D9 S (912300023482)',
+      ('Side entry, 4018 lm, 30.5 W',): 'BRP776 LED49-4S/740 PSD DW50 PGR BK D9 S (912300023483)'},
+     'BRP775 LED49-4S/740 PSD DW50 PGR BK D9 (912300023481)')
+
+# Batch bdp768
+# Philips-BDP768-leaflet.pdf, order code tables.
+_add('philips-villa-led-gen2-lantern-bdp768-bsp768', ['Mounting', 'Light version'],
+     {('Post top, 60 mm', '3450 lm, flat glass, black plate'): 'BDP768 LED50/830 II DM50 MK-BK FG BALL 6 (912300024527)',
+      ('Suspended', '3100 lm, frosted glass, black plate'): 'BSP768 LED50/830 II DM50 MK-BK GF BALL 3 (912300060153)',
+      ('Suspended', '3250 lm, frosted glass, white plate'): 'BSP768 LED50/830 II DM50 MK-WH GF BALL 3 (912300060155)',
+      ('Suspended', '3450 lm, flat glass, black plate'): 'BSP768 LW LED50/830 II DM50 MK-BK FG BAL (912300024430)',
+      ('Suspended', '3700 lm, flat glass, white plate'): 'BSP768 LED50/830 II DM50 MK-WH FG BALL 3 (912300060154)',
+      ('Without spigot', '3450 lm, flat glass, black plate'): 'BDP768 LED50/830 II DM50 MK-BK FG BALL 3 (912300024528)'},
+     'BDP768 LED50/830 II DM50 MK-BK FG BALL 6 (912300024527)')
+
+# Batch bbp333
+# Philips-BBP333-leaflet.pdf, order code tables.
+_add('philips-mini-300-led-gen3-canopy-light-bbp333-bcp333', ['Mounting', 'Power', 'Light colour', 'Beam', 'Version'],
+     {('Recessed BBP333', 'LED81, 48 W', '4000 K', 'Symmetric', 'On/off'): 'BBP333 LED81/740 I PRM (910925865276)',
+      ('Recessed BBP333', 'LED81, 48 W', '5700 K', 'Symmetric', 'On/off'): 'BBP333 LED81/757 I PRM (910925865270)',
+      ('Surface BCP333', 'LED81, 48 W', '4000 K', 'Symmetric', 'On/off'): 'BCP333 LED81/740 I PRM (910925865288)',
+      ('Surface BCP333', 'LED81, 48 W', '5700 K', 'Symmetric', 'On/off'): 'BCP333 LED81/757 I PRM (910925865282)',
+      ('Recessed BBP333', 'LED128, 74 W', '4000 K', 'Symmetric', 'On/off'): 'BBP333 LED128/740 I PRM (910925865275)',
+      ('Recessed BBP333', 'LED128, 74 W', '5700 K', 'Asymmetric', 'Sensor D9 SNS'): 'BBP333 LED128/757 I PAM D9 SNS (910925866262)',
+      ('Recessed BBP333', 'LED128, 74 W', '5700 K', 'Symmetric', 'On/off'): 'BBP333 LED128/757 I PRM (910925865269)',
+      ('Recessed BBP333', 'LED128, 74 W', '5700 K', 'Symmetric', 'Sensor D9 SNS'): 'BBP333 LED128/757 I PRM D9 SNS (910925866260)',
+      ('Recessed BBP333', 'LED128, 74 W', '5700 K', 'Symmetric', 'Sensor MDUW MWS PH'): 'BBP333 LED128/757 I PRM MDUW MWS PH (910925866258)',
+      ('Surface BCP333', 'LED128, 74 W', '4000 K', 'Symmetric', 'On/off'): 'BCP333 LED128/740 I PRM (910925865287)',
+      ('Surface BCP333', 'LED128, 74 W', '5700 K', 'Asymmetric', 'Sensor MDUW MWS PH'): 'BCP333 LED128/757 I PAM MDUW MWS PH (910925866266)',
+      ('Surface BCP333', 'LED128, 74 W', '5700 K', 'Symmetric', 'On/off'): 'BCP333 LED128/757 I PRM (910925865281)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '4000 K', 'Symmetric', 'On/off'): 'BBP333 LED159/740 I PRM (910925865274)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '4000 K', 'Symmetric', 'On/off, Class II'): 'BBP333 LED159/740 II PRM (910925865350)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '5700 K', 'Asymmetric', 'On/off'): 'BBP333 LED159/757 I PAM (910925866255)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '5700 K', 'Asymmetric', 'Sensor MDUW MWS PH'): 'BBP333 LED159/757 I PAM MDUW MWS PH (910925866311)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '5700 K', 'Symmetric', 'On/off'): 'BBP333 LED159/757 I PRM (910925865268)',
+      ('Recessed BBP333', 'LED159, 90 or 91 W', '5700 K', 'Symmetric', 'Sensor D9 SNS'): 'BBP333 LED159/757 I PRM D9 SNS (910925865307)',
+      ('Surface BCP333', 'LED159, 90 or 91 W', '4000 K', 'Symmetric', 'On/off'): 'BCP333 LED159/740 I PRM (910925865286)',
+      ('Surface BCP333', 'LED159, 90 or 91 W', '5700 K', 'Symmetric', 'On/off'): 'BCP333 LED159/757 I PRM (910925865280)'},
+     'BBP333 LED128/740 I PRM (910925865275)')
+
+# Batch dn500b
+# Philips-DN460B-leaflet.pdf, order code tables.
+_add('philips-greenspace-recessed-downlight-dn500b-dn510b', ['Model and reflector', 'Light output', 'Light colour'],
+     {('DN500B, UGR 19, clear cover', '20S', '4000 K'): 'DN500B 20S/840 PSU-E OC WH PCC (910505105010)',
+      ('DN500B, UGR 19, white ring', '20S', '4000 K'): 'DN500B 20S/840 PSU-E OC WH (910505105007)',
+      ('DN500B, high gloss, black ring', '20S', '4000 K'): 'DN500B 20S/840 PSU-E C BK (910505105006)',
+      ('DN500B, high gloss, clear cover', '20S', '4000 K'): 'DN500B 20S/840 PSU-E C WH PCC (910505105008)',
+      ('DN500B, high gloss, grey ring', '20S', '4000 K'): 'DN500B 20S/840 PSU-E C GR (910505105005)',
+      ('DN500B, high gloss, white ring', '11S', '3000 K'): 'DN500B 11S/830 PSU-E C WH (910505104972)',
+      ('DN500B, high gloss, white ring', '20S', '3000 K'): 'DN500B 20S/830 PSU-E C WH (910505105003)',
+      ('DN500B, high gloss, white ring', '20S', '4000 K'): 'DN500B 20S/840 PSU-E C WH (910505105004)',
+      ('DN500B, white reflector, opal cover', '20S', '4000 K'): 'DN500B 20S/840 PSU-E WR WH PCO (910505105009)',
+      ('DN510B, UGR 19, clear cover', '20S', '4000 K'): 'DN510B 20S/840 PSU-E OC WH PCC (910505105017)',
+      ('DN510B, UGR 19, white ring', '20S', '4000 K'): 'DN510B 20S/840 PSU-E OC WH (910505105014)',
+      ('DN510B, UGR 19, white ring', '30S', '4000 K'): 'DN510B 30S/840 PSU-E OC WH (910505105019)',
+      ('DN510B, high gloss, black ring', '20S', '4000 K'): 'DN510B 20S/840 PSU-E C BK (910505105013)',
+      ('DN510B, high gloss, clear cover', '20S', '4000 K'): 'DN510B 20S/840 PSU-E C WH PCC (910505105015)',
+      ('DN510B, high gloss, grey ring', '20S', '4000 K'): 'DN510B 20S/840 PSU-E C GR (910505105012)',
+      ('DN510B, high gloss, white ring', '20S', '3000 K'): 'DN510B 20S/830 PSU-E C WH (910505104973)',
+      ('DN510B, high gloss, white ring', '20S', '4000 K'): 'DN510B 20S/840 PSU-E C WH (910505105011)',
+      ('DN510B, high gloss, white ring', '30S', '4000 K'): 'DN510B 30S/840 PSU-E C WH (910505105018)',
+      ('DN510B, white reflector, opal cover', '20S', '4000 K'): 'DN510B 20S/840 PSU-E WR WH PCO (910505105016)'},
+     'DN510B 20S/840 PSU-E C WH (910505105011)')
+
+# Batch dn610b
+# Philips-DN610B-leaflet.pdf, order code tables.
+_add('philips-luxspace-compact-recessed-downlight-dn610b', ['Light output', 'Light colour', 'Reflector and ring', 'Control'],
+     {('20S', '3000 K', 'Faded lines, white ring', 'On/off'): 'DN610B 20S/830UE PSU-E FLR WH (910505104706)',
+      ('20S', '3000 K', 'High gloss, white ring', 'On/off'): 'DN610B 20S/830UE PSU-E C WH (910505104705)',
+      ('20S', '3000 K', 'White, white ring', 'On/off'): 'DN610B 20S/830UE PSU-E WR WH (910505104707)',
+      ('20S', '4000 K', 'Black, black ring', 'On/off'): 'DN610B 20S/840 PSU-E BKR BK (910505104701)',
+      ('20S', '4000 K', 'Black, white ring', 'On/off'): 'DN610B 20S/840 PSU-E BKR WH (910505104681)',
+      ('20S', '4000 K', 'Faded lines, black ring', 'On/off'): 'DN610B 20S/840UE PSU-E FLR BK (910505104698)',
+      ('20S', '4000 K', 'Faded lines, silver ring', 'On/off'): 'DN610B 20S/840UE PSU-E FLR SI (910505104703)',
+      ('20S', '4000 K', 'Faded lines, white ring', 'On/off'): 'DN610B 20S/840UE PSU-E FLR WH (910505104678)',
+      ('20S', '4000 K', 'High gloss, black ring', 'On/off'): 'DN610B 20S/840UE PSU-E C BK (910505104697)',
+      ('20S', '4000 K', 'High gloss, clear glass', 'On/off'): 'DN610B 20S/840UE PSU-E C WH PG (910505104693)',
+      ('20S', '4000 K', 'High gloss, opal glass', 'On/off'): 'DN610B 20S/840UE PSU-E C WH PGO (910505104694)',
+      ('20S', '4000 K', 'High gloss, ring for 225 mm opening', 'On/off'): 'DN610B 20S/840UE PSU-E C RAD225 WH (910505104752)',
+      ('20S', '4000 K', 'High gloss, ring for 240 mm opening', 'On/off'): 'DN610B 20S/840UE PSU-E C RAD240 WH (910505104753)',
+      ('20S', '4000 K', 'High gloss, silver ring', 'On/off'): 'DN610B 20S/840UE PSU-E C SI (910505104702)',
+      ('20S', '4000 K', 'High gloss, white ring', 'DALI'): 'DN610B 20S/840UE PSD-E C WH (910505104716)',
+      ('20S', '4000 K', 'High gloss, white ring', 'DALI, Interact Ready'): 'DN610B 20S/840UE DIA-E C WH (910505104725)',
+      ('20S', '4000 K', 'High gloss, white ring', 'DALI, visible light communication'): 'DN610B 20S/840UE DIA-VLC-E C WH (910505104728)',
+      ('20S', '4000 K', 'High gloss, white ring', 'On/off, 3 h emergency'): 'DN610B 20S/840UE PSU-E C ELP3 WH (910505104733)',
+      ('20S', '4000 K', 'High gloss, white ring', 'Wireless, Interact Ready'): 'DN610B 20S/840UE WIA-E C WH (910505104742)',
+      ('20S', '4000 K', 'High gloss, white ring', 'On/off'): 'DN610B 20S/840UE PSU-E C WH (910505104677)',
+      ('20S', '4000 K', 'Matte, black ring', 'On/off'): 'DN610B 20S/840 PSU-E M BK (910505104699)',
+      ('20S', '4000 K', 'Matte, silver ring', 'On/off'): 'DN610B 20S/840 PSU-E M SI (910505104704)',
+      ('20S', '4000 K', 'Matte, white ring', 'On/off'): 'DN610B 20S/840 PSU-E M WH (910505104680)',
+      ('20S', '4000 K', 'White, white ring', 'On/off'): 'DN610B 20S/840UE PSU-E WR WH (910505104679)',
+      ('20S', '4000 K, CRI 90', 'Faded lines, white ring', 'On/off'): 'DN610B 20S/940UE PSU-E FLR WH (910505104755)',
+      ('20S', '4000 K, CRI 90', 'High gloss, white ring', 'On/off'): 'DN610B 20S/940UE PSU-E C WH (910505104754)',
+      ('24S', '3000 K', 'Faded lines, white ring', 'On/off'): 'DN610B 24S/830UE PSU-E FLR WH (910505104709)',
+      ('24S', '3000 K', 'High gloss, white ring', 'On/off'): 'DN610B 24S/830UE PSU-E C WH (910505104708)',
+      ('24S', '3000 K', 'White, white ring', 'On/off'): 'DN610B 24S/830UE PSU-E WR WH (910505104710)',
+      ('24S', '4000 K', 'Black, white ring', 'On/off'): 'DN610B 24S/840 PSU-E BKR WH (910505104686)',
+      ('24S', '4000 K', 'Faded lines, white ring', 'On/off'): 'DN610B 24S/840UE PSU-E FLR WH (910505104683)',
+      ('24S', '4000 K', 'High gloss, clear glass', 'On/off'): 'DN610B 24S/840UE PSU-E C WH PG (910505104695)',
+      ('24S', '4000 K', 'High gloss, opal glass', 'On/off'): 'DN610B 24S/840UE PSU-E C WH PGO (910505104696)',
+      ('24S', '4000 K', 'High gloss, white ring', 'DALI'): 'DN610B 24S/840UE PSD-E C WH (910505104719)',
+      ('24S', '4000 K', 'High gloss, white ring', 'On/off, 3 h emergency'): 'DN610B 24S/840UE PSU-E C ELP3 WH (910505104736)',
+      ('24S', '4000 K', 'High gloss, white ring', 'Wireless, Interact Ready'): 'DN610B 24S/840UE WIA-E C WH (910505104745)',
+      ('24S', '4000 K', 'High gloss, white ring', 'On/off'): 'DN610B 24S/840UE PSU-E C WH (910505104682)',
+      ('24S', '4000 K', 'Matte, white ring', 'On/off'): 'DN610B 24S/840 PSU-E M WH (910505104685)',
+      ('24S', '4000 K', 'White, white ring', 'On/off'): 'DN610B 24S/840UE PSU-E WR WH (910505104684)',
+      ('40S', '4000 K', 'High gloss, white ring', 'DALI'): 'DN610B 40S/840UE PSD-E C WH (910505104722)',
+      ('40S', '4000 K', 'High gloss, white ring', 'On/off, 3 h emergency'): 'DN610B 40S/840UE PSU-E C ELP3 WH (910505104739)',
+      ('40S', '4000 K', 'High gloss, white ring', 'Wireless, Interact Ready'): 'DN610B 40S/840UE WIA-E C WH (910505104748)',
+      ('40S', '4000 K', 'High gloss, white ring', 'On/off'): 'DN610B 40S/840UE PSU-E C WH (910505104687)',
+      ('40S', 'Tunable white 2700-6500 K', 'High gloss, white ring', 'DALI, Interact Ready'): 'DN610B 40S/TWH DIA-E C WH (910505104757)',
+      ('60S', '4000 K', 'High gloss, white ring', 'DALI'): 'DN610B 60S/840UE PSD-E C WH (910505104731)',
+      ('60S', '4000 K', 'High gloss, white ring', 'On/off'): 'DN610B 60S/840UE PSU-E C WH (910505104691)'},
+     'DN610B 20S/840UE PSU-E C WH (910505104677)')
+
+# Batch brp24
+# Philips-BRP24-leaflet.pdf, order code tables.
+_add('philips-streetstar-gen2-led-street-light-brp241-brp246', ['Power', 'Light colour'],
+     {('30 W', '3000 K'): 'BRP241 LED40/WW 30W DM0 PSU (911401867887)',
+      ('30 W', '4000 K'): 'BRP241 LED42/NW 30W DM0 PSU (911401868787)',
+      ('50 W', '3000 K'): 'BRP242 LED67/WW 50W DM0 PSU (911401867987)',
+      ('50 W', '4000 K'): 'BRP242 LED70/NW 50W DM0 PSU (911401868887)',
+      ('70 W', '3000 K'): 'BRP243 LED94/WW 70W DM0 PSU (911401868087)',
+      ('70 W', '4000 K'): 'BRP243 LED98/NW 70W DM0 PSU (911401868987)',
+      ('80 W', '3000 K'): 'BRP243 LED108/WW 80W DM0 PSU (911401868187)',
+      ('80 W', '4000 K'): 'BRP243 LED112/NW 80W DM0 PSU (911401869087)',
+      ('100 W', '3000 K'): 'BRP244 LED135/WW 100W DM0 PSU (911401868287)',
+      ('100 W', '4000 K'): 'BRP244 LED140/NW 100W DM0 PSU (911401869187)',
+      ('120 W', '3000 K'): 'BRP244 LED162/WW 120W DM0 PSU (911401868387)',
+      ('120 W', '4000 K'): 'BRP244 LED168/NW 120W DM0 PSU (911401869287)',
+      ('150 W', '3000 K'): 'BRP245 LED202/WW 150W DM0 PSU (911401868487)',
+      ('150 W', '4000 K'): 'BRP245 LED210/NW 150W DM0 PSU (911401869387)',
+      ('180 W', '3000 K'): 'BRP246 LED243/WW 180W DM0 PSU (911401868587)',
+      ('180 W', '4000 K'): 'BRP246 LED252/NW 180W DM0 PSU (911401869487)',
+      ('200 W', '3000 K'): 'BRP246 LED270/WW 200W DM0 PSU (911401868687)',
+      ('200 W', '4000 K'): 'BRP246 LED280/NW 200W DM0 PSU (911401869587)'},
+     'BRP244 LED140/NW 100W DM0 PSU (911401869187)')
+
+# Batch brp38x
+# Philips-BRP38X-leaflet.pdf, order code tables.
+_add('philips-greenvision-xceed-gen2-led-street-light-brp381-brp383', ['Power', 'Light colour'],
+     {('55 W', '3000 K'): 'BRP381 LED71/WW 55W 220-240V DM PSR (911401878298)',
+      ('55 W', '4000 K'): 'BRP381 LED75/NW 55W 220-240V DM PSR (911401878198)',
+      ('60 W', '3000 K'): 'BRP381 LED83/WW 60W 220-240V DM PSR (911401878098)',
+      ('60 W', '4000 K'): 'BRP381 LED87/NW 60W 220-240V DM PSR (911401876098)',
+      ('70 W', '4000 K'): 'BRP381 LED99/NW 70W 220-240V DM PSR (911401875998)',
+      ('85 W', '4000 K'): 'BRP381 LED122/NW 85W 220-240V DM PSR (911401875898)',
+      ('95 W', '3000 K'): 'BRP381 LED127/WW 95W 220-240V DM PSR (911401877798)',
+      ('95 W', '4000 K'): 'BRP381 LED133/NW 95W 220-240V DM PSR (911401875798)',
+      ('105 W', '3000 K'): 'BRP381 LED138/WW 105W 220-240V DM PSR (911401877698)',
+      ('105 W', '4000 K'): 'BRP381 LED145/NW 105W 220-240V DM PSR (911401875698)',
+      ('120 W', '4000 K'): 'BRP382 LED170/NW 120W 220-240V DM PSR (911401875598)',
+      ('140 W', '3000 K'): 'BRP382 LED184/WW 140W 220-240V DM PSR (911401877398)',
+      ('140 W', '4000 K'): 'BRP382 LED193/NW 140W 220-240V DM PSR (911401875398)',
+      ('160 W', '3000 K'): 'BRP383 LED210/WW 160W 220-240V DM PSR (911401877298)',
+      ('160 W', '4000 K'): 'BRP383 LED220/NW 160W 220-240V DM PSR (911401875298)',
+      ('175 W', '3000 K'): 'BRP383 LED232/WW 175W 220-240V DM PSR (911401877098)',
+      ('175 W', '4000 K'): 'BRP383 LED243/NW 175W 220-240V DM PSR (911401875098)',
+      ('190 W', '4000 K'): 'BRP383 LED268/NW 190W 220-240V DM PSR (911401874998)',
+      ('200 W', '4000 K'): 'BRP383 LED280/NW 200W 220-240V DM PSR (911401874898)',
+      ('225 W', '4000 K'): 'BRP383 LED315/NW 225W 220-240V DM PSR (911401874698)',
+      ('260 W', '3000 K'): 'BRP383 LED346/WW 260W 220-240V DM PSR (911401876398)',
+      ('280 W', '4000 K'): 'BRP383 LED386/NW 280W 220-240V DM PSR (911401874198)'},
+     'BRP381 LED145/NW 105W 220-240V DM PSR (911401875698)')
+
+# Batch rc330v
+# Philips-RC330V-leaflet.pdf, order code tables.
+_add('philips-slimblend-gen2-recessed-led-panel-rc330v-rc332v', ['Size and control', 'Light output and colour', 'Version'],
+     {('600 x 600 mm, DALI', '36S, 3000 K', 'SC'): 'RC330V 36S/930 PSD W60L60 MXO SC (910505102485)',
+      ('600 x 600 mm, DALI', '36S, 4000 K', 'SC'): 'RC330V 36S/940 PSD W60L60 MXO SC (910505102484)',
+      ('600 x 600 mm, DALI', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 PSD W60L60 MXO (910505102445)',
+      ('600 x 600 mm, DALI', '42S, 3000 K', 'Standard'): 'RC330V 42S/930 PSD W60L60 MXO (910505102448)',
+      ('600 x 600 mm, DALI', '42S, 4000 K', 'SC'): 'RC330V 42S/940 PSD W60L60 MXO SC (910505102486)',
+      ('600 x 600 mm, DALI', '42S, 4000 K', 'Standard'): 'RC330V 42S/940 PSD W60L60 MXO (910505102447)',
+      ('600 x 600 mm, DALI, Wieland connector', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 PSD W60L60 MXO W5 (910505102446)',
+      ('600 x 600 mm, IA4 sensor, 3 h emergency', '42S, 4000 K', 'SC'): 'RC330V 42S/940 SEIA W60L60 IA4 ELW3MXOSC (910505102492)',
+      ('600 x 600 mm, wireless', '36S, 4000 K', 'SC'): 'RC330V 36S/940 WIA W60L60 MXO SC (910505102487)',
+      ('600 x 600 mm, wireless', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 WIA W60L60 MXO (910505102449)',
+      ('600 x 600 mm, wireless, IA4 sensor', '36S, 4000 K', 'SC'): 'RC330V 36S/940 SEIA W60L60 IA4 MXO SC (910505102488)',
+      ('600 x 600 mm, wireless, IA4 sensor', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 SEIA W60L60 IA4 MXO (910505102450)',
+      ('600 x 600 mm, wireless, IA4 sensor', '42S, 3000 K', 'SC'): 'RC330V 42S/930 SEIA W60L60 IA4 MXO SC (910505102490)',
+      ('600 x 600 mm, wireless, IA4 sensor', '42S, 3000 K', 'Standard'): 'RC330V 42S/930 SEIA W60L60 IA4 MXO (910505102452)',
+      ('600 x 600 mm, wireless, IA4 sensor', '42S, 4000 K', 'SC'): 'RC330V 42S/940 SEIA W60L60 IA4 MXO SC (910505102491)',
+      ('600 x 600 mm, wireless, IA4 sensor', '42S, 4000 K', 'Standard'): 'RC330V 42S/940 SEIA W60L60 IA4 MXO (910505102453)',
+      ('600 x 600 mm, wireless, IA5 sensor', '36S, 4000 K', 'SC'): 'RC330V 36S/940 SEIA W60L60 IA5 MXO SC (910505102489)',
+      ('600 x 600 mm, wireless, IA5 sensor', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 SEIA W60L60 IA5 MXO (910505102451)',
+      ('625 x 625 mm, DALI', '36S, 3000 K', 'Standard'): 'RC332V 36S/930 PSD W62L62 MXO (910505102455)',
+      ('625 x 625 mm, DALI', '36S, 4000 K', 'Standard'): 'RC332V 36S/940 PSD W62L62 MXO (910505102456)',
+      ('625 x 625 mm, DALI', '42S, 3000 K', 'Standard'): 'RC332V 42S/930 PSD W62L62 MXO (910505102457)',
+      ('625 x 625 mm, DALI', '42S, 4000 K', 'Standard'): 'RC332V 42S/940 PSD W62L62 MXO (910505102458)',
+      ('625 x 625 mm, DALI, central emergency', '36S, 4000 K', 'Standard'): 'RC332V 36S/940 DEIA W62L62 MXO (910505102459)',
+      ('625 x 625 mm, wireless', '36S, 3000 K', 'Standard'): 'RC332V 36S/930 WIA W62L62 MXO (910505102460)',
+      ('625 x 625 mm, wireless', '36S, 4000 K', 'Standard'): 'RC332V 36S/940 WIA W62L62 MXO (910505102461)',
+      ('625 x 625 mm, wireless', '42S, 3000 K', 'Standard'): 'RC332V 42S/930 WIA W62L62 MXO (910505102462)',
+      ('625 x 625 mm, wireless', '42S, 4000 K', 'Standard'): 'RC332V 42S/940 WIA W62L62 MXO (910505102463)',
+      ('625 x 625 mm, wireless, IA4 sensor', '36S, 3000 K', 'Standard'): 'RC332V 36S/930 SEIA W62L62 IA4 MXO (910505102464)',
+      ('625 x 625 mm, wireless, IA4 sensor', '36S, 4000 K', 'Standard'): 'RC332V 36S/940 SEIA W62L62 IA4 MXO (910505102465)',
+      ('625 x 625 mm, wireless, IA4 sensor', '42S, 3000 K', 'Standard'): 'RC332V 42S/930 SEIA W62L62 IA4 MXO (910505102466)',
+      ('625 x 625 mm, wireless, IA4 sensor', '42S, 4000 K', 'Standard'): 'RC332V 42S/940 SEIA W62L62 IA4 MXO (910505102467)',
+      ('625 x 625 mm, wireless, IA5 sensor', '36S, 4000 K', 'Standard'): 'RC332V 36S/940 SEIA W62L62 IA5 MXO (910505102468)',
+      ('300 x 1200 mm, DALI', '36S, 3000 K', 'SC'): 'RC330V 36S/930 PSD W30L120 MXO SC (910505102494)',
+      ('300 x 1200 mm, DALI', '36S, 4000 K', 'SC'): 'RC330V 36S/940 PSD W30L120 MXO SC (910505102493)',
+      ('300 x 1200 mm, DALI', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 PSD W30L120 MXO (910505102469)',
+      ('300 x 1200 mm, DALI', '42S, 3000 K', 'SC'): 'RC330V 42S/930 PSD W30L120 MXO SC (910505102496)',
+      ('300 x 1200 mm, DALI', '42S, 3000 K', 'Standard'): 'RC330V 42S/930 PSD W30L120 MXO (910505102472)',
+      ('300 x 1200 mm, DALI', '42S, 4000 K', 'SC'): 'RC330V 42S/940 PSD W30L120 MXO SC (910505102495)',
+      ('300 x 1200 mm, DALI', '42S, 4000 K', 'Standard'): 'RC330V 42S/940 PSD W30L120 MXO (910505102471)',
+      ('300 x 1200 mm, DALI, Wieland connector', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 PSD W30L120 MXO W5 (910505102470)',
+      ('300 x 1200 mm, wireless', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 WIA W30L120 MXO (910505102473)',
+      ('300 x 1200 mm, wireless', '42S, 4000 K', 'Standard'): 'RC330V 42S/940 WIA W30L120 MXO (910505102474)',
+      ('300 x 1200 mm, wireless, IA4 sensor', '36S, 3000 K', 'SC'): 'RC330V 36S/930 SEIA W30L120 IA4 MXO SC (910505102498)',
+      ('300 x 1200 mm, wireless, IA4 sensor', '36S, 4000 K', 'SC'): 'RC330V 36S/940 SEIA W30L120 IA4 MXO SC (910505102497)',
+      ('300 x 1200 mm, wireless, IA4 sensor', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 SEIA W30L120 IA4 MXO (910505102475)',
+      ('300 x 1200 mm, wireless, IA4 sensor', '42S, 3000 K', 'Standard'): 'RC330V 42S/930 SEIA W30L120 IA4 MXO (910505102477)',
+      ('300 x 1200 mm, wireless, IA4 sensor', '42S, 4000 K', 'Standard'): 'RC330V 42S/940 SEIA W30L120 IA4 MXO (910505102478)',
+      ('300 x 1200 mm, wireless, IA5 sensor', '36S, 4000 K', 'Standard'): 'RC330V 36S/940 SEIA W30L120 IA5 MXO (910505102476)'},
+     'RC330V 36S/940 PSD W60L60 MXO (910505102445)')
+
+# Batch fifm
+# fischer Retail Catalogue 2023, pages 63 and 64.
+_add('fischer-f-m-metal-frame-fixing', ['Type'],
+     {('F 8 M 92',): 'F 8 M 92 (088662)', ('F 10 M 72',): 'F 10 M 72 (088670)', ('F 10 M 92',): 'F 10 M 92 (088672)', ('F 10 M 112',): 'F 10 M 112 (088674)', ('F 10 M 132',): 'F 10 M 132 (088676)',
+      ('F 10 M 152',): 'F 10 M 152 (088678)', ('F 10 M 182',): 'F 10 M 182 (088680)', ('F 10 M 202',): 'F 10 M 202 (061064)'},
+     'F 10 M 112 (088674)')
+
+# Batch fiduoseal
+# fischer Retail Catalogue 2023, page 75.
+_add('fischer-duoseal-sealing-plug', ['Size'],
+     {('6 x 38 mm',): 'DuoSeal 6 x 38 S A2 (557727)', ('8 x 48 mm',): 'DuoSeal 8 x 48 S A2 (557728)'},
+     'DuoSeal 6 x 38 S A2 (557727)')
+
+# Batch fiduotec
+# fischer Retail Catalogue 2023, page 85.
+_add('fischer-duotec-nylon-toggle', ['Type'],
+     {('10, no screw',): 'DuoTec 10 (537258)', ('10 S, countersunk screw',): 'DuoTec 10 S (537259)', ('10 S PH, panhead screw',): 'DuoTec 10 S PH (539025)',
+      ('12 RH, round hook',): 'DuoTec 12 RH (542798)', ('12 S PH M, machine screw',): 'DuoTec 12 S PH M (542797)'},
+     'DuoTec 10 S (537259)')
+
+# Batch fikd
+# fischer Retail Catalogue 2023, pages 97 and 98.
+_add('fischer-kd-kdh-km-10-toggle-fixing', ['Style', 'Thread', 'Pack'],
+     {('KD, screw', 'M3', '50 pcs'): 'KD 3 (080181)',
+      ('KD, screw', 'M3', '10 pcs'): 'KD 3 B (080192)',
+      ('KD, screw', 'M4', '25 pcs'): 'KD 4 (080183)',
+      ('KD, screw', 'M4', '10 pcs'): 'KD 4 B (080193)',
+      ('KD, screw', 'M5', '25 pcs'): 'KD 5 (080187)',
+      ('KD, screw', 'M6', '25 pcs'): 'KD 6 (080185)',
+      ('KD, screw', 'M8', '20 pcs'): 'KD 8 (080178)',
+      ('KDH, hook', 'M3', '25 pcs'): 'KDH 3 (080182)',
+      ('KDH, hook', 'M4', '25 pcs'): 'KDH 4 (080184)',
+      ('KDH, hook', 'M5', '20 pcs'): 'KDH 5 (080188)',
+      ('KDH, hook', 'M6', '20 pcs'): 'KDH 6 (080186)',
+      ('KDH, hook', 'M8', '20 pcs'): 'KDH 8 (080179)',
+      ('KM 10, wash basin', 'M10', '25 pcs'): 'KM 10 (050326)'},
+     'KD 5 (080187)')
+
+# Batch jeterna
+# Jotun technical data sheet 51565 of 1 October 2026, page 1: packaging size.
+_add('jotun-jotashield-eterna-exterior-paint', ['Pack'],
+     {('1 L',): 'Jotashield Eterna 1 L (51565)', ('4 L',): 'Jotashield Eterna 4 L (51565)', ('18 L',): 'Jotashield Eterna 18 L (51565)'},
+     'Jotashield Eterna 18 L (51565)')
