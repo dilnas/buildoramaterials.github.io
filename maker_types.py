@@ -12275,3 +12275,26 @@ _add('philips-fwc-led-wall-light-bwc110-bwc120', ['Type', 'Colour', 'Photocell']
       ('16 W, 1800 lm', 'Black', 'Without photocell'): 'BWC120 LED18-/830 PSU II BK (910500454104)',
       ('16 W, 1800 lm', 'Black', 'With photocell'): 'BWC120 LED18-/830 PSU II BK PH (910500454105)'},
      'BWC110 LED9-/830 PSU II WH (910500454097)')
+
+# Batch brp49x
+# Philips-BRP49X-leaflet.pdf, order code tables.
+_add('philips-roadflair-gen2-led-street-light-brp491-brp494', ['Power', 'Light colour', 'Control socket'],
+     {('70 W', '3000 K', 'Without socket'): 'BRP491 LED94/WW 70W 220-240V DM GM (911401674306)',
+      ('70 W', '4000 K', 'Without socket'): 'BRP491 LED102/NW 70W 220-240V DM GM (911401673006)',
+      ('80 W', '3000 K', 'Without socket'): 'BRP491 LED107/WW 80W 220-240V DM GM (911401674406)',
+      ('80 W', '4000 K', 'Without socket'): 'BRP491 LED115/NW 80W 220-240V DM GM (911401673106)',
+      ('90 W', '4000 K', 'Without socket'): 'BRP491 LED130/NW 90W 220-240V DM GM (911401673206)',
+      ('100 W', '3000 K', 'Without socket'): 'BRP491 LED134/WW 100W 220-240V DM GM (911401674606)',
+      ('100 W', '4000 K', 'With P7 socket'): 'BRP491 LED142/NW 100W 220-240V DM P7 GM (911401673806)',
+      ('100 W', '4000 K', 'Without socket'): 'BRP491 LED142/NW 100W 220-240V DM GM (911401673306)',
+      ('150 W', '3000 K', 'Without socket'): 'BRP492 LED201/WW 150W 220-240V DM GM (911401674706)',
+      ('150 W', '4000 K', 'With P7 socket'): 'BRP492 LED215/NW 150W 220-240V DM P7 GM (911401673906)',
+      ('150 W', '4000 K', 'Without socket'): 'BRP492 LED215/NW 150W 220-240V DM GM (911401673406)',
+      ('200 W', '3000 K', 'Without socket'): 'BRP493 LED268/WW 200W 220-240V DM GM (911401674806)',
+      ('200 W', '4000 K', 'With P7 socket'): 'BRP493 LED285/NW 200W 220-240V DM P7 GM (911401674006)',
+      ('200 W', '4000 K', 'Without socket'): 'BRP493 LED285/NW 200W 220-240V DM GM (911401673506)',
+      ('250 W', '3000 K', 'Without socket'): 'BRP493 LED335/WW 250W 220-240V DM GM (911401674906)',
+      ('250 W', '4000 K', 'With P7 socket'): 'BRP493 LED362/NW 250W 220-240V DM P7 GM (911401674106)',
+      ('250 W', '4000 K', 'Without socket'): 'BRP493 LED362/NW 250W 220-240V DM GM (911401673606)',
+      ('300 W', '4000 K', 'Without socket'): 'BRP494 LED435/NW 300W 220-240V DM GM (911401673706)'},
+     'BRP491 LED142/NW 100W 220-240V DM GM (911401673306)')
