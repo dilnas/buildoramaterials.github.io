@@ -3040,4 +3040,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'CoreLine Highbay Gen5 BY120P, BY121P, BY122P and BY122X, IP65',
   'sizes': 'Ø290 mm (BY120P), Ø330 mm (BY121P), Ø393 mm (BY122P, BY122X)',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-smartbright-all-in-led-floodlight-bvp158-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright All-in Floodlight BVP158, 10 to 200 W, IP65',
+  'sizes': '10 W: 130 x 85 x 31 mm to 200 W: 474 x 336 x 41 mm',
+  'standards': 'CE mark: Yes for AWB types, No for SWB types (as printed)'}]

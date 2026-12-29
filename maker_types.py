@@ -12549,3 +12549,27 @@ _add('philips-coreline-highbay-gen5-by120p-by122x', ['Light output', 'Light colo
       ('LED300S, 31000 lm', '4000 K', 'Wide, 85°', 'DALI'): 'BY122P G5 LED300S/840 PSD WB (911401632908)',
       ('LED300S, 31000 lm', '4000 K', 'Wide, 85°', 'Wireless with sensor'): 'BY122X G5 LED300S/840 SIA WB H4 (911401633108)'},
      'BY121P G5 LED200S/840 PSU NB (911401629408)')
+
+# Batch bvp158
+# Philips-BVP158-leaflet.pdf, order code tables.
+_add('philips-smartbright-all-in-led-floodlight-bvp158', ['Version', 'Power'],
+     {('Wide beam, 110°', '10 W'): 'BVP158 LED12/WW_NW_CW PSU 10W SWB GM (911401871286)',
+      ('Wide beam, 110°', '20 W'): 'BVP158 LED24/WW_NW_CW PSU 20W SWB GM (911401872286)',
+      ('Wide beam, 110°', '30 W'): 'BVP158 LED36/WW_NW_CW PSU 30W SWB GM (911401873286)',
+      ('Wide beam, 110°', '50 W'): 'BVP158 LED60/WW_NW_CW PSU 50W SWB GM (911401874286)',
+      ('Wide beam, 110°', '70 W'): 'BVP158 LED84/WW_NW_CW PSU 70W SWB GM (911401875286)',
+      ('Wide beam, 110°', '100 W'): 'BVP158 LED120/WW_NW_CW PSU 100W SWB GM (911401876286)',
+      ('Wide beam, 110°', '150 W'): 'BVP158 LED180/WW_NW_CW PSU 150W SWB GM (911401877286)',
+      ('Wide beam, 110°', '200 W'): 'BVP158 LED240/WW_NW_CW PSU 200W SWB GM (911401878286)',
+      ('Asymmetric, 92° x 52°', '27 W'): 'BVP158 LED31/WW_NW_CW PSU 27W AWB GM (911401881286)',
+      ('Asymmetric, 92° x 52°', '45 W'): 'BVP158 LED52/WW_NW_CW PSU 45W AWB GM (911401882286)',
+      ('Asymmetric, 92° x 52°', '65 W'): 'BVP158 LED73/WW_NW_CW PSU 65W AWB GM (911401883286)',
+      ('Asymmetric, 92° x 52°', '90 W'): 'BVP158 LED105/WW_NW_CW PSU 90W AWB GM (911401884286)',
+      ('Asymmetric, 92° x 52°', '135 W'): 'BVP158 LED157/WW_NW_CW PSU 135W AWB GM (911401885286)',
+      ('Asymmetric, 92° x 52°', '180 W'): 'BVP158 LED210/WW_NW_CW PSU 180W AWB GM (911401886286)',
+      ('Wide beam with sensor', '10 W'): 'BVP158 LED12/WW_NW_CW PSU 10W SWB MDU GM (911401891286)',
+      ('Wide beam with sensor', '20 W'): 'BVP158 LED24/WW_NW_CW PSU 20W SWB MDU GM (911401892286)',
+      ('Wide beam with sensor', '30 W'): 'BVP158 LED36/WW_NW_CW PSU 30W SWB MDU GM (911401893286)',
+      ('Wide beam with sensor', '50 W'): 'BVP158 LED60/WW_NW_CW PSU 50W SWB MDU GM (911401894286)',
+      ('Wide beam with sensor', '70 W'): 'BVP158 LED84/WW_NW_CW PSU 70W SWB MDU GM (911401895286)'},
+     'BVP158 LED120/WW_NW_CW PSU 100W SWB GM (911401876286)')

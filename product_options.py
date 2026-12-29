@@ -158,6 +158,8 @@ for _slug, (_labels, _types, _first) in MAKER_TYPES.items():
 # slug: {(label, choice): image path}. The main picture changes to it when the customer picks that choice.
 # Only the maker's real photo of that variant (PRODUCT-PAGE-STANDARD 3.2); a choice without one shows the main picture.
 PHOTOS = {f"hotace-conduit-hd-{mm}mm": {("Colour", "Black"): f"assets/images/products/extra/hotace-conduit-hd-{mm}mm-3.webp"} for mm in (20, 25)}
+# Philips photos of BVP158
+PHOTOS["philips-smartbright-all-in-led-floodlight-bvp158"] = {('Version', 'Wide beam, 110°'): 'assets/images/products/extra/philips-smartbright-all-in-led-floodlight-bvp158-bvp158-t5.webp', ('Version', 'Asymmetric, 92° x 52°'): 'assets/images/products/extra/philips-smartbright-all-in-led-floodlight-bvp158-bvp158-t11.webp', ('Version', 'Wide beam with sensor'): 'assets/images/products/extra/philips-smartbright-all-in-led-floodlight-bvp158-bvp158-t18.webp'}
 # Philips photos of BY120P-G5
 PHOTOS["philips-coreline-highbay-gen5-by120p-by122x"] = {('Control', 'On/off'): 'assets/images/products/extra/philips-coreline-highbay-gen5-by120p-by122x-by-coreline-g5-t1.webp', ('Control', 'DALI'): 'assets/images/products/extra/philips-coreline-highbay-gen5-by120p-by122x-by-coreline-g5-t1.webp', ('Control', 'Wireless with sensor'): 'assets/images/products/extra/philips-coreline-highbay-gen5-by120p-by122x-by-coreline-g5-t3.webp'}
 # Philips photos of RS782B

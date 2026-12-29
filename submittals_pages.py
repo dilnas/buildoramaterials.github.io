@@ -16900,7 +16900,47 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The number of luminaires on one circuit breaker is limited by the inrush current: the datasheet of the type prints it for 16 A type B.',
             'Pages 10 to 12 of the leaflet hold only polar diagrams and are left out here. Ask for the photometric files for the lighting calculation.',
             'The light source cannot be replaced (stated by the maker).'],
-  'applications': ['Factories, warehouses, logistics centres, exhibition halls and high lounges.']}]
+  'applications': ['Factories, warehouses, logistics centres, exhibition halls and high lounges.']},
+ {'slug': 'philips-smartbright-all-in-led-floodlight-bvp158',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips SmartBright All-in LED Floodlight BVP158',
+  'seo_title': 'Philips SmartBright All-in Floodlight BVP158 | Buildora',
+  'detail': '10 to 200 W, up to 24,000 lm, IP65, colour switch',
+  'description': 'IP65 LED floodlight, 10 to 200 W, up to 24,000 lm, three light colours by switch, wide or asymmetric beam.',
+  'specs': ['SWB, 10 to 50 W: 10 / 20 / 30 / 50 W: 1,100 / 2,200 / 3,300 / 5,500 lm',
+            'SWB, 70 to 200 W: 70 / 100 / 150 / 200 W: 7,700 / 11,000 / 16,500 / 22,000 lm',
+            'AWB, 27 to 65 W: 27 / 45 / 65 W: 3,000 / 5,000 / 7,000 lm',
+            'AWB, 90 to 180 W: 90 / 135 / 180 W: 10,000 / 15,000 / 20,000 lm',
+            'SWB MDU, 10 to 70 W: 10 / 20 / 30 / 50 / 70 W, light output as SWB',
+            'Efficacy: 110 lm/W at 3000 K; in the other colours 120 (SWB) or 115 lm/W (AWB)',
+            'Light colour: 3000 / 4200 / 6500 K by switch; MDU: 3000 / 4000 / 6500 K',
+            'Beam: SWB 110°; AWB 92° x 52°; MDU: not printed',
+            'Supply: 220 to 240 V, 50 or 60 Hz',
+            'Power factor: 0.9; AWB 0.95',
+            'Protection: IP65, Class I, IK07 to 50 W, IK08 from 65 W',
+            'Ambient temperature: -25 to +40 °C',
+            'Housing, cover: Die-cast aluminium, glass',
+            'Connection: Flying leads, cable 1.0 m',
+            'Lifetime: 50,000 hours (stated without L value)'],
+  'standards': ['AWB types: CE mark (stated by the maker)',
+                'SWB and MDU types: the leaflet states CE mark: No',
+                'SWB and AWB types: glow wire test 650 °C, 30 s (stated by the maker)',
+                'For mounting on normally flammable surfaces (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 40 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            "Emirates (FEWA 2020). Do not use these types outdoors in summer without the maker's written confirmation.",
+            'Outdoor use: electrical equipment outdoors needs at least IP55 (DEWA 2017; DoE EWR 2020; FEWA 2020). The printed rating, IP65, is higher.',
+            'Power factor: the printed values, 0.95 and 0.9, are within the limits of 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for 0.9 in the power '
+            'factor correction.',
+            'If the specification asks for CE, choose an AWB type or another range. No type prints an ENEC mark.',
+            "The leaflet does not explain the code MDU. The maker's photo of these types shows a sensor under the floodlight. Ask the maker for the sensor data (range, "
+            'time, daylight setting) before ordering.',
+            'The leaflet lists the 10 to 200 W types also under order codes ending CN. The page offers the GM codes.',
+            'The light output in section 1 is the value for 3000 K. Set the colour switch before mounting and write the setting in the as-built documents.'],
+  'applications': ['Warehouses, billboards, parking areas and landscape, within the printed temperature.']}]
 
 
 def page_products():
