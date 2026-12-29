@@ -673,12 +673,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://buildoramaterials.com/products/philips-luxspace-mini-recessed-downlight-dn560b-dn561b.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://buildoramaterials.com/products/philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -717,6 +711,12 @@
   <url>
     <loc>https://buildoramaterials.com/products/philips-smartbright-all-in-led-floodlight-bvp158.html</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://buildoramaterials.com/products/philips-luxspace-mini-recessed-downlight-dn560b-dn561b.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

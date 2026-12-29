@@ -3006,11 +3006,6 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'name': 'LuxSpace square DN572B, 1,200 to 2,500 lm, UGR 19',
   'sizes': '214 x 214 mm, height 119 mm',
   'standards': 'CE mark (stated by the maker)'},
- {'file': 'philips-luxspace-mini-recessed-downlight-dn560b-dn561b-technical-submittal.pdf',
-  'brand': 'Philips',
-  'name': 'LuxSpace Mini DN560B and DN561B, 1,150 to 2,200 lm',
-  'sizes': 'Ø164 mm; height 72 mm (DN560B) or 86 mm (DN561B)',
-  'standards': 'CE mark (stated by the maker)'},
  {'file': 'philips-essential-suspended-round-led-pendant-tcbrlp-tcbrmp-technical-submittal.pdf',
   'brand': 'Philips',
   'name': 'Essential Suspended TCBRLP and TCBRMP, 390 or 580 mm',
@@ -3045,4 +3040,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'SmartBright All-in Floodlight BVP158, 10 to 200 W, IP65',
   'sizes': '10 W: 130 x 85 x 31 mm to 200 W: 474 x 336 x 41 mm',
-  'standards': 'CE mark: Yes for AWB types, No for SWB types (as printed)'}]
+  'standards': 'CE mark: Yes for AWB types, No for SWB types (as printed)'},
+ {'file': 'philips-luxspace-mini-recessed-downlight-dn560b-dn561b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'LuxSpace Mini DN560B and DN561B, 1,150 to 2,200 lm',
+  'sizes': 'Ø164 mm; height 72 mm (DN560B) or 86 mm (DN561B)',
+  'standards': 'CE mark (stated by the maker)'}]
