@@ -12225,3 +12225,11 @@ _add('philips-uni-wall-mount-led-wall-light-bwp420-bwp421', ['Power', 'Light col
       ('60 W', '3000 K'): 'BWP421 LED WW 220V 60W WB PSU 7012 (911401698308)',
       ('60 W', '4000 K'): 'BWP421 LED NW 220V 60W WB PSU 7012 (911401698408)'},
      'BWP421 LED WW 220V 40W WB PSU 7012 (911401698108)')
+
+# Batch bvp231
+# Philips-BVP231-leaflet.pdf, order code tables.
+_add('philips-smartbright-led-floodlight-max-bvp231-bvp233', ['Type'],
+     {('BVP231, 300 W, 36000 lm',): 'BVP231 LED360/CW PSU 300W 120-277V SWB (911401831187)',
+      ('BVP232, 400 W, 48000 lm',): 'BVP232 LED480/CW PSU 400W 120-277V SWB (911401831287)',
+      ('BVP233, 500 W, 60000 lm',): 'BVP233 LED600/CW PSU 500W 120-277V SWB (911401831387)'},
+     'BVP231 LED360/CW PSU 300W 120-277V SWB (911401831187)')

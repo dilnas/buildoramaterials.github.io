@@ -2960,4 +2960,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Uni Wall Mount BWP420 and BWP421, 20 to 60 W, IP65',
   'sizes': 'BWP420: 197 x 113 x 168 mm; BWP421: 287 x 242 x 144 mm (H x W x D)',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-smartbright-led-floodlight-max-bvp231-bvp233-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'SmartBright LED Floodlight Max BVP231, BVP232 and BVP233, IP65',
+  'sizes': 'BVP231: 556 x 384 x 52 mm; BVP232: 637 x 449 x 52 mm; BVP233: 692 x 491 x 52 mm',
+  'standards': 'CE mark: No (as printed)'}]
