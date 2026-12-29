@@ -481,12 +481,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://buildoramaterials.com/products/philips-essential-smartbright-bulkhead-wt045c.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://buildoramaterials.com/products/philips-essential-smartbright-wide-batten-bn005c.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -512,6 +506,12 @@
   </url>
   <url>
     <loc>https://buildoramaterials.com/products/philips-greenspace-surface-mounted-downlight-dn397c.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://buildoramaterials.com/products/philips-essential-smartbright-bulkhead-wt045c.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
