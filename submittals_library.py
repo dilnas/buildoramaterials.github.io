@@ -2920,4 +2920,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'TunLite LED gen2 BGP285, BGP286 and BGP287, 86 to 315 W, IP66',
   'sizes': 'BGP285 medium; BGP286 large; BGP287 extra large',
-  'standards': 'CE mark (stated by the maker)'}]
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-flowbase-g2-tunnel-light-bwp352-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'FlowBase G2 BWP352, 40 to 220 W, IP66',
+  'sizes': '40 to 60 W, 80 to 120 W, 150 and 180 W, 220 W',
+  'standards': 'CE mark (stated by the maker); IECEE CB, CQC'}]
