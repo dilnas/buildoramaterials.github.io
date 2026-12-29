@@ -2955,4 +2955,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'Uni Posttop BDS400, 30 or 60 W, IP65',
   'sizes': '722 x 722 mm, height 522 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-uni-wall-mount-led-wall-light-bwp420-bwp421-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Uni Wall Mount BWP420 and BWP421, 20 to 60 W, IP65',
+  'sizes': 'BWP420: 197 x 113 x 168 mm; BWP421: 287 x 242 x 144 mm (H x W x D)',
   'standards': 'CE mark (stated by the maker)'}]

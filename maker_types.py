@@ -12214,3 +12214,14 @@ _add('philips-uni-posttop-led-post-top-light-bds400', ['Power', 'Light colour'],
       ('30 W', '4000 K'): 'BDS400 LED NW 220V 30W WB PSU 7012 (911401696508)',
       ('60 W', '4000 K'): 'BDS400 LED NW 220V 60W WB PSU 7012 (911401696608)'},
      'BDS400 LED WW 220V 30W WB PSU 7012 (911401696308)')
+
+# Batch bwp420
+# Philips-BWP420-leaflet.pdf, order code tables.
+_add('philips-uni-wall-mount-led-wall-light-bwp420-bwp421', ['Power', 'Light colour'],
+     {('20 W', '3000 K'): 'BWP420 LED WW 220V 20W WB PSU 7012 (911401697908)',
+      ('20 W', '4000 K'): 'BWP420 LED NW 220V 20W WB PSU 7012 (911401698008)',
+      ('40 W', '3000 K'): 'BWP421 LED WW 220V 40W WB PSU 7012 (911401698108)',
+      ('40 W', '4000 K'): 'BWP421 LED NW 220V 40W WB PSU 7012 (911401698208)',
+      ('60 W', '3000 K'): 'BWP421 LED WW 220V 60W WB PSU 7012 (911401698308)',
+      ('60 W', '4000 K'): 'BWP421 LED NW 220V 60W WB PSU 7012 (911401698408)'},
+     'BWP421 LED WW 220V 40W WB PSU 7012 (911401698108)')
