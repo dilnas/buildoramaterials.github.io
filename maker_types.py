@@ -12205,3 +12205,12 @@ _add('philips-powerbalance-gen2-recessed-rc360b-rc362b', ['Size', 'Light colour'
       ('297 x 1197 mm', '4000 K', 'Wireless, Interact Ready (SEIA)', 'Push-in, safety cable'): 'RC360B 34S/940 SEIA W30L120VPCU4 SC (910505101732)',
       ('310 x 1247 mm', '4000 K', 'Not dimmable (PSE)', 'Push-in'): 'RC362B 34S/940 PSE W31L125 VPC (910505100239)'},
      'RC360B 34S/940 PSE W60L60 VPC (910505100255)')
+
+# Batch bds400
+# Philips-BDS400-leaflet.pdf, order code tables.
+_add('philips-uni-posttop-led-post-top-light-bds400', ['Power', 'Light colour'],
+     {('30 W', '3000 K'): 'BDS400 LED WW 220V 30W WB PSU 7012 (911401696308)',
+      ('60 W', '3000 K'): 'BDS400 LED WW 220V 60W WB PSU 7012 (911401696408)',
+      ('30 W', '4000 K'): 'BDS400 LED NW 220V 30W WB PSU 7012 (911401696508)',
+      ('60 W', '4000 K'): 'BDS400 LED NW 220V 60W WB PSU 7012 (911401696608)'},
+     'BDS400 LED WW 220V 30W WB PSU 7012 (911401696308)')

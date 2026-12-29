@@ -2950,4 +2950,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'PowerBalance Gen2 RC360B and RC362B, 26 and 27 W, UGR 19',
   'sizes': '597 x 597, 622 x 622, 297 x 1197 and 310 x 1247 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-uni-posttop-led-post-top-light-bds400-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'Uni Posttop BDS400, 30 or 60 W, IP65',
+  'sizes': '722 x 722 mm, height 522 mm',
   'standards': 'CE mark (stated by the maker)'}]
