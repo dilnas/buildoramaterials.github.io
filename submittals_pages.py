@@ -16458,7 +16458,43 @@ ITEMS = [{'slug': 'abb-s202-c16-mcb-2p-16a',
             'The control node for the P7 socket is not in the leaflet: order it separately.',
             'The leaflet lists the 200 W, 4000 K type without socket under two order codes, ending GM and GC. The page offers the GM code.',
             'Road lighting classes, pole height and spacing are designed for each road. Ask the maker for a lighting calculation.'],
-  'applications': ['Main roads, residential roads, pedestrian roads and interchanges.']}]
+  'applications': ['Main roads, residential roads, pedestrian roads and interchanges.']},
+ {'slug': 'philips-greenperform-cleanroom-led-panel-cr467b-cr468b',
+  'category': 'lighting',
+  'brand': 'Philips',
+  'name': 'Philips GreenPerform Cleanroom LED Light CR467B, CR468B',
+  'seo_title': 'Philips GreenPerform Cleanroom CR467B, CR468B | Buildora',
+  'detail': '31 or 52 W, 600 x 600 or 300 x 1200 mm, IP65 front',
+  'description': 'Recessed LED light for cleanrooms, 600 x 600 or 300 x 1200 mm, 3,500 or 5,500 lm, IP65 front, 4000 or 6500 K.',
+  'specs': ['LED35: 3,500 lm, 31 W, 113 lm/W',
+            'LED55: 5,500 lm, 52 W, 106 lm/W',
+            'Light colour: 4000 K or 6500 K, CRI above 80',
+            'Weight, CR467B: 8.199 kg (W60L60), 8.599 kg (W30L120)',
+            'Weight, CR468B: 6.999 kg (W60L60), 7.400 kg (W30L120)',
+            'Dimming: None (PSU types)',
+            'Supply: 220 to 240 V, 50 to 60 Hz',
+            'Power factor: 0.9',
+            'Protection: IP65 front, IP40 rear, IK03, Class I',
+            'Ambient temperature: +20 to +35 °C',
+            'Housing: Sheet steel, white RAL 9003',
+            'Cover: Polycarbonate',
+            'Lifetime: 50,000 hours L70B50',
+            'Light output tolerance: ±10 %'],
+  'standards': ['CE mark (stated by the maker)'],
+  'notes': ["Luminaires: IEC 60598 is the listed standard (DoE EWR 2020; FEWA 2020). The leaflet does not state it: get the maker's certificate.",
+            "Supply: the printed range ends at 240 V AC. The Northern Emirates supply is 240/415 V ±10 % (FEWA 2020) and can go above it. Get the maker's written "
+            'confirmation of the voltage tolerance.',
+            'Temperature: the printed limit, 35 °C, does not cover 48 °C air in Dubai (DEWA 2017), 50 °C outdoor shade in Abu Dhabi (DoE EWR 2020) and the Northern '
+            'Emirates (FEWA 2020). Use indoors in air-conditioned rooms.',
+            'Power factor: the printed value is 0.9. An installation must stay between 0.9 and unity (DEWA 2017; Dubai Building Code 2021). Allow for this in the power '
+            'factor correction.',
+            'Ceiling: cable entry holes above luminaires must be sized or sealed to restrict the spread of fire (FEWA 2020).',
+            'The leaflet offers a rear-open and a front-open design for driver maintenance, but does not say which of CR467B and CR468B is which. Confirm it before '
+            'ordering.',
+            'The order tables print IP40, the value of the rear side. IP65 is for the front side in the ceiling.',
+            'The specification table prints -20 to +35 °C, the order tables +20 to +35 °C. The narrower range is used here.',
+            'The leaflet states no cleanroom class (ISO 14644). Ask for it if the specification needs one.'],
+  'applications': ['Cleanrooms in pharmaceutical and electronics production.']}]
 
 
 def page_products():

@@ -2980,4 +2980,9 @@ LIBRARY = [{'file': 'abb-kse340tpn-kse363tpn-enclosed-switch-disconnectors-techn
   'brand': 'Philips',
   'name': 'RoadFlair Gen2 BRP491, BRP492, BRP493 and BRP494, 70 to 300 W, IP66',
   'sizes': 'BRP491: 355 x 230 mm; BRP492: 404 x 230 mm; BRP493: 519 x 297 mm; BRP494: 702 x 229 mm',
+  'standards': 'CE mark (stated by the maker)'},
+ {'file': 'philips-greenperform-cleanroom-led-panel-cr467b-cr468b-technical-submittal.pdf',
+  'brand': 'Philips',
+  'name': 'GreenPerform cleanroom CR467B and CR468B, 31 or 52 W',
+  'sizes': '597 x 597 x 58 mm or 297 x 1197 x 58 mm',
   'standards': 'CE mark (stated by the maker)'}]

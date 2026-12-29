@@ -12298,3 +12298,23 @@ _add('philips-roadflair-gen2-led-street-light-brp491-brp494', ['Power', 'Light c
       ('250 W', '4000 K', 'Without socket'): 'BRP493 LED362/NW 250W 220-240V DM GM (911401673606)',
       ('300 W', '4000 K', 'Without socket'): 'BRP494 LED435/NW 300W 220-240V DM GM (911401673706)'},
      'BRP491 LED142/NW 100W 220-240V DM GM (911401673306)')
+
+# Batch cr467b
+# Philips-CR467B-leaflet.pdf, order code tables.
+_add('philips-greenperform-cleanroom-led-panel-cr467b-cr468b', ['Model', 'Size', 'Light output', 'Light colour'],
+     {('CR467B', '300 x 1200 mm', '3500 lm, 31 W', '6500 K'): 'CR467B LED35/CW PSU W30L120 (911401879599)',
+      ('CR467B', '300 x 1200 mm', '5500 lm, 52 W', '4000 K'): 'CR467B LED55/NW PSU W30L120 (911401879699)',
+      ('CR467B', '300 x 1200 mm', '5500 lm, 52 W', '6500 K'): 'CR467B LED55/CW PSU W30L120 (911401879799)',
+      ('CR467B', '600 x 600 mm', '3500 lm, 31 W', '4000 K'): 'CR467B LED35/NW PSU W60L60 (911401879099)',
+      ('CR467B', '600 x 600 mm', '3500 lm, 31 W', '6500 K'): 'CR467B LED35/CW PSU W60L60 (911401879199)',
+      ('CR467B', '600 x 600 mm', '5500 lm, 52 W', '4000 K'): 'CR467B LED55/NW PSU W60L60 (911401879299)',
+      ('CR467B', '600 x 600 mm', '5500 lm, 52 W', '6500 K'): 'CR467B LED55/CW PSU W60L60 (911401879399)',
+      ('CR468B', '300 x 1200 mm', '3500 lm, 31 W', '4000 K'): 'CR468B LED35/NW PSU W30L120 (911401880299)',
+      ('CR468B', '300 x 1200 mm', '3500 lm, 31 W', '6500 K'): 'CR468B LED35/CW PSU W30L120 (911401880399)',
+      ('CR468B', '300 x 1200 mm', '5500 lm, 52 W', '4000 K'): 'CR468B LED55/NW PSU W30L120 (911401880499)',
+      ('CR468B', '300 x 1200 mm', '5500 lm, 52 W', '6500 K'): 'CR468B LED55/CW PSU W30L120 (911401880599)',
+      ('CR468B', '600 x 600 mm', '3500 lm, 31 W', '4000 K'): 'CR468B LED35/NW PSU W60L60 (911401879899)',
+      ('CR468B', '600 x 600 mm', '3500 lm, 31 W', '6500 K'): 'CR468B LED35/CW PSU W60L60 (911401879999)',
+      ('CR468B', '600 x 600 mm', '5500 lm, 52 W', '4000 K'): 'CR468B LED55/NW PSU W60L60 (911401880099)',
+      ('CR468B', '600 x 600 mm', '5500 lm, 52 W', '6500 K'): 'CR468B LED55/CW PSU W60L60 (911401880199)'},
+     'CR467B LED35/NW PSU W60L60 (911401879099)')
