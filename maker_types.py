@@ -12967,3 +12967,215 @@ _add('fischer-kd-kdh-km-10-toggle-fixing', ['Style', 'Thread', 'Pack'],
 _add('jotun-jotashield-eterna-exterior-paint', ['Pack'],
      {('1 L',): 'Jotashield Eterna 1 L (51565)', ('4 L',): 'Jotashield Eterna 4 L (51565)', ('18 L',): 'Jotashield Eterna 18 L (51565)'},
      'Jotashield Eterna 18 L (51565)')
+
+# Batch jmyhome
+# Jotun technical data sheets 52342 of 8 May 2026 and 30402 of 6 June 2023, page 1: product code and packaging size.
+_add('jotun-fenomastic-my-home-interior-paint', ['Finish', 'Pack'],
+     {('Rich Matt', '1 L'): 'Fenomastic My Home Rich Matt 1 L (52342)',
+      ('Rich Matt', '4 L'): 'Fenomastic My Home Rich Matt 4 L (52342)',
+      ('Rich Matt', '18 L'): 'Fenomastic My Home Rich Matt 18 L (52342)',
+      ('Smooth Silk', '1 L'): 'Fenomastic My Home Smooth Silk 1 L (30402)',
+      ('Smooth Silk', '4 L'): 'Fenomastic My Home Smooth Silk 4 L (30402)',
+      ('Smooth Silk', '18 L'): 'Fenomastic My Home Smooth Silk 18 L (30402)'},
+     'Fenomastic My Home Rich Matt 18 L (52342)')
+
+# Batch jwonder
+# Jotun technical data sheets 48682 and 57902 of 2 November 2026, page 1: product code and packaging size.
+_add('jotun-fenomastic-wonderwall-interior-paint', ['Type', 'Pack'],
+     {('Lux', '1 L'): 'Fenomastic Wonderwall Lux 1 L (48682)',
+      ('Lux', '4 L'): 'Fenomastic Wonderwall Lux 4 L (48682)',
+      ('Lux', '18 L'): 'Fenomastic Wonderwall Lux 18 L (48682)',
+      ('Life', '1 L'): 'Fenomastic Wonderwall Life 1 L (57902)',
+      ('Life', '4 L'): 'Fenomastic Wonderwall Life 4 L (57902)',
+      ('Life', '18 L'): 'Fenomastic Wonderwall Life 18 L (57902)'},
+     'Fenomastic Wonderwall Lux 18 L (48682)')
+
+# Batch jcolour
+# Jotun technical data sheets 26140 of 1 October 2026 and 26860 of 27 October 2023, page 1: product code and packaging size.
+_add('jotun-jotashield-colourlast-exterior-paint', ['Finish', 'Pack'],
+     {('Silk', '1 L'): 'Jotashield ColourLast Silk 1 L (26140)',
+      ('Silk', '4 L'): 'Jotashield ColourLast Silk 4 L (26140)',
+      ('Silk', '18 L'): 'Jotashield ColourLast Silk 18 L (26140)',
+      ('Matt', '1 L'): 'Jotashield ColourLast Matt 1 L (26860)',
+      ('Matt', '4 L'): 'Jotashield ColourLast Matt 4 L (26860)',
+      ('Matt', '18 L'): 'Jotashield ColourLast Matt 18 L (26860)'},
+     'Jotashield ColourLast Silk 18 L (26140)')
+
+# Batch bvp150
+# Philips-BVP150-G6-leaflet.pdf, order code tables.
+_add('philips-essential-smartbright-g6-led-floodlight-bvp150', ['Power', 'Light colour'],
+     {('10 W', '3000 K'): 'BVP150 LED10/WW PSU 10W SWB G4 (911401862788)',
+      ('10 W', '4000 K'): 'BVP150 LED10/NW PSU 10W SWB G4 (911401862888)',
+      ('10 W', '6500 K'): 'BVP150 LED10/CW PSU 10W SWB G4 (911401862988)',
+      ('20 W', '3000 K'): 'BVP150 LED20/WW PSU 20W SWB G4 (911401863088)',
+      ('20 W', '4000 K'): 'BVP150 LED20/NW PSU 20W SWB G4 (911401863188)',
+      ('20 W', '6500 K'): 'BVP150 LED20/CW PSU 20W SWB G4 (911401863288)',
+      ('30 W', '3000 K'): 'BVP150 LED30/WW PSU 30W SWB G4 (911401863388)',
+      ('30 W', '4000 K'): 'BVP150 LED30/NW PSU 30W SWB G4 (911401863488)',
+      ('30 W', '6500 K'): 'BVP150 LED30/CW PSU 30W SWB G4 (911401863588)',
+      ('50 W', '3000 K'): 'BVP150 LED50/WW PSU 50W SWB G4 (911401863688)',
+      ('50 W', '4000 K'): 'BVP150 LED50/NW PSU 50W SWB G4 (911401863788)',
+      ('50 W', '6500 K'): 'BVP150 LED50/CW PSU 50W SWB G4 (911401863888)',
+      ('70 W', '3000 K'): 'BVP150 LED70/WW PSU 70W SWB G4 (911401863988)',
+      ('70 W', '4000 K'): 'BVP150 LED70/NW PSU 70W SWB G4 (911401864088)',
+      ('70 W', '6500 K'): 'BVP150 LED70/CW PSU 70W SWB G4 (911401864188)',
+      ('100 W', '3000 K'): 'BVP150 LED100/WW PSU 100W SWB G4 (911401864288)',
+      ('100 W', '4000 K'): 'BVP150 LED100/NW PSU 100W SWB G4 (911401864388)',
+      ('100 W', '6500 K'): 'BVP150 LED100/CW PSU 100W SWB G4 (911401864488)',
+      ('150 W', '3000 K'): 'BVP150 LED150/WW PSU 150W SWB G4 (911401864588)',
+      ('150 W', '4000 K'): 'BVP150 LED150/NW PSU 150W SWB G4 (911401864688)',
+      ('150 W', '6500 K'): 'BVP150 LED150/CW PSU 150W SWB G4 (911401864788)',
+      ('200 W', '3000 K'): 'BVP150 LED200/WW PSU 200W SWB G4 (911401864888)',
+      ('200 W', '4000 K'): 'BVP150 LED200/NW PSU 200W SWB G4 (911401864988)',
+      ('200 W', '6500 K'): 'BVP150 LED200/CW PSU 200W SWB G4 (911401865088)'},
+     'BVP150 LED150/NW PSU 150W SWB G4 (911401864688)')
+
+# Batch brp59x
+# Philips-BRP59-leaflet.pdf, order code tables.
+_add('philips-roadflair-pro-led-street-light-brp591-brp595', ['Power'],
+     {('70 W',): 'BRP591 LED116/NW 70W DM PSA GM (911401652208)',
+      ('80 W',): 'BRP591 LED130/NW 80W DM PSA GM (911401652608)',
+      ('90 W',): 'BRP591 LED143/NW 90W DM PSR GM (911401654008)',
+      ('100 W',): 'BRP592 LED167/NW 100W DM PSA GM (911401654608)',
+      ('120 W',): 'BRP592 LED195/NW 120W DM PSA GM (911401655308)',
+      ('130 W',): 'BRP592 LED203/NW 130W DM PSR GM (911401655908)',
+      ('140 W',): 'BRP593 LED229/NW 140W DM PSA GM (911401656608)',
+      ('150 W',): 'BRP593 LED245/NW 150W DM PSR GM (911401658908)',
+      ('150 W, P7 socket',): 'BRP593 LED242/NW 150W DM PSA P7 GM (911401658208)',
+      ('180 W',): 'BRP594 LED301/NW 180W DM PSA GM (911401659608)',
+      ('200 W',): 'BRP594 LED329/NW 200W DM PSA GM (911401660008)',
+      ('220 W',): 'BRP594 LED356/NW 220W DM PSA GM (911401660408)',
+      ('240 W',): 'BRP594 LED392/NW 240W DM PSA GM (911401661108)',
+      ('240 W, P7 socket',): 'BRP594 LED392/NW 240W DM PSA P7 GM (911401661708)',
+      ('250 W',): 'BRP595 LED403/NW 250W DM PSA GM (911401661408)',
+      ('300 W',): 'BRP595 LED489/NW 300W DM PSR GM (911401664008)',
+      ('300 W, P7 socket',): 'BRP595 LED485/NW 300W DM PSA P7 GM (911401663808)'},
+     'BRP593 LED245/NW 150W DM PSR GM (911401658908)')
+
+# Batch cal5213
+# Caleffi 01092/22 EN, page 1.
+_add('caleffi-5213-anti-scald-thermostatic-mixing-valve', ['Connection'],
+     {('1/2 inch male, DN 15',): '521304', ('3/4 inch male, DN 20',): '521303', ('1 inch male, DN 25',): '521306', ('15 mm copper pipe, DN 15',): '521315', ('22 mm copper pipe, DN 20',): '521322'},
+     '521303')
+
+# Batch cal526
+# Caleffi 01019/23 EN, page 1. The U trap 319601 is an accessory and not a choice.
+# 526163 is left out: the table prints 1 inch and the specification text on page 2 prints 3/4 inch.
+_add('caleffi-5261-water-heater-safety-group', ['Connection', 'Installation', 'Relief valve seat'],
+     {('1/2 inch', 'Standard', 'Stainless steel'): '526142', ('3/4 inch', 'Standard', 'Brass'): '526150', ('3/4 inch', 'Standard', 'Stainless steel'): '526152',
+      ('3/4 inch', 'Horizontal', 'Brass'): '526151', ('3/4 inch', 'Horizontal', 'Stainless steel'): '526153'},
+     '526153')
+
+# Batch gr850
+# Giacomini 0628EN 01/2024, page 1.
+_add('giacomini-r850-brass-ball-valve', ['Connection'],
+     {('1/4 inch',): 'R850X021', ('3/8 inch',): 'R850X022', ('1/2 inch',): 'R850X023', ('3/4 inch',): 'R850X024', ('1 inch',): 'R850X025', ('1-1/4 inch',): 'R850X026', ('1-1/2 inch',): 'R850X027', ('2 inch',): 'R850X028', ('2-1/2 inch',): 'R850X029', ('3 inch',): 'R850X030', ('4 inch',): 'R850X031'},
+     'R850X024')
+
+# Batch figk
+# fischer Retail Catalogue 2023, page 83.
+_add('fischer-gk-plasterboard-fixing', ['Type'],
+     {('GK, plug only',): 'GK (052389)', ('GK S, with screw',): 'GK S (052390)'},
+     'GK S (052390)')
+
+# Batch figkm
+# fischer Retail Catalogue 2023, page 91.
+_add('fischer-gkm-metal-plasterboard-fixing', ['Type'],
+     {('GKM, plug only',): 'GKM (024556)', ('GKM 12, with 4.5 x 35 mm screw',): 'GKM 12 (040432)', ('GKM 27, with 4.5 x 50 mm screw',): 'GKM 27 (040434)'},
+     'GKM 12 (040432)')
+
+# Batch fihssg
+# fischer Retail Catalogue 2023, page 127.
+_add('fischer-hss-g-metal-drill-bits', ['Diameter'],
+     {('1.5 mm',): 'HSS-G 1.5/18/40 (539200)',
+      ('2.0 mm',): 'HSS-G 2.0/24/49 (539201)',
+      ('2.5 mm',): 'HSS-G 2.5/30/57 (539202)',
+      ('3.0 mm',): 'HSS-G 3.0/33/61 (539203)',
+      ('3.5 mm',): 'HSS-G 3.5/39/70 (539204)',
+      ('4.0 mm',): 'HSS-G 4.0/43/75 (539205)',
+      ('4.5 mm',): 'HSS-G 4.5/47/80 (539206)',
+      ('5.0 mm',): 'HSS-G 5.0/52/86 (539207)',
+      ('5.5 mm',): 'HSS-G 5.5/57/93 (539208)',
+      ('6.0 mm',): 'HSS-G 6.0/57/93 (539209)',
+      ('6.5 mm',): 'HSS-G 6.5/63/101 (539210)',
+      ('7.0 mm',): 'HSS-G 7.0/69/109 (539211)',
+      ('7.5 mm',): 'HSS-G 7.5/69/109 (539212)',
+      ('8.0 mm',): 'HSS-G 8.0/75/117 (539213)',
+      ('8.5 mm',): 'HSS-G 8.5/75/117 (539214)',
+      ('9.0 mm',): 'HSS-G 9.0/81/125 (539215)',
+      ('9.5 mm',): 'HSS-G 9.5/81/125 (539216)',
+      ('10.0 mm',): 'HSS-G 10.0/87/133 (539217)',
+      ('10.5 mm',): 'HSS-G 10.5/87/133 (539218)',
+      ('11.0 mm',): 'HSS-G 11.0/94/142 (539219)',
+      ('11.5 mm',): 'HSS-G 11.5/94/142 (539220)',
+      ('12.0 mm',): 'HSS-G 12.0/101/151 (539221)',
+      ('12.5 mm',): 'HSS-G 12.5/101/151 (539222)',
+      ('13.0 mm',): 'HSS-G 13.0/101/151 (539223)'},
+     'HSS-G 6.0/57/93 (539209)')
+
+# Batch lat254
+# Laticrete data sheets DS-254.15-0726.me and DS-254R.5-0726.me, page 2: packaging and colour.
+_add('laticrete-254-platinum-tile-adhesive', ['Type', 'Colour'],
+     {('254 Platinum', 'Grey'): '254 Platinum Grey 20 kg', ('254 Platinum', 'White'): '254 Platinum White 20 kg',
+      ('254R Platinum Rapid', 'Grey'): '254R Platinum Rapid Grey 20 kg', ('254R Platinum Rapid', 'White'): '254R Platinum Rapid White 20 kg'},
+     '254 Platinum Grey 20 kg')
+
+# Batch lathydro
+# Laticrete data sheet DS-9255.6-0226.me, page 2: packaging.
+_add('laticrete-hydro-ban-waterproofing-membrane', ['Pack'],
+     {('3 L pail',): 'HYDRO BAN 3 L', ('18.9 L pail',): 'HYDRO BAN 18.9 L'},
+     'HYDRO BAN 18.9 L')
+
+# Batch tmastic
+# Terraco data sheet 64310, V. 09.2022, page 2: packs. The sheet lists colours (white, grey) separately, so they are not a choice here.
+_add('terraco-maxi-acrylic-mastic-joint-sealant', ['Pack'],
+     {('5 kg pail',): 'Maxi Acrylic Mastic 5 kg (64310)', ('20 kg pail',): 'Maxi Acrylic Mastic 20 kg (64310)'}, 'Maxi Acrylic Mastic 20 kg (64310)')
+
+# Batch dkts71
+# dormakaba TS 71 brochure 10/2023, page 3: closer body 222121xx, arms 220023xx and 220025xx, colour xx.
+_add('dormakaba-ts-71-door-closer', ['Arm', 'Colour'],
+     {(a, c): f'222121{x} + {n}{x}'
+      for a, n in (('Standard arm', '220023'), ('Latching arm (hold-open), not for fire doors', '220025'))
+      for c, x in (('Silver', '01'), ('Dark brown', '03'), ('White RAL 9010', '10'), ('White RAL 9016', '11'), ('Special colour', '09'))},
+     '22212101 + 22002301')
+
+# Batch dkts83
+# dormakaba TS 83 brochure 05/2023, page 7: bodies, arms and colours of the order table. No hold-open arm for EN 7, anti-corrosion set in silver only.
+_add('dormakaba-ts-83-door-closer', ['Model', 'Arm', 'Colour'],
+     {**{(m, a, c): f'{b}{x} + {n}{x}'
+         for m, b in (('EN 3-6', '380101'), ('EN 3-6 with delayed action', '380201'), ('EN 7', '830601'))
+         for a, n in (('Standard arm', '220023'), ('Flatform arm', '830001'), ('Hold-open arm, not for fire doors', '220030'))
+         for c, x in (('Silver', '01'), ('White RAL 9016', '11'), ('Special colour', '09'))
+         if (b, n) != ('830601', '220030')},
+      ('EN 3-6 anti-corrosion (AC)', 'Standard arm', 'Silver'): '38030301'},
+     '38010101 + 22002301')
+
+# Batch dkts92
+# dormakaba TS 92 XEA brochure 05/23, page 10: versions 422001xx and 422101xx, slide channels 570100xx and 570400xx, colour xx. Design finishes 04 and 05 left out.
+_add('dormakaba-ts-92-xea-door-closer', ['Version', 'Slide channel', 'Colour'],
+     {(v, s, c): f'{b}{x} + {n}{x}'
+      for v, b in (('B, door leaf pull side or transom push side', '422001'), ('G, door leaf push side or transom pull side', '422101'))
+      for s, n in (('G-N XEA', '570100'), ('G-N XEA for transom installation', '570400'))
+      for c, x in (('Silver RAL 9006', '01'), ('White RAL 9016', '11'), ('White RAL 9010', '10'), ('Black RAL 9005', '19'), ('Other colour', '09'))},
+     '42200101 + 57010001')
+
+# Batch pedcp
+# Pedrollo CP datasheet, page 2, performance table: type, power in kW and HP.
+_add('pedrollo-cp-centrifugal-pump', ['Supply', 'Pump size'],
+     {(s, f'{n} ({kw} kW, {hp} HP)'): f'{c} {n}' for s, c in (('Single-phase 230 V', 'CPm'), ('Three-phase 230/400 V', 'CP'))
+      for n, kw, hp in (('100', '0.25', '0.33'), ('130', '0.37', '0.50'), ('132', '0.55', '0.75'), ('150', '0.75', '1'), ('158', '0.75', '1'), ('170', '1.1', '1.5'), ('170M', '1.1', '1.5'), ('190', '1.5', '2'), ('200', '2.2', '3'))},
+     'CPm 158')
+
+# Batch pedpq
+# Pedrollo PQ datasheet, page 2, performance table: type, power in kW and HP.
+_add('pedrollo-pq-peripheral-pump', ['Supply', 'Pump size'],
+     {(s, f'{n} ({kw} kW, {hp} HP)'): f'{c} {n}' for s, c in (('Single-phase 230 V', 'PQm'), ('Three-phase 230/400 V', 'PQ'))
+      for n, kw, hp in (('60', '0.30', '0.40'), ('61', '0.30', '0.40'), ('65', '0.55', '0.75'), ('80', '0.75', '1'), ('90', '0.75', '1'), ('100', '1.1', '1.5'), ('200', '1.5', '2'), ('300', '2.2', '3'))},
+     'PQm 60')
+
+# Batch pedtop
+# Pedrollo TOP datasheet, page 2 (type and power) and page 3 (standard and GM types).
+_add('pedrollo-top-submersible-drainage-pump', ['Float switch', 'Pump size'],
+     {(s, f'TOP {n} ({kw} kW, {hp} HP)'): f'TOP {n}{g}' for s, g in (('Standard float', ''), ('Magnetic float (GM), on request', ' - GM'))
+      for n, kw, hp in (('1', '0.25', '0.33'), ('2', '0.37', '0.50'), ('3', '0.55', '0.75'), ('4', '0.75', '1'), ('5', '0.92', '1.25'))},
+     'TOP 2')
